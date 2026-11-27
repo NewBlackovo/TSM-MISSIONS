@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Eyichimeras fast swim. Modelled on Husk_chimeraSwimFast.xml: same posture rules as SwimSlow
+     (TorsoAngle carries the +90 sheet-orientation offset, HeadAngle is 90 + head rest angle) but a much
+     larger WaveAmplitude, a shorter WaveLength (faster undulation), stronger steering and a wider leg splay.
+     SwimFast is selected when the target swim speed exceeds SwimSlow.MovementSpeed. -->
+<EyichimerasSwimFast
+  AnimationType="SwimFast"
+  UseSineMovement="False"
+  Flip="True"
+  FlipCooldown="1"
+  FlipDelay="0.2"
+  Mirror="True"
+  MirrorLerp="True"
+  WaveAmplitude="30"
+  WaveLength="21"
+  RotateTowardsMovement="True"
+  TailTorque="60"
+  TailTorqueMultiplier="1"
+  FootAngles="7: -0.45, 10: 0.45, 13: 0.45, 16: -0.45"
+  UpdateAnimationWhenNotMoving="False"
+  TailAngle="NaN"
+  SteerTorque="12"
+  LegTorque="25"
+  MovementSpeed="3.2"
+  CycleSpeed="1"
+  HeadAngle="108"
+  TorsoAngle="90"
+  HeadTorque="70"
+  TorsoTorque="70"
+  FootTorque="35"
+  ArmIKStrength="1"
+  HandIKStrength="1" />

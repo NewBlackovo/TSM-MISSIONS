@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Randomevents>
+  <EventPrefabs>
+    <ScriptedEvent identifier="tsmqm_vip_grant">
+      <SpawnAction npcsetidentifier="tsm_join_npc" npcidentifier="tsm_pifu" targettag="tsm_pifu" teamid="FriendlyNPC" spawnpointtag="admin" spawnlocation="Outpost" continueiffailedtospawn="false" />
+      <TagAction criteria="humanprefabidentifier:tsm_pifu" tag="pifu" continueifnotargetsfound="true" />
+      <StatusEffectAction targettag="pifu">
+        <StatusEffect target="This" enabledespawn="true">
+          <GiveTalentInfo giverandom="false" talentidentifiers="tsm_vip_bodyguard" />
+          <GiveTalentInfo giverandom="false" talentidentifiers="bigguns" />
+          <GiveTalentInfo giverandom="false" talentidentifiers="lightningwizard" />
+          <GiveTalentInfo giverandom="false" talentidentifiers="quickdraw" />
+          <GiveTalentInfo giverandom="false" talentidentifiers="tsm_olympian" />
+        </StatusEffect>
+      </StatusEffectAction>
+      <NPCChangeTeamAction npctag="tsm_pifu" teamid="Team1" addtocrew="true" />
+      <SetDataAction identifier="tsm_vip_save_1" value="true" />
+    </ScriptedEvent>
+  </EventPrefabs>
+</Randomevents>

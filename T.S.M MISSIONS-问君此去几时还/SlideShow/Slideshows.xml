@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Slideshows>
+  <Slideshow identifier="tsm_nightmare">
+    <Slide text="tsm_nightmare1">
+      <Portrait texture="%ModDir%/SlideShow/nightmare1.png" sourcerect="0,0,0,0" premultiplyalpha="false" />
+    </Slide>
+    <Slide text="tsm_nightmare2">
+      <Portrait texture="%ModDir%/SlideShow/nightmare2.png" sourcerect="0,0,0,0" premultiplyalpha="false" />
+    </Slide>
+    <Slide text="tsm_nightmare3">
+      <Portrait texture="%ModDir%/SlideShow/nightmare3.png" sourcerect="0,0,0,0" premultiplyalpha="false" />
+    </Slide>
+    <Slide text="tsm_nightmare4">
+      <Portrait texture="%ModDir%/SlideShow/nightmare4.png" sourcerect="0,0,0,0" premultiplyalpha="false" />
+    </Slide>
+    <Slide text="tsm_nightmare5">
+      <Portrait texture="%ModDir%/SlideShow/nightmare5.png" sourcerect="0,0,0,0" premultiplyalpha="false" />
+    </Slide>
+    <Slide text="tsm_nightmare6">
+      <Portrait texture="%ModDir%/SlideShow/nightmare6.png" sourcerect="0,0,0,0" premultiplyalpha="false" />
+    </Slide>
+  </Slideshow>
+</Slideshows>

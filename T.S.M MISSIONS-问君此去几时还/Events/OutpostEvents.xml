@@ -1,0 +1,1502 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Randomevents>
+  <EventSprites>
+    <Sprite identifier="lin" texture="%ModDir%/Events/lin_photo.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="yan" texture="%ModDir%/Events/yan_photo.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="kls" texture="%ModDir%/Events/chris_photo.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="suger" texture="%ModDir%/Events/suger.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="Lerentine" texture="%ModDir%/Events/Lerentine.png" sourcerect="113,77,529,315" origin="0.5,0.5" />
+    <Sprite identifier="youmu" texture="%ModDir%/Events/youmu.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="hxl" texture="%ModDir%/Events/hxl1.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="lin_1" texture="%ModDir%/Events/lin_1.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="lin_2" texture="%ModDir%/Events/lin_2.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="jxg" texture="%ModDir%/Events/jxg.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="jxg_christmas" texture="%ModDir%/Events/jxg_christmas.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="tsm_office" texture="%ModDir%/Events/office.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="Khalid" texture="%ModDir%/Events/Khalid.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="jxg_xn" texture="%ModDir%/Events/jxg_xn.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+    <Sprite identifier="lin_help" texture="%ModDir%/Events/lin_help.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
+  </EventSprites>
+  <EventPrefabs>
+    <!--难度选择-->
+    <ScriptedEvent identifier="tsm_difficult_choose" commonness="100">
+      <CheckDataAction identifier="tsm_difficult_choose" condition="eq true">
+        <Success></Success>
+        <Failure>
+          <TagAction criteria="player" tag="player" />
+          <Label name="beginningofthejourney" />
+          <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_wz_ff_difficult" targettag="tsm_wz_ff_difficult" spawnlocation="Outpost" targetmoduletags="airlock" />
+          <NPCWaitAction npctag="tsm_wz_ff_difficult" wait="true" />
+          <TriggerAction target1tag="tsm_wz_ff_difficult" target2tag="player" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+          <ConversationAction targettag="triggerer_player" text="tsm_difficult_choose">
+            <Option text="tsm_choose_easy">
+              <ConversationAction targettag="triggerer_player" text="tsm_choose_confirm">
+                <Option text="tsm_choose_yes" endconversation="true">
+                  <SetDataAction identifier="tsm_difficult_normal" value="false" />
+                  <SetDataAction identifier="tsm_difficult_easy" value="true" />
+                  <SetDataAction identifier="tsm_difficult_choose" value="true" />
+                </Option>
+                <Option text="tsm_choose_no" endconversation="true">
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Option>
+              </ConversationAction>
+            </Option>
+            <Option text="tsm_choose_normal">
+              <ConversationAction targettag="triggerer_player" text="tsm_choose_confirm">
+                <Option text="tsm_choose_yes" endconversation="true">
+                  <SetDataAction identifier="tsm_difficult_easy" value="false" />
+                  <SetDataAction identifier="tsm_difficult_normal" value="true" />
+                  <SetDataAction identifier="tsm_difficult_choose" value="true" />
+                </Option>
+                <Option text="tsm_choose_no" endconversation="true">
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Option>
+              </ConversationAction>
+            </Option>
+          </ConversationAction>
+        </Failure>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_difficult_choose_hand" commonness="100">
+      <TagAction criteria="player" tag="player" />
+      <Label name="beginningofthejourney" />
+      <ConversationAction targettag="player" text="tsm_difficult_choose">
+        <Option text="tsm_choose_easy">
+          <ConversationAction targettag="player" text="tsm_choose_confirm">
+            <Option text="tsm_choose_yes" endconversation="true">
+              <SetDataAction identifier="tsm_difficult_normal" value="false" />
+              <SetDataAction identifier="tsm_difficult_easy" value="true" />
+              <SetDataAction identifier="tsm_difficult_choose" value="true" />
+              <RemoveItemAction targettag="player" identifier="tsm_difficult_choose" amount="1" />
+            </Option>
+            <Option text="tsm_choose_no" endconversation="true">
+              <GoTo name="beginningofthejourney" />
+            </Option>
+          </ConversationAction>
+        </Option>
+        <Option text="tsm_choose_normal">
+          <ConversationAction targettag="player" text="tsm_choose_confirm">
+            <Option text="tsm_choose_yes" endconversation="true">
+              <SetDataAction identifier="tsm_difficult_easy" value="false" />
+              <SetDataAction identifier="tsm_difficult_normal" value="true" />
+              <SetDataAction identifier="tsm_difficult_choose" value="true" />
+              <RemoveItemAction targettag="player" identifier="tsm_difficult_choose" amount="1" />
+            </Option>
+            <Option text="tsm_choose_no" endconversation="true">
+              <GoTo name="beginningofthejourney" />
+            </Option>
+          </ConversationAction>
+        </Option>
+      </ConversationAction>
+    </ScriptedEvent>
+    <!--噩梦事件-->
+    <ScriptedEvent identifier="tsm_nightmare_slideshow">
+      <CheckDataAction identifier="tsm_nightmare_over" condition="eq true">
+        <Success></Success>
+        <Failure>
+          <TagAction criteria="player" tag="player" />
+          <ConversationAction targettag="player" text="tsm_nightmare_slideshow" />
+          <SpawnAction itemidentifier="tsm_wendigo_item" targetinventory="player" />
+          <StatusEffectAction targettag="player">
+            <StatusEffect target="This">
+              <LuaHook name="tsm_nightmare" />
+            </StatusEffect>
+          </StatusEffectAction>
+          <SetDataAction identifier="tsm_nightmare_over" value="true" />
+        </Failure>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <!--军需官-->
+    <ScriptedEvent identifier="tsm_quartermaster_event" commonness="100">
+      <TagAction criteria="player" tag="player" />
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_wz_ff" targettag="tsm_wz_ff" spawnlocation="Outpost" targetmoduletags="airlock" />
+      <StatusEffectAction targettag="tsm_wz_ff">
+        <StatusEffect target="This" UseHealthWindow="false" />
+      </StatusEffectAction>
+      <Label name="beginningofthejourney" />
+      <NPCWaitAction npctag="tsm_wz_ff" wait="false" />
+      <TriggerAction target1tag="tsm_wz_ff" target2tag="player" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+      <ConversationAction targettag="triggerer_player" text="tsm.jxg.help" eventsprite="jxg">
+        <Option text="tsm.dh.yjsbm">
+          <ConversationAction targettag="triggerer_player" text="tsm.dh.xh1" eventsprite="jxg">
+            <Option text="tsm.dh.kw">
+              <CheckItemAction targettag="triggerer_player" itemidentifiers="tsm_identifier" amount="1">
+                <Success>
+                  <RemoveItemAction targettag="triggerer_player" identifier="tsm_identifier" amount="1" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_wz_cl_flare" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.id" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckItemAction>
+            </Option>
+            <Option text="tsm.dh.yl">
+              <CheckItemAction targettag="triggerer_player" itemidentifiers="tsm_identifier" amount="1">
+                <Success>
+                  <RemoveItemAction targettag="triggerer_player" identifier="tsm_identifier" amount="1" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_wz_yl_flare" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.id" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckItemAction>
+            </Option>
+            <Option text="tsm.dh.dy">
+              <CheckItemAction targettag="triggerer_player" itemidentifiers="tsm_identifier" amount="1">
+                <Success>
+                  <RemoveItemAction targettag="triggerer_player" identifier="tsm_identifier" amount="1" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_ammunition_resupply" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.id" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckItemAction>
+            </Option>
+            <Option text="tsm.dh.bg">
+              <CheckItemAction targettag="triggerer_player" itemidentifiers="tsm_identifier" amount="1">
+                <Success>
+                  <RemoveItemAction targettag="triggerer_player" identifier="tsm_identifier" amount="1" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_triton_bag" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.id" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckItemAction>
+            </Option>
+            <Option text="tsm.dh.jiuzhou">
+              <CheckItemAction targettag="triggerer_player" itemidentifiers="tsm_identifier" amount="1">
+                <Success>
+                  <RemoveItemAction targettag="triggerer_player" identifier="tsm_identifier" amount="1" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_jz_uniform" targetinventory="triggerer_player" />
+                  <SpawnAction itemidentifier="tsm_jz_helmet" targetinventory="triggerer_player" />
+                  <SpawnAction itemidentifier="tsm_jz_vest" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.id" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckItemAction>
+            </Option>
+            <Option text="tsm.dh.nujiang">
+              <CheckItemAction targettag="triggerer_player" itemidentifiers="tsm_identifier" amount="1">
+                <Success>
+                  <RemoveItemAction targettag="triggerer_player" identifier="tsm_identifier" amount="1" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_helmet_outpost_combat" targetinventory="triggerer_player" />
+                  <SpawnAction itemidentifier="tsm_nujiang_uniform" targetinventory="triggerer_player" />
+                  <SpawnAction itemidentifier="tsm_nujiang_vest" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.id" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckItemAction>
+            </Option>
+            <Option text="tsm.dh.mingfu">
+              <CheckItemAction targettag="triggerer_player" itemidentifiers="tsm_identifier" amount="1">
+                <Success>
+                  <RemoveItemAction targettag="triggerer_player" identifier="tsm_identifier" amount="1" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_mingfu_uniform" targetinventory="triggerer_player" />
+                  <SpawnAction itemidentifier="tsm_mingfu_vest" targetinventory="triggerer_player" />
+                  <SpawnAction itemidentifier="lm_mingfu_helmet" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.id" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckItemAction>
+            </Option>
+            <Option text="tsm.dh.niaochao">
+              <CheckItemAction targettag="triggerer_player" itemidentifiers="tsm_identifier" amount="1">
+                <Success>
+                  <RemoveItemAction targettag="triggerer_player" identifier="tsm_identifier" amount="1" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_niaochao_uniform" targetinventory="triggerer_player" />
+                  <SpawnAction itemidentifier="tsm_niaochao_vest" targetinventory="triggerer_player" />
+                  <SpawnAction itemidentifier="tsm_niaochao_helmet" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.id" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckItemAction>
+            </Option>
+            <Option text="tsm.wait">
+              <ClearTagAction tag="triggerer_player" />
+              <GoTo name="beginningofthejourney" />
+            </Option>
+          </ConversationAction>
+        </Option>
+        <Option text="tsm.dh.faction">
+          <ConversationAction targettag="triggerer_player" text="tsm.dh.faction.50" eventsprite="jxg">
+            <Option text="tsm.dh.kw">
+              <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 50">
+                <Success>
+                  <ReputationAction targettype="Faction" identifier="tsm" increase="-5" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_wz_cl_flare" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.faction" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckReputationAction>
+            </Option>
+            <Option text="tsm.dh.yl">
+              <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 60">
+                <Success>
+                  <ReputationAction targettype="Faction" identifier="tsm" increase="-5" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_wz_yl_flare" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.faction" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckReputationAction>
+            </Option>
+            <Option text="tsm.dh.dy">
+              <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 55">
+                <Success>
+                  <ReputationAction targettype="Faction" identifier="tsm" increase="-5" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_ammunition_resupply" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.no.faction" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckReputationAction>
+            </Option>
+            <Option text="tsm.dh.bg">
+              <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 60">
+                <Success>
+                  <ReputationAction targettype="Faction" identifier="tsm" increase="-4" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.over" eventsprite="jxg" />
+                  <SpawnAction itemidentifier="tsm_triton_bag" targetinventory="triggerer_player" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.dh.faction.50" eventsprite="jxg" />
+                  <ClearTagAction tag="triggerer_player" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckReputationAction>
+            </Option>
+            <Option text="tsm.wait">
+              <ClearTagAction tag="triggerer_player" />
+              <GoTo name="beginningofthejourney" />
+            </Option>
+          </ConversationAction>
+        </Option>
+        <Option text="tsm.dh.vip">
+          <CheckReputationAction targettype="Faction" identifier="tsm" condition="gt 59">
+            <ConversationAction targettag="triggerer_player" text="tsm.dh.vip.js" eventsprite="jxg" />
+            <Failure>
+              <ConversationAction targettag="triggerer_player" text="tsm.dh.vip.60.failure" eventsprite="jxg" />
+              <GoTo name="beginningofthejourney" />
+            </Failure>
+            <Success>
+              <CheckDataAction identifier="tsm_vip_save_1" condition="eq true">
+                <Success>
+                  <ConversationAction targettag="triggerer_player" text="tsm.dh.vip.success" eventsprite="jxg" />
+                  <GoTo name="beginningofthejourney" />
+                </Success>
+                <Failure>
+                  <ConversationAction targettag="triggerer_player" text="tsm.dh.vip.60.success" eventsprite="jxg" />
+                  <SpawnAction npcsetidentifier="tsm_join_npc" npcidentifier="tsm_pifu" targettag="tsm_pifu" teamid="FriendlyNPC" spawnpointtag="admin" spawnlocation="Outpost" />
+                  <TagAction criteria="humanprefabidentifier:tsm_pifu" tag="pifu" continueifnotargetsfound="true" />
+                  <StatusEffectAction targettag="pifu">
+                    <StatusEffect target="This" enabledespawn="true">
+                      <GiveTalentInfo giverandom="false" talentidentifiers="tsm_vip_bodyguard" />
+                      <GiveTalentInfo giverandom="false" talentidentifiers="bigguns" />
+                      <GiveTalentInfo giverandom="false" talentidentifiers="lightningwizard" />
+                      <GiveTalentInfo giverandom="false" talentidentifiers="quickdraw" />
+                      <GiveTalentInfo giverandom="false" talentidentifiers="tsm_olympian" />
+                    </StatusEffect>
+                  </StatusEffectAction>
+                  <NPCChangeTeamAction npctag="tsm_pifu" teamid="Team1" addtocrew="true" />
+                  <SetDataAction identifier="tsm_vip_save_1" value="true" />
+                  <ConversationAction targettag="triggerer_player" text="tsm.dh.vip.rd.success" />
+                  <GoTo name="beginningofthejourney" />
+                </Failure>
+              </CheckDataAction>
+            </Success>
+          </CheckReputationAction>
+        </Option>
+        <!--Option text="Merry Christmas">
+          <ConversationAction targettag="triggerer_player" text="圣诞节快乐" eventsprite="jxg_christmas"/>
+          <SpawnAction itemidentifier="tsm_m1" targetinventory="triggerer_player" />
+          <SpawnAction itemidentifier="tsm_sks_skins_christmas" targetinventory="triggerer_player" />
+          <ClearTagAction tag="triggerer_player" />
+          <GoTo name="beginningofthejourney" />
+        </Option-->
+        <Option text="tsm.wait">
+          <ClearTagAction tag="triggerer_player" />
+          <GoTo name="beginningofthejourney" />
+        </Option>
+      </ConversationAction>
+      <NPCWaitAction npctag="tsm_wz_ff" wait="false" />
+    </ScriptedEvent>
+    <!--站点安保/npc增强-->
+    <ScriptedEvent identifier="tsm_security_enhanced">
+      <TagAction criteria="humanprefabidentifier:tsm_outpost_combat_police" tag="police" continueifnotargetsfound="true" />
+      <TagAction criteria="humanprefabidentifier:tsm_gendarmerie" tag="police" continueifnotargetsfound="true" />
+      <TagAction criteria="humanprefabidentifier:tsm_outpost_combat_sunset" tag="sunset" continueifnotargetsfound="true" />
+      <TagAction criteria="humanprefabidentifier:tsm_outpost_combat_advanced" tag="advanced" continueifnotargetsfound="true" />
+      <TagAction criteria="humanprefabidentifier:tsm_outpost_combat_nujiang" tag="nujiang" continueifnotargetsfound="true" />
+      <TagAction criteria="humanprefabidentifier:tsm_wz_ff" tag="tsm_wz_ff" continueifnotargetsfound="true" />
+      <StatusEffectAction targettag="police">
+        <StatusEffect target="This">
+          <Affliction identifier="tsm_outpostenhanced_police" strength="50" />
+        </StatusEffect>
+      </StatusEffectAction>
+      <StatusEffectAction targettag="sunset">
+        <StatusEffect target="This">
+          <Affliction identifier="tsm_outpostenhanced_sunset" strength="50" />
+        </StatusEffect>
+      </StatusEffectAction>
+      <StatusEffectAction targettag="advanced">
+        <StatusEffect target="This">
+          <Affliction identifier="tsm_outpostenhanced_advanced" strength="50" />
+        </StatusEffect>
+      </StatusEffectAction>
+      <StatusEffectAction targettag="nujiang">
+        <StatusEffect target="This">
+          <Affliction identifier="tsm_outpostenhanced_nujiang" strength="50" />
+        </StatusEffect>
+      </StatusEffectAction>
+      <StatusEffectAction targettag="tsm_wz_ff">
+        <StatusEffect target="This">
+          <Affliction identifier="tsm_npc_jxg" strength="50" />
+        </StatusEffect>
+      </StatusEffectAction>
+    </ScriptedEvent>
+    <!--54区-->
+    <ScriptedEvent identifier="tsm_eyi_54_hy">
+      <TagAction criteria="player" tag="player" />
+      <NPCWaitAction npctag="tsm_54" wait="true" />
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_54" targettag="tsm_54" spawnlocation="Outpost" spawnpointtag="tsm_military_main" />
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_54" targettag="tsm_54" spawnlocation="Outpost" spawnpointtag="tsm_military_main" />
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_outpostmanager" targettag="tsm_54" spawnlocation="Outpost" spawnpointtag="tsm_military_main" />
+      <TriggerAction target1tag="tsm_outpostmanager" target2tag="player" applytotarget1="tsm_outpostmanager" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+      <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q1" eventsprite="tsm_office">
+        <Option text="tsm_jx">
+          <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q2">
+            <Option text="tsm_jx">
+              <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q3">
+                <Option text="tsm_54_hy_a1">
+                  <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q4">
+                    <Option text="tsm_jx">
+                      <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q5">
+                        <Option text="tsm_jx">
+                          <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q6">
+                            <Option text="tsm_jx">
+                              <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q7">
+                                <Option text="tsm_jx">
+                                  <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q8">
+                                    <Option text="tsm_jx">
+                                      <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q9">
+                                        <Option text="tsm_54_hy_a2">
+                                          <SpawnAction npcsetidentifier="tsmnpc" npcidentifier="tsm_lsf" targettag="tsm_lsf" spawnlocation="Outpost" spawnpointtag="tsm_military_main" />
+                                          <NPCWaitAction npctag="tsm_lsf" wait="true" />
+                                          <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q10">
+                                            <Option text="tsm_jx">
+                                              <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q11">
+                                                <Option text="tsm_jx">
+                                                  <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q12">
+                                                    <Option text="tsm_jx">
+                                                      <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q13">
+                                                        <Option text="tsm_jx">
+                                                          <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q14">
+                                                            <Option text="tsm_54_hy_a3">
+                                                              <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q15">
+                                                                <Option text="tsm_54_hy_a4">
+                                                                  <ConversationAction targettag="triggerer_player" text="tsm_54_hy_q16" endconversation="true" />
+                                                                  <SpawnAction itemidentifier="tsm_identifier" targetinventory="triggerer_player" />
+                                                                </Option>
+                                                              </ConversationAction>
+                                                            </Option>
+                                                          </ConversationAction>
+                                                        </Option>
+                                                      </ConversationAction>
+                                                    </Option>
+                                                  </ConversationAction>
+                                                </Option>
+                                              </ConversationAction>
+                                            </Option>
+                                          </ConversationAction>
+                                        </Option>
+                                      </ConversationAction>
+                                    </Option>
+                                  </ConversationAction>
+                                </Option>
+                              </ConversationAction>
+                            </Option>
+                          </ConversationAction>
+                        </Option>
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+              </ConversationAction>
+            </Option>
+          </ConversationAction>
+        </Option>
+      </ConversationAction>
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_eyi_54_cf" commonness="100" requiredlayer="portaldevice">
+      <CheckDataAction identifier="tsm_eyi_54" condition="eq true">
+        <Success></Success>
+        <Failure>
+          <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 25">
+            <Failure></Failure>
+            <Success>
+              <TagAction criteria="crew" tag="crew" />
+              <TagAction criteria="bot" tag="bot" />
+              <Label name="waitforspotting" />
+              <WaitAction time="1" />
+              <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
+                <Failure>
+                  <Goto name="waitforspotting" />
+                </Failure>
+              </CheckVisibilityAction>
+              <WaitAction time="3" />
+              <ConversationAction text="tsm_eyi_54_jm" dialogtype="Small" />
+              <SpawnAction itemidentifier="tsm_eyi_54_hycf" spawnlocation="Mainsub" SpawnPointType="Cargo" />
+            </Success>
+          </CheckReputationAction>
+        </Failure>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <!--摄魂空间谈话-->
+    <ScriptedEvent identifier="tsm_space_shehun_talk">
+      <CheckDataAction identifier="tsm_space_shehun_talk_over" condition="eq true">
+        <Success></Success>
+        <Failure>
+          <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 15">
+            <Failure></Failure>
+            <Success>
+              <TagAction criteria="player" tag="player" />
+              <SpawnAction npcsetidentifier="tsmnpc" npcidentifier="doctors" targettag="doctors" spawnlocation="Outpost" targetmoduletags="airlock" />
+              <NPCWaitAction npctag="doctors" wait="true" />
+              <TriggerAction target1tag="doctors" target2tag="player" applytotarget1="doctors" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+              <ConversationAction targettag="triggerer_player" text="tsm_space_shehun_q1">
+                <Option text="tsm_space_shehun_a1">
+                  <ConversationAction targettag="triggerer_player" text="tsm_space_shehun_q2">
+                    <Option text="tsm_space_shehun_a2">
+                      <ConversationAction targettag="triggerer_player" text="tsm_space_shehun_q3">
+                        <Option text="tsm_space_shehun_a3">
+                          <ConversationAction targettag="triggerer_player" text="tsm_space_shehun_q4">
+                            <Option text="tsm_space_shehun_a4">
+                              <ConversationAction targettag="triggerer_player" text="tsm_space_shehun_q5">
+                                <Option text="tsm_space_shehun_a5">
+                                  <ConversationAction targettag="triggerer_player" text="tsm_space_shehun_q6">
+                                    <Option text="tsm_space_shehun_a6">
+                                      <ConversationAction targettag="triggerer_player" text="tsm_space_shehun_q7">
+                                        <Option text="tsm_space_shehun_a7">
+                                          <ConversationAction targettag="triggerer_player" text="tsm_space_shehun_q8">
+                                            <Option text="tsm_space_shehun_a8">
+                                              <ConversationAction targettag="triggerer_player" text="tsm_space_shehun_q9">
+                                                <Option text="tsm_space_shehun_a9" endconversation="true">
+                                                  <SpawnAction itemidentifier="tsm_toolbox" targetinventory="triggerer_player" />
+                                                  <SetDataAction identifier="tsm_space_shehun_talk_over" value="true" />
+                                                </Option>
+                                              </ConversationAction>
+                                            </Option>
+                                          </ConversationAction>
+                                        </Option>
+                                      </ConversationAction>
+                                    </Option>
+                                  </ConversationAction>
+                                </Option>
+                              </ConversationAction>
+                            </Option>
+                          </ConversationAction>
+                        </Option>
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+              </ConversationAction>
+            </Success>
+          </CheckReputationAction>
+        </Failure>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <!--站点悬赏令-->
+    <ScriptedEvent identifier="tsm_offer_reward_outpost_1" commonness="100">
+      <TagAction criteria="player" tag="player" />
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_bountyhunter" targettag="missionnpc" spawnlocation="Outpost" targetmoduletags="airlock" allowduplicates="true" />
+      <Label name="start" />
+      <ClearTagAction tag="triggerer_player" />
+      <TriggerAction target1tag="missionnpc" target2tag="player" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+      <NPCWaitAction npctag="missionnpc" wait="true" />
+      <ConversationAction targettag="triggerer_player" text="tsm.bounty.intro">
+        <Option text="tsm.bounty.accept">
+          <ConversationAction targettag="triggerer_player" text="tsm.bounty.accepted" />
+          <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
+            <Success>
+              <MissionAction missiontag="tsm_origin_1" />
+              <MissionAction missiontag="tsm_origin_1" />
+              <MissionAction missiontag="tsm_origin_1" />
+              <ConversationAction targettag="triggerer_player" text="tsm.bounty.goodluck.normal" endconversation="true" />
+            </Success>
+            <Failure>
+              <MissionAction missiontag="tsm_origin_1" />
+              <MissionAction missiontag="tsm_origin_1" />
+              <MissionAction missiontag="tsm_origin_1" />
+              <ConversationAction targettag="triggerer_player" text="tsm.bounty.goodluck.easy" endconversation="true" />
+            </Failure>
+          </CheckDataAction>
+        </Option>
+        <Option text="tsm.bounty.reject">
+          <ConversationAction targettag="triggerer_player" text="tsm.bounty.rejected" />
+          <GoTo name="start" />
+        </Option>
+      </ConversationAction>
+      <NPCWaitAction npctag="missionnpc" wait="false" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_offer_reward_outpost_2" commonness="100">
+      <TagAction criteria="player" tag="player" />
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_bountyhunter" targettag="missionnpc" spawnlocation="Outpost" targetmoduletags="airlock" allowduplicates="true" />
+      <Label name="start" />
+      <ClearTagAction tag="triggerer_player" />
+      <TriggerAction target1tag="missionnpc" target2tag="player" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+      <NPCWaitAction npctag="missionnpc" wait="true" />
+      <ConversationAction targettag="triggerer_player" text="tsm.bounty.intro">
+        <Option text="tsm.bounty.accept">
+          <ConversationAction targettag="triggerer_player" text="tsm.bounty.accepted" />
+          <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
+            <Success>
+              <MissionAction missiontag="tsm_origin" />
+              <MissionAction missiontag="tsm_origin" />
+              <MissionAction missiontag="tsm_origin" />
+              <MissionAction missiontag="tsm_origin" />
+              <ConversationAction targettag="triggerer_player" text="tsm.bounty.goodluck.normal" endconversation="true" />
+            </Success>
+            <Failure>
+              <MissionAction missiontag="tsm_origin_1" />
+              <MissionAction missiontag="tsm_origin_1" />
+              <MissionAction missiontag="tsm_origin_1" />
+              <MissionAction missiontag="tsm_origin_1" />
+              <ConversationAction targettag="triggerer_player" text="tsm.bounty.goodluck.easy" endconversation="true" />
+            </Failure>
+          </CheckDataAction>
+        </Option>
+        <Option text="tsm.bounty.reject">
+          <ConversationAction targettag="triggerer_player" text="tsm.bounty.rejected" />
+          <GoTo name="start" />
+        </Option>
+      </ConversationAction>
+      <NPCWaitAction npctag="missionnpc" wait="false" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_offer_reward_tsm_1" commonness="100">
+      <TagAction criteria="player" tag="player" />
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_bountyhunter" targettag="missionnpc" spawnlocation="Outpost" targetmoduletags="airlock" allowduplicates="true" />
+      <Label name="start" />
+      <ClearTagAction tag="triggerer_player" />
+      <TriggerAction target1tag="missionnpc" target2tag="player" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+      <NPCWaitAction npctag="missionnpc" wait="true" />
+      <ConversationAction targettag="triggerer_player" text="tsm.bounty.intro">
+        <Option text="tsm.bounty.accept">
+          <ConversationAction targettag="triggerer_player" text="tsm.bounty.accepted" />
+          <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
+            <Success>
+              <MissionAction missiontag="tsm_mission_1" />
+              <MissionAction missiontag="tsm_mission_1" />
+              <ConversationAction targettag="triggerer_player" text="tsm.bounty.goodluck.normal" endconversation="true" />
+            </Success>
+            <Failure>
+              <MissionAction missiontag="tsm_mission_1_easy" />
+              <MissionAction missiontag="tsm_mission_1_easy" />
+              <ConversationAction targettag="triggerer_player" text="tsm.bounty.goodluck.easy" endconversation="true" />
+            </Failure>
+          </CheckDataAction>
+        </Option>
+        <Option text="tsm.bounty.reject">
+          <ConversationAction targettag="triggerer_player" text="tsm.bounty.rejected" />
+          <GoTo name="start" />
+        </Option>
+      </ConversationAction>
+      <NPCWaitAction npctag="missionnpc" wait="false" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_offer_reward_tsm_2" commonness="100">
+      <TagAction criteria="player" tag="player" />
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_bountyhunter" targettag="missionnpc" spawnlocation="Outpost" targetmoduletags="airlock" allowduplicates="true" />
+      <Label name="start" />
+      <ClearTagAction tag="triggerer_player" />
+      <TriggerAction target1tag="missionnpc" target2tag="player" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+      <NPCWaitAction npctag="missionnpc" wait="true" />
+      <ConversationAction targettag="triggerer_player" text="tsm.bounty.intro">
+        <Option text="tsm.bounty.accept">
+          <ConversationAction targettag="triggerer_player" text="tsm.bounty.accepted" />
+          <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
+            <Success>
+              <MissionAction missiontag="tsm_mission" />
+              <MissionAction missiontag="tsm_mission" />
+              <MissionAction missiontag="tsm_mission" />
+              <ConversationAction targettag="triggerer_player" text="tsm.bounty.goodluck.normal" endconversation="true" />
+            </Success>
+            <Failure>
+              <MissionAction missiontag="tsm_mission_1_easy" />
+              <MissionAction missiontag="tsm_mission_1_easy" />
+              <MissionAction missiontag="tsm_mission_1_easy" />
+              <ConversationAction targettag="triggerer_player" text="tsm.bounty.goodluck.easy" endconversation="true" />
+            </Failure>
+          </CheckDataAction>
+        </Option>
+        <Option text="tsm.bounty.reject">
+          <ConversationAction targettag="triggerer_player" text="tsm.bounty.rejected" />
+          <GoTo name="start" />
+        </Option>
+      </ConversationAction>
+      <NPCWaitAction npctag="missionnpc" wait="false" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_missionevent_jlp" commonness="50">
+      <TagAction criteria="player" tag="player" />
+      <SpawnAction npcsetidentifier="tsmnpc" npcidentifier="tsmnpc_7" targettag="tsmnpc_7" spawnlocation="Outpost" targetmoduletags="airlock" />
+      <Label name="beginningofthejourney" />
+      <NPCWaitAction npctag="tsmnpc_7" wait="false" />
+      <TriggerAction target1tag="tsmnpc_7" target2tag="player" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+      <ConversationAction targettag="triggerer_player" text="tsm.a8">
+        <Option text="tsm.a81">
+          <ConversationAction targettag="triggerer_player" dialogtype="Small" text="tsm.a82">
+            <Option text="tsm.a83">
+              <ConversationAction text="tsm.a84" dialogtype="Small" targettag="triggerer_player" />
+              <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
+                <Success>
+                  <MissionAction missiontag="tsm8" />
+                </Success>
+                <Failure>
+                  <MissionAction missiontag="tsm9" />
+                </Failure>
+              </CheckDataAction>
+            </Option>
+          </ConversationAction>
+        </Option>
+        <Option text="tsm.a8a">
+          <ConversationAction targettag="triggerer_player" text="tsm.a8b">
+            <Option text="tsm.a8c" endconversation="true">
+              <ConversationAction targettag="triggerer_player" text="tsm.a8d" endconversation="true" />
+              <WaitAction time="3" />
+              <SpawnAction speciesname="adventists_heavy" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists_heavy" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists_heavy" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists_heavy" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists" spawnlocation="Outpost" />
+              <WaitAction time="0.1" />
+              <SpawnAction speciesname="adventists" spawnlocation="Outpost" />
+            </Option>
+          </ConversationAction>
+        </Option>
+        <Option text="tsm.b8" endconversation="false">
+          <ConversationAction text="...." targettag="triggerer_player" />
+          <GoTo name="beginningofthejourney" />
+        </Option>
+      </ConversationAction>
+      <NPCWaitAction npctag="tsmnpc_7" wait="false" />
+    </ScriptedEvent>
+    <!--过封锁-->
+    <!--寒冷冰穴-->
+    <ScriptedEvent identifier="tsm_unlockpathcoldcaverns" commonness="1" unlockpathevent="true" unlockpathtooltip="lockedpathtooltiptsmreputation" unlockpathreputation="30" faction="tsm" biome="coldcaverns">
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_caretakers" targettag="unlockpathnpc" spawnlocation="Outpost" spawnpointtag="unlockpath" />
+      <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 30">
+        <Success>
+          <ConversationAction text="EventText.unlockpathcoldcaverns.tsmc1" speakertag="unlockpathnpc" dialogtype="Regular" />
+          <UnlockPathAction />
+        </Success>
+        <Failure>
+          <Label name="retry" />
+          <ConversationAction text="EventText.unlockpathcoldcaverns.tsmc2" speakertag="unlockpathnpc" invokertag="player" dialogtype="Regular" eventsprite="captain">
+            <Option text="EventText.unlockpathcoldcaverns.tsmo1">
+              <CheckMoneyAction amount="2000">
+                <Success>
+                  <MoneyAction amount="-2000" />
+                  <UnlockPathAction />
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathcoldcaverns.tsmo1.tsmc1" eventsprite="captain" />
+                </Success>
+                <Failure>
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathcoldcaverns.tsmo1.nomoney" eventsprite="captain" />
+                  <GoTo name="retry" />
+                </Failure>
+              </CheckMoneyAction>
+            </Option>
+            <Option text="EventText.unlockpath.refusebribe.tsm">
+              <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathcoldcaverns.tsmo2.tsmc1" eventsprite="captain" />
+              <GoTo name="retry" />
+            </Option>
+          </ConversationAction>
+        </Failure>
+      </CheckReputationAction>
+    </ScriptedEvent>
+    <!--欧罗巴海脊-->
+    <ScriptedEvent identifier="tsm_unlockpatheuropanridge" commonness="1" unlockpathevent="true" unlockpathtooltip="lockedpathtooltiptsmreputation" unlockpathreputation="40" faction="tsm" biome="europanridge">
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_caretakers" targettag="unlockpathnpc" spawnlocation="Outpost" spawnpointtag="unlockpath" />
+      <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 40">
+        <Success>
+          <ConversationAction text="EventText.unlockpatheuropanridge.tsmc1" speakertag="unlockpathnpc" dialogtype="Regular" />
+          <UnlockPathAction />
+        </Success>
+        <Failure>
+          <Label name="retry" />
+          <ConversationAction text="EventText.unlockpatheuropanridge.tsmc2" speakertag="unlockpathnpc" invokertag="player" dialogtype="Regular" eventsprite="captain">
+            <Option text="EventText.unlockpatheuropanridge.tsmo1">
+              <CheckMoneyAction amount="4500">
+                <Success>
+                  <MoneyAction amount="-4500" />
+                  <UnlockPathAction />
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpatheuropanridge.tsmo1.tsmc1" eventsprite="captain" />
+                </Success>
+                <Failure>
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpatheuropanridge.tsmo1.nomoney" eventsprite="captain" />
+                  <GoTo name="retry" />
+                </Failure>
+              </CheckMoneyAction>
+            </Option>
+            <Option text="EventText.unlockpath.refusebribe.tsm">
+              <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpatheuropanridge.tsmo2.tsmc1" eventsprite="captain" />
+              <GoTo name="retry" />
+            </Option>
+          </ConversationAction>
+        </Failure>
+      </CheckReputationAction>
+    </ScriptedEvent>
+    <!--无光海原-->
+    <ScriptedEvent identifier="tsm_unlockpathaphoticplateau" commonness="1" unlockpathevent="true" unlockpathtooltip="lockedpathtooltiptsmreputation" unlockpathreputation="50" faction="tsm" biome="theaphoticplateau">
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_caretakers" targettag="unlockpathnpc" spawnlocation="Outpost" spawnpointtag="unlockpath" />
+      <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 50">
+        <Success>
+          <ConversationAction text="EventText.unlockpathaphoticplateau.tsmc1" speakertag="unlockpathnpc" dialogtype="Regular" />
+          <UnlockPathAction />
+        </Success>
+        <Failure>
+          <Label name="retry" />
+          <ConversationAction text="EventText.unlockpathaphoticplateau.tsmc2" speakertag="unlockpathnpc" invokertag="player" dialogtype="Regular" eventsprite="captain">
+            <Option text="EventText.unlockpathaphoticplateau.tsmo1">
+              <CheckMoneyAction amount="9000">
+                <Success>
+                  <MoneyAction amount="-9000" />
+                  <UnlockPathAction />
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathaphoticplateau.tsmo1.tsmc1" eventsprite="captain" />
+                </Success>
+                <Failure>
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathaphoticplateau.tsmo1.nomoney" eventsprite="captain" />
+                  <GoTo name="retry" />
+                </Failure>
+              </CheckMoneyAction>
+            </Option>
+            <Option text="EventText.unlockpath.refusebribe.tsm">
+              <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathaphoticplateau.tsmo2.tsmc1" eventsprite="captain" />
+              <GoTo name="retry" />
+            </Option>
+          </ConversationAction>
+        </Failure>
+      </CheckReputationAction>
+    </ScriptedEvent>
+    <!--浩瀚汪洋-->
+    <ScriptedEvent identifier="tsm_unlockpathgreatsea" commonness="1" unlockpathevent="true" unlockpathtooltip="lockedpathtooltiptsmreputation" unlockpathreputation="75" faction="tsm" biome="thegreatsea">
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_caretakers" targettag="unlockpathnpc" spawnlocation="Outpost" spawnpointtag="unlockpath" />
+      <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 75">
+        <Success>
+          <ConversationAction text="EventText.unlockpathgreatsea.tsmc1" speakertag="unlockpathnpc" dialogtype="Regular" eventsprite="captain" />
+          <UnlockPathAction />
+        </Success>
+        <Failure>
+          <Label name="retry" />
+          <ConversationAction text="EventText.unlockpathgreatsea.tsmc2" speakertag="unlockpathnpc" invokertag="player" dialogtype="Regular" eventsprite="captain">
+            <Option text="EventText.unlockpathgreatsea.tsmo1">
+              <CheckMoneyAction amount="17000">
+                <Success>
+                  <MoneyAction amount="-17000" />
+                  <UnlockPathAction />
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathgreatsea.tsmo1.tsmc1" eventsprite="captain" />
+                </Success>
+                <Failure>
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathgreatsea.tsmo1.nomoney" eventsprite="captain" />
+                  <GoTo name="retry" />
+                </Failure>
+              </CheckMoneyAction>
+            </Option>
+            <Option text="EventText.unlockpath.refusebribe.tsm">
+              <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathgreatsea.tsmo2.tsmc1" eventsprite="captain" />
+              <GoTo name="retry" />
+            </Option>
+          </ConversationAction>
+        </Failure>
+      </CheckReputationAction>
+    </ScriptedEvent>
+    <!--热液废土-->
+    <ScriptedEvent identifier="tsm_unlockpatsmsea" commonness="1" unlockpathevent="true" unlockpathtooltip="lockedpathtooltiptsmreputation" unlockpathreputation="75" faction="tsm" biome="tsm_sea">
+      <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_caretakers" targettag="unlockpathnpc" spawnlocation="Outpost" spawnpointtag="unlockpath" />
+      <CheckReputationAction targettype="faction" identifier="tsm" condition="gte 75">
+        <Success>
+          <ConversationAction text="EventText.unlockpathgreatsea.tsmc1" speakertag="unlockpathnpc" dialogtype="Regular" eventsprite="captain" />
+          <UnlockPathAction />
+        </Success>
+        <Failure>
+          <Label name="retry" />
+          <ConversationAction text="EventText.unlockpathgreatsea.tsmc2" speakertag="unlockpathnpc" invokertag="player" dialogtype="Regular" eventsprite="captain">
+            <Option text="EventText.unlockpathgreatsea.tsmo1">
+              <CheckMoneyAction amount="17000">
+                <Success>
+                  <MoneyAction amount="-17000" />
+                  <UnlockPathAction />
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathgreatsea.tsmo1.tsmc1" eventsprite="captain" />
+                </Success>
+                <Failure>
+                  <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathgreatsea.tsmo1.nomoney" eventsprite="captain" />
+                  <GoTo name="retry" />
+                </Failure>
+              </CheckMoneyAction>
+            </Option>
+            <Option text="EventText.unlockpath.refusebribe.tsm">
+              <ConversationAction speakertag="unlockpathnpc" waitforinteraction="false" targettag="player" text="EventText.unlockpathgreatsea.tsmo2.tsmc1" eventsprite="captain" />
+              <GoTo name="retry" />
+            </Option>
+          </ConversationAction>
+        </Failure>
+      </CheckReputationAction>
+    </ScriptedEvent>
+    <!--黑船-->
+    <ScriptedEvent identifier="tsm_opdeco_hrflyers_1" commonness="10">
+      <TagAction criteria="player" tag="player" />
+      <TagAction criteria="itemidentifier:opdeco_hrflyers" tag="potentialflyers" submarinetype="outpost" />
+      <TriggerAction target1tag="potentialflyers" target2tag="player" applytotarget2="triggerer_player" radius="150" waitforinteraction="true" />
+      <ConversationAction targettag="triggerer_player" text="tsm_opdeco_hrflyers_1.c1" eventsprite="BombScare1">
+        <Option text="tsm_opdeco_hrflyers_1.o1">
+          <ConversationAction targettag="triggerer_player" text="tsm_opdeco_hrflyers_1.o1.c1" eventsprite="BombScare1" />
+          <ConversationAction text="tsm_opdeco_hrflyers_1.o2" dialogtype="Small" targettag="triggerer_player" />
+          <MissionAction missiontag="tsm_escort" />
+        </Option>
+      </ConversationAction>
+    </ScriptedEvent>
+    <!--林-->
+    <!--开始对话，发放任务-->
+    <ScriptedEvent identifier="tsm_npc_lin_1" commonness="100">
+      <CheckDataAction identifier="tsm_npc_lin_mission_over" condition="eq true">
+        <Failure>
+          <CheckDataAction identifier="tsm_npc_lin_mission" condition="gt 2">
+            <Success>
+              <TagAction criteria="player" tag="player" />
+              <TagAction criteria="crew" tag="sound" />
+              <SpawnAction npcsetidentifier="tsm_join_npc" npcidentifier="tsm_lin" targettag="tsm_lin" spawnlocation="Outpost" targetmoduletags="airlock" />
+              <StatusEffectAction targettag="tsm_lin">
+                <StatusEffect target="This" UseHealthWindow="false" />
+              </StatusEffectAction>
+              <TriggerAction target1tag="tsm_lin" target2tag="player" applytotarget1="tsm_lin" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+              <ConversationAction targettag="triggerer_player" text="tsm_lin_t1" eventsprite="lin">
+                <Option text="tsm_lin_p1">
+                  <ConversationAction targettag="triggerer_player" text="tsm_lin_t2" eventsprite="lin">
+                    <Option text="tsm_lin_p2">
+                      <ConversationAction targettag="triggerer_player" text="tsm_lin_t4" eventsprite="lin">
+                        <Option text="tsm_lin_p3">
+                          <ConversationAction targettag="triggerer_player" text="tsm_lin_t5" eventsprite="lin">
+                            <Option text="tsm_lin_p4">
+                              <ConversationAction targettag="triggerer_player" text="tsm_lin_t6" eventsprite="lin"></ConversationAction>
+                              <MissionAction missionidentifier="tsmmission_event_lin" />
+                            </Option>
+                          </ConversationAction>
+                        </Option>
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+              </ConversationAction>
+              <NPCWaitAction npctag="tsm_lin" wait="false" />
+            </Success>
+            <Failure></Failure>
+          </CheckDataAction>
+        </Failure>
+        <Success></Success>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <!--完成任务，入队-->
+    <ScriptedEvent identifier="tsm_npc_lin_2" commonness="100">
+      <CheckDataAction identifier="tsm_npc_lin_over" condition="eq true">
+        <Failure>
+          <CheckDataAction identifier="tsm_npc_lin_mission_over" condition="eq true">
+            <Success>
+              <SpawnAction npcsetidentifier="tsm_join_npc" npcidentifier="tsm_lin" targettag="tsm_lin" spawnlocation="Outpost" targetmoduletags="airlock" />
+              <TagAction criteria="player" tag="player" />
+              <TagAction criteria="crew" tag="sound" />
+              <TagAction criteria="humanprefabidentifier:tsm_lin" tag="tsm_lin" continueifnotargetsfound="true" />
+              <StatusEffectAction targettag="tsm_lin">
+                <StatusEffect target="This" enabledespawn="true">
+                  <GiveTalentInfo giverandom="false" talentidentifiers="tsm_lin_addedrecipe" />
+                  <GiveTalentInfo giverandom="false" talentidentifiers="residualwaste" />
+                  <GiveTalentInfo giverandom="false" talentidentifiers="retrofit" />
+                  <GiveTalentInfo giverandom="false" talentidentifiers="modularrepairs" />
+                </StatusEffect>
+              </StatusEffectAction>
+              <StatusEffectAction targettag="tsm_lin">
+                <StatusEffect target="This" UseHealthWindow="false" />
+              </StatusEffectAction>
+              <Label name="beginningofthejourney" />
+              <TriggerAction target1tag="tsm_lin" target2tag="player" applytotarget1="tsm_lin" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+              <ConversationAction text="tsm_lin_t11" speakertag="tsm_lin" endeventifinterrupted="false" dialogtype="Small" targettag="triggerer_player" eventsprite="lin">
+                <Option text="tsm_lin_p14">
+                  <CheckItemAction targettag="triggerer_player" itemidentifiers="tsm_t037a_missionitem" amount="1">
+                    <Success>
+                      <RemoveItemAction targettag="triggerer_player" itemidentifier="tsm_t037a_missionitem" amount="1" />
+                      <ConversationAction targettag="triggerer_player" text="tsm_lin_t15" eventsprite="lin">
+                        <Option text="tsm_lin_p12">
+                          <ConversationAction targettag="triggerer_player" text="tsm_lin_t13" eventsprite="lin">
+                            <Option text="tsm_lin_p13">
+                              <ConversationAction targettag="triggerer_player" text="tsm_lin_t14" eventsprite="lin"></ConversationAction>
+                              <NPCChangeTeamAction npctag="tsm_lin" teamid="Team1" addtocrew="true" />
+                              <SetDataAction identifier="tsm_npc_lin_over" value="true" />
+                            </Option>
+                          </ConversationAction>
+                        </Option>
+                      </ConversationAction>
+                    </Success>
+                    <Failure>
+                      <ConversationAction targettag="triggerer_player" text="tsm_lin_p15" eventsprite="lin"></ConversationAction>
+                      <GoTo name="beginningofthejourney" />
+                    </Failure>
+                  </CheckItemAction>
+                </Option>
+                <Option text="tsm_lin_p11">
+                  <ConversationAction targettag="triggerer_player" text="tsm_lin_t12" eventsprite="lin"></ConversationAction>
+                  <GoTo name="beginningofthejourney" />
+                </Option>
+              </ConversationAction>
+            </Success>
+            <Failure></Failure>
+          </CheckDataAction>
+        </Failure>
+        <Success></Success>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <!--任务发放pucs-->
+    <ScriptedEvent identifier="tsm_npc_lin_3">
+      <CheckDataAction identifier="tsm_npc_lin_3_complete" condition="eq true">
+        <Failure>
+          <SpawnAction itemidentifier="tsm_pucs_light" spawnlocation="Mainsub" SpawnPointType="Cargo" />
+          <SpawnAction itemidentifier="tsm_pucs_light" spawnlocation="Mainsub" SpawnPointType="Cargo" />
+          <SpawnAction itemidentifier="tsm_pucs_light" spawnlocation="Mainsub" SpawnPointType="Cargo" />
+          <SetDataAction identifier="tsm_npc_lin_3_complete" value="true" />
+        </Failure>
+        <Success></Success>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <!--任务道具刷新到雷龙身上-->
+    <ScriptedEvent identifier="tsm_npc_lin_4">
+      <TagAction criteria="speciesname:T037α" tag="T037α" />
+      <SpawnAction itemidentifier="tsm_t037a_missionitem" targetinventory="T037α" />
+      <StatusEffectAction targettag="T037α">
+        <StatusEffect target="This">
+          <Affliction identifier="tsm_t037_over" strength="50" />
+        </StatusEffect>
+      </StatusEffectAction>
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_t037_over">
+      <SetDataAction identifier="tsm_npc_lin_mission_over" value="true" />
+    </ScriptedEvent>
+    <!--日常，林帮忙-->
+    <ScriptedEvent identifier="tsm_npc_lin_help" commonness="100">
+      <CheckDataAction identifier="tsm_linhelp_over" condition="eq true">
+        <Success></Success>
+        <Failure>
+          <TagAction criteria="player" tag="player" />
+          <SpawnAction npcsetidentifier="tsm_join_npc" npcidentifier="tsm_lin" targettag="tsm_lin_help_npc" spawnlocation="Outpost" targetmoduletags="airlock" />
+          <StatusEffectAction targettag="tsm_lin_help_npc">
+            <StatusEffect target="This" UseHealthWindow="false" />
+          </StatusEffectAction>
+          <SpawnAction itemidentifier="junctionbox" targettag="linhelp_box" spawnlocation="Outpost" targetmoduletags="airlock" />
+          <StatusEffectAction targettag="linhelp_box">
+            <StatusEffect target="This" type="OnActive" duration="9999" interval="1">
+              <ParticleEmitter particle="ElectricShock" DistanceMin="5" DistanceMax="15" ParticleAmount="4" ScaleMin="0.1" ScaleMax="0.15" />
+            </StatusEffect>
+          </StatusEffectAction>
+          <NPCWaitAction npctag="tsm_lin_help_npc" wait="false" />
+          <TriggerAction target1tag="tsm_lin_help_npc" target2tag="player" applytotarget1="tsm_lin_help_npc" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+          <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t1" eventsprite="lin_help">
+            <Option text="tsm_linhelp_p1">
+              <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t2" eventsprite="lin_help">
+                <Option text="tsm_linhelp_p3">
+                  <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t3" eventsprite="lin_help">
+                    <Option text="tsm_linhelp_p4">
+                      <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t4" eventsprite="lin_help">
+                        <Option text="tsm_linhelp_p6">
+                          <SetDataAction identifier="tsm_linhelp_reward_ready" value="true" />
+                          <SkillCheckAction targettag="triggerer_player" requiredskill="electrical" requiredlevel="30">
+                            <Success>
+                              <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t5" eventsprite="lin_help">
+                                <Option text="tsm_linhelp_p_hold" endconversation="true" />
+                              </ConversationAction>
+                            </Success>
+                            <Failure>
+                              <AfflictionAction targettag="triggerer_player" affliction="burn" strength="15" limbtype="lefthand" />
+                              <StatusEffectAction targettag="triggerer_player">
+                                <StatusEffect target="This" targetlimbs="LeftHand,RightHand">
+                                  <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+                                  <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+                                  <Affliction identifier="stun" strength="4" probability="0.5" />
+                                  <Affliction identifier="electricshock" strength="60" />
+                                  <Affliction identifier="burn" strength="5" />
+                                  <ParticleEmitter particle="ElectricShock" DistanceMin="10" DistanceMax="25" ParticleAmount="5" ScaleMin="0.1" ScaleMax="0.12" />
+                                </StatusEffect>
+                              </StatusEffectAction>
+                              <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t6" eventsprite="lin_help">
+                                <Option text="tsm_linhelp_p_hold" endconversation="true" />
+                              </ConversationAction>
+                            </Failure>
+                          </SkillCheckAction>
+                        </Option>
+                      </ConversationAction>
+                    </Option>
+                    <Option text="tsm_linhelp_p5">
+                      <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t4" eventsprite="lin_help">
+                        <Option text="tsm_linhelp_p6">
+                          <SetDataAction identifier="tsm_linhelp_reward_ready" value="true" />
+                          <SkillCheckAction targettag="triggerer_player" requiredskill="electrical" requiredlevel="30">
+                            <Success>
+                              <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t5" eventsprite="lin_help">
+                                <Option text="tsm_linhelp_p_hold" endconversation="true" />
+                              </ConversationAction>
+                            </Success>
+                            <Failure>
+                              <AfflictionAction targettag="triggerer_player" affliction="burn" strength="15" limbtype="lefthand" />
+                              <StatusEffectAction targettag="triggerer_player">
+                                <StatusEffect target="This" targetlimbs="LeftHand,RightHand">
+                                  <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+                                  <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+                                  <Affliction identifier="stun" strength="4" probability="0.5" />
+                                  <Affliction identifier="electricshock" strength="60" />
+                                  <Affliction identifier="burn" strength="5" />
+                                  <ParticleEmitter particle="ElectricShock" DistanceMin="10" DistanceMax="25" ParticleAmount="5" ScaleMin="0.1" ScaleMax="0.12" />
+                                </StatusEffect>
+                              </StatusEffectAction>
+                              <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t6" eventsprite="lin_help">
+                                <Option text="tsm_linhelp_p_hold" endconversation="true" />
+                              </ConversationAction>
+                            </Failure>
+                          </SkillCheckAction>
+                        </Option>
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+              </ConversationAction>
+            </Option>
+            <Option text="tsm_linhelp_p2" endconversation="true" />
+          </ConversationAction>
+          <CheckDataAction identifier="tsm_linhelp_reward_ready" condition="eq true">
+            <Success>
+              <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t8" eventsprite="lin_help" />
+              <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t9" eventsprite="lin_help">
+                <Option text="tsm_linhelp_p7">
+                  <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t10" eventsprite="lin_help" />
+                  <ConversationAction targettag="triggerer_player" text="tsm_linhelp_t11" eventsprite="lin_help">
+                    <Option text="tsm_linhelp_p8" endconversation="true">
+                      <SpawnAction itemidentifier="tsm_lin_tool" targetinventory="triggerer_player" amount="1" />
+                      <GiveSkillEXPAction skill="electrical" amount="5" targettag="triggerer_player" />
+                      <SetDataAction identifier="tsm_linhelp_over" value="true" />
+                    </Option>
+                  </ConversationAction>
+                </Option>
+              </ConversationAction>
+            </Success>
+            <Failure></Failure>
+          </CheckDataAction>
+          <NPCWaitAction npctag="tsm_lin_help_npc" wait="false" />
+        </Failure>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <!--克里斯入组-->
+    <ScriptedEvent identifier="tsm_chris_join">
+      <CheckDataAction identifier="tsm_chris_join_complete" condition="eq true">
+        <Failure>
+          <CheckDataAction identifier="tsm_beowulf_complete" condition="eq true">
+            <Success>
+              <TagAction criteria="player" tag="player" />
+              <SpawnAction npcsetidentifier="tsm_join_npc" npcidentifier="tsm_chris" targettag="tsm_chris" spawnlocation="Outpost" targetmoduletags="airlock" />
+              <StatusEffectAction targettag="tsm_chris">
+                <StatusEffect target="This" enabledespawn="true">
+                  <Affliction identifier="tsm_chris_ondead" strength="50" />
+                  <Affliction identifier="tsm_chris_ondead2" strength="50" />
+                </StatusEffect>
+              </StatusEffectAction>
+              <Label name="tsm_check_beowulf" />
+              <TriggerAction target1tag="tsm_chris" target2tag="player" applytotarget1="tsm_chris" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+              <ConversationAction targettag="triggerer_player" text="tsm_chris_c1" eventsprite="kls">
+                <Option text="tsm_chris_p1">
+                  <CheckMoneyAction amount="150">
+                    <Success>
+                      <MoneyAction amount="-150" />
+                      <ConversationAction targettag="triggerer_player" text="tsm_chris_c2" waitforinteraction="true" eventsprite="kls">
+                        <Option text="tsm_chris_p2">
+                          <ConversationAction targettag="triggerer_player" text="tsm_chris_c3" waitforinteraction="true" eventsprite="kls">
+                            <Option text="tsm_chris_p3">
+                              <ConversationAction targettag="triggerer_player" text="tsm_chris_c4" waitforinteraction="true" eventsprite="kls">
+                                <Option text="tsm_chris_p4">
+                                  <ConversationAction targettag="triggerer_player" text="tsm_chris_c5" waitforinteraction="true" eventsprite="kls">
+                                    <Option text="tsm_chris_p5">
+                                      <ConversationAction targettag="triggerer_player" text="tsm_chris_c6" waitforinteraction="true" eventsprite="kls">
+                                        <Option text="tsm_chris_p6">
+                                          <ConversationAction targettag="triggerer_player" text="tsm_chris_c7" waitforinteraction="true" eventsprite="kls">
+                                            <Option text="tsm_chris_p7">
+                                              <ConversationAction targettag="triggerer_player" text="tsm_chris_c8" waitforinteraction="true" eventsprite="kls">
+                                                <Option text="tsm_chris_p8">
+                                                  <ConversationAction targettag="triggerer_player" text="tsm_chris_c9" waitforinteraction="true" eventsprite="kls">
+                                                    <Option text="tsm_chris_p9" endconversation="true">
+                                                      <NPCChangeTeamAction npctag="tsm_chris" teamid="Team1" addtocrew="true" />
+                                                      <SetDataAction identifier="tsm_chris_join_complete" value="true" />
+                                                    </Option>
+                                                  </ConversationAction>
+                                                </Option>
+                                              </ConversationAction>
+                                            </Option>
+                                          </ConversationAction>
+                                        </Option>
+                                      </ConversationAction>
+                                    </Option>
+                                  </ConversationAction>
+                                </Option>
+                              </ConversationAction>
+                            </Option>
+                          </ConversationAction>
+                        </Option>
+                      </ConversationAction>
+                    </Success>
+                    <Failure>
+                      <ConversationAction waitforinteraction="false" targettag="triggerer_player" text="tsm_chris_o1" eventsprite="captain" />
+                      <GoTo name="tsm_check_beowulf" />
+                    </Failure>
+                  </CheckMoneyAction>
+                </Option>
+                <Option text="tsm_chris_c_p" endconversation="true"></Option>
+              </ConversationAction>
+            </Success>
+            <Failure></Failure>
+          </CheckDataAction>
+        </Failure>
+        <Success></Success>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_beowulf_complete_1">
+      <TagAction criteria="humanprefabidentifier:beowulf_ml" tag="mission_target" continueifnotargetsfound="true" />
+      <StatusEffectAction targettag="mission_target">
+        <StatusEffect target="This">
+          <Affliction identifier="tsm_beowulf_complete" strength="50" />
+        </StatusEffect>
+      </StatusEffectAction>
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_beowulf_complete_2">
+      <SetDataAction value="true" identifier="tsm_beowulf_complete" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_chris_dead">
+      <SetDataAction value="true" identifier="chris_dead" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_chris_shs">
+      <CheckDataAction identifier="chris_dead_over" condition="eq true">
+        <Success></Success>
+        <Failure>
+          <CheckDataAction identifier="chris_dead" condition="eq true">
+            <Success>
+              <TagAction criteria="player" tag="player" />
+              <SpawnAction npcsetidentifier="tsm_outpost_npcs" npcidentifier="tsm_event_npc" targettag="tsm_event_npc" spawnlocation="Outpost" targetmoduletags="airlock" />
+              <NPCWaitAction npctag="tsm_event_npc" wait="true" />
+              <TriggerAction target1tag="tsm_event_npc" target2tag="player" applytotarget1="tsm_event_npc" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+              <ConversationAction targettag="triggerer_player" text="tsm_chris_dead_q1" eventsprite="tsm_office">
+                <Option text="tsm_chris_dead_a1">
+                  <ConversationAction targettag="triggerer_player" text="tsm_chris_dead_q2" eventsprite="tsm_office">
+                    <Option text="tsm_chris_dead_a1">
+                      <ConversationAction targettag="triggerer_player" text="tsm_chris_dead_q3" eventsprite="tsm_office">
+                        <Option text="tsm_chris_dead_a1">
+                          <ConversationAction targettag="triggerer_player" text="tsm_chris_dead_q4" eventsprite="tsm_office">
+                            <Option text="tsm_chris_dead_a1">
+                              <ConversationAction targettag="triggerer_player" text="tsm_chris_dead_q5" eventsprite="tsm_office">
+                                <Option text="tsm_chris_dead_a2">
+                                  <ConversationAction targettag="triggerer_player" text="tsm_chris_dead_q6" eventsprite="tsm_office">
+                                    <Option text="tsm_chris_dead_q7" endconversation="true">
+                                      <ReputationAction targettype="Faction" identifier="coalition" increase="-1" />
+                                      <SetDataAction value="true" identifier="chris_dead_over" />
+                                    </Option>
+                                  </ConversationAction>
+                                </Option>
+                                <Option text="tsm_chris_dead_a3">
+                                  <ConversationAction targettag="triggerer_player" text="tsm_chris_dead_q7" />
+                                  <SetDataAction value="true" identifier="chris_dead_over" />
+                                </Option>
+                              </ConversationAction>
+                            </Option>
+                          </ConversationAction>
+                        </Option>
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+              </ConversationAction>
+            </Success>
+            <Failure></Failure>
+          </CheckDataAction>
+        </Failure>
+      </CheckDataAction>
+    </ScriptedEvent>
+    <!--燕入组-->
+    <ScriptedEvent identifier="tsm_yan_join">
+      <CheckDataAction identifier="tsm_yan_join_complete" condition="eq true">
+        <Failure>
+          <SpawnAction npcsetidentifier="tsm_join_npc" npcidentifier="tsm_yan" targettag="tsm_yan" spawnlocation="Outpost" targetmoduletags="airlock" />
+          <StatusEffectAction targettag="tsm_yan">
+            <StatusEffect target="This" enabledespawn="true">
+              <Affliction identifier="tsm_yan_ondead" strength="50" />
+            </StatusEffect>
+          </StatusEffectAction>
+          <NPCWaitAction npctag="tsm_yan" wait="true" abandononreset="false" priority="70" />
+          <Label name="beginningofthejourney" />
+          <ClearTagAction tag="triggerer_player" />
+          <TagAction criteria="player" tag="player" />
+          <TriggerAction target1tag="tsm_yan" target2tag="player" applytotarget1="tsm_yan" applytotarget2="triggerer_player" radius="200" waitforinteraction="true" />
+          <!--平铺对话：每段是独立动作，选项用 GoTo 接下一段。
+              别再改回多层嵌套 ConversationAction：嵌套会让下一段被当成重新和 NPC 交谈，出现“点完选项还要按一次 E”。-->
+          <ConversationAction targettag="triggerer_player" text="tsm_yan_t1" eventsprite="yan" waitforinteraction="false">
+            <Option text="tsm_yan_p1" endconversation="false">
+              <GoTo name="yan_t2" endconversation="false" />
+            </Option>
+            <Interrupt>
+              <GoTo name="beginningofthejourney" />
+            </Interrupt>
+          </ConversationAction>
+
+          <Label name="yan_t2" />
+          <ConversationAction targettag="triggerer_player" text="tsm_yan_t2" eventsprite="yan" waitforinteraction="false">
+            <Option text="tsm_yan_p2" endconversation="false">
+              <GoTo name="yan_t3" endconversation="false" />
+            </Option>
+            <Interrupt>
+              <GoTo name="beginningofthejourney" />
+            </Interrupt>
+          </ConversationAction>
+          <Label name="yan_t3" />
+          <ConversationAction targettag="triggerer_player" text="tsm_yan_t3" eventsprite="yan" waitforinteraction="false">
+            <Option text="tsm_yan_p3" endconversation="false">
+              <CheckItemAction targettag="triggerer_player" itemtags="yan_item" amount="4">
+                <Success>
+                  <GoTo name="yan_t4" endconversation="false" />
+                </Success>
+                <Failure>
+                  <GoTo name="yan_t4_fail" endconversation="false" />
+                </Failure>
+              </CheckItemAction>
+            </Option>
+            <Option text="tsm_yan_p4" endconversation="true">
+              <GoTo name="beginningofthejourney" endconversation="true" />
+            </Option>
+            <Interrupt>
+              <GoTo name="beginningofthejourney" />
+            </Interrupt>
+          </ConversationAction>
+
+          <Label name="yan_t4" />
+          <ConversationAction targettag="triggerer_player" text="tsm_yan_t4" eventsprite="yan" waitforinteraction="false">
+            <Option text="tsm_yan_p_s1" endconversation="false">
+              <GoTo name="yan_ts1" endconversation="false" />
+            </Option>
+            <Interrupt>
+              <GoTo name="beginningofthejourney" />
+            </Interrupt>
+          </ConversationAction>
+
+          <Label name="yan_ts1" />
+          <ConversationAction targettag="triggerer_player" text="tsm_yan_t_s1" eventsprite="yan" waitforinteraction="false">
+            <Option text="tsm_yan_p_s2" endconversation="false">
+              <ConversationAction targettag="triggerer_player" text="tsm_yan_t_s2" eventsprite="yan" />
+              <NPCWaitAction npctag="tsm_yan" wait="false" />
+              <NPCChangeTeamAction npctag="tsm_yan" teamid="Team1" addtocrew="true" />
+              <SetDataAction identifier="tsm_yan_join_complete" value="true" />
+              <!--招募成功时消耗4张纸条（从5种纸条标识符中任取，最多4张）-->
+              <RemoveItemAction targettag="triggerer_player" itemidentifiers="tsm_yan_item1,tsm_yan_item2,tsm_yan_item3,tsm_yan_item4,tsm_yan_item5" amount="4" />
+              <!--招募成功必须跳转到结束标签，否则事件会顺序执行掉进后面的失败分支对话-->
+              <GoTo name="yan_end" />
+            </Option>
+            <Interrupt>
+              <GoTo name="beginningofthejourney" />
+            </Interrupt>
+          </ConversationAction>
+
+          <Label name="yan_t4_fail" />
+          <ConversationAction targettag="triggerer_player" text="tsm_yan_t4" waitforinteraction="false">
+            <Option text="tsm_yan_p_f" endconversation="true">
+              <ConversationAction targettag="triggerer_player" text="tsm_yan_t_f" />
+              <GoTo name="beginningofthejourney" endconversation="true" />
+            </Option>
+            <Interrupt>
+              <GoTo name="beginningofthejourney" />
+            </Interrupt>
+          </ConversationAction>
+          <!--招募成功的终点：跳到这里后事件直接结束，不会继续往下执行失败对话-->
+          <Label name="yan_end" />
+        </Failure>
+        <Success>
+        </Success>
+      </CheckDataAction>
+    </ScriptedEvent>
+  </EventPrefabs>
+  <!--入队NPC刷新-->
+  <!--克里斯-->
+  <EventSet identifier="tsm_npc_join_chris" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="chris_join" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="outpost,city,research,military,mine,colony,settlement,construction,camp,base,blockade,survey,excavation,study,lab,clinic,hospital,surgery,hydroponics,biosphere,nourishment,factory,shipyard,fusion">
+      <ScriptedEvent identifier="tsm_chris_join" commonness="100" />
+    </EventSet>
+  </EventSet>
+  <EventSet identifier="tsm_chris_dead" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="chris_dead" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_military,tsm_city,tsm_mine">
+      <ScriptedEvent identifier="tsm_chris_shs" commonness="100" />
+    </EventSet>
+  </EventSet>
+  <!--燕-->
+  <EventSet identifier="tsm_npc_join_yan" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="yan_join" minleveldifficulty="30" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_military,tsm_city,tsm_mine">
+      <ScriptedEvent identifier="tsm_yan_join" commonness="70" />
+    </EventSet>
+  </EventSet>
+  <!--林-->
+  <EventSet identifier="tsm_npc_join_lin" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="lin_join" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="2" additive="true" selectalways="true" locationtype="tsm_city,tsm_military,tsm_mine">
+      <ScriptedEvent identifier="tsm_npc_lin_1" />
+      <ScriptedEvent identifier="tsm_npc_lin_2" />
+    </EventSet>
+  </EventSet>
+  <EventSet identifier="tsm_npc_lin_help" leveltype="outpost" allowatstart="true" minleveldifficulty="20" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="lin_help" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_city,tsm_military,tsm_mine">
+      <ScriptedEvent identifier="tsm_npc_lin_help" commonness="100" />
+    </EventSet>
+  </EventSet>
+  <!--任务刷新-->
+  <EventSet identifier="tsm_mission_bounty_easy" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_bounty_0" minleveldifficulty="0" maxleveldifficulty="20" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="outpost,city,research,military,mine,colony,settlement,construction,camp,base,blockade,survey,excavation,study,lab,clinic,hospital,surgery,hydroponics,biosphere,nourishment,factory,shipyard,fusion">
+      <ScriptedEvent identifier="tsm_offer_reward_outpost_1" commonness="100" />
+    </EventSet>
+  </EventSet>
+  <EventSet identifier="tsm_mission_bounty_mid" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_bounty_25" minleveldifficulty="20" maxleveldifficulty="36" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="2" additive="true" selectalways="true" locationtype="outpost,city,research,military,mine,colony,settlement,construction,camp,base,blockade,survey,excavation,study,lab,clinic,hospital,surgery,hydroponics,biosphere,nourishment,factory,shipyard,fusion">
+      <ScriptedEvent identifier="tsm_offer_reward_outpost_2" commonness="80" />
+      <ScriptedEvent identifier="tsm_offer_reward_tsm_1" commonness="80" />
+    </EventSet>
+  </EventSet>
+  <EventSet identifier="tsm_mission_bounty_hard" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_bounty_36" minleveldifficulty="36" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="2" additive="true" selectalways="true" locationtype="outpost,city,research,military,mine,colony,settlement,construction,camp,base,blockade,survey,excavation,study,lab,clinic,hospital,surgery,hydroponics,biosphere,nourishment,factory,shipyard,fusion">
+      <ScriptedEvent identifier="tsm_offer_reward_outpost_2" commonness="80" />
+      <ScriptedEvent identifier="tsm_offer_reward_tsm_2" commonness="80" />
+      <ScriptedEvent identifier="tsm_offer_reward_tsm_2" commonness="80" />
+      <ScriptedEvent identifier="tsm_missionevent_jlp" commonness="40" />
+      <!--ScriptedEvent identifier="tsm_opdeco_hrflyers_1" commonness="65" /-->
+    </EventSet>
+  </EventSet>
+  <EventSet identifier="tsm_mission_easy" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_oupost_easy" minleveldifficulty="0" maxleveldifficulty="30" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="2" additive="true" selectalways="true" locationtype="tsm_city,tsm_military,tsm_mine">
+      <ScriptedEvent identifier="tsm_offer_reward_outpost_1" />
+      <ScriptedEvent identifier="tsm_offer_reward_tsm_1" />
+    </EventSet>
+  </EventSet>
+  <EventSet identifier="tsm_mission_oupost_hard" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_oupost_hard" minleveldifficulty="30" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="2" additive="true" selectalways="true" locationtype="tsm_city,tsm_military,tsm_mine">
+      <ScriptedEvent identifier="tsm_offer_reward_outpost_2" commonness="90" />
+      <ScriptedEvent identifier="tsm_offer_reward_outpost_2" commonness="90" />
+      <ScriptedEvent identifier="tsm_offer_reward_tsm_2" commonness="90" />
+      <ScriptedEvent identifier="tsm_offer_reward_tsm_2" commonness="90" />
+    </EventSet>
+  </EventSet>
+  <!--奇迹之海站点事件-->
+  <!--摄魂空间-->
+  <EventSet identifier="tsm_space_talk" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_space_talk_1" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_city">
+      <ScriptedEvent identifier="tsm_space_shehun_talk" />
+    </EventSet>
+  </EventSet>
+  <!--54区-->
+  <EventSet identifier="tsm_eyi_event" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_eyi_event_54" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_military">
+      <!--ScriptedEvent identifier="tsm_eyi_54_cf" /-->
+    </EventSet>
+  </EventSet>
+  <!--噩梦事件-->
+  <EventSet identifier="tsm_nightmare" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_nightmare_slideshow" minleveldifficulty="30" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_military,tsm_city">
+      <ScriptedEvent identifier="tsm_nightmare_slideshow" />
+    </EventSet>
+  </EventSet>
+  <!--军需官刷新-->
+  <EventSet identifier="tsm_oupost_quartermaster" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_quartermaster" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_city,tsm_military,tsm_mine">
+      <ScriptedEvent identifier="tsm_quartermaster_event" />
+    </EventSet>
+  </EventSet>
+  <!--站点安保/npc增强-->
+  <EventSet identifier="tsm_outpost_npc_enhanced" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_outpost_enhanced" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_city,tsm_military,tsm_mine">
+      <ScriptedEvent identifier="tsm_security_enhanced" />
+    </EventSet>
+  </EventSet>
+  <EventSet identifier="tsm_difficult_choose" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+    <EventSet identifier="tsm_difficult_choose" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_city,tsm_military,tsm_mine,outpost,city,research,military,mine,colony,settlement,construction,camp,base,blockade,survey,excavation,study,lab,clinic,hospital,surgery,hydroponics,biosphere,nourishment,factory,shipyard,fusion">
+      <ScriptedEvent identifier="tsm_difficult_choose" />
+    </EventSet>
+  </EventSet>
+</Randomevents>

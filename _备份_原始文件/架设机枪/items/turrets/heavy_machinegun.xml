@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="奇迹之海重型架设机枪" identifier="tsm_heavymg_handle" hideinmenus="true" category="Machine,Weapon" subcategory="TSM" tags="turret,weapon,largeitem" interactthroughwalls="true" scale="0.25" offsetonselected="1000" focusonselected="true">
+    <!-- 物品栏图标与底座贴图 -->
+    <Sprite texture="%ModDir%/items/turrets/heavymg.png" sourcerect="562,710,451,487" depth="0.55" origin="0.65,0.5" />
+    <Body width="1195" height="705" density="70" gravityscale="0" />
+    <!-- 持握设置：拆卸需 3 秒（PickingTime=3.0），attachable=true 可安装固定 -->
+    <Holdable selectkey="Select" pickkey="Use" slots="Any,RightHand+LeftHand" msg="ItemMsgDetach" PickingTime="3.0" aimpos="65,-10" handle1="0,0" attachable="true" aimable="false">
+      <!-- 携带时移动速度减半 -->
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.15" setvalue="true" />
+      <!-- 当未固定(attached=false)时持续生效的状态条件检测 -->
+      <StatusEffect type="Always" target="This" disabledeltatime="true" stackable="false" setvalue="true" condition="100" allowwhenbroken="true">
+        <Conditional attached="false" />
+      </StatusEffect>
+    </Holdable>
+    <ManualTurret />
+    <!-- 炮塔组件：与 P01 相比转向更稳（springstiffness 80→150、damping 25→40）， -->
+    <!-- 但转速略慢（6→10）——固定版更稳更精准，代价是灵活性下降 -->
+    <Turret characterusable="false" canbeselected="false" RandomMovement="false" TargetCharacters="false" TargetHumans="false" TargetMonsters="false" TargetSubmarines="false" TargetItems="false" AutoOperate="false"
+            barrelpos="800,100"
+            spread="6"
+            launchimpulse="22.0"
+            rotationlimits="0,360"
+            powerconsumption="0"
+            linkable="true"
+            showchargeindicator="true"
+            showprojectileindicator="true"
+            recoildistance="120"
+            reload="0.1"
+            springstiffnesslowskill="80"
+            springstiffnesshighskill="150"
+            springdampinglowskill="25"
+            springdampinghighskill="40"
+            rotationspeedlowskill="6"
+            rotationspeedhighskill="10"
+            firingoffset="-15,-50"
+            maxangleoffset="5"
+            aicurrenttargetprioritymultiplier="1">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" scale="0.5" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" scale="0.5" />
+      <StatusEffect type="OnUse" target="This" forceplaysounds="True">
+        <Sound file="%ModDir%/items/turrets/gunfire1.ogg" type="OnUse" range="3000" selectionmode="Random" />
+        <Sound file="%ModDir%/items/turrets/gunfire2.ogg" type="OnUse" range="3000" />
+        <Sound file="%ModDir%/items/turrets/gunfire3.ogg" type="OnUse" range="3000" />
+      </StatusEffect>
+      <RailSprite texture="%ModDir%/items/turrets/heavymg.png" sourcerect="32,786,247,1197" depth="0.55" origin="1.2,0.15" />
+      <BarrelSprite texture="%ModDir%/items/turrets/heavymg.png" sourcerect="0,0,1,1" depth="0.55" origin="1.2,0.15" />
+      <MoveSound file="Content/Items/Weapons/RailgunLoop.ogg" />
+      <StartMoveSound file="Content/Items/Weapons/RailgunStart.ogg" />
+      <EndMoveSound file="Content/Items/Weapons/RailgunStop.ogg" />
+      <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" scalemultiplier="4.0,4.0" colormultiplier="255,200,200,200" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="100.0" structuredamage="0" force="0.0" camerashake="50.0" flames="false" smoke="false" sparks="false" underwaterbubble="false" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Contained">
+        <use />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" cameraaimoffset="1500" setvalue="true" interval="1" />
+    </Turret>
+    <aitarget maxsightrange="3000" maxsoundrange="8000" fadeouttime="5" />
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" containedspritedepth="0.56">
+      <Containable items="tsm_heavymg_mag" hide="true" itempos="0,-10" />
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="256,448,64,64" origin="0.5,0.5" />
+    </ItemContainer>
+    <!-- 品质加成：高品质版本的火力倍率提升 10% -->
+    <Quality>
+      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+    </Quality>
+    <SkillRequirementHint identifier="weapons" level="90" />
+  </Item>
+  <!--弹药-->
+  <Item identifier="heavymg_bullet" subcategory="bullet" category="Equipment" interactthroughwalls="true" cargocontaineridentifier="tsm_metalcrate" tags="smallitem" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.5">
+    <InventoryIcon texture="%ModDir%/items/weapons/bullet.png" sourcerect="0,0,1,1" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/bullet.png" sourcerect="0,0,1,1" depth="0.55" origin="0.5,0.5" />
+    <Body width="40" height="14" density="40" />
+    <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true">
+      <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,175,115,175" scalemultiplier="1,0.6" />
+      <Attack structuredamage="5" targetforce="10" itemdamage="14" penetration="0.4" severlimbsprobability="5">
+        <Affliction identifier="gunshotwound" strength="40" />
+        <Affliction identifier="gunshotwound" strength="20" probability="0.3" />
+        <Affliction identifier="bleeding" strength="20" />
+        <Affliction identifier="stun" strength="0.15" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <sound file="%ModDir%/items/weapons/奇迹之海/高爆.ogg" range="1000" />
+        <ParticleEmitter particle="impactfirearm" particleamount="1" velocitymin="0" velocitymax="0" />
+        <ParticleEmitter particle="weldspark" particleamount="5" anglemin="0" anglemax="360" velocitymin="600" velocitymax="800" scalemin="0.75" scalemax="1" drawontop="true" colormultiplier="255,175,115,175" />
+        <Explosion range="100.0" ballastfloradamage="100" structuredamage="5" itemdamage="200" force="10.0" severlimbsprobability="0.5" decal="explosion" decalsize="0.3">
+          <Affliction identifier="explosiondamage" strength="20" />
+        </Explosion>
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="UseTarget">
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
+        <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
+      </StatusEffect>
+      <StatusEffect type="OnNotContained" target="This" stackable="false" delay="1">
+        <Remove />
+      </StatusEffect>
+    </Projectile>
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="重型架设机枪弹药箱" identifier="tsm_heavymg_mag" subcategory="TSM" scale="0.23" category="weapon" health="500" maxstacksize="1" cargocontaineridentifier="tsm_metalcrate" tags="smallitem,tsm_heavymg_mag,magazine" impactsoundtag="impact_metal_light">
+    <Sprite texture="%ModDir%/items/turrets/heavymg.png" depth="0.56" sourcerect="1325,214,110,222" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/items/turrets/heavymg.png" sourcerect="1452,257,110,180" maxcondition="0" depth="0.56" origin="0.5,0.5" />
+    <Body width="110" height="222" density="13" />
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" ShowConditionInContainedStateIndicator="true" SpawnWithId="heavymg_bullet" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <Containable items="heavymg_bullet" />
+      <StatusEffect type="OnUse" target="This" condition="-1" disabledeltatime="true">
+        <SpawnItem identifiers="heavymg_bullet" spawnposition="ThisInventory" />
+      </StatusEffect>
+    </ItemContainer>
+    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+</Items>

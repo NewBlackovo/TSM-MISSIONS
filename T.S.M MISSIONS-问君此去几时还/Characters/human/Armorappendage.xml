@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+  <huskappendage>
+    <!-- 肢体-肩甲 -->
+    <limb name="tsm_rz3a_armor_RightArm" id="50" radius="0" height="10" mass="0" type="none" flip="True" pullpos="0,0" healthindex="1" attackpriority="0.1" steerforce="0" stepoffset="0,0" width="100" density="5" refjoint="-1" ignorecollisions="true" notes="" friction="0.5" restitution="0.05" spriteorientation="NaN" mirrorvertically="False" mirrorhorizontally="False" hide="False" angulardamping="7" mouthpos="0,0" constanttorque="0" constantangle="0" scale="0.9" attackforcemultiplier="1" minseverancedamage="200" inheritlimbdepth="None" severedfadeouttime="10" applytailangle="True" sinefrequencymultiplier="1" sineamplitudemultiplier="1" blinkfrequency="0" blinkdurationin="0.2" blinkdurationout="0.5" blinkholdtime="0" blinkrotationin="0" blinkrotationout="45" blinkforce="50" onlyblinkinwater="False" blinktransitionin="Linear" blinktransitionout="Linear">
+      <damagemodifier DamageSound="" DamageParticle="" DamageMultiplier="0.0" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="damage,burn,bleeding" />
+      <sprite texture="%ModDir%/items/suit/rongzhuang.png" sourcerect="244,397,109,115" origin="0.5,0.5" depth="0.009" ignoretint="true" />
+    </limb>
+    <!-- 关节-绑定躯干 -->
+    <joint name="tsm_rz3a_armor_RightArm to RightArm" limb1="0" limb2="50" limb1anchor="10,40" limb2anchor="30,-15" upperlimit="0" weldjoint="true" lowerlimit="10" canbesevered="true" limitenabled="True" stiffness="0.4" />
+  </huskappendage>

@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Charactervariant inherit="huamn_war" speciesname="yehuo" Group="yehuo_wendigo">
+  <health vitality="180" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击1.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击2.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击3.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击4.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击5.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击6.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击7.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击8.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击9.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击10.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击11.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击12.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击13.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击14.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击15.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击16.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击17.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击18.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击19.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/攻击20.ogg" State="Attack" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/受伤1.ogg" State="Damage" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/受伤2.ogg" State="Damage" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/受伤3.ogg" State="Damage" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/受伤4.ogg" State="Damage" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/受伤5.ogg" State="Damage" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/受伤6.ogg" State="Damage" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/受伤7.ogg" State="Damage" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/受伤8.ogg" State="Damage" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/受伤9.ogg" State="Damage" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡1.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡2.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡3.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡4.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡5.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡6.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡7.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡8.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡9.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡10.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡11.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡12.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡13.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡14.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡15.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡16.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
+  <inventory arrowslot="9" slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface" commonness="1" accessiblewhenalive="False">
+    <Item identifier="tsm_fkj_pkp_ai" slot="LeftHand+RightHand" />
+    <Item identifier="idcard" slot="Card" />
+    <Item identifier="fkj_vest_yehuo" slot="OuterClothes" />
+    <Item identifier="fkj_yehuo_uniform" slot="InnerClothes" />
+    <Item identifier="fkj_yehuo_helmet" slot="Head" />
+  </inventory>
+</Charactervariant>

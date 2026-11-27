@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Charactervariant inherit="Huskswordnosed" speciesname="Huskswordnosed_easy" speciestranslationoverride="Huskswordnosed">
+  <StatusEffect type="OnDeath" delay="0.5" target="This" targetlimb="Waist">
+    <Explosion range="700" structuredamage="500" force="500" smoke="false" sparks="false" shockwave="true" underwaterbubble="true" severlimbsprobability="1.0" camerashake="50" camerashakerange="10000" flashrange="1000" flashduration="2.0">
+      <Affliction identifier="internaldamage" strength="15" probability="0.5" />
+    </Explosion>
+    <ParticleEmitter particle="bubbles" particleamount="60" scalemin="1" scalemax="2" velocitymin="50" velocitymax="100" anglemin="0" anglemax="360" />
+    <ParticleEmitter particle="blackwaterblood" drawontop="True" particleamount="10" scalemin="9" scalemax="10" velocitymin="0" velocitymax="20" anglemin="0" anglemax="360" />
+    <sound file="Content/Items/Weapons/ExplosionSmall1.ogg" range="10000" volume="2" />
+    <ParticleEmitter particle="underwaterexplosion" drawontop="True" particleamount="1" scalemin="7" scalemax="7" velocitymin="0" velocitymax="20" anglemin="0" anglemax="360" />
+  </StatusEffect>
+</Charactervariant>

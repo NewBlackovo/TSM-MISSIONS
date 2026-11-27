@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ClothRegions version="1">
+  <!-- 头发材质：与东方衣料系统共用同名 id；在本文件本地定义，两套布料系统都能读到。 -->
+  <Material id="hair" kind="hair" density="0.8" friction="0.7" damping="0.05" relativeDamping="12" angularDamping="10" angleLimit="24" lateralFrequency="5" thickness="1.5" gravityScale="2" motionScale="0.75" minAreaRatio="0.45" minSpanRatio="0.55" bodyCollision="true" environmentCollision="true" restOverlapTolerance="3" hemOpenFrom="0.72" />
+  <!-- 三神丘斗篷 tsm_kepcape：Torso 贴图 455,31,132,177。
+       领口/兜帽（y<42）保持原图静止；下方披风主体（y=42..173）参与布料模拟。
+       source/region/collisionPolygon 均为相对 source 裁剪的像素坐标；用 thcloth mask 可校准。 -->
+  <Outfit identifiers="tsm_kepcape" textureSuffix="/items/Jobgear/三神丘作战服_female.png">
+    <Patch name="cape" material="train" limb="Torso"
+           source="455,31,132,177"
+           region="0,42,132,131"
+           columns="12" rows="12"
+           rigidColumns="2" rigidRows="3"
+           restDrop="0" restDropSide="both"
+           collisionPolygon="66,42;126,42;110,168;3,166" />
+  </Outfit>
+  <!-- 奇迹之海怒江防弹衣：下方裙甲（灰板红点）参与布料模拟 -->
+  <Outfit identifiers="tsm_nujiang_vest" textureSuffix="/items/Jobgear/tsm_nj_vest.png">
+    <Patch name="nujiangSkirt" material="skirt" limb="Torso"
+           source="466,2,121,228"
+           region="0,140,96,88"
+           columns="10" rows="8"
+           rigidColumns="2" rigidRows="2"
+           restDrop="0" restDropSide="both"
+           collisionPolygon="10,140;88,140;84,222;18,222" />
+  </Outfit>
+  <!-- 九州作战部甲胄：下方鳞甲裙参与布料模拟 -->
+  <Outfit identifiers="tsm_jz_vest" textureSuffix="/items/Jobgear/jz_vest.png">
+    <Patch name="jiuzhouSkirt" material="skirt" limb="Torso"
+           source="65,27,158,335"
+           region="0,155,158,178"
+           columns="12" rows="12"
+           rigidColumns="2" rigidRows="2"
+           restDrop="0" restDropSide="both"
+           collisionPolygon="50,155;153,155;140,320;10,320" />
+  </Outfit>
+  <!-- 九州常服 tsm_common_uniform：Torso 已写死原版女体裁切 (160,0,112,192)。
+       注意：region 和 collisionPolygon 都用 source 相对坐标；material 必须是 skirt/sleeve/hair/train 之一。 -->
+  <Outfit identifiers="tsm_common_uniform" textureSuffix="/items/Jobgear/regularclothing_female.png">
+    <Patch name="commonSkirtFemale" material="skirt" limb="Torso"
+           source="160,0,112,192"
+           region="2,100,98,78"
+           columns="12" rows="10"
+           rigidColumns="2" rigidRows="3"
+           restDrop="0" restDropSide="both"
+           collisionPolygon="36,100;92,100;100,178;8,178" />
+  </Outfit>
+  <Outfit identifiers="tsm_common_uniform" textureSuffix="/items/Jobgear/regularclothing_male.png">
+    <Patch name="commonJacketMale" material="train" limb="Torso"
+           source="160,0,112,192"
+           region="14,100,80,76"
+           columns="10" rows="8"
+           rigidColumns="2" rigidRows="2"
+           restDrop="0" restDropSide="both"
+           collisionPolygon="14,100;94,100;70,176;38,176" />
+  </Outfit>
+  <!-- 莱伦汀幻化器 tsm_lerentine：整头单贴图（还原上一版）。
+       区域覆盖整个头部裁切，无接缝不切头；rigidRows 从 3 降到 2：锚定上半部分，
+       让眼睛/上脸基本不动，只有下巴以下轻微晃动。 -->
+  <Outfit identifiers="tsm_lerentine" textureSuffix="/npc/lerentine/Lerentine_heads.png">
+    <Patch name="lerentineBob" material="hair" limb="Head"
+           source="0,5,121,120"
+           region="0,0,121,120"
+           columns="6" rows="6"
+           rigidColumns="2" rigidRows="2"
+           restDrop="0" restDropSide="both"
+           gravityScale="0.1" motionScale="0.18" angleLimit="6"
+           collisionPolygon="0,0;121,0;121,120;0,120" />
+  </Outfit>
+</ClothRegions>

@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TalentTrees>
+  <TalentTree jobidentifier="tsm_soldier">
+
+    <SubTree identifier="tsm_soldier_final" type="primary">
+      <TalentOptions requiredtalents="1" maxchosentalents="1">
+        <ShowCaseTalent identifier="tsm_biye">
+          <TalentOption identifier="tsm_soldier_specops" />
+          <TalentOption identifier="tsm_soldier_implacable" />
+          <TalentOption identifier="tsm_soldier_warlord" />
+        </ShowCaseTalent>
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_soldier_start" type="primary" requires="tsm_soldier_final">
+      <TalentOptions requiredtalents="1" maxchosentalents="1">
+        <ShowCaseTalent identifier="tsm_onboarding">
+          <TalentOption identifier="tsm_unyielding" />
+          <TalentOption identifier="tsm_weaponmaster" />
+          <TalentOption identifier="tsm_ammosaver" />
+        </ShowCaseTalent>
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_advanced" type="specialization" blocks="tsm_sunset,tsm_jiuzhou" requires="tsm_soldier_start">
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_advanced" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_cornered" />
+        <TalentOption identifier="tsm_advancedwarfare" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_guerilla" />
+        <TalentOption identifier="tsm_silentassault" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_newammo" />
+        <TalentOption identifier="tsm_burnitall" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_endured" />
+        <TalentOption identifier="tsm_weaknessanalysis" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_tripleaxel" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_sunset" type="specialization" blocks="tsm_advanced,tsm_jiuzhou" requires="tsm_soldier_start">
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_sunset" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_medicaltrainee" />
+        <TalentOption identifier="tsm_versatile" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_kizuna" />
+        <TalentOption identifier="tsm_survivor" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_lonefixer" />
+        <TalentOption identifier="tsm_unbreakable" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_fabricate" />
+        <TalentOption identifier="tsm_holdtheline" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_dreadambusher" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_jiuzhou" type="specialization" blocks="tsm_sunset,tsm_advanced" requires="tsm_soldier_start">
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_jiuzhou" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_hunter" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_scavenging" />
+        <TalentOption identifier="tsm_bonvoyage" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_bloodletting" />
+        <TalentOption identifier="tsm_aquaspectre" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_battlecommand" />
+        <TalentOption identifier="tsm_suppression" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="1">
+        <TalentOption identifier="tsm_endlesshunting" />
+      </TalentOptions>
+    </SubTree>
+  </TalentTree>
+  <TalentTree jobidentifier="tsm_outpostsecurityofficer">
+    <SubTree identifier="tsm_outpostsecurityofficer_primary" nameidentifier="talenttree.security_primary" type="primary">
+      <TalentOptions requiredtalents="2" maxchosentalents="6">
+        <TalentOption identifier="protectandserve" />
+        <TalentOption identifier="warstories" />
+        <TalentOption identifier="firstaidtraining" />
+        <TalentOption identifier="physicalconditioning" />
+        <TalentOption identifier="swole" />
+        <TalentOption identifier="buff" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="2" maxchosentalents="5">
+        <TalentOption identifier="weaponsmith" />
+        <TalentOption identifier="bythebook" />
+        <TalentOption identifier="dontpushit" />
+        <TalentOption identifier="bootcamp" />
+        <TalentOption identifier="munitionsexpertise" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_outpostsecurityofficer_frogman" type="specialization" requires="tsm_outpostsecurityofficer_primary" blocks="tsm_enforcer,tsm_gunner">
+      <TalentOptions>
+        <TalentOption identifier="boardingparty" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="scavenger" />
+        <TalentOption identifier="slayer" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="easyturtle" />
+        <TalentOption identifier="daringdolphin" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="specops" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_outpostsecurityofficer_enforcer" type="specialization" requires="tsm_outpostsecurityofficer_primary" blocks="tsm_frogman,tsm_gunner">
+      <TalentOptions>
+        <TalentOption identifier="pacificationkit" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="beatcop" />
+        <TalentOption identifier="stonewall" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="crustyseaman" />
+        <TalentOption identifier="inordinateexsanguination" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="implacable" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_outpostsecurityofficer_gunner" type="specialization" requires="tsm_outpostsecurityofficer_primary" blocks="tsm_frogman,tsm_enforcer">
+      <TalentOptions>
+        <TalentOption identifier="rifleman" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="tandemfire" />
+        <TalentOption identifier="commando" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="gunrunner" />
+        <TalentOption identifier="extrapowder" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="warlord" />
+      </TalentOptions>
+    </SubTree>
+  </TalentTree>
+  <TalentTree jobidentifier="tsm_structuredefender">
+    <SubTree identifier="tsm_structuredefender_primary" nameidentifier="talenttree.security_primary" type="primary">
+      <TalentOptions requiredtalents="2" maxchosentalents="6">
+        <TalentOption identifier="protectandserve" />
+        <TalentOption identifier="warstories" />
+        <TalentOption identifier="firstaidtraining" />
+        <TalentOption identifier="physicalconditioning" />
+        <TalentOption identifier="swole" />
+        <TalentOption identifier="buff" />
+      </TalentOptions>
+      <TalentOptions requiredtalents="2" maxchosentalents="5">
+        <TalentOption identifier="weaponsmith" />
+        <TalentOption identifier="bythebook" />
+        <TalentOption identifier="dontpushit" />
+        <TalentOption identifier="bootcamp" />
+        <TalentOption identifier="munitionsexpertise" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_frogman_structuredefender" type="specialization" requires="tsm_structuredefender_primary" blocks="tsm_enforcer_structuredefender,tsm_gunner_structuredefender">
+      <TalentOptions>
+        <TalentOption identifier="boardingparty" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="scavenger" />
+        <TalentOption identifier="slayer" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="easyturtle" />
+        <TalentOption identifier="daringdolphin" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="specops" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_enforcer_structuredefender" type="specialization" requires="tsm_structuredefender_primary" blocks="tsm_frogman_structuredefender,tsm_gunner_structuredefender">
+      <TalentOptions>
+        <TalentOption identifier="pacificationkit" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="beatcop" />
+        <TalentOption identifier="stonewall" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="crustyseaman" />
+        <TalentOption identifier="inordinateexsanguination" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="implacable" />
+      </TalentOptions>
+    </SubTree>
+    <SubTree identifier="tsm_gunner_structuredefender" type="specialization" requires="tsm_structuredefender_primary" blocks="tsm_frogman_structuredefender,tsm_enforcer_structuredefender">
+      <TalentOptions>
+        <TalentOption identifier="rifleman" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="tandemfire" />
+        <TalentOption identifier="commando" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="gunrunner" />
+        <TalentOption identifier="extrapowder" />
+      </TalentOptions>
+      <TalentOptions>
+        <TalentOption identifier="warlord" />
+      </TalentOptions>
+    </SubTree>
+  </TalentTree>
+</TalentTrees>

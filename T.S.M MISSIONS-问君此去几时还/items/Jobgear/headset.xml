@@ -1,0 +1,529 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+    <Item name="反抗军有源耳机" identifier="tsm_fkj_headset" scale="0.07" category="Equipment" subcategory="headset" tags="smallitem,mobileradio" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+        <PreferredContainer primary="crewcab" secondary="divingcab"/>
+        <Price baseprice="411" displaynonempty="true" minleveldifficulty="30">
+            <Price storeidentifier="merchantarmory" multiplier="1" minamount="1" maxamount="3" />
+            <Price storeidentifier="merchantcity" multiplier="1" minamount="1" maxamount="2" />
+            <Price storeidentifier="merchantresearch" multiplier="1" minamount="1" maxamount="2" />
+        </Price>
+        <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="6" requiresrecipe="false">
+            <RequiredItem identifier="tsm_fkj_headset" amount="1" />
+        </Fabricate>
+        <InventoryIcon texture="%ModDir%/items/Jobgear/headset.png" sourcerect="49,63,166,288" origin="0.5,0.5" />
+        <Sprite name="Headset" texture="%ModDir%/items/Jobgear/headset.png" depth="0.6" sourcerect="49,63,166,288" origin="0.5,0.5" />
+        <Body radius="166" height="288" density="15" />
+        <Deconstruct time="5">
+            <Item identifier="silicon" />
+            <Item identifier="copper" />
+        </Deconstruct>
+        <WifiComponent range="50000.0" LinkToChat="true" MinChatMessageInterval="0.0">
+            <RequiredItems items="mobilebattery" type="Contained" mincondition="0.01" />
+            <StatusEffect type="OnActive" targettype="This">
+                <sound file="Content/Sounds/RadioStatic.ogg" range="500.0" frequencymultiplier="0.7" loop="true" volume="0.5" />
+            </StatusEffect>
+        </WifiComponent>
+        <Wearable slots="Any,Headset" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+            <sprite name="Headset Wearable" texture="%ModDir%/items/Jobgear/headset.png" limb="Head" depth="0.1" hidelimb="false" inheritdepth="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.25" hideotherwearables="false" sourcerect="606,55,166,183" origin="0.58,0.4" />
+            <sprite name="Headset Torso" texture="%ModDir%/items/Jobgear/headset.png" limb="Torso" depthlimb="RightArm" hidelimb="false" inherittexturescale="false" inheritorigin="false" inheritsourcerect="false" scale="0.2" hideotherwearables="false" sourcerect="343,192,151,165" origin="0.38,1.05"/>
+            <StatValue stattype="movementspeed" value="0.05" />
+            <StatValue stattype="skillgainspeed" value="0.05" />
+            <StatusEffect type="OnWearing" targettype="Contained,Character" Condition="-0.01" stackable="false" comparison="And" targetslot="0">
+                <Conditional IsPlayer="True" />
+                <RequiredItem items="mobilebattery" type="Contained" />
+            </StatusEffect>
+        </Wearable>
+        <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
+            <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+            <Containable items="mobilebattery">
+                <StatusEffect type="OnContaining" targettype="This" Voltage="1.0" setvalue="true" />
+            </Containable>
+            <SubContainer capacity="1" maxstacksize="1">
+                <Containable items="tsm_channel_filter">
+                    <StatusEffect type="OnInserted" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                    <StatusEffect type="OnRemoved" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                </Containable>
+            </SubContainer>
+        </ItemContainer>
+    </Item>
+    <Item name="联盟fast耳机" identifier="tsm_lm_fast_headset" scale="0.07" category="Equipment" subcategory="headset" tags="smallitem,mobileradio" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+        <PreferredContainer primary="crewcab" secondary="divingcab"/>
+        <Price baseprice="284" displaynonempty="true" minleveldifficulty="30">
+            <Price storeidentifier="merchantarmory" multiplier="1" minamount="1" maxamount="3" />
+            <Price storeidentifier="merchantcity" multiplier="1" minamount="1" maxamount="2" />
+            <Price storeidentifier="merchantresearch" multiplier="1" minamount="2" maxamount="1" />
+        </Price>
+        <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="6" requiresrecipe="false">
+            <RequiredItem identifier="tsm_lm_fast_headset" amount="1" />
+        </Fabricate>
+        <InventoryIcon texture="%ModDir%/items/Jobgear/headset.png" sourcerect="314,459,178,127" origin="0.5,0.5" />
+        <Sprite name="Headset" texture="%ModDir%/items/Jobgear/headset.png" depth="0.6" sourcerect="34,431,267,154" origin="0.5,0.5" />
+        <Body radius="267" height="154" density="13" />
+        <Deconstruct time="5">
+            <Item identifier="silicon" />
+        </Deconstruct>
+        <WifiComponent range="45000.0" LinkToChat="true" MinChatMessageInterval="0.0">
+            <StatusEffect type="OnActive" targettype="This">
+                <Conditional JamTimer="gt 0" targetitemcomponent="WifiComponent" />
+                <sound file="Content/Sounds/RadioStatic.ogg" range="500.0" frequencymultiplier="0.7" loop="true" volume="0.5" />
+            </StatusEffect>
+        </WifiComponent>
+        <Upgrade gameversion="0.18.0.0">
+            <WifiComponent>
+                <RequiredItems items="" />
+            </WifiComponent>
+        </Upgrade>
+        <Wearable slots="Any,Headset" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+            <sprite name="Headset Wearable" texture="%ModDir%/items/Jobgear/headset.png" limb="Head" depth="0.02" inheritlimbdepth="false" hidelimb="false" inheritscale="true" ignorelimbscale="true" scale="0.20" hideotherwearables="false" sourcerect="34,431,267,154" origin="0.58,0.43" />
+            <StatValue stattype="movementspeed" value="0.05" />
+        </Wearable>
+        <ItemContainer capacity="1" maxstacksize="1" hideitems="true" allowswappingcontaineditems="true">
+            <Containable items="tsm_channel_filter">
+                <StatusEffect type="OnInserted" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                    <LuaHook name="tsm_headset_channel_update" />
+                </StatusEffect>
+                <StatusEffect type="OnRemoved" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                    <LuaHook name="tsm_headset_channel_update" />
+                </StatusEffect>
+            </Containable>
+        </ItemContainer>
+    </Item>
+    <Item name="雇佣军3M耳机" identifier="tsm_3m_headset" scale="0.07" category="Equipment" subcategory="headset" tags="smallitem,mobileradio" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+        <PreferredContainer primary="crewcab" secondary="divingcab"/>
+        <InventoryIcon texture="%ModDir%/items/Jobgear/headset.png" sourcerect="55,606,216,208" origin="0.5,0.5" />
+        <Sprite name="Headset" texture="%ModDir%/items/Jobgear/headset.png" depth="0.6" sourcerect="55,606,216,208" origin="0.5,0.5" />
+        <Price baseprice="300" displaynonempty="true" minleveldifficulty="30">
+            <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="2" >
+            </Price>
+        </Price>
+        <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="6" requiresrecipe="false">
+            <RequiredItem identifier="tsm_3m_headset" amount="1" />
+        </Fabricate>
+        <Body radius="267" height="154" density="13" />
+        <Deconstruct time="5">
+            <Item identifier="silicon" />
+            <Item identifier="copper" />
+        </Deconstruct>
+        <WifiComponent range="45000.0" LinkToChat="true" MinChatMessageInterval="0.0">
+            <StatusEffect type="OnActive" targettype="This">
+                <Conditional JamTimer="gt 0" targetitemcomponent="WifiComponent" />
+                <sound file="Content/Sounds/RadioStatic.ogg" range="500.0" frequencymultiplier="0.7" loop="true" volume="0.5" />
+            </StatusEffect>
+        </WifiComponent>
+        <Wearable slots="Any,Headset" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+            <sprite name="Headset Wearable" texture="%ModDir%/items/Jobgear/headset.png" limb="Head" depth="0.1" hidelimb="false" inheritdepth="false" inheritlimbdepth="false" inheritscale="true" ignorelimbscale="true" scale="0.23" hideotherwearables="false" sourcerect="55,606,216,208" origin="0.55,0.55" />
+            <SkillModifier skillidentifier="weapons" skillvalue="5" />
+            <StatusEffect type="OnWearing" target="Character" LowPassMultiplier="0.2" setvalue="true" disabledeltatime="true"/>
+        </Wearable>
+        <ItemContainer capacity="1" maxstacksize="1" autoinject="true">
+            <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="384,448,64,64" origin="0.5,0.5" />
+            <Containable items="chem,syringe" />
+            <SubContainer capacity="1" maxstacksize="1">
+                <Containable items="tsm_channel_filter">
+                    <StatusEffect type="OnInserted" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                    <StatusEffect type="OnRemoved" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                </Containable>
+            </SubContainer>
+        </ItemContainer>
+    </Item>
+    <Item name="工程降噪耳机" identifier="tsm_jz_headset" scale="0.07" category="Equipment" subcategory="headset" tags="smallitem,mobileradio" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+        <PreferredContainer primary="crewcab" secondary="divingcab"/>
+        <InventoryIcon texture="%ModDir%/items/Jobgear/headset.png" sourcerect="255,865,132,143" origin="0.5,0.5" />
+        <Sprite name="Headset" texture="%ModDir%/items/Jobgear/headset.png" depth="0.6" sourcerect="76,838,156,311" origin="0.5,0.5" />
+        <Price baseprice="301" displaynonempty="true" >
+            <Price storeidentifier="merchantarmory" multiplier="1" minamount="0" maxamount="2" />
+            <Price storeidentifier="merchantcity" multiplier="1" minamount="0" maxamount="2" />
+            <Price storeidentifier="merchantresearch" multiplier="1" minamount="0" maxamount="1" />
+        </Price>
+        <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="6" requiresrecipe="false">
+            <RequiredItem identifier="tsm_jz_headset" amount="1" />
+        </Fabricate>
+        <Body radius="156" height="311" density="14" />
+        <Deconstruct time="5">
+            <Item identifier="silicon" />
+            <Item identifier="copper" />
+        </Deconstruct>
+        <WifiComponent range="45000.0" LinkToChat="true" powerconsumption="5" MinChatMessageInterval="0.0">
+            <StatusEffect type="OnActive" targettype="This">
+                <Conditional JamTimer="gt 0" targetitemcomponent="WifiComponent" />
+                <sound file="Content/Sounds/RadioStatic.ogg" range="500.0" frequencymultiplier="0.7" loop="true" volume="0.5" />
+            </StatusEffect>
+        </WifiComponent>
+        <Wearable slots="Any,Headset" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+            <sprite name="Headset Wearable" texture="%ModDir%/items/Jobgear/headset.png" limb="Head" depth="0.1" hidelimb="false" inheritdepth="false" inheritlimbdepth="false" inheritscale="true" ignorelimbscale="true" scale="0.22" hideotherwearables="false" sourcerect="76,838,156,311" origin="0.58,0.4" />
+            <StatusEffect type="OnWearing" target="Character" LowPassMultiplier="0.2" setvalue="true" disabledeltatime="true"/>
+        </Wearable>
+        <MiniMap enableitemfinder="false" powerconsumption="10" Voltage="1" RequireWaterDetectors="true" ShowHullIntegrity="false" enablehullcondition="false" enableelectricalview="true" IsUsableOutsidePlayerSub="true" drawhudwhenequipped="false" EnableHullStatus="true" displaybordersize="-0.1" characterusable="false" allowuioverlap="true">
+            <GuiFrame relativesize="0.4,0.3" anchor="TopRight" absoluteoffset="-1000,0" />
+            <PingCircle texture="Content/Items/Command/pingCircle.png" origin="0.5,0.5" />
+            <DirectionalPingCircle texture="Content/Items/Command/directionalPingCircle.png" origin="0.0,0.5" />
+            <ScreenOverlay texture="Content/Items/Command/sonarOverlay.png" origin="0.5,0.5" />
+            <ScreenBackground texture="Content/Items/Command/sonarBackground.png" origin="0.5,0.5" />
+            <DirectionalPingBackground texture="Content/Items/Command/directionalPingBackground.png" origin="0.5,0.5" />
+            <DirectionalPingButton index="0" texture="Content/Items/Command/directionalPingButton.png" sourcerect="0,0,91,266" origin="-4.5275,0.5" />
+            <DirectionalPingButton index="1" texture="Content/Items/Command/directionalPingButton.png" sourcerect="133,0,91,266" origin="-4.5275,0.5" />
+            <DirectionalPingButton index="2" texture="Content/Items/Command/directionalPingButton.png" sourcerect="266,0,91,266" origin="-4.5275,0.5" />
+            <Blip texture="Content/Items/Command/sonarBlip.png" origin="0.5,0.5" />
+            <LineSprite texture="Content/Items/Command/NavUI.png" sourcerect="181,141,109,4" origin="0,0.5"/>
+        </MiniMap>
+        <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
+            <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+            <Containable items="mobilebattery">
+                <StatusEffect type="OnContaining" targettype="This" Voltage="1.0" setvalue="true" />
+            </Containable>
+            <SubContainer capacity="1" maxstacksize="1">
+                <Containable items="tsm_channel_filter">
+                    <StatusEffect type="OnInserted" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                    <StatusEffect type="OnRemoved" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                </Containable>
+            </SubContainer>
+        </ItemContainer>
+        <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+            <GuiFrame relativesize="0.08,0.06" anchor="BottomRight" absoluteoffset="0,0" relativeoffset="0.1,0.0" style="ItemUI" />
+            <TickBox text="kgsn" IsOn="true">
+                <StatusEffect type="OnUse" target="This" TargetItemComponent="MiniMap" drawhudwhenequipped="true" setvalue="true" />
+                <StatusEffect type="OnSecondaryUse" target="This" TargetItemComponent="MiniMap" drawhudwhenequipped="false" setvalue="true" />
+            </TickBox>
+        </CustomInterface>
+    </Item>
+    <Item name="联盟先进多功能战术耳机" identifier="tsm_lm_adv_headset" scale="0.07" category="Equipment" subcategory="headset" tags="smallitem,mobileradio" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+        <PreferredContainer primary="crewcab" secondary="divingcab"/>
+        <InventoryIcon texture="%ModDir%/items/Jobgear/headset.png" sourcerect="36,1185,368,408" origin="0.5,0.5" />
+        <Sprite name="Headset" texture="%ModDir%/items/Jobgear/headset.png" depth="0.6" sourcerect="36,1185,368,408" origin="0.5,0.5" />
+        <Price baseprice="684" displaynonempty="true" minleveldifficulty="36">
+            <Price storeidentifier="merchantarmory" multiplier="1" minamount="0" maxamount="2" />
+            <Price storeidentifier="merchantcity" multiplier="1" minamount="0" maxamount="1" />
+            <Price storeidentifier="merchantresearch" multiplier="1" minamount="0" maxamount="1" />
+        </Price>
+        <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="6" requiresrecipe="false">
+            <RequiredItem identifier="tsm_lm_adv_headset" amount="1" />
+        </Fabricate>
+        <Body radius="156" height="311" density="14" />
+        <Deconstruct time="5">
+            <Item identifier="silicon" />
+            <Item identifier="copper" />
+        </Deconstruct>
+        <WifiComponent range="55000.0" LinkToChat="true" MinChatMessageInterval="0.0">
+            <RequiredItems items="mobilebattery" type="Contained" mincondition="0.01" targetslot="0"/>
+            <StatusEffect type="OnActive" targettype="This,Character" comparison="And">
+                <Conditional JamTimer="gt 0" targetitemcomponent="WifiComponent" />
+                <Conditional Voltage="gt 0" />
+                <sound file="Content/Sounds/RadioStatic.ogg" range="500.0" frequencymultiplier="0.7" loop="true" volume="0.5" />
+            </StatusEffect>
+        </WifiComponent>
+        <Wearable slots="Any,Headset" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+            <sprite name="Headset Wearable" texture="%ModDir%/items/Jobgear/headset.png" limb="Head" depth="0.02" inheritlimbdepth="false" hidelimb="false" inheritscale="true" ignorelimbscale="true" scale="0.2" hideotherwearables="false" sourcerect="99,1957,249,232" origin="0.58,0.45" />
+            <sprite name="Headset Torso" texture="%ModDir%/items/Jobgear/headset.png" limb="Torso" depthlimb="RightArm" hidelimb="false" inherittexturescale="false" inheritorigin="false" inheritsourcerect="false" scale="0.14" hideotherwearables="false" sourcerect="52,2236,231,184" origin="0.38,1.05"/>
+            <StatusEffect type="OnWearing" targettype="Contained,Character" Condition="-0.03" stackable="false" comparison="And" targetslot="0">
+                <Conditional IsPlayer="True" />
+                <RequiredItem items="mobilebattery" type="Contained" targetslot="0"/>
+            </StatusEffect>
+        </Wearable>
+        <Sonar range="6000.0" powerconsumption="10" Voltage="1" drawhudwhenequipped="true" detectsubmarinewalls="true" displaybordersize="-0.1" characterusable="false" hasmineralscanner="true" allowuioverlap="true">
+            <sound file="Content/Items/Command/SonarPing.ogg" type="OnUse" range="1000.0" frequencymultiplier="1.5" />
+            <GuiFrame relativesize="0.3,0.3" anchor="CenterRight" relativeoffset="0.006, -0.7"/>
+            <PingCircle texture="Content/Items/Command/pingCircle.png" origin="0.5,0.5" />
+            <DirectionalPingCircle texture="Content/Items/Command/directionalPingCircle.png" origin="0.0,0.5" />
+            <ScreenOverlay texture="Content/Items/Command/sonarOverlay.png" origin="0.5,0.5" />
+            <ScreenBackground texture="Content/Items/Command/sonarBackground.png" origin="0.5,0.5" />
+            <DirectionalPingBackground texture="Content/Items/Command/directionalPingBackground.png" origin="0.5,0.5" />
+            <DirectionalPingButton index="0" texture="Content/Items/Command/directionalPingButton.png" sourcerect="0,0,91,266" origin="-4.5275,0.5" />
+            <DirectionalPingButton index="1" texture="Content/Items/Command/directionalPingButton.png" sourcerect="133,0,91,266" origin="-4.5275,0.5" />
+            <DirectionalPingButton index="2" texture="Content/Items/Command/directionalPingButton.png" sourcerect="266,0,91,266" origin="-4.5275,0.5" />
+            <Blip texture="Content/Items/Command/sonarBlip.png" origin="0.5,0.5" />
+            <LineSprite texture="Content/Items/Command/NavUI.png" sourcerect="181,141,109,4" origin="0,0.5"/>
+            <icon identifier="outpost" texture="Content/UI/MainIconsAtlas.png" sourcerect="352,398,16,8" origin="0.5,0.5"/>
+            <icon identifier="submarine" texture="Content/UI/MainIconsAtlas.png" sourcerect="353,407,14,6" origin="0.5,0.5"/>
+            <icon identifier="shuttle" texture="Content/UI/MainIconsAtlas.png" sourcerect="336,407,8,6" origin="0.5,0.5"/>
+            <icon identifier="artifact" texture="Content/UI/MainIconsAtlas.png" sourcerect="336,414,8,8" origin="0.5,0.5"/>
+            <icon identifier="location" texture="Content/UI/MainIconsAtlas.png" sourcerect="349,435,11,11" origin="0.5,0.5"/>
+            <icon identifier="mineral" texture="Content/UI/MainIconsAtlas.png" sourcerect="336,434,7,12" origin="0.5,0.5"/>
+            <icon identifier="" texture="Content/UI/MainIconsAtlas.png" sourcerect="346,416,4,4" origin="0.5,0.5"/>
+            <LightComponent LightColor="120,255,120,255" range="25" powerconsumption="10" pulsefrequency="0.5" pulseamount="0.8" castshadows="false" IsOn="false" canbeselected="false">
+                <IsActive TargetItemComponent="Sonar" CurrentMode="Active"/>
+            </LightComponent>
+            <StatusEffect type="OnBroken" targettype="This">
+                <Sound file="Content/Sounds/Damage/HitMetal5.ogg" range="500" />
+                <Remove />
+            </StatusEffect>
+        </Sonar>
+        <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery" containedstateindicatorslot="0" autoinject="true">
+            <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+            <Containable items="mobilebattery">
+                <StatusEffect type="OnContaining" targettype="This" Voltage="1.0" setvalue="true"/>
+            </Containable>
+            <SubContainer capacity="1" maxstacksize="1">
+                <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="384,448,64,64" origin="0.5,0.5" />
+                <Containable items="chem,syringe" />
+            </SubContainer>
+            <SubContainer capacity="1" maxstacksize="1">
+                <Containable items="tsm_channel_filter">
+                    <StatusEffect type="OnInserted" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                    <StatusEffect type="OnRemoved" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                </Containable>
+            </SubContainer>
+        </ItemContainer>
+        <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+            <GuiFrame relativesize="0.08,0.06" anchor="BottomRight" absoluteoffset="0,0" relativeoffset="0.1,0.0" style="ItemUI" />
+            <TickBox text="kg" IsOn="true">
+                <StatusEffect type="OnUse" target="This" TargetItemComponent="Sonar" drawhudwhenequipped="true" setvalue="true" />
+                <StatusEffect type="OnSecondaryUse" target="This" TargetItemComponent="Sonar" drawhudwhenequipped="false" setvalue="true" />
+            </TickBox>
+        </CustomInterface>
+    </Item>
+    <Item name="奇迹之海先进多功能战术耳机" identifier="tsm_adv_headset" scale="0.07" category="Equipment" subcategory="headset" tags="smallitem,mobileradio" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+        <PreferredContainer primary="crewcab" secondary="divingcab"/>
+        <InventoryIcon texture="%ModDir%/items/Jobgear/headset.png" sourcerect="523,1166,370,407" origin="0.5,0.5" />
+        <Sprite name="Headset" texture="%ModDir%/items/Jobgear/headset.png" depth="0.6" sourcerect="523,1166,370,407" origin="0.5,0.5" />
+        <Price baseprice="684" displaynonempty="true" minleveldifficulty="36">
+            <Price storeidentifier="merchantarmory" multiplier="1" minamount="0" maxamount="2" />
+            <Price storeidentifier="merchantcity" multiplier="1" minamount="0" maxamount="1" />
+            <Price storeidentifier="merchantresearch" multiplier="1" minamount="0" maxamount="1" />
+        </Price>
+        <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="6" requiresrecipe="false">
+            <RequiredItem identifier="tsm_adv_headset" amount="1" />
+        </Fabricate>
+        <Body radius="156" height="311" density="14" />
+        <Deconstruct time="5">
+            <Item identifier="silicon" />
+            <Item identifier="copper" />
+        </Deconstruct>
+        <WifiComponent range="55000.0" LinkToChat="true" powerconsumption="5" MinChatMessageInterval="0.0">
+            <RequiredItems items="mobilebattery" type="Contained" mincondition="0.01" />
+            <StatusEffect type="OnActive" targettype="This">
+                <Conditional JamTimer="gt 0" targetitemcomponent="WifiComponent" />
+                <sound file="Content/Sounds/RadioStatic.ogg" range="500.0" frequencymultiplier="0.7" loop="true" volume="0.5" />
+            </StatusEffect>
+        </WifiComponent>
+        <Wearable slots="Any,Headset" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+            <sprite name="Headset Wearable" texture="%ModDir%/items/Jobgear/headset.png" limb="Head" depth="0.02" inheritlimbdepth="false" inheritscale="true" ignorelimbscale="true" scale="0.2" hideotherwearables="false" sourcerect="505,1972,250,233" origin="0.58,0.45" />
+            <sprite name="Headset Torso" texture="%ModDir%/items/Jobgear/headset.png" limb="Torso" depthlimb="RightArm" hidelimb="false" inherittexturescale="false" inheritorigin="false" inheritsourcerect="false" scale="0.14" hideotherwearables="false" sourcerect="853,1901,216,200" origin="0.38,1.05"/>
+            <sprite name="Headset Torso" texture="%ModDir%/items/Jobgear/headset.png" limb="Torso" depthlimb="RightArm" hidelimb="false" inherittexturescale="false" inheritorigin="false" inheritsourcerect="false" scale="0.14" hideotherwearables="false" sourcerect="503,1673,259,197" origin="0.55,0.0"/>
+            <StatusEffect type="OnWearing" targettype="Contained,Character" Condition="-0.03" stackable="false" comparison="And" targetslot="0">
+                <Conditional IsPlayer="True" />
+                <RequiredItem items="mobilebattery" type="Contained" targetslot="0"/>
+            </StatusEffect>
+        </Wearable>
+        <Sonar range="6000.0" powerconsumption="10" Voltage="1" drawhudwhenequipped="true" detectsubmarinewalls="true" displaybordersize="-0.1" characterusable="false" hasmineralscanner="true" allowuioverlap="true">
+            <sound file="Content/Items/Command/SonarPing.ogg" type="OnUse" range="1000.0" frequencymultiplier="1.5" />
+            <GuiFrame relativesize="0.3,0.3" anchor="CenterRight" relativeoffset="0.006, -0.7"/>
+            <PingCircle texture="Content/Items/Command/pingCircle.png" origin="0.5,0.5" />
+            <DirectionalPingCircle texture="Content/Items/Command/directionalPingCircle.png" origin="0.0,0.5" />
+            <ScreenOverlay texture="Content/Items/Command/sonarOverlay.png" origin="0.5,0.5" />
+            <ScreenBackground texture="Content/Items/Command/sonarBackground.png" origin="0.5,0.5" />
+            <DirectionalPingBackground texture="Content/Items/Command/directionalPingBackground.png" origin="0.5,0.5" />
+            <DirectionalPingButton index="0" texture="Content/Items/Command/directionalPingButton.png" sourcerect="0,0,91,266" origin="-4.5275,0.5" />
+            <DirectionalPingButton index="1" texture="Content/Items/Command/directionalPingButton.png" sourcerect="133,0,91,266" origin="-4.5275,0.5" />
+            <DirectionalPingButton index="2" texture="Content/Items/Command/directionalPingButton.png" sourcerect="266,0,91,266" origin="-4.5275,0.5" />
+            <Blip texture="Content/Items/Command/sonarBlip.png" origin="0.5,0.5" />
+            <LineSprite texture="Content/Items/Command/NavUI.png" sourcerect="181,141,109,4" origin="0,0.5"/>
+            <icon identifier="outpost" texture="Content/UI/MainIconsAtlas.png" sourcerect="352,398,16,8" origin="0.5,0.5"/>
+            <icon identifier="submarine" texture="Content/UI/MainIconsAtlas.png" sourcerect="353,407,14,6" origin="0.5,0.5"/>
+            <icon identifier="shuttle" texture="Content/UI/MainIconsAtlas.png" sourcerect="336,407,8,6" origin="0.5,0.5"/>
+            <icon identifier="artifact" texture="Content/UI/MainIconsAtlas.png" sourcerect="336,414,8,8" origin="0.5,0.5"/>
+            <icon identifier="location" texture="Content/UI/MainIconsAtlas.png" sourcerect="349,435,11,11" origin="0.5,0.5"/>
+            <icon identifier="mineral" texture="Content/UI/MainIconsAtlas.png" sourcerect="336,434,7,12" origin="0.5,0.5"/>
+            <icon identifier="" texture="Content/UI/MainIconsAtlas.png" sourcerect="346,416,4,4" origin="0.5,0.5"/>
+            <LightComponent LightColor="120,255,120,255" range="25" powerconsumption="10" pulsefrequency="0.5" pulseamount="0.8" castshadows="false" IsOn="false" canbeselected="false">
+                <IsActive TargetItemComponent="Sonar" CurrentMode="Active"/>
+            </LightComponent>
+            <StatusEffect type="OnBroken" targettype="This">
+                <Sound file="Content/Sounds/Damage/HitMetal5.ogg" range="500" />
+                <Remove />
+            </StatusEffect>
+        </Sonar>
+        <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery" containedstateindicatorslot="0" autoinject="true">
+            <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+            <Containable items="mobilebattery">
+                <StatusEffect type="OnContaining" targettype="This" Voltage="1.0" setvalue="true" />
+            </Containable>
+            <SubContainer capacity="1" maxstacksize="1">
+                <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="384,448,64,64" origin="0.5,0.5" />
+                <Containable items="chem,syringe" />
+            </SubContainer>
+            <SubContainer capacity="1" maxstacksize="1">
+                <Containable items="tsm_channel_filter">
+                    <StatusEffect type="OnInserted" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                    <StatusEffect type="OnRemoved" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                </Containable>
+            </SubContainer>
+        </ItemContainer>
+        <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+            <GuiFrame relativesize="0.08,0.06" anchor="BottomRight" absoluteoffset="0,0" relativeoffset="0.1,0.0" style="ItemUI" />
+            <TickBox text="kgsn" IsOn="true">
+                <StatusEffect type="OnUse" target="This" TargetItemComponent="Sonar" drawhudwhenequipped="true" setvalue="true" />
+                <StatusEffect type="OnSecondaryUse" target="This" TargetItemComponent="Sonar" drawhudwhenequipped="false" setvalue="true" />
+            </TickBox>
+        </CustomInterface>
+    </Item>
+    <Item name="操作者辅助系统(OAS)" subcategory="TSM" identifier="tsm_operatorassistancesystems" scale="0.25" category="Equipment" tags="smallitem,mobileradio" description="" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
+        <PreferredContainer primary="crewcab" secondary="divingcab" />
+        <!--Price baseprice="40" buyingpricemultiplier="5">
+          <Price storeidentifier="merchantoutpost" maxavailable="0" />
+          <Price storeidentifier="merchantcity" maxavailable="0" />
+          <Price storeidentifier="merchantresearch" maxavailable="0" />
+          <Price storeidentifier="merchantmilitary" maxavailable="0" />
+          <Price storeidentifier="merchantmine" maxavailable="0" />
+        </Price-->
+        <InventoryIcon texture="%ModDir%/items/Jobgear/操作者辅助系统.png" sourcerect="102,59,130,233" origin="0.5,0.5" />
+        <Sprite name="OAS" texture="%ModDir%/items/Jobgear/操作者辅助系统.png" depth="0.55" sourcerect="102,59,130,233" origin="0.35,0.5" />
+        <Body radius="130" height="233" density="13" />
+        <Deconstruct time="10">
+            <Item identifier="fpgacircuit" />
+            <Item identifier="silicon" />
+            <Item identifier="zinc" />
+        </Deconstruct>
+        <Fabricate suitablefabricators="tsm_fabricator" requiredtime="15" requiresrecipe="false">
+            <RequiredItem identifier="tsm_hengberley_star" amount="1" />
+            <RequiredItem identifier="autoinjectorheadset" amount="1" />
+            <RequiredItem identifier="silicon" amount="3" />
+            <RequiredItem identifier="tsm_ic" amount="1" />
+        </Fabricate>
+        <WifiComponent range="40000.0" LinkToChat="true" MinChatMessageInterval="0.0">
+            <StatusEffect type="OnActive" targettype="This">
+                <Conditional JamTimer="gt 0" targetitemcomponent="WifiComponent" />
+                <sound file="Content/Sounds/RadioStatic.ogg" range="500.0" frequencymultiplier="0.7" loop="true" volume="0.5" />
+            </StatusEffect>
+        </WifiComponent>
+        <Upgrade gameversion="0.18.0.0">
+            <WifiComponent>
+                <RequiredItems items="" />
+            </WifiComponent>
+        </Upgrade>
+        <Wearable limbtype="Head" slots="Any,Headset" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+            <sprite name="Headset Wearable" texture="%ModDir%/items/Jobgear/操作者辅助系统.png" sourcerect="102,59,130,233" limb="Head" hidelimb="false" depth="0.02" inheritlimbdepth="false" inheritscale="true" ignorelimbscale="true" scale="0.25" hideotherwearables="false" origin="0.8,0.6" />
+            <StatusEffect type="OnWearing" target="Character,Contained" noninteractable="true" condition="-10" targetslot="0">
+                <ReduceAffliction type="bloodloss" amount="2.5" />
+                <RequiredItem items="antibloodloss1" type="Contained" targetslot="0" />
+                <Conditional bloodloss="gt 5.0" />
+            </StatusEffect>
+            <StatusEffect type="OnWearing" target="Character,Contained" condition="-5" targetslot="0">
+                <ReduceAffliction type="bloodloss" amount="6" />
+                <RequiredItem items="antibloodloss2" type="Contained" targetslot="0" />
+                <Conditional bloodloss="gt 5.0" />
+            </StatusEffect>
+            <StatusEffect type="OnWearing" target="Character,Contained" condition="-5" targetslot="0">
+                <Affliction identifier="psychosis" amount="2.25" />
+                <ReduceAffliction type="bloodloss" amount="6" />
+                <RequiredItem items="alienblood" type="Contained" targetslot="0" />
+                <Conditional bloodloss="gt 5.0" />
+            </StatusEffect>
+            <StatusEffect type="OnWearing" target="Character,Contained" comparison="or" condition="-10" targetslot="1">
+                <ReduceAffliction type="damage" amount="5" />
+                <ReduceAffliction type="burn" amount="0.1" />
+                <Affliction identifier="oxygenlow" amount="2" />
+                <Affliction identifier="opiateaddiction" amount="0.5" />
+                <Affliction identifier="opiateoverdose" amount="1.0" />
+                <ReduceAffliction identifier="opiatewithdrawal" amount="3.0" />
+                <RequiredItem items="antidama1" type="Contained" targetslot="1" />
+                <Conditional internaldamage="gt 0.0" />
+                <Conditional blunttrauma="gt 0.0" />
+                <Conditional lacerations="gt 0.0" />
+                <Conditional bitewounds="gt 0.0" />
+                <Conditional gunshotwound="gt 0.0" />
+                <Conditional organdamage="gt 0.0" />
+                <Conditional explosiondamage="gt 0.0" />
+                <Conditional concussion="gt 0.0" />
+            </StatusEffect>
+            <StatusEffect type="OnWearing" target="Character,Contained" comparison="or" condition="-20" targetslot="1">
+                <ReduceAffliction type="damage" amount="15" />
+                <ReduceAffliction type="burn" amount="1" />
+                <Affliction identifier="oxygenlow" amount="6" />
+                <Affliction identifier="opiateaddiction" amount="1.5" />
+                <Affliction identifier="opiateoverdose" amount="4.5" />
+                <ReduceAffliction identifier="opiatewithdrawal" amount="20" />
+                <RequiredItem items="antidama2" type="Contained" targetslot="1" />
+                <Conditional internaldamage="gt 0.0" />
+                <Conditional blunttrauma="gt 0.0" />
+                <Conditional lacerations="gt 0.0" />
+                <Conditional bitewounds="gt 0.0" />
+                <Conditional gunshotwound="gt 0.0" />
+                <Conditional organdamage="gt 0.0" />
+                <Conditional explosiondamage="gt 0.0" />
+                <Conditional concussion="gt 0.0" />
+            </StatusEffect>
+            <StatusEffect type="OnWearing" target="Character,Contained" comparison="or" condition="-5" targetslot="1">
+                <Affliction identifier="burn" amount="0.02" />
+                <ReduceAffliction type="damage" amount="3" />
+                <ReduceAffliction identifier="oxygenlow" amount="3" />
+                <ReduceAffliction identifier="bloodloss" amount="2" />
+                <RequiredItem items="deusizine" type="Contained" targetslot="1" />
+                <Conditional internaldamage="gt 0.0" />
+                <Conditional blunttrauma="gt 0.0" />
+                <Conditional lacerations="gt 0.0" />
+                <Conditional bitewounds="gt 0.0" />
+                <Conditional gunshotwound="gt 0.0" />
+                <Conditional organdamage="gt 0.0" />
+                <Conditional explosiondamage="gt 0.0" />
+                <Conditional concussion="gt 0.0" />
+                <Conditional bloodloss="gt 5.0" />
+                <Conditional oxygenlow="gt 50.0" />
+            </StatusEffect>
+        </Wearable>
+        <ItemContainer capacity="0" maxstacksize="0" autoinject="false" containedstateindicatorstyle="syringe">
+            <Containable items="none" />
+            <SlotIcon slotindex="0" texture="Content/Items/InventoryIconAtlas.png" sourcerect="64,448,64,64" origin="0.5,0.45" />
+            <SlotIcon slotindex="1" texture="Content/Items/InventoryIconAtlas.png" sourcerect="256,448,64,64" origin="0.5,0.45" />
+            <SubContainer capacity="1" maxstacksize="1">
+                <Containable items="antibloodloss1,antibloodloss2,alienblood" />
+            </SubContainer>
+            <SubContainer capacity="1" maxstacksize="1">
+                <Containable items="antidama1,antidama2,deusizine" />
+            </SubContainer>
+            <SubContainer capacity="1" maxstacksize="1">
+                <Containable items="tsm_channel_filter">
+                    <StatusEffect type="OnInserted" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                    <StatusEffect type="OnRemoved" target="This" disabledeltatime="true" targetitemcomponent="WifiComponent">
+                        <LuaHook name="tsm_headset_channel_update" />
+                    </StatusEffect>
+                </Containable>
+            </SubContainer>
+        </ItemContainer>
+    </Item>
+
+    <Item name="频道过滤器" identifier="tsm_channel_filter" category="Equipment" subcategory="TSM" maxstacksize="1" tags="smallitem" scale="0.25" impactsoundtag="impact_metal_light">
+        <Price baseprice="150" minleveldifficulty="10">
+            <Price storeidentifier="merchantarmory" minamount="1" maxamount="3" />
+            <Price storeidentifier="merchantcity" minamount="1" maxamount="2" />
+        </Price>
+        <Fabricate suitablefabricators="fabricator" requiredtime="10">
+            <RequiredItem identifier="silicon" amount="1" />
+            <RequiredItem identifier="copper" amount="1" />
+        </Fabricate>
+        <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="323,193,60,61" origin="0.5,0.5" />
+        <Sprite texture="Content/Items/Electricity/signalcomp.png" sourcerect="149,371,69,93" depth="0.55" origin="0.5,0.5" />
+        <Body width="60" height="90" density="15" />
+        <Holdable slots="Any,RightHand,LeftHand" holdangle="30" handle1="-10,0" msg="ItemMsgPickUpSelect" />
+        <Deconstruct time="10">
+            <Item identifier="silicon" />
+            <Item identifier="copper" />
+        </Deconstruct>
+        <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+            <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+            <Textbox text="tsm_channel_filter.channels" maxtextlength="31" propertyname="SonarLabel" />
+        </CustomInterface>
+        <AITarget />
+    </Item>
+</Items>

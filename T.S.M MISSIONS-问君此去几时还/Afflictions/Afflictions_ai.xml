@@ -1,0 +1,521 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Afflictions>
+  <!--通用-->
+  <Affliction name="ai三防" identifier="tsm_ai_protect" type="ai_buff" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="100" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" resistancefor="huskinfection,oxygenlow,incrementalstun,tsm_ai_grenade,tsm_ai_grenade_1" minresistance="1" maxresistance="1">
+      <AbilityFlag flagtype="ImmuneToPressure" />
+      <StatValue stattype="TeamAttackMultiplier" value="-0.7" />
+      <StatusEffect target="Character" usehulloxygen="false" needsair="false" setvalue="true"/>
+    </Effect>
+  </Affliction>
+  <Affliction name="ai烧伤抗性" identifier="tsm_ai_burn_protect" type="ai_buff" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="100" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" resistancefor="burn" minresistance="0.3" maxresistance="0.3"/>
+  </Affliction>
+  <!--贝奥武夫-->
+  <Affliction name="贝奥武夫启" hideiconafterdelay="true" identifier="tsm_beowulf_qi" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MeleeAttackMultiplier" value="0.7" />
+      <StatValue stattype="MeleeAttackSpeed" value="0.1" />
+      <StatValue stattype="AttackMultiplier" value="0.10" />
+    </Effect>
+  </Affliction>
+  <Affliction name="贝奥武夫承" hideiconafterdelay="true" identifier="tsm_beowulf_cheng" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,acidburn,bleeding" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MeleeAttackMultiplier" value="0.7" />
+      <StatValue stattype="MeleeAttackSpeed" value="0.1" />
+      <StatValue stattype="RangedAttackSpeed" value="0.10" />
+      <StatValue stattype="AttackMultiplier" value="0.05" />
+      <StatValue stattype="RangedSpreadReduction" value="0.8" />
+    </Effect>
+  </Affliction>
+  <Affliction name="贝奥武夫转" hideiconafterdelay="true" identifier="tsm_beowulf_zhuan" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,acidburn,bleeding" minresistance="0.3" maxresistance="0.3" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MeleeAttackMultiplier" value="0.7" />
+      <StatValue stattype="MeleeAttackSpeed" value="0.1" />
+      <StatValue stattype="AttackMultiplier" value="0.05" />
+      <StatValue stattype="MovementSpeed" value="0.15" />
+    </Effect>
+  </Affliction>
+  <Affliction name="贝奥武夫合" hideiconafterdelay="true" identifier="tsm_beowulf_he" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,stun,bleeding" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MeleeAttackMultiplier" value="0.7" />
+      <StatValue stattype="MeleeAttackSpeed" value="0.1" />
+      <StatValue stattype="AttackMultiplier" value="0.15" />
+    </Effect>
+  </Affliction>
+  <Affliction name="贝奥武夫终" hideiconafterdelay="true" identifier="tsm_beowulf_zhong" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,acidburn,bleeding" minresistance="0.15" maxresistance="0.15" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MeleeAttackMultiplier" value="0.7" />
+      <StatValue stattype="MeleeAttackSpeed" value="0.1" />
+      <StatValue stattype="MovementSpeed" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="快速反应部队额外加成" hideiconafterdelay="true" identifier="tsm_qrf_buff" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="stun" minresistance="0.6" maxresistance="0.6" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatusEffect target="Character" interval="3" duration="3">
+        <ReduceAffliction type="stun" amount="0.3" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <!--执法者/树立旗帜-->
+  <Affliction name="队长加成" hideiconafterdelay="true" identifier="tsm_zfz_slqz_captain" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage" minresistance="0.15" maxresistance="0.15" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.10" />
+    </Effect>
+  </Affliction>
+  <Affliction name="士兵加成" hideiconafterdelay="true" identifier="tsm_zfz_slqz_soldier" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage" minresistance="0.10" maxresistance="0.10" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.05" />
+      <StatValue stattype="RangedSpreadReduction" value="0.5" />
+    </Effect>
+  </Affliction>
+  <!--突袭者-->
+  <Affliction name="巨声波" hideiconafterdelay="true" identifier="tsm_anonymous_jsb" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedSpreadReduction" value="0.4" />
+      <StatValue stattype="RangedAttackSpeed" value="0.2" />
+      <StatValue stattype="MeleeAttackMultiplier" value="0.7" />
+      <StatValue stattype="MeleeAttackSpeed" value="0.25" />
+    </Effect>
+  </Affliction>
+  <Affliction name="喷涌" hideiconafterdelay="true" identifier="tsm_anonymous_py" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding,acidburn" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MovementSpeed" value="0.15" />
+    </Effect>
+  </Affliction>
+  <Affliction name="突袭众" hideiconafterdelay="true" identifier="tsm_anonymous_txz" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding,acidburn" minresistance="0.25" maxresistance="0.25" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.10" />
+    </Effect>
+  </Affliction>
+  <Affliction name="喧嚣" hideiconafterdelay="true" identifier="tsm_anonymous_xx" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding,acidburn,stun" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MovementSpeed" value="0.2" />
+    </Effect>
+  </Affliction>
+  <!--串扰-->
+  <Affliction name="水鬼" hideiconafterdelay="true" identifier="tsm_crosstalk_sg" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.3" />
+    </Effect>
+  </Affliction>
+  <Affliction name="串扰队长加成" hideiconafterdelay="true" identifier="tsm_crosstalk_soldier" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.1" maxresistance="0.1" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+    </Effect>
+  </Affliction>
+  <!--占领军-->
+  <Affliction name="战术刀" hideiconafterdelay="true" identifier="tsm_occupation_zsd" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding,stun" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.25" />
+      <StatValue stattype="MeleeAttackMultiplier" value="0.7" />
+      <StatValue stattype="MeleeAttackSpeed" value="0.3" />
+    </Effect>
+  </Affliction>
+  <Affliction name="爆破" hideiconafterdelay="true" identifier="tsm_occupation_bp" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding,stun" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MovementSpeed" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="破障" hideiconafterdelay="true" identifier="tsm_occupation_pz" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.10" />
+      <StatValue stattype="AttackMultiplier" value="0.15" />
+      <StatValue stattype="RangedSpreadReduction" value="0.8" />
+    </Effect>
+  </Affliction>
+  <Affliction name="强袭" hideiconafterdelay="true" identifier="tsm_occupation_qx" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding,stun" minresistance="0.25" maxresistance="0.25" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MovementSpeed" value="0.2" />
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+      <StatValue stattype="RangedSpreadReduction" value="0.5" />
+    </Effect>
+  </Affliction>
+  <Affliction name="突击" hideiconafterdelay="true" identifier="tsm_occupation_tj" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+      <StatValue stattype="RangedSpreadReduction" value="0.2" />
+    </Effect>
+  </Affliction>
+  <Affliction name="前进部队狙击" hideiconafterdelay="true" identifier="tsm_qjbd_jj" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding,stun" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MovementSpeed" value="0.2" />
+      <StatValue stattype="RangedAttackSpeed" value="0.2" />
+    </Effect>
+  </Affliction>
+  <!--地狱泅渡-->
+  <Affliction name="盗窃者船长" hideiconafterdelay="true" identifier="tsm_jlp_leader" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.15" maxresistance="0.15" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.2" />
+    </Effect>
+  </Affliction>
+  <Affliction name="武装会员" hideiconafterdelay="true" identifier="tsm_jlp_wzhy" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.1" maxresistance="0.1" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="屠夫" hideiconafterdelay="true" identifier="tsm_jlp_tf" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding" minresistance="0.5" maxresistance="0.5" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.2" />
+      <StatValue stattype="RangedSpreadReduction" value="0.6" />
+    </Effect>
+  </Affliction>
+  <!--雇佣兵-->
+  <Affliction name="雇佣兵士兵" hideiconafterdelay="true" identifier="tsm_hiredgun_1" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.15" maxresistance="0.15" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="雇佣兵医生" hideiconafterdelay="true" identifier="tsm_hiredgun_2" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding,stun" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+      <StatValue stattype="MovementSpeed" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="雇佣兵精英" hideiconafterdelay="true" identifier="tsm_hiredgun_3" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.15" />
+    </Effect>
+  </Affliction>
+  <Affliction name="雇佣兵重火力" hideiconafterdelay="true" identifier="tsm_hiredgun_4" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding,stun" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.15" />
+      <StatValue stattype="RangedSpreadReduction" value="0.8" />
+    </Effect>
+  </Affliction>
+  <!--野火-->
+  <Affliction name="啸铁" hideiconafterdelay="true" identifier="tsm_yehuo_xt" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding,stun" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MovementSpeed" value="0.15" />
+      <StatValue stattype="AttackMultiplier" value="0.15" />
+      <StatValue stattype="RangedSpreadReduction" value="0.8" />
+    </Effect>
+  </Affliction>
+  <Affliction name="风" hideiconafterdelay="true" identifier="tsm_yehuo_f" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding,stun" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MovementSpeed" value="0.2" />
+      <StatValue stattype="RangedAttackSpeed" value="0.2" />
+    </Effect>
+  </Affliction>
+  <Affliction name="林" hideiconafterdelay="true" identifier="tsm_yehuo_l" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding" minresistance="0.3" maxresistance="0.3" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.15" />
+    </Effect>
+  </Affliction>
+  <Affliction name="火" hideiconafterdelay="true" identifier="tsm_yehuo_h" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.15" maxresistance="0.15" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="MovementSpeed" value="0.2" />
+    </Effect>
+  </Affliction>
+  <Affliction name="山" hideiconafterdelay="true" identifier="tsm_yehuo_s" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.3" maxresistance="0.3" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+    </Effect>
+  </Affliction>
+  <!--奇迹之海-->
+  <Affliction name="鸟巢" hideiconafterdelay="true" identifier="tsm_nc" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding,stun" minresistance="0.3" maxresistance="0.3" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.15" />
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="变革" hideiconafterdelay="true" identifier="tsm_bg" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.25" maxresistance="0.25" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="火力" hideiconafterdelay="true" identifier="tsm_hl" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding,stun" minresistance="0.25" maxresistance="0.25" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="射手" hideiconafterdelay="true" identifier="tsm_ss" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding,stun" minresistance="0.25" maxresistance="0.25" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.12" />
+    </Effect>
+  </Affliction>
+  <Affliction name="突破" hideiconafterdelay="true" identifier="tsm_tp" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.25" maxresistance="0.25" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.1" />
+      <StatValue stattype="MovementSpeed" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="士兵" hideiconafterdelay="true" identifier="tsm_sb" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="站点第二突袭中队" hideiconafterdelay="true" identifier="tsm_outpost_2" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding" minresistance="0.4" maxresistance="0.4" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.15" />
+      <StatValue stattype="AttackMultiplier" value="0.4" />
+      <StatValue stattype="MeleeAttackMultiplier" value="0.7" />
+      <StatValue stattype="MeleeAttackSpeed" value="0.25" />
+    </Effect>
+  </Affliction>
+
+  <Affliction name="怒江" hideiconafterdelay="true" identifier="tsm_outpost_3" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedAttackSpeed" value="0.1" />
+      <StatValue stattype="AttackMultiplier" value="0.2" />
+      <StatValue stattype="MovementSpeed" value="0.2" />
+      <StatValue stattype="MeleeAttackMultiplier" value="1" />
+      <StatValue stattype="MeleeAttackSpeed" value="0.5" />
+    </Effect>
+  </Affliction>
+  <Affliction name="先进" hideiconafterdelay="true" identifier="tsm_outpost_xj" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding,stun" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedSpreadReduction" value="0.8" />
+      <StatValue stattype="AttackMultiplier" value="0.15" />
+    </Effect>
+  </Affliction>
+  <Affliction name="顾问" hideiconafterdelay="true" identifier="tsm_gw" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,burn,bleeding" minresistance="0.35" maxresistance="0.35" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedSpreadReduction" value="0.5" />
+      <StatValue stattype="RangedAttackSpeed" value="0.2" />
+    </Effect>
+  </Affliction>
+  <Affliction name="安保" hideiconafterdelay="true" identifier="tsm_ab" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.3" maxresistance="0.3" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.15" />
+    </Effect>
+  </Affliction>
+  <Affliction name="学员" hideiconafterdelay="true" identifier="fkj_xy" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="damage,bleeding" minresistance="0.3" maxresistance="0.3" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="AttackMultiplier" value="0.10" />
+      <StatValue stattype="RangedAttackSpeed" value="0.10" />
+    </Effect>
+  </Affliction>
+  <!--牛仔对决-->
+  <Affliction name="所罗门" hideiconafterdelay="true" identifier="tsm_solomon" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="burn,stun,damage,bleeding" minresistance="0.4" maxresistance="0.4" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedSpreadReduction" value="0.4" />
+      <StatValue stattype="AttackMultiplier" value="0.3" />
+    </Effect>
+  </Affliction>
+  <Affliction name="枪手" hideiconafterdelay="true" identifier="tsm_gunner" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="10">
+    <Effect minstrength="0" maxstrength="10" strengthchange="0" resistancefor="bleeding,damage" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="0.9">
+      <StatValue stattype="RangedSpreadReduction" value="0.4" />
+      <StatValue stattype="AttackMultiplier" value="0.1" />
+    </Effect>
+  </Affliction>
+  <!--其他效果-->
+  <Affliction name="震撼效果" identifier="tsm_ai_grenade" limbspecific="false" showiconthreshold="100" maxstrength="10" resetbetweenrounds="true">
+    <Effect minstrength="0" maxstrength="3" strengthchange="-1" minafflictionoverlayalphamultiplier="0" maxafflictionoverlayalphamultiplier="0.9" />
+    <AfflictionOverlay texture="%ModDir%/Afflictions/screenblack.png" />
+  </Affliction>
+  <Affliction name="震撼" identifier="tsm_ai_grenade_1" limbspecific="false" showiconthreshold="100" maxstrength="10" resetbetweenrounds="true">
+    <Effect minstrength="0" maxstrength="10" strengthchange="-1">
+      <StatValue stattype="RangedSpreadReduction" value="-0.4" />
+      <StatValue stattype="RangedAttackSpeed" value="-0.1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="前致盲效果" identifier="tsm_decayblind1" description="" type="none" limbspecific="false" indicatorlimb="Head" maxstrength="2" showiconthreshold="1000" showicontoothersthreshold="1000" afflictionoverlayalphaislinear="false">
+    <Effect minstrength="0" maxstrength="2" multiplybymaxvitality="true" strengthchange="-1" minvitalitydecrease="0" maxvitalitydecrease="0">
+      <StatValue stattype="WeaponsSkillBonus" value="-15" />
+      <StatusEffect target="Character" interval="1" disabledeltatime="true" setvalue="true">
+        <Affliction identifier="tsm_decayblind2" strength="30" />
+      </StatusEffect>
+    </Effect>
+    <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="128,768,128,128" color="195,136,60,255" origin="0,0" />
+    <AfflictionOverlay texture="%ModDir%/Afflictions/bsblindness.png" />
+  </Affliction>
+  <Affliction name="致盲效果" identifier="tsm_decayblind2" description="" type="none" limbspecific="false" indicatorlimb="Head" maxstrength="8" showiconthreshold="1000" showicontoothersthreshold="1000">
+    <Effect minstrength="0" maxstrength="4" multiplybymaxvitality="true" strengthchange="-1" minvitalitydecrease="0" maxvitalitydecrease="0" MinAfflictionOverlayAlphaMultiplier="0.0" MaxAfflictionOverlayAlphaMultiplier="0.8" />
+    <Effect minstrength="4" maxstrength="8" multiplybymaxvitality="true" strengthchange="-0.5" minvitalitydecrease="0" maxvitalitydecrease="0" MinAfflictionOverlayAlphaMultiplier="0.8" MaxAfflictionOverlayAlphaMultiplier="1" />
+    <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="128,768,128,128" color="195,136,60,255" alpha="1.0" origin="0,0" />
+    <AfflictionOverlay texture="%ModDir%/Afflictions/bsblindness.png" />
+  </Affliction>
+  <!--语音事件-->
+  <Affliction identifier="tsm_beowulf_bb" type="tsm_bb" showiconthreshold="999" showinhealthscannerthreshold="999" limbspecific="false" maxstrength="5" affectmachines="false">
+    <Effect minstrength="0" maxstrength="5" strengthchange="-5">
+      <StatusEffect target="Character">
+        <Conditional IsLocalPlayer="True" />
+        <Sound file="%ModDir%/Afflictions/beowulf.ogg" loop="false" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction identifier="tsm_advisers_bb" type="tsm_bb" showiconthreshold="999" showinhealthscannerthreshold="999" limbspecific="false" maxstrength="5" affectmachines="false">
+    <Effect minstrength="0" maxstrength="5" strengthchange="-5">
+      <StatusEffect target="Character">
+        <Conditional IsLocalPlayer="True" />
+        <Sound file="%ModDir%/Afflictions/cat.ogg" loop="false" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction identifier="tsm_aria_bb" type="tsm_bb" showiconthreshold="999" showinhealthscannerthreshold="999" limbspecific="false" maxstrength="5" affectmachines="false">
+    <Effect minstrength="0" maxstrength="5" strengthchange="-5">
+      <StatusEffect target="Character">
+        <Conditional IsLocalPlayer="True" />
+        <Sound file="%ModDir%/Afflictions/zcxd.ogg" loop="false" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction identifier="tsm_hss_warming1" type="tsm_bb" showiconthreshold="999" showinhealthscannerthreshold="999" limbspecific="false" maxstrength="5" affectmachines="false">
+    <Effect minstrength="0" maxstrength="5" strengthchange="-5">
+      <StatusEffect target="Character">
+        <Conditional IsLocalPlayer="True" />
+        <Sound file="%ModDir%/Afflictions/tsm_hss_warming1.ogg" loop="false" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction identifier="tsm_hss_warming2" type="tsm_bb" showiconthreshold="999" showinhealthscannerthreshold="999" limbspecific="false" maxstrength="5" affectmachines="false">
+    <Effect minstrength="0" maxstrength="5" strengthchange="-5">
+      <StatusEffect target="Character">
+        <Conditional IsLocalPlayer="True" />
+        <Sound file="%ModDir%/Afflictions/tsm_hss_warming2.ogg" loop="false" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <!--任务相关-->
+  <Affliction name="Dark Night" identifier="tsm_darknight" limbspecific="false" showiconthreshold="100" maxstrength="10" resetbetweenrounds="true">
+    <Effect minstrength="0" maxstrength="10" strengthchange="1" minafflictionoverlayalphamultiplier="0" maxafflictionoverlayalphamultiplier="0.9" />
+    <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="0,0,128,128" color="255,255,255,255" origin="0,0" />
+    <AfflictionOverlay texture="%ModDir%/Afflictions/screenblack.png" />
+  </Affliction>
+  <Affliction name="Light Thunder" identifier="tsm_lightthunder" limbspecific="false" showiconthreshold="100" maxstrength="10" resetbetweenrounds="true">
+    <Effect minstrength="0" maxstrength="10" strengthchange="-20" resistancefor="tsm_darknight" minresistance="100" maxresistance="100">
+      <StatusEffect target="Character">
+        <Conditional IsLocalPlayer="True" />
+        <Sound file="%ModDir%/Afflictions/Piezo_Reallyclose.ogg" selectionmode="Random" />
+        <Sound file="%ModDir%/Afflictions/Piezo_Reallyclose2.ogg" />
+        <Sound file="%ModDir%/Afflictions/Piezo_Reallyclose3.ogg" />
+        <Sound file="%ModDir%/Afflictions/Piezo_Reallyclose4.ogg" />
+      </StatusEffect>
+    </Effect>
+    <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="0,0,128,128" color="255,255,255,255" origin="0,0" />
+  </Affliction>
+  <Affliction name="运输npc增强" identifier="tsm_mission_npc" type="ai_buff" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="100" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" resistancefor="huskinfection,incrementalstun,tsm_virusstage,eyiinfection" minresistance="2" maxresistance="2">
+      <StatValue stattype="AttackMultiplier" value="0.3" />
+      <StatusEffect target="Character" usehulloxygen="false" needsair="false" setvalue="true"/>
+    </Effect>
+  </Affliction>
+  <!--奇迹之海站点安全官增强-->
+  <Affliction name="站点警察增强" identifier="tsm_outpostenhanced_police" type="ai_buff" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="100" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" resistancefor="huskinfection,incrementalstun,tsm_virusstage,eyiinfection" minresistance="2" maxresistance="2">
+      <StatValue stattype="AttackMultiplier" value="0.2" />
+      <StatValue stattype="TeamAttackMultiplier" value="-1" />
+    </Effect>
+  </Affliction>
+  <Affliction name="站点日暮山作战部" identifier="tsm_outpostenhanced_sunset" type="ai_buff" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="100" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" resistancefor="huskinfection,incrementalstun,tsm_virusstage,eyiinfection,radiationsickness" minresistance="2" maxresistance="2">
+      <AbilityFlag flagtype="ImmuneToPressure" />
+      <StatValue stattype="TeamAttackMultiplier" value="-1" />
+      <StatValue stattype="AttackMultiplier" value="0.3" />
+      <StatusEffect target="Character" usehulloxygen="false" needsair="false" setvalue="true"/>
+    </Effect>
+  </Affliction>
+  <Affliction name="站点先进作战作战部" identifier="tsm_outpostenhanced_advanced" type="ai_buff" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="100" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" resistancefor="huskinfection,incrementalstun,tsm_virusstage,eyiinfection,radiationsickness,sufforinpoisoning,cyanidepoisoning,drunk,opiateoverdose,morbusinepoisoning,deliriuminepoisoning" minresistance="2" maxresistance="2">
+      <AbilityFlag flagtype="ImmuneToPressure" />
+      <StatValue stattype="TeamAttackMultiplier" value="-1" />
+      <StatValue stattype="AttackMultiplier" value="0.3" />
+      <StatValue stattype="MeleeAttackMultiplier" value="0.8" />
+      <StatusEffect target="Character" usehulloxygen="false" needsair="false" setvalue="true"/>
+    </Effect>
+  </Affliction>
+  <Affliction name="站点突袭中队" identifier="tsm_outpostenhanced_nujiang" type="ai_buff" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="100" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" resistancefor="huskinfection,incrementalstun,tsm_virusstage,eyiinfection,radiationsickness,sufforinpoisoning,cyanidepoisoning,drunk,opiateoverdose,morbusinepoisoning,deliriuminepoisoning,burn" minresistance="2" maxresistance="2">
+      <AbilityFlag flagtype="ImmuneToPressure" />
+      <StatValue stattype="TeamAttackMultiplier" value="-1" />
+      <StatValue stattype="AttackMultiplier" value="0.3" />
+      <StatValue stattype="MeleeAttackMultiplier" value="1" />
+      <StatValue stattype="meleeattackspeed" value="0.4" />
+      <StatValue stattype="MovementSpeed" value="0.2" />
+      <StatusEffect target="Character" usehulloxygen="false" needsair="false" setvalue="true"/>
+    </Effect>
+  </Affliction>
+  <Affliction name="军需官防烧伤" identifier="tsm_npc_jxg" type="ai_buff" isbuff="true" limbspecific="false" indicatorlimb="Torso" showiconthreshold="100" activationthreshold="100" showinhealthscannerthreshold="100" showicontoothersthreshold="100" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" strengthchange="0" resistancefor="burn" minresistance="1" maxresistance="1">
+    </Effect>
+    <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="127,133,121,123" color="255,255,255,255" origin="0,0" />
+  </Affliction>
+  <Affliction name="vip安保恶疫" identifier="tsmmission_bodyguard_resistancefor" type="ai_buff" isbuff="true" limbspecific="false" showiconthreshold="1" showinhealthscannerthreshold="1" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" resistancefor="huskmutation,symbiotichusk,huskheadhijacking1,blacktoxin,huskinfection" minresistance="1" maxresistance="1">
+      <StatValue stattype="RangedSpreadReduction" value="0.25" />
+      <StatValue stattype="AttackMultiplier" value="0.25" />
+    </Effect>
+    <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="127,133,121,123" color="255,100,100,255" origin="0,0" />
+  </Affliction>
+  <Affliction name="tsm1dead" hideiconafterdelay="true" identifier="tsm_1_dead" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <TriggerEvent identifier="tsm_TSM1_dead" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction name="tsm2dead" hideiconafterdelay="true" identifier="tsm_2_dead" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <TriggerEvent identifier="tsm_TSM2_dead" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction name="tsm3dead" hideiconafterdelay="true" identifier="tsm_3_dead" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <TriggerEvent identifier="tsm_TSM3_dead" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction name="tsm4dead" hideiconafterdelay="true" identifier="tsm_4_dead" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <TriggerEvent identifier="tsm_TSM4_dead" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction name="tsm5dead" hideiconafterdelay="true" identifier="tsm_5_dead" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <TriggerEvent identifier="tsm_TSM5_dead" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction name="tsm6dead" hideiconafterdelay="true" identifier="tsm_6_dead" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <TriggerEvent identifier="tsm_TSM6_dead" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <!--克里斯-->
+  <Affliction name="chris" hideiconafterdelay="true" identifier="tsm_chris_ondead" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" resistancefor="damage,burn,stun,bleeding,acidburn" minresistance="0.2" maxresistance="0.2" minspeedmultiplier="1.0" maxspeedmultiplier="1.0">
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <SpawnItem identifier="tsm_rp" spawnposition="ThisInventory" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction name="chris_dead" hideiconafterdelay="true" identifier="tsm_chris_ondead2" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <TriggerEvent identifier="tsm_chris_dead" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <Affliction name="克里斯前置任务" hideiconafterdelay="true" identifier="tsm_beowulf_complete" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <TriggerEvent identifier="tsm_beowulf_complete_2" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <!--燕-->
+  <Affliction name="yan" hideiconafterdelay="true" identifier="tsm_yan_ondead" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+      <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
+        <SpawnItem identifier="tsm_yan_rp" spawnposition="ThisInventory" />
+      </StatusEffect>
+    </Effect>
+  </Affliction>
+  <!--废弃站点战斗bgm-->
+  <Affliction name="贝奥武夫增援到达" identifier="tsm_phonkghost" type="tsm_bgm" limbspecific="false" indicatorlimb="Head" maxstrength="10" duration="100" showiconthreshold="100" showinhealthscannerthreshold="100" affectmachines="true">
+    <Effect minstrength="0" maxstrength="10">
+      <!--StatusEffect target="Character">
+        <Sound file="%ModDir%/mission/phonkghost.ogg" dontmuffle="true" range="40000" volume="0.9" />
+      </StatusEffect-->
+    </Effect>
+  </Affliction>
+</Afflictions>

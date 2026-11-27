@@ -1,0 +1,476 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Items>
+  <Item cargocontaineridentifier="tsm_metalcrate" category="weapon" description="" identifier="tsm_56" impactsoundtag="impact_metal_light" name="56冲" scale="0.26" subcategory="other" tags="smallitem,weapon,gun,tsm_gun,tsm_guns,gunsmith,mountableweapon,provocativetohumanai,tsm_allowoverheadshooting">
+  <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+  <PreferredContainer maxamount="1" minamount="1" secondary="wrecksecarmcab" spawnprobability="0.02" />
+  <PreferredContainer maxamount="1" minamount="1" secondary="wreckarmcab" spawnprobability="0.02" />
+  <Price baseprice="408" displaynonempty="true">
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantarmory" />
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantcity" />
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantresearch" />
+  </Price>
+  <Deconstruct time="10">
+    <Item identifier="tsm_hpc" />
+  </Deconstruct>
+  <InventoryIcon origin="0.5,0.5" sourcerect="1875,4,123,153" texture="%ModDir%/items/weapons/其他/legacy_weapons.png" />
+  <Sprite depth="0.55" origin="0.5,0.5" sourcerect="28,16,417,103" texture="%ModDir%/items/weapons/其他/legacy_weapons.png" />
+  <Body density="52" height="100" width="417" />
+  <Holdable controlpose="true" handle1="-80,-15" handle2="45,5" holdangle="-35" holdpos="60,0" msg="ItemMsgPickUpSelect" slots="Any,RightHand+LeftHand">
+    <StatusEffect SpeedMultiplier="0.9" setvalue="true" target="Character" type="OnActive" />
+    <StatusEffect SpeedMultiplier="0.75" setvalue="true" target="Character" type="OnSecondaryUse">
+      <TriggerAnimation Type="Walk" path="%ModDir%/animations/Walkholdgun.xml" priority="20" />
+    </StatusEffect>
+    <StatusEffect SpeedMultiplier="0.65" setvalue="true" target="Character" type="OnUse" />
+    <StatusEffect ReloadTimer="1" setvalue="true" target="This" type="OnUse">
+      <Conditional HasTag="eq tsm_bzd1" />
+    </StatusEffect>
+  </Holdable>
+  <RangedWeapon barrelpos="210,22" combatPriority="85" crosshairscale="0.25" drawhudwhenequipped="true" holdtrigger="true" reload="0.105" spread="8" unskilledspread="40" weapondamagemodifier="1.2">
+    <Crosshair sourcerect="0,256,256,256" texture="Content/Items/Weapons/Crosshairs.png" />
+    <CrosshairPointer sourcerect="256,256,256,256" texture="Content/Items/Weapons/Crosshairs.png" />
+    <ParticleEmitter colormultiplier="229,221,215,255" particle="muzzleflash" particleamount="1" velocitymax="0" velocitymin="0" />
+    <Sound file="%ModDir%/items/weapons/其他/561.ogg" range="3000" selectionmode="Random" type="OnUse" />
+    <Sound file="%ModDir%/items/weapons/其他/562.ogg" range="3000" type="OnUse" />
+    <Sound file="%ModDir%/items/weapons/其他/563.ogg" range="3000" type="OnUse" />
+    <StatusEffect target="Contained" type="OnUse">
+      <Use />
+    </StatusEffect>
+    <StatusEffect target="This" type="OnUse">
+      <Explosion camerashake="25" flames="false" flash="false" force="0.6" range="100.0" shockwave="false" smoke="false" sparks="false" underwaterbubble="false" />
+    </StatusEffect>
+    <StatusEffect Condition="100" target="This" type="OnActive">
+      <Conditional Condition="ne 100" />
+    </StatusEffect>
+    <RequiredSkill identifier="weapons" level="60" />
+    <StatusEffect Tags="tsm_bzd1" setvalue="true" target="This" type="OnUse">
+      <Conditional HasTag="eq tsm_bzd" />
+    </StatusEffect>
+    <StatusEffect Tags="tsm_bzd" comparison="And" setvalue="true" target="This" type="OnSecondaryUse">
+      <Conditional HasTag="eq tsm_bzd1" />
+      <Conditional ReloadTimer="lte 0" />
+    </StatusEffect>
+    <StatusEffect ReloadTimer="0" comparison="And" setvalue="true" target="This" type="OnSecondaryUse">
+      <Conditional HasTag="eq tsm_bzd1" />
+      <Conditional ReloadTimer="gt 0" />
+    </StatusEffect>
+    <StatusEffect delay="0.5" forceplaysounds="true" target="This" type="OnUse">
+      <Conditional InWater="false" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete1.ogg" range="1500" selectionmode="Random" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete2.ogg" range="1500" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete3.ogg" range="1500" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete4.ogg" range="1500" type="OnUse" />
+    </StatusEffect>
+    <StatusEffect target="This" type="OnUse">
+      <ParticleEmitter anglemax="100" anglemin="70" copyentityangle="true" emitinterval="2.1" particle="tsm_bulletfalldown" particleamount="1" particlespersecond="50" scalemax="2" scalemin="2" velocitymax="200" velocitymin="100" />
+    </StatusEffect>
+    <RequiredItems items="762mag,fkj_762_xf_mag" msg="ItemMsgAmmoRequired" type="Contained" />
+    <RequiredSkill identifier="weapons" level="50" />
+  </RangedWeapon>
+  <ItemContainer capacity="1" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" hideitems="false" maxstacksize="1">
+    <Containable depth="0.56" hide="false" itempos="3,-8" items="762mag" setactive="true" />
+    <Containable depth="0.56" hide="false" itempos="29,-10" items="fkj_762_xf_mag" setactive="true" />
+    <SlotIcon origin="0.45,0.5" slotindex="0" sourcerect="418,202,71,50" texture="%ModDir%/items/weapons/ui.png" />
+    <SubContainer capacity="1" maxstacksize="1">
+      <Containable hide="false" itempos="26,1" items="flashlight" setactive="true" />
+      <SlotIcon origin="0.45,0.5" slotindex="1" sourcerect="896,536,128,64" texture="Content/UI/CampaignUIAtlas2.png" />
+    </SubContainer>
+  </ItemContainer>
+  <aitarget fadeouttime="6" sightrange="2000" soundrange="1800" />
+  <Quality>
+    <QualityStat stattype="FirepowerMultiplier" value="0.15" />
+  </Quality>
+  <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+    <GuiFrame anchor="BottomLeft" relativeoffset="0,0.31" relativesize="0.08,0.1" style="ItemUI" />
+    <TickBox text="tsm_gun_up">
+      <StatusEffect aimpos="50,40" setvalue="true" target="This,Character" type="OnUse" />
+      <StatusEffect aimpos="60,7" setvalue="true" target="This" type="OnSecondaryUse" />
+    </TickBox>
+    <Button text="semi_auto">
+      <StatusEffect Tags="tsm_bzd" setvalue="true" target="This" type="OnUse" />
+    </Button>
+    <Button text="fullauto">
+      <StatusEffect Tags="" setvalue="true" target="This" type="OnUse" />
+    </Button>
+  </CustomInterface>
+  <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  <SkillRequirementHint identifier="weapons" level="50" />
+</Item><Item cargocontaineridentifier="tsm_metalcrate" category="weapon" description="" identifier="tsm_81" impactsoundtag="impact_metal_light" name="81杠" scale="0.26" subcategory="other" tags="mediumitem,weapon,gun,tsm_gun,tsm_guns,gunsmith,mountableweapon,provocativetohumanai,tsm_allowoverheadshooting">
+  <PreferredContainer maxamount="1" minamount="1" secondary="wrecksecarmcab" spawnprobability="0.02" />
+  <PreferredContainer maxamount="1" minamount="1" secondary="wreckarmcab" spawnprobability="0.02" />
+  <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+  <Price baseprice="487" displaynonempty="true">
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantarmory" />
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantcity" />
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantresearch" />
+  </Price>
+  <Deconstruct time="10">
+    <Item identifier="tsm_hpc" />
+  </Deconstruct>
+  <InventoryIcon origin="0.5,0.5" sourcerect="1815,205,185,200" texture="%ModDir%/items/weapons/其他/legacy_weapons.png" />
+  <Sprite depth="0.55" origin="0.5,0.5" sourcerect="16,190,620,103" texture="%ModDir%/items/weapons/其他/legacy_weapons.png" />
+  <Body density="48" height="100" width="620" />
+  <Holdable controlpose="true" handle1="-170,-10" handle2="45,5" holdangle="-35" holdpos="75,0" msg="ItemMsgPickUpSelect" slots="Any,RightHand+LeftHand">
+    <StatusEffect SpeedMultiplier="0.8" setvalue="true" target="Character" type="OnActive" />
+    <StatusEffect SpeedMultiplier="0.65" setvalue="true" target="Character" type="OnSecondaryUse">
+      <TriggerAnimation Type="Walk" path="%ModDir%/animations/Walkholdgun.xml" priority="20" />
+    </StatusEffect>
+    <StatusEffect SpeedMultiplier="0.5" setvalue="true" target="Character" type="OnUse" />
+    <StatusEffect setvalue="true" target="Character,Contained,This" type="OnActive">
+      <Affliction identifier="tsm_headshoot_debuff" strength="5" />
+      <Conditional HasTag="tsm_headshoot" />
+    </StatusEffect>
+  </Holdable>
+  <RangedWeapon barrelpos="190,17" combatPriority="85" crosshairscale="0.25" drawhudwhenequipped="true" holdtrigger="true" penetration="0.1" reload="0.125" spread="6" unskilledspread="50" weapondamagemodifier="1.35">
+    <Crosshair sourcerect="0,256,256,256" texture="Content/Items/Weapons/Crosshairs.png" />
+    <CrosshairPointer sourcerect="256,256,256,256" texture="Content/Items/Weapons/Crosshairs.png" />
+    <ParticleEmitter colormultiplier="229,221,215,255" particle="muzzleflash" particleamount="1" velocitymax="0" velocitymin="0" />
+    <Sound file="%ModDir%/items/weapons/其他/811.ogg" range="3000" selectionmode="Random" type="OnUse" />
+    <Sound file="%ModDir%/items/weapons/其他/812.ogg" range="3000" type="OnUse" />
+    <Sound file="%ModDir%/items/weapons/其他/813.ogg" range="3000" type="OnUse" />
+    <Sound file="%ModDir%/items/weapons/其他/814.ogg" range="3000" type="OnUse" />
+    <Sound file="%ModDir%/items/weapons/其他/815.ogg" range="3000" type="OnUse" />
+    <StatusEffect target="Contained" type="OnUse">
+      <Use />
+    </StatusEffect>
+    <StatusEffect target="This" type="OnUse">
+      <Explosion camerashake="25" flames="false" flash="false" force="0.6" range="100.0" shockwave="false" smoke="false" sparks="false" underwaterbubble="false" />
+    </StatusEffect>
+    <StatusEffect delay="0.5" forceplaysounds="true" target="This" type="OnUse">
+      <Conditional InWater="false" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete1.ogg" range="1500" selectionmode="Random" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete2.ogg" range="1500" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete3.ogg" range="1500" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete4.ogg" range="1500" type="OnUse" />
+    </StatusEffect>
+    <StatusEffect target="This" type="OnUse">
+      <ParticleEmitter anglemax="100" anglemin="70" copyentityangle="true" emitinterval="2.1" particle="tsm_bulletfalldown" particleamount="1" particlespersecond="50" scalemax="2" scalemin="2" velocitymax="200" velocitymin="100" />
+    </StatusEffect>
+    <RequiredItems items="762mag,fkj_762_xf_mag" msg="ItemMsgAmmoRequired" type="Contained" />
+    <RequiredSkill identifier="weapons" level="60" />
+  </RangedWeapon>
+  <ItemContainer capacity="1" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" hideitems="false" maxstacksize="1">
+    <Containable depth="0.56" hide="false" itempos="-18,-10" items="762mag" setactive="true" />
+    <Containable depth="0.56" hide="false" itempos="6,-12" items="fkj_762_xf_mag" setactive="true" />
+    <SlotIcon origin="0.45,0.5" slotindex="0" sourcerect="418,202,71,50" texture="%ModDir%/items/weapons/ui.png" />
+    <SubContainer capacity="1" maxstacksize="1">
+      <Containable hide="false" itempos="26,0" items="flashlight" setactive="true" />
+      <SlotIcon origin="0.45,0.5" slotindex="1" sourcerect="896,536,128,64" texture="Content/UI/CampaignUIAtlas2.png" />
+    </SubContainer>
+  </ItemContainer>
+  <aitarget fadeouttime="6" sightrange="2000" soundrange="1800" />
+  <Quality>
+    <QualityStat stattype="FirepowerMultiplier" value="0.15" />
+  </Quality>
+  <CustomInterface allowuioverlap="true" canbeselected="false" drawhudwhenequipped="true">
+    <GuiFrame anchor="CenterRight" pivot="CenterRight" relativeoffset="-0.02,0.15" relativesize="0.09,0.07" style="ItemUI" />
+    <TickBox text="tsm_gun_up">
+      <StatusEffect IsOn="true" aimpos="80,40" setvalue="true" tags="tsm_headshoot" target="This,Character" type="OnUse" />
+      <StatusEffect IsOn="false" aimpos="85,4" setvalue="true" tags="" target="This" type="OnSecondaryUse" />
+    </TickBox>
+  </CustomInterface>
+  <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  <SkillRequirementHint identifier="weapons" level="60" />
+</Item><Item cargocontaineridentifier="tsm_metalcrate" category="weapon" description="" identifier="tsm_ots11" impactsoundtag="impact_metal_light" name="QTS11式战略突击步枪" scale="0.26" subcategory="TSM" tags="mediumitem,weapon,tsm_gun,tsm_guns,gun,gunsmith,mountableweapon,provocativetohumanai,tsm_allowoverheadshooting">
+  <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+  <PreferredContainer maxamount="1" minamount="1" secondary="wrecksecarmcab" spawnprobability="0.02" />
+  <PreferredContainer maxamount="1" minamount="1" secondary="wreckarmcab" spawnprobability="0.02" />
+  <Price baseprice="512" displaynonempty="true">
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantarmory" />
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantcity" />
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantresearch" />
+  </Price>
+  <Deconstruct time="10">
+    <Item identifier="physicorium" />
+  </Deconstruct>
+  <InventoryIcon origin="0.5,0.5" sourcerect="1806,611,194,194" texture="%ModDir%/items/weapons/其他/legacy_weapons.png" />
+  <Sprite depth="0.55" origin="0.5,0.5" sourcerect="40,474,508,172" texture="%ModDir%/items/weapons/其他/legacy_weapons.png" />
+  <Body density="52" height="170" width="508" />
+  <Holdable controlpose="true" handle1="-110,-13" handle2="45,5" holdangle="-35" holdpos="70,-5" msg="ItemMsgPickUpSelect" slots="Any,RightHand+LeftHand">
+    <StatusEffect SpeedMultiplier="0.85" setvalue="true" target="Character" type="OnActive" />
+    <StatusEffect SpeedMultiplier="0.75" setvalue="true" target="Character" type="OnSecondaryUse">
+      <TriggerAnimation Type="Walk" path="%ModDir%/animations/Walkholdgun.xml" priority="20" />
+    </StatusEffect>
+    <StatusEffect SpeedMultiplier="0.45" setvalue="true" target="Character" type="OnUse" />
+    <StatusEffect setvalue="true" target="Character,Contained,This" type="OnActive">
+      <Affliction identifier="tsm_headshoot_debuff" strength="5" />
+      <Conditional HasTag="tsm_headshoot" />
+    </StatusEffect>
+    <StatusHUD drawhudwhenequipped="true" overlaycolor="176,0,0,120" range="3000" showdeadcharacters="false" showtexts="false" thermalgoggles="false" />
+    <StatusEffect setvalue="true" showtexts="false" target="This" targetitemcomponent="StatusHUD" thermalgoggles="true" type="NotInWater">
+      <RequiredItem items="mobilebattery" type="Contained" />
+    </StatusEffect>
+    <StatusEffect setvalue="true" showtexts="false" target="This" targetitemcomponent="StatusHUD" thermalgoggles="true" type="InWater">
+      <RequiredItem items="mobilebattery" type="Contained" />
+    </StatusEffect>
+    <StatusEffect setvalue="true" showtexts="false" target="This" targetitemcomponent="StatusHUD" thermalgoggles="false" type="Always">
+      <RequiredItem MatchOnEmpty="true" items="mobilebattery" type="Contained" />
+    </StatusEffect>
+    <StatusEffect Condition="-0.5" TargetSlot="1" targets="mobilebattery" targettype="Contained" type="Always" />
+    <TSMWeaponAttachment>
+      <Rule key="tsm_silence_buff">
+        <Stat type="SoundRangeMultiplier" value="-0.6" />
+        <Stat type="RangedSpreadReduction" value="-0.05" />
+      </Rule>
+    </TSMWeaponAttachment>
+  </Holdable>
+  <ItemComponent characterusable="true">
+    <StatusEffect target="Contained" targetslot="0" type="OnUse">
+      <Conditional hastag="eq tsm_40mm_shot" />
+      <Sound file="%ModDir%/items/weapons/其他/40mmshot.ogg" range="1500" type="OnUse" />
+    </StatusEffect>
+  </ItemComponent>
+  <RangedWeapon barrelpos="250,1" combatPriority="90" crosshairscale="0.2" drawhudwhenequipped="true" holdtrigger="true" reload="0.125" spread="7" unskilledspread="60" weapondamagemodifier="1.0">
+    <Crosshair sourcerect="0,256,256,256" texture="Content/Items/Weapons/Crosshairs.png" />
+    <CrosshairPointer sourcerect="256,256,256,256" texture="Content/Items/Weapons/Crosshairs.png" />
+    <ParticleEmitter colormultiplier="229,221,215,255" particle="muzzleflash" particleamount="1" velocitymax="0" velocitymin="0" />
+    <StatusEffect forceplaysounds="true" target="This" type="OnUse">
+      <Conditional InWater="false" />
+      <Sound file="%ModDir%/items/weapons/其他/QTS11.ogg" range="3000" type="OnUse" />
+    </StatusEffect>
+    <StatusEffect target="Contained" type="OnUse">
+      <Use />
+    </StatusEffect>
+    <StatusEffect target="Contained" targetslot="1" type="OnUse">
+      <Conditional Condition="eq 0" />
+      <Sound file="%ModDir%/items/weapons/反抗军/reload7.ogg" loop="false" range="2000" />
+      <DropItem />
+    </StatusEffect>
+    <StatusEffect target="This" type="OnUse">
+      <Explosion camerashake="20" flames="false" flash="false" force="0.6" range="100.0" shockwave="false" smoke="false" sparks="false" underwaterbubble="false" />
+    </StatusEffect>
+    <StatusEffect delay="0.5" forceplaysounds="true" target="This" type="OnUse">
+      <Conditional InWater="false" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete1.ogg" range="1500" selectionmode="Random" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete2.ogg" range="1500" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete3.ogg" range="1500" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete4.ogg" range="1500" type="OnUse" />
+    </StatusEffect>
+    <StatusEffect reload="1.4" reloadnoskill="1.9" setvalue="true" stackable="false" target="This" type="Always">
+      <Conditional HasStatusTag="grenade_reload" />
+    </StatusEffect>
+    <StatusEffect reload="0.11" reloadnoskill="0.11" setvalue="true" stackable="false" target="This" type="Always">
+      <Conditional HasStatusTag="neq grenade_reload" />
+    </StatusEffect>
+    <StatusEffect target="This" type="OnUse">
+      <ParticleEmitter anglemax="100" anglemin="70" copyentityangle="true" emitinterval="2.1" particle="tsm_bulletfalldown" particleamount="1" particlespersecond="50" scalemax="2" scalemin="2" velocitymax="200" velocitymin="100" />
+    </StatusEffect>
+    <RequiredItems items="tsm_58_mag,grenade" msg="ItemMsgAmmoRequired" type="Contained" />
+    <RequiredSkill identifier="weapons" level="60" />
+  </RangedWeapon>
+  <ItemContainer capacity="1" containedstateindicatorslot="1" containedstateindicatorstyle="bullet" hideitems="false" maxstacksize="1" showdeadcharacters="false" showtexts="false">
+    <Containable hide="true" items="grenade">
+      <SlotIcon origin="0.5,0.5" slotindex="0" sourcerect="4,216,75,35" texture="Content/UI/ContainerIndicators.png" />
+      <StatusEffect duration="0.05" stackable="false" tags="grenade_reload" target="This" type="OnContaining">
+        <RequiredItem items="grenade" type="Contained" />
+      </StatusEffect>
+    </Containable>
+    <SubContainer capacity="1" maxstacksize="1">
+      <Containable depth="0.56" hide="false" itempos="-8,-12" items="tsm_58_mag" setactive="true" />
+    </SubContainer>
+    <SlotIcon origin="0.45,0.5" slotindex="1" sourcerect="418,202,71,50" texture="%ModDir%/items/weapons/ui.png" />
+    <SlotIcon origin="0.5,0.5" slotindex="2" sourcerect="128,448,64,64" texture="Content/UI/StatusMonitorUI.png" />
+    <SubContainer capacity="1" maxstacksize="1" showdeadcharacters="false" showtexts="false">
+      <Containable excludebroken="false" hide="true" items="mobilebattery" />
+    </SubContainer>
+  </ItemContainer>
+  <StatusHUD drawhudwhenequipped="false" overlaycolor="0,0,0,0" range="0" showdeadcharacters="false" showtexts="false" thermalgoggles="false" />
+  <aitarget fadeouttime="6" sightrange="2000" soundrange="1000" />
+  <Quality>
+    <QualityStat stattype="FirepowerMultiplier" value="0.15" />
+  </Quality>
+  <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  <SkillRequirementHint identifier="weapons" level="60" />
+  <LightComponent Flicker="0.02" IsOn="false" LightColor="0.8,0.8,0.8,1.0" canbeselected="true" powerconsumption="0" range="480">
+    <LightTexture origin="0.005, 0.501" size="1.5,1.0" texture="Content/Lights/lightcone.png" />
+  </LightComponent>
+  <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+    <GuiFrame anchor="BottomLeft" relativeoffset="0,0.4" relativesize="0.08,0.10" style="ItemUI" />
+    <TickBox text="tsm_gun_up">
+      <StatusEffect IsOn="true" aimpos="50,40" setvalue="true" tags="tsm_headshoot" target="This,Character" type="OnUse" />
+      <StatusEffect IsOn="false" aimpos="70,5" setvalue="true" tags="" target="This" type="OnSecondaryUse" />
+    </TickBox>
+    <TickBox text="flashlight">
+      <StatusEffect IsOn="true" target="This" type="OnUse" />
+      <StatusEffect IsOn="false" target="This" type="OnSecondaryUse" />
+    </TickBox>
+  </CustomInterface>
+</Item><Item cargocontaineridentifier="tsm_metalcrate" category="weapon" description="" identifier="tsm_m1" impactsoundtag="impact_metal_light" name="M1加兰德" scale="0.2" subcategory="other" tags="smallitem,weapon,gun,tsm_gun,tsm_guns,gunsmith,mountableweapon,provocativetohumanai,tsm_allowoverheadshooting">
+  <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+  <PreferredContainer maxamount="1" minamount="1" secondary="wrecksecarmcab" spawnprobability="0.02" />
+  <PreferredContainer maxamount="1" minamount="1" secondary="wreckarmcab" spawnprobability="0.02" />
+  <Price baseprice="452" displaynonempty="true">
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantarmory" />
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantcity" />
+    <Price maxamount="0" minamount="0" sold="false" storeidentifier="merchantresearch" />
+  </Price>
+  <Deconstruct time="10" />
+  <InventoryIcon origin="0.5,0.5" sourcerect="1777,887,223,261" texture="%ModDir%/items/weapons/其他/legacy_weapons.png" />
+  <Sprite depth="0.54" origin="0.5,0.5" sourcerect="16,689,649,116" texture="%ModDir%/items/weapons/其他/legacy_weapons.png" />
+  <Body density="35" height="116" width="649" />
+  <Holdable aimpos="62,3" controlpose="true" handle1="-150,-5" handle2="60,10" holdangle="-20" holdpos="50,-30" msg="ItemMsgPickUpSelect" slots="Any,RightHand+LeftHand">
+    <StatusEffect SpeedMultiplier="0.8" setvalue="true" target="Character" type="OnActive" />
+    <StatusEffect SpeedMultiplier="0.7" setvalue="true" target="Character" type="OnSecondaryUse" />
+    <StatusEffect SpeedMultiplier="0.6" setvalue="true" target="Character" type="OnUse" />
+    <StatusEffect duration="0.03" stackable="false" tags="tsm_wait_trigger" target="This" type="OnUse">
+      <Conditional hasstatustag="tsm_wait_trigger" />
+    </StatusEffect>
+    <StatusEffect reloadtimer="+1" target="This" type="OnUse">
+      <Conditional hasstatustag="tsm_wait_trigger" />
+    </StatusEffect>
+    <StatusEffect setvalue="true" target="Character,Contained,This" type="OnActive">
+      <Affliction identifier="tsm_headshoot_debuff" strength="5" />
+      <Conditional HasTag="tsm_headshoot" />
+    </StatusEffect>
+  </Holdable>
+  <Wearable canbepicked="true" canbeselected="false" displaycontainedstatus="true" limbtype="Torso" msg="ItemMsgEquipSelect" pickkey="Select" slots="Bag">
+    <sprite hidelimb="false" hideotherwearables="false" inheritlimbdepth="true" inherittexturescale="false" limb="Torso" name="Backpack Wearable" origin="1.3,0.5" rotation="5" scale="0.2" sourcerect="16,1348,116,649" texture="%ModDir%/items/weapons/其他/legacy_weapons.png" />
+  </Wearable>
+  <RangedWeapon barrelpos="320,35" combatPriority="85" crosshairscale="0.1" drawhudwhenequipped="true" holdtrigger="true" reload="0.045" spread="3" unskilledspread="15" weapondamagemodifier="1">
+    <Crosshair sourcerect="0,256,256,256" texture="Content/Items/Weapons/Crosshairs.png" />
+    <CrosshairPointer sourcerect="256,256,256,256" texture="Content/Items/Weapons/Crosshairs.png" />
+    <ParticleEmitter colormultiplier="229,221,215,255" particle="muzzleflash" particleamount="1" velocitymax="0" velocitymin="0" />
+    <StatusEffect forceplaysounds="true" target="This" type="OnUse">
+      <Sound file="%ModDir%/items/weapons/其他/m1.ogg" range="3000" type="OnUse" />
+    </StatusEffect>
+    <StatusEffect target="Contained" type="OnUse">
+      <Use />
+    </StatusEffect>
+    <StatusEffect target="This" type="OnUse">
+      <Explosion camerashake="25" flames="false" flash="false" force="0.6" range="100.0" shockwave="false" smoke="false" sparks="false" underwaterbubble="false" />
+    </StatusEffect>
+    <StatusEffect duration="0.03" stackable="false" tags="tsm_wait_trigger" target="This" type="OnUse" />
+    <StatusEffect reloadtimer="+1" target="This" type="OnUse">
+      <Conditional reloadtimer="lt 0.01667" />
+    </StatusEffect>
+    <StatusEffect comparison="and" target="Contained,This" targetslot="0" type="OnUse">
+      <RequiredItem items="tsm_sks_skins_christmas" targetslot="2" type="Contained" />
+      <Conditional Condition="eq 0" />
+      <Conditional InWater="true" />
+      <Sound file="%ModDir%/items/weapons/节日/m1_water.ogg" loop="false" range="2000" />
+    </StatusEffect>
+    <StatusEffect comparison="and" target="Contained,This" targetslot="0" type="OnUse">
+      <RequiredItem items="tsm_sks_skins_christmas" targetslot="2" type="Contained" />
+      <Conditional Condition="eq 0" />
+      <Conditional InWater="false" />
+      <Sound file="%ModDir%/items/weapons/节日/m1_hull.ogg" loop="false" range="2000" />
+    </StatusEffect>
+    <StatusEffect comparison="and" target="Contained,This" targetslot="0" type="OnUse">
+      <RequiredItem items="tsm_zw" matchonempty="true" targetslot="2" type="Contained" />
+      <Conditional Condition="eq 0" />
+      <Conditional InWater="false" />
+      <Sound file="%ModDir%/items/weapons/其他/m1_hull.ogg" loop="false" range="2000" />
+    </StatusEffect>
+    <StatusEffect comparison="and" target="Contained,This" targetslot="0" type="OnUse">
+      <RequiredItem items="tsm_zw" matchonempty="true" targetslot="2" type="Contained" />
+      <Conditional Condition="eq 0" />
+      <Conditional InWater="true" />
+      <Sound file="%ModDir%/items/weapons/其他/m1_water.ogg" loop="false" range="2000" />
+    </StatusEffect>
+    <StatusEffect comparison="and" target="Contained,This" targetslot="0" type="OnUse">
+      <Conditional Condition="eq 0" />
+      <Conditional InWater="false" />
+      <Sound file="%ModDir%/items/weapons/其他/m1_hull.ogg" loop="false" range="2000" />
+    </StatusEffect>
+    <StatusEffect target="Contained" targetslot="0" type="OnUse">
+      <Conditional Condition="eq 0" />
+      <DropItem />
+    </StatusEffect>
+    <StatusEffect delay="0.5" forceplaysounds="true" target="This" type="OnUse">
+      <Conditional InWater="false" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete1.ogg" range="1500" selectionmode="Random" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete2.ogg" range="1500" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete3.ogg" range="1500" type="OnUse" />
+      <Sound file="%ModDir%/items/weapons/反抗军/bullet_concerete4.ogg" range="1500" type="OnUse" />
+    </StatusEffect>
+    <StatusEffect target="This" type="OnUse">
+      <ParticleEmitter CopyEntityAngle="true" anglemax="150" anglemin="90" particle="casingfirearm" particleamount="1" velocitymax="250" velocitymin="50" />
+    </StatusEffect>
+    <RequiredItems items="tsm_m1_mag" msg="ItemMsgAmmoRequired" type="Contained" />
+    <RequiredSkill identifier="weapons" level="50" />
+  </RangedWeapon>
+  <ItemContainer capacity="1" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" hideitems="false" maxstacksize="1">
+    <SlotIcon origin="0.45,0.5" slotindex="0" sourcerect="418,202,71,50" texture="%ModDir%/items/weapons/ui.png" />
+    <SlotIcon origin="0.5,0.5" slotindex="1" sourcerect="320,448,64,64" texture="Content/UI/StatusMonitorUI.png" />
+    <Containable hide="true" itempos="0,0" items="tsm_m1_mag" setactive="true">
+      <StatusEffect disabledeltatime="true" setvalue="true" stackable="false" target="Character" type="OnInserted">
+        <Conditional skillrequirement="true" weapons="lt 48" />
+        <Affliction identifier="tsm_m1_hithands" strength="5" />
+      </StatusEffect>
+    </Containable>
+    <SubContainer capacity="1" maxstacksize="1">
+      <Containable hide="false" itempos="30,7" items="flashlight" setactive="true" />
+      <Containable hide="false" itempos="-7,12" items="scope">
+        <StatusEffect cameraaimoffset="500" interval="1" setvalue="true" target="This" type="OnContaining" />
+        <StatusEffect cameraaimoffset="0" setvalue="true" target="This" type="OnRemoved" />
+      </Containable>
+    </SubContainer>
+    <SubContainer capacity="1" maxstacksize="1">
+      <SlotIcon origin="0.5,0.5" slotindex="2" sourcerect="2247,19,82,82" texture="%ModDir%/items/weapons/皮肤/skins.png" />
+      <Containable hide="false" itempos="0,-1" items="tsm_m1_skins" setactive="true" />
+    </SubContainer>
+  </ItemContainer>
+  <aitarget fadeouttime="6" sightrange="2000" soundrange="2000" />
+  <Quality>
+    <QualityStat stattype="FirepowerMultiplier" value="0.15" />
+  </Quality>
+  <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+    <GuiFrame anchor="BottomLeft" relativeoffset="0,0.31" relativesize="0.08,0.07" style="ItemUI" />
+    <TickBox text="tsm_gun_up">
+      <StatusEffect IsOn="true" aimpos="60,40" setvalue="true" tags="tsm_headshoot" target="This,Character" type="OnUse" />
+      <StatusEffect IsOn="false" aimpos="62,3" setvalue="true" tags="" target="This" type="OnSecondaryUse" />
+    </TickBox>
+  </CustomInterface>
+  <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  <SkillRequirementHint identifier="weapons" level="50" />
+</Item><Item name="近地飞行器" identifier="tsm_jdfxq" category="Alien,Weapon" Tags="smallitem,cuttingequipment" scale="0.23" impactsoundtag="impact_metal_light">
+    <PreferredContainer secondary="wrecksecarmcab" minamount="1" maxamount="1" spawnprobability="0.1" />
+    <PreferredContainer secondary="wreckarmcab" minamount="1" maxamount="1" spawnprobability="0.05" />
+    <Deconstruct time="20">
+      <Item identifier="fulgurium" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/items/weapons/其他/legacy_weapons.png" sourcerect="1770,1260,230,185" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/其他/legacy_weapons.png" depth="0.55" sourcerect="15,878,181,121" origin="0.5,0.4" scale="0.5" />
+    <Body radius="181" width="121" density="25" />
+    <Holdable slots="Any,RightHand+LeftHand" aimpos="100,0" handle1="-35,-35" handle2="-65,-50" msg="ItemMsgPickUpSelect" />
+    <RepairTool structurefixamount="0.25" range="400" barrelpos="75,0" targetforce="50" repairmultiple="true" repairthroughwalls="true" maxoverlappingwalldist="0.0" repairthroughholes="true" levelwallfixamount="-20.0" combatpriority="90" firedamage="30">
+      <Fixable identifier="structure" />
+      <RequiredItems items="weldingfuel" type="Contained" />
+      <StatusEffect type="OnUse" targettype="UseTarget" targets="weldable" Stuck="-80.0" />
+      <StatusEffect type="OnUse" targettype="Contained" Condition="-2.0" />
+      <StatusEffect type="OnUse" targettype="UseTarget" Condition="-12.0" />
+      <ParticleEmitter particle="largeplasma" ScaleMultiplier="0.8,0.8" copyentityangle="true" ParticlesPerSecond="30" ColorMultiplier="250,110,20,255" />
+      <ParticleEmitterHitStructure particle="plasmaspark" particlespersecond="100" anglemin="-40" anglemax="40" velocitymin="100" velocitymax="800" />
+      <ParticleEmitterHitStructure particle="plasmasmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="20" />
+      <ParticleEmitterHitItem identifiers="ore" particle="iceshards" particlespersecond="5" anglemin="-40" anglemax="40" velocitymin="10" velocitymax="300" scalemin="0.5" scalemax="1.0" />
+      <StatusEffect type="OnUse" target="Limb" severlimbsprobability="0.025">
+        <Conditional IsHuman="false" />
+        <Affliction identifier="stun" amount="2" probability="0.25" />
+        <Affliction identifier="burn" amount="5" penetration="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Limb" severlimbsprobability="0.025">
+        <Conditional IsHuman="true" />
+        <Affliction identifier="burn" amount="11" penetration="0.5" />
+        <Affliction identifier="stun" amount="1" probability="0.15" />
+      </StatusEffect>
+      <sound file="Content/Items/Alien/alienweapon.ogg" type="OnUse" range="1000.0" loop="true" />
+      <LightComponent AllowInGameEditing="false" LightColor="0.8,0.7,1.0,1.0" Flicker="0.5" range="500">
+        <sprite texture="Content/Items/Electricity/lightsprite.png" origin="0.5,0.5" />
+      </LightComponent>
+    </RepairTool>
+    <Propulsion force="0" usablein="both" ApplyToHands="false" />
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true">
+      <Containable items="weldingfuel">
+        <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="64,448,64,64" origin="0.5,0.5" />
+        <StatusEffect target="This,Character" type="OnContaining" targetitemcomponent="Propulsion" force="-50" disabledeltatime="true" setvalue="true" comparison="and">
+          <RequiredItem items="weldingfueltank" type="Contained" />
+          <Conditional InWater="false" />
+        </StatusEffect>
+        <StatusEffect target="This,Character" type="OnContaining" targetitemcomponent="Propulsion" force="-80" disabledeltatime="true" setvalue="true" comparison="and">
+          <RequiredItem items="incendiumfueltank" type="Contained" />
+        </StatusEffect>
+      </Containable>
+    </ItemContainer>
+    <Upgrade gameversion="0.1500.5.0" scale="0.5" />
+    <Upgrade gameversion="1.0.13.0" Tags="alien,mediumitem,weapon,mountableweapon,cuttingequipment" />
+  </Item>
+</Items>

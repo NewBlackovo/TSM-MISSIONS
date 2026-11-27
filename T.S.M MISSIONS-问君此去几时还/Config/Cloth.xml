@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Cloth solver="rigid" enabled="true" simulation="true" bodyCollision="true" environmentCollision="true" maxActors="12" loadOtherMods="false">
+  <!-- 三神丘斗篷（披风）：贴身后垂、随动作轻摆。kind=cloth 为通用布料，不套用裙摆开口逻辑。 -->
+  <Material id="train" kind="cloth" density="0.7" friction="0.6" damping="0.05" relativeDamping="14" angularDamping="12" angleLimit="18" lateralFrequency="6" thickness="1.2" gravityScale="2.0" motionScale="0.55" minAreaRatio="0.30" minSpanRatio="0.40" bodyCollision="true" environmentCollision="true" />
+  <!-- 裙甲/甲裙用的裙材质：参数与原版东方衣料一致，保证与东方Lua补丁共用时观感相同。 -->
+  <Material id="skirt" kind="skirt" density="0.8" friction="0.7" damping="0.05" relativeDamping="12" angularDamping="10" angleLimit="24" lateralFrequency="5" thickness="1.5" gravityScale="3" motionScale="0.75" minAreaRatio="0.30" minSpanRatio="0.40" bodyCollision="true" environmentCollision="true" restOverlapTolerance="3" hemOpenFrom="0.72" />
+</Cloth>

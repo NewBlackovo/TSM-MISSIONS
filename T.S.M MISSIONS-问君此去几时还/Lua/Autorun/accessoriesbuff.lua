@@ -1,0 +1,4 @@
+-- 已迁移到 C#：CSharp\Shared\WeaponAttachments.cs 的 PenaltyImmunity
+-- （外骨骼背包 / 镇痛 buff 去除瞄准晃动和腿伤移速惩罚）。
+-- 原来这里用 Hook.Patch 挂在每个角色每帧都会调用多次的方法上，Lua 封送开销很大。
+-- 保留空文件，避免旧版残留脚本被重复加载。

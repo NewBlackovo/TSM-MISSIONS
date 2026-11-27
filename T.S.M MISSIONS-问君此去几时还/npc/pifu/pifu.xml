@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="蚍蜉" identifier="tsm_pifu" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" cargocontaineridentifier="metalcrate" hideinmenus="true" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="crewcab" secondary="divingcab" />
+    <InventoryIcon texture="%ModDir%/npc/pifu/id_pifu.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
+    <Sprite width="pifu" texture="%ModDir%/npc/pifu/id_pifu.png" depth="0.55" sourcerect="0,0,1200,675" />
+    <Body radius="1200" height="675" density="10" />
+    <Deconstruct time="5"/>
+    <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="5" requiresrecipe="false">
+      <RequiredItem identifier="tsm_pifu" amount="1" />
+    </Fabricate>
+    <Holdable slots="Any,LeftHand" controlpose="true" holdpos="20,-50" handle1="-800,200" holdangle="65" msg="ItemMsgPickUpSelect" />
+    <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
+    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect">
+      <sprite name="pifu Head" texture="%ModDir%/npc/pifu/head.png" limb="Head" hidelimb="true" depth="0.15" inheritdepth="false" inheritlimbdepth="true" inheritscale="true" canbehiddenbyotherwearables="true" ignorelimbscale="true" scale="0.5" inheritsourcerect="false" sourcerect="72,12,109,140" origin="0.55,0.45" />
+      <sprite name="pifu Torso" texture="%ModDir%/npc/pifu/pifu.png" limb="Torso" depth="0.16" inheritdepth="false" inheritlimbdepth="true" inheritsourcerect="true" depthlimb="Jaw" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true"/>
+      <sprite name="pifu Right Hand" texture="%ModDir%/npc/pifu/pifu.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Left Hand" texture="%ModDir%/npc/pifu/pifu.png" limb="LeftHand" depth="0.26" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Left Lower Arm" texture="%ModDir%/npc/pifu/pifu.png" limb="LeftForearm" depth="0.25" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Right Lower Arm" texture="%ModDir%/npc/pifu/pifu.png" limb="RightForearm" depth="0.11" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Left Upper Arm" texture="%ModDir%/npc/pifu/pifu.png" limb="LeftArm" depth="0.24" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Right Upper Arm" texture="%ModDir%/npc/pifu/pifu.png" limb="RightArm" depth="0.12" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Waist" texture="%ModDir%/npc/pifu/pifu.png" limb="Waist" depth="0.221" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Right Thigh" texture="%ModDir%/npc/pifu/pifu.png" limb="RightThigh" depth="0.32" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Left Thigh" texture="%ModDir%/npc/pifu/pifu.png" limb="LeftThigh" depth="0.33" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Right Leg" texture="%ModDir%/npc/pifu/pifu.png" limb="RightLeg" depth="0.321" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Left Leg" texture="%ModDir%/npc/pifu/pifu.png" limb="LeftLeg" depth="0.331" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Right Shoe" texture="%ModDir%/npc/pifu/pifu.png" limb="RightFoot" depth="0.322" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pifu Left Shoe" texture="%ModDir%/npc/pifu/pifu.png" limb="LeftFoot" depth="0.332" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="pgc Boobs" texture="%ModDir%/npc/pifu/pifu.png" limb="Tail" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" inheritsourcerect="false" sourcerect="0,0,1,1" />
+    </Wearable>
+  </Item>
+</Items>

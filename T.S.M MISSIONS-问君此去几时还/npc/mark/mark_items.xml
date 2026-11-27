@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="mark幻化器" subcategory="tsmmissions" identifier="tsm_mark" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
+    <Price baseprice="400" canbespecial="false" sold="false">
+      <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/npc/mark/id_mark.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
+    <Sprite name="mark" texture="%ModDir%/npc/mark/id_mark.png" sourcerect="0,0,1200,675" depth="0.55" />
+    <Body width="1200" height="675" density="10" />
+    <Deconstruct time="10" />
+    <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="5" requiresrecipe="false">
+      <RequiredItem identifier="tsm_mark" amount="1" />
+    </Fabricate>
+    <Holdable slots="Any,LeftHand" controlpose="true" holdpos="20,-50" handle1="-800,200" holdangle="65" msg="ItemMsgPickUpSelect" />
+    <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
+    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect">
+      <sprite name="mark Head" texture="%ModDir%/npc/mark/mark_head.png" limb="Head" depth="0.15" inheritdepth="false" inheritlimbdepth="true" inheritsourcerect="false" sourcerect="0,0,128,144" canbehiddenbyotherwearables="true" hidelimb="true" origin="0.572,0.54" inheritorigin="false" inheritscale="false" hideotherwearables="false" scale="0.24" />
+      <sprite name="mark Torso" texture="%ModDir%/npc/mark/mark.png" limb="Torso" depth="0.16" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="false" Scale="0.45" inheritlimbdepth="true" inheritorigin="true" origin="0.11,0.4" />
+      <sprite name="mark Right Hand" texture="%ModDir%/npc/mark/mark.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Left Hand" texture="%ModDir%/npc/mark/mark.png" limb="LeftHand" depth="0.26" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Left Lower Arm" texture="%ModDir%/npc/mark/mark.png" limb="LeftForearm" depth="0.25" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Right Lower Arm" texture="%ModDir%/npc/mark/mark.png" limb="RightForearm" depth="0.11" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Left Upper Arm" texture="%ModDir%/npc/mark/mark.png" limb="LeftArm" depth="0.24" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Right Upper Arm" texture="%ModDir%/npc/mark/mark.png" limb="RightArm" depth="0.12" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Waist" texture="%ModDir%/npc/mark/mark.png" limb="Waist" depth="0.221" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Right Thigh" texture="%ModDir%/npc/mark/mark.png" limb="RightThigh" depth="0.32" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Left Thigh" texture="%ModDir%/npc/mark/mark.png" limb="LeftThigh" depth="0.33" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Right Leg" texture="%ModDir%/npc/mark/mark.png" limb="RightLeg" depth="0.321" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Left Leg" texture="%ModDir%/npc/mark/mark.png" limb="LeftLeg" depth="0.331" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Right Shoe" texture="%ModDir%/npc/mark/mark.png" limb="RightFoot" depth="0.322" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Left Shoe" texture="%ModDir%/npc/mark/mark.png" limb="LeftFoot" depth="0.332" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="mark Boobs" texture="%ModDir%/npc/mark/mark.png" limb="Tail" hidelimb="true" inherittexturescale="true" sourcerect="0,0,1,1" inheritorigin="true" />
+      <sprite name="mark Boobs" texture="%ModDir%/npc/mark/mark.png" limb="Jaw" hidelimb="true" inherittexturescale="true" sourcerect="0,0,1,1" inheritorigin="true" />
+    </Wearable>
+  </Item>
+</Items>

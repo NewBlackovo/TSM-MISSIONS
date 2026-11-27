@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <!--youmu-->
+  <Item name="妖梦幻化器" subcategory="tsmmissions" identifier="tsm_youmu" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" description="" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/npc/youmu/id_youmu.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
+    <Sprite name="yan" texture="%ModDir%/npc/youmu/id_youmu.png" depth="0.55" sourcerect="0,0,1200,675" />
+    <Body width="1200" height="675" density="10" />
+    <Deconstruct time="5"/>
+    <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="5" requiresrecipe="false">
+      <RequiredItem identifier="tsm_youmu" amount="1" />
+    </Fabricate>
+    <Holdable slots="Any,LeftHand" controlpose="true" holdpos="20,-50" handle1="-800,200" holdangle="65" msg="ItemMsgPickUpSelect" />
+    <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
+    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect">
+      <sprite name="youmu Head" texture="%ModDir%/npc/youmu/youmu_head.png" limb="Head" depth="0.15" inheritdepth="false" inheritlimbdepth="true" inheritsourcerect="false" sourcerect="224,79,168,213" canbehiddenbyotherwearables="true" hidelimb="true" origin="0.45,0.28" inheritorigin="false" inheritscale="false" Scale="0.25" hideotherwearables="false" />
+      <sprite name="youmu Torso" texture="%ModDir%/npc/youmu/youmu.png" limb="Torso" depth="0.16" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="false" Scale="0.45" inheritlimbdepth="true" inheritorigin="true"/>
+      <sprite name="youmu Right Hand" texture="%ModDir%/npc/youmu/youmu.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Left Hand" texture="%ModDir%/npc/youmu/youmu.png" limb="LeftHand" depth="0.26" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Left Lower Arm" texture="%ModDir%/npc/youmu/youmu.png" limb="LeftForearm" depth="0.25" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Right Lower Arm" texture="%ModDir%/npc/youmu/youmu.png" limb="RightForearm" depth="0.11" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Left Upper Arm" texture="%ModDir%/npc/youmu/youmu.png" limb="LeftArm" depth="0.24" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Right Upper Arm" texture="%ModDir%/npc/youmu/youmu.png" limb="RightArm" depth="0.12" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Waist" texture="%ModDir%/npc/youmu/youmu.png" limb="Waist" depth="0.221" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Right Thigh" texture="%ModDir%/npc/youmu/youmu.png" limb="RightThigh" depth="0.32" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Left Thigh" texture="%ModDir%/npc/youmu/youmu.png" limb="LeftThigh" depth="0.33" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Right Leg" texture="%ModDir%/npc/youmu/youmu.png" limb="RightLeg" depth="0.321" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Left Leg" texture="%ModDir%/npc/youmu/youmu.png" limb="LeftLeg" depth="0.331" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Right Shoe" texture="%ModDir%/npc/youmu/youmu.png" limb="RightFoot" depth="0.322" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Left Shoe" texture="%ModDir%/npc/youmu/youmu.png" limb="LeftFoot" depth="0.332" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="youmu Boobs" texture="%ModDir%/npc/youmu/youmu.png" limb="Tail" hidelimb="true" inherittexturescale="true" sourcerect="0,0,1,1" inheritorigin="true" />
+      <sprite name="youmu Boobs" texture="%ModDir%/npc/youmu/youmu.png" limb="Jaw" hidelimb="true" inherittexturescale="true" sourcerect="0,0,1,1" inheritorigin="true" />
+    </Wearable>
+  </Item>
+</Items>

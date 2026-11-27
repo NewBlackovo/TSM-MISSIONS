@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Jobs>
+  <Job identifier="tsm_soldier" minkarma="0" initialcount="1" minnumber="0" maxnumber="4" idlebehavior="Active" uicolor="255,255,255" vitalitymodifier="0" pricemultiplier="1">
+    <Jobicon>
+      <sprite texture="%ModDir%/job/skill_icon.png" sourcerect="25,711,140,173" origin="0.5,0.5" />
+    </Jobicon>
+    <JobiconSmall>
+      <sprite texture="%ModDir%/job/skill_icon.png" sourcerect="32,728,132,125" origin="0.5,0.5" />
+    </JobiconSmall>
+    <Skills>
+      <Skill identifier="weapons" level="40,50" primary="true" />
+      <Skill identifier="medical" level="20,30" />
+      <Skill identifier="mechanical" level="15,25" />
+      <Skill identifier="electrical" level="15,25" />
+      <Skill identifier="helm" level="10,15" />
+    </Skills>
+    <ItemSet>
+      <Item identifier="tsm_old_uniform" equip="true" outfit="true" />
+      <Item identifier="tsm_fast_helmet" equip="true" />
+      <Item identifier="idcard" equip="true" showpreview="false" />
+      <Item identifier="headset" equip="true" showpreview="false" />
+      <Item identifier="tsm_advanced_95">
+        <Item identifier="tsm_58_mag" amount="3"/>
+      </Item>
+      <Item identifier="tsm_stunbaton_melee" equip="false">
+        <Item identifier="batterycell" showpreview="false" />
+      </Item>
+      <Item identifier="tsm_92_pistols">
+        <Item identifier="tsm_9_mag" amount="3"/>
+      </Item>
+    </ItemSet>
+    <AutonomousObjectives>
+      <Order identifier="fightintruders" prioritymodifier="1" />
+      <Order identifier="rescue" prioritymodifier="1" />
+      <Order identifier="extinguishfires" prioritymodifier="0.75" />
+      <Order identifier="inspectnoises" prioritymodifier="0.5" />
+      <Order identifier="operatereactor" option="powerup" prioritymodifier="0.2" />
+      <Order identifier="fixleaks" prioritymodifier="0.1" />
+    </AutonomousObjectives>
+    <AppropriateOrders>
+      <Order identifier="operateweapons" />
+      <Order identifier="fightintruders" />
+    </AppropriateOrders>
+  </Job>
+</Jobs>

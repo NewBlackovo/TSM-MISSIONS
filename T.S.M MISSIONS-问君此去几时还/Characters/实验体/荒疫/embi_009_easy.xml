@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Charactervariant inherit="embi_009" speciesname="embi_009_easy" speciestranslationoverride="embi_009">
+  <health vitality="10000" />
+</Charactervariant>

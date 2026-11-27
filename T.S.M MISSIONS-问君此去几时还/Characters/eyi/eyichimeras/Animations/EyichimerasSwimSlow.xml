@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Eyichimeras slow swim. Modelled on Husk_chimeraSwimSlow.xml.
+     NOTE on TorsoAngle/HeadAngle: FishAnimController targets limbs at
+         "travelAngle - 90 deg + TorsoAngle * Dir"
+     This rig uses SpritesheetOrientation="0" (art drawn exactly as authored, upright quadruped facing +X),
+     so TorsoAngle has to carry a +90 offset to cancel that -90 and keep the body aligned with the
+     direction of travel. HeadAngle = 90 + ~20 (the head art already looks ~20 deg down-forward).
+     FootAngles are in RADIANS and are relative to the travel direction, so 0 = foot hanging as authored.
+     The limb undulation itself comes from ApplySineMovement on the ragdoll limbs. -->
+<EyichimerasSwimSlow
+  AnimationType="SwimSlow"
+  UseSineMovement="False"
+  Flip="True"
+  FlipCooldown="1"
+  FlipDelay="0.7"
+  Mirror="True"
+  MirrorLerp="True"
+  WaveAmplitude="8"
+  WaveLength="27"
+  RotateTowardsMovement="True"
+  TailTorque="45"
+  TailTorqueMultiplier="1"
+  FootAngles="7: -0.3, 10: 0.3, 13: 0.3, 16: -0.3"
+  UpdateAnimationWhenNotMoving="False"
+  TailAngle="NaN"
+  SteerTorque="6"
+  LegTorque="20"
+  MovementSpeed="1.4"
+  CycleSpeed="1"
+  HeadAngle="110"
+  TorsoAngle="90"
+  HeadTorque="40"
+  TorsoTorque="40"
+  FootTorque="25"
+  ArmIKStrength="1"
+  HandIKStrength="1" />

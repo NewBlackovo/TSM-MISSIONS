@@ -1,0 +1,1093 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="奇迹之海异常事物收容箱" identifier="tsm_danger_box" subcategory="TSM" category="Equipment" tags="mediumitem,mobilecontainer,artifactcontainer,poweredcontainer,tsm_danger_box" cargocontaineridentifier="tsm_metalcrate" showcontentsintooltip="true" Scale="0.23" fireproof="true" waterproof="true" mpactsoundtag="impact_metal_heavy" RequireAimToUse="True">
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="15">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <Item identifier="steel" amount="2" />
+      <Item identifier="iron" amount="2" />
+      <Item identifier="dementonite" amount="1" />
+      <Item identifier="lead" amount="2" />
+    </Fabricate>
+    <Price baseprice="377">
+      <Price locationtype="city" multiplier="1.2" maxavailable="1" />
+      <Price locationtype="research" multiplier="0.8" maxavailable="1" />
+      <Price locationtype="military" multiplier="1" maxavailable="1" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="27,1107,233,226" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" sourcerect="27,1107,233,226" origin="0.5,0.5" depth="0.6" />
+    <Body width="233" height="226" density="10" />
+    <MeleeWeapon slots="Any,RightHand,LeftHand" controlpose="true" aimpos="45,15" handle1="0,30" holdangle="90" reload="1" range="50" combatpriority="6" msg="ItemMsgPickUpSelect">
+      <Attack structuredamage="10" itemdamage="5" targetimpulse="2">
+        <Affliction identifier="blunttrauma" strength="2" />
+        <Affliction identifier="stun" strength="0.6" />
+        <Sound file="Content/Items/Weapons/Smack2.ogg" range="800" />
+      </Attack>
+    </MeleeWeapon>
+    <LightComponent range="100" lightcolor="142,145,184,120" castshadows="false" depth="0.6" powerconsumption="10" IsOn="true" allowingameediting="false" />
+    <ItemContainer capacity="1" hideitems="true" ContainedStateIndicatorSlot="1">
+      <Containable items="tsm_danger_item,tsm_danger_bloack,alienartifact,traitormissionitem" />
+      <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="mobilebattery">
+          <StatusEffect type="OnContaining" target="Contained" Condition="-0.1">
+            <RequiredItem items="tsm_danger_bloack,alienartifact,traitormissionitem" type="Contained" />
+          </StatusEffect>
+          <StatusEffect type="OnContaining" target="This" Voltage="1.0" setvalue="true" />
+        </Containable>
+      </SubContainer>
+    </ItemContainer>
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="奇迹之海货运箱" identifier="tsm_metalcrate" subcategory="tsm_bags" category="Equipment" tags="crate,allowcleanup,securecrate" scale="0.5" linkable="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy" fireproof="true" waterproof="true">
+    <Price baseprice="150">
+      <Price storeidentifier="merchantoutpost" multiplier="1" minavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="0.9" minavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.25" minavailable="2" />
+      <Price storeidentifier="merchantmine" multiplier="0.9" minavailable="3" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/items/containers/containers.png" depth="0.54" sourcerect="1324,1486,276,105" origin="0.5,0.5" />
+    <Body width="250" height="100" density="50" />
+    <Holdable slots="LeftHand" controlpose="true" holdpos="2,25" handle1="48,28" handle2="48,28" aimable="false" holdangle="-15" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.7" setvalue="true" />
+    </Holdable>
+    <ItemContainer capacity="30" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true">
+      <Containable items="smallitem,mediumitem,diving" />
+    </ItemContainer>
+    <ItemComponent>
+      <StatusEffect type="OnContained" target="This" tags="locker" setvalue="true">
+        <Conditional targetcontainer="true" HasTag="eq deconstructor" />
+        <Conditional targetcontainer="true" HasTag="eq fabricator" />
+      </StatusEffect>
+      <StatusEffect type="OnContained" target="This" tags="" setvalue="true">
+        <Conditional targetcontainer="true" HasTag="neq deconstructor,fabricator" />
+      </StatusEffect>
+    </ItemComponent>
+  </Item>
+  <Item name="奇迹之海手提箱" identifier="tsm_toolbox" subcategory="tsm_bags" category="Equipment" tags="mobilecontainer,toolbox,tsm_box,securecrate" cargocontaineridentifier="tsm_metalcrate" showcontentsintooltip="true" Scale="0.23" fireproof="true" waterproof="true" impactsoundtag="impact_metal_heavy" RequireAimToUse="True">
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <Item identifier="steel" amount="2" />
+      <Item identifier="iron" amount="3" />
+      <Item identifier="dementonite" amount="1" />
+    </Fabricate>
+    <Price baseprice="418">
+      <Price locationtype="outpost" multiplier="1" minavailable="1" />
+      <Price locationtype="city" multiplier="0.9" minavailable="2" />
+      <Price locationtype="research" multiplier="1.25" minavailable="1" />
+      <Price locationtype="military" multiplier="1.25" minavailable="1" />
+      <Price locationtype="mine" multiplier="1.25" minavailable="2" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="817,1384,210,216" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" sourcerect="817,1384,210,216" origin="0.5,0.5" depth="0.6" />
+    <Body width="200" height="200" density="20" />
+    <MeleeWeapon slots="Any,RightHand,LeftHand" controlpose="true" aimpos="45,15" handle1="0,20" holdangle="90" reload="1" range="50" combatpriority="6" msg="ItemMsgPickUpSelect">
+      <Attack structuredamage="10" itemdamage="5" targetimpulse="2">
+        <Affliction identifier="blunttrauma" strength="2" />
+        <Affliction identifier="stun" strength="0.6" />
+        <Sound file="Content/Items/Weapons/Smack2.ogg" range="800" />
+      </Attack>
+    </MeleeWeapon>
+    <ItemContainer capacity="12" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem" excludeditems="toolbelt,toolbox,mobilecontainer,vest,backpack" />
+    </ItemContainer>
+    <aitarget sightrange="1000" soundrange="1000" fadeouttime="2" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="武器箱" identifier="tsm_weaponbackpack" subcategory="tsm_bags" category="Equipment" tags="mobilecontainer,toolbox,tsm_weapons_box,securecrate,tsm_weaponbackpack" cargocontaineridentifier="tsm_metalcrate" showcontentsintooltip="true" Scale="0.23" fireproof="true" waterproof="true" impactsoundtag="impact_metal_heavy" RequireAimToUse="True">
+    <PreferredContainer primary="engcab" />
+    <PreferredContainer secondary="wreckstoragecab" spawnprobability="0.05" />
+    <PreferredContainer primary="outpostcrewcabinet" minamount="0" maxamount="1" spawnprobability="0.5" />
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <Item identifier="steel" amount="3" />
+      <Item identifier="iron" amount="2" />
+      <Item identifier="rubber" amount="2" />
+    </Fabricate>
+    <Price baseprice="184">
+      <Price locationtype="outpost" multiplier="1" minavailable="4" />
+      <Price locationtype="city" multiplier="0.9" minavailable="6" />
+      <Price locationtype="research" multiplier="1.25" minavailable="1" />
+      <Price locationtype="military" multiplier="1.25" minavailable="1" />
+      <Price locationtype="mine" multiplier="1.25" minavailable="8" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="0,1382,758,218" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" sourcerect="0,1382,758,218" origin="0.5,0.5" depth="0.6" />
+    <!--<Sprite texture="Content/Items/Containers/crates.png" depth="0.54" sourcerect="1,0,68,39"/>-->
+    <Body width="700" height="200" density="20" />
+    <MeleeWeapon slots="RightHand,LeftHand" controlpose="true" aimpos="45,15" handle1="0,27" holdangle="90" reload="1" range="50" combatpriority="6" msg="ItemMsgPickUpSelect"/>
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="1107,1343,123,257" origin="0.7,0.5" scale="0.36" />
+      <StatusEffect type="OnWearing" target="Character" SpeedMultiplier="0.9" setvalue="true" disabledeltatime="true" />
+    </Wearable>
+    <!-- 物品栏 -->
+    <ItemContainer capacity="8" slotsperrow="3" maxstacksize="12" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="false">
+      <Containable items="tsm_gun,bikehorn,ammobox,coilgunammo,tsmweapon,railgunammo,depthchargeammo,harpoonammo,alienartifact,gunsmith,mountableweapon,tsm_magazine,harpoonammo,revolverammo,pistolammoitem,smgammo,demolitionsexpert,mobilebattery,grenade,shotgunammo,tsm_explosive,stungunammo,reactorfuel,assaultrifleammo,explosive,demolitionsexpert,nitroglycerin,ehaammo,rifleammo,magazine,tsm_mag,tsm_1143_mag,tsm_127_mag,lm_magazine,fkj_mag" excludeditems="backpack,wrench,deepdivinglarge" />
+      <SlotIcon slotindex="8" texture="%ModDir%/items/weapons/ui.png" sourcerect="1230,42,60,53" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="tsm_gun,bikehorn,deepdiving,vest,diving,tsm_ballisticplate_vest,tsmweapon,ammobox,coilgunammo,railgunammo,depthchargeammo,harpoonammo,alienartifact,gunsmith,mountableweapon,tsm_magazine,harpoonammo,revolverammo,pistolammoitem,smgammo,demolitionsexpert,mobilebattery,grenade,shotgunammo,tsm_explosive,stungunammo,reactorfuel,assaultrifleammo,explosive,demolitionsexpert,nitroglycerin,ehaammo,rifleammo,magazine,tsm_mag,tsm_1143_mag,tsm_127_mag,lm_magazine,fkj_mag" excludeditems="backpack,wrench,deepdivinglarge" />
+      </SubContainer>
+    </ItemContainer>
+    <ItemComponent>
+      <StatusEffect type="OnContained" target="This" tags="locker" setvalue="true">
+        <Conditional targetcontainer="true" HasTag="eq deconstructor" />
+      </StatusEffect>
+      <StatusEffect type="OnContained" target="This" tags="" setvalue="true">
+        <Conditional targetcontainer="true" HasTag="neq deconstructor" />
+      </StatusEffect>
+    </ItemComponent>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+      <GuiFrame relativesize="0.07,0.1" anchor="BottomCenter" absoluteoffset="-165,0" />
+      <TickBox text="Close">
+        <StatusEffect type="OnUse" target="This" setvalue="true" KeepOpenWhenEquipped="false" />
+        <StatusEffect type="OnSecondaryUse" target="This" setvalue="true" KeepOpenWhenEquipped="true" />
+      </TickBox>
+    </CustomInterface>
+    <aitarget sightrange="1000" soundrange="1000" fadeouttime="2" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="武器箱" identifier="tsm_weaponbackpack_new" subcategory="tsm_bags" category="Equipment" tags="mobilecontainer,toolbox,tsm_weapons_box,securecrate,tsm_weaponbackpack" cargocontaineridentifier="tsm_metalcrate" showcontentsintooltip="true" Scale="0.23" fireproof="true" waterproof="true" impactsoundtag="impact_metal_heavy" RequireAimToUse="True">
+    <PreferredContainer primary="engcab" />
+    <PreferredContainer secondary="wreckstoragecab" spawnprobability="0.05" />
+    <PreferredContainer primary="outpostcrewcabinet" minamount="0" maxamount="1" spawnprobability="0.5" />
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <Item identifier="steel" amount="3" />
+      <Item identifier="iron" amount="2" />
+      <Item identifier="rubber" amount="2" />
+    </Fabricate>
+    <Price baseprice="184">
+      <Price locationtype="outpost" multiplier="1" minavailable="4" />
+      <Price locationtype="city" multiplier="0.9" minavailable="6" />
+      <Price locationtype="research" multiplier="1.25" minavailable="1" />
+      <Price locationtype="military" multiplier="1.25" minavailable="1" />
+      <Price locationtype="mine" multiplier="1.25" minavailable="8" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="1100,48,596,148" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" sourcerect="1100,48,596,148" origin="0.5,0.5" depth="0.6" />
+    <!--<Sprite texture="Content/Items/Containers/crates.png" depth="0.54" sourcerect="1,0,68,39"/>-->
+    <Body width="590" height="140" density="20" />
+    <MeleeWeapon slots="RightHand,LeftHand" controlpose="true" aimpos="45,15" handle1="-10,20" holdangle="90" reload="1" range="50" combatpriority="6" msg="ItemMsgPickUpSelect"/>
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="1727,14,148,596" origin="1.4,0.5" scale="0.23" />
+      <StatusEffect type="OnWearing" target="Character" SpeedMultiplier="0.9" setvalue="true" disabledeltatime="true" />
+    </Wearable>
+    <!-- 物品栏 -->
+    <ItemContainer capacity="8" slotsperrow="3" maxstacksize="12" canbeselected="false" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="false">
+      <Containable items="tsm_gun,ammobox,bikehorn,coilgunammo,tsmweapon,railgunammo,depthchargeammo,harpoonammo,alienartifact,gunsmith,mountableweapon,tsm_magazine,harpoonammo,revolverammo,pistolammoitem,smgammo,demolitionsexpert,mobilebattery,grenade,shotgunammo,tsm_explosive,stungunammo,reactorfuel,assaultrifleammo,explosive,demolitionsexpert,nitroglycerin,ehaammo,rifleammo,magazine,tsm_mag,tsm_1143_mag,tsm_127_mag,lm_magazine,fkj_mag" excludeditems="backpack,wrench,deepdivinglarge" />
+      <SlotIcon slotindex="8" texture="%ModDir%/items/weapons/ui.png" sourcerect="1230,42,60,53" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="tsm_gun,deepdiving,bikehorn,vest,diving,tsm_ballisticplate_vest,tsmweapon,ammobox,coilgunammo,railgunammo,depthchargeammo,harpoonammo,alienartifact,gunsmith,mountableweapon,tsm_magazine,harpoonammo,revolverammo,pistolammoitem,smgammo,demolitionsexpert,mobilebattery,grenade,shotgunammo,tsm_explosive,stungunammo,reactorfuel,assaultrifleammo,explosive,demolitionsexpert,nitroglycerin,ehaammo,rifleammo,magazine,tsm_mag,tsm_1143_mag,tsm_127_mag,lm_magazine,fkj_mag" excludeditems="backpack,wrench,deepdivinglarge" />
+      </SubContainer>
+    </ItemContainer>
+    <ItemComponent>
+      <StatusEffect type="OnContained" target="This" tags="locker" setvalue="true">
+        <Conditional targetcontainer="true" HasTag="eq deconstructor" />
+      </StatusEffect>
+      <StatusEffect type="OnContained" target="This" tags="" setvalue="true">
+        <Conditional targetcontainer="true" HasTag="neq deconstructor" />
+      </StatusEffect>
+    </ItemComponent>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+      <GuiFrame relativesize="0.07,0.1" anchor="BottomCenter" absoluteoffset="-165,0" />
+      <TickBox text="Close">
+        <StatusEffect type="OnUse" target="This" setvalue="true" KeepOpenWhenEquipped="false" />
+        <StatusEffect type="OnSecondaryUse" target="This" setvalue="true" KeepOpenWhenEquipped="true" />
+      </TickBox>
+    </CustomInterface>
+    <aitarget sightrange="1000" soundrange="1000" fadeouttime="2" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="背包" identifier="tsm_bag_small" subcategory="tsm_bags" scale="0.3" category="Equipment" tags="mediumitem,toolbelt,toolbox,mobilecontainer,securecrate,backpack" fireproof="true" waterproof="true" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Deconstruct time="5">
+      <Item identifier="organicfiber" />
+      <Item identifier="aluminium" />
+      <Item identifier="rubber" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem identifier="organicfiber" amount="2" />
+      <RequiredItem identifier="rubber" amount="3" />
+      <RequiredItem identifier="toolbelt" amount="1" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="325,742,183,208" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" depth="0.6" sourcerect="325,742,183,208" origin="0.5,0.5" />
+    <Body width="150" height="150" density="15" />
+    <ItemContainer capacity="8" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
+    </ItemContainer>
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="325,742,183,208" origin="0.7,0.55" scale="0.3" />
+    </Wearable>
+  </Item>
+  <Item name="协奏背包" identifier="tsm_bag_medium" subcategory="tsm_bags" scale="0.36" category="Equipment" tags="mediumitem,backpack,mobilecontainer,securecrate" waterproof="true" fireproof="true" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Deconstruct time="5">
+      <Item identifier="organicfiber" />
+      <Item identifier="rubber" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredItem identifier="tsm_bag_small" amount="1" />
+      <RequiredItem identifier="organicfiber" amount="4" />
+      <RequiredItem identifier="rubber" amount="3" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="547,750,224,208" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" depth="0.6" sourcerect="547,750,224,208" origin="0.5,0.5" />
+    <Body width="150" height="150" density="15" />
+    <ItemContainer capacity="12" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
+      <SlotIcon slotindex="12" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="weapon,gun,gunsmith,mountableweapon" />
+      </SubContainer>
+    </ItemContainer>
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="547,750,224,208" origin="0.75,0.54" scale="0.3" />
+      <StatusEffect type="OnWearing" target="Character" SpeedMultiplier="0.95" setvalue="true" disabledeltatime="true" />
+    </Wearable>
+  </Item>
+  <Item name="前线背包" identifier="tsm_bag_big" subcategory="tsm_bags" scale="0.3" category="Equipment" tags="mediumitem,backpack,mobilecontainer,securecrate" fireproof="true" waterproof="true" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Deconstruct time="5">
+      <Item identifier="organicfiber" amount="2" />
+      <Item identifier="ballisticfiber" amount="1" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredItem identifier="tsm_bag_medium" amount="1" />
+      <RequiredItem identifier="organicfiber" amount="5" />
+      <RequiredItem identifier="ballisticfiber" amount="3" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="798,744,194,214" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" depth="0.6" sourcerect="798,744,194,214" origin="0.5,0.5" />
+    <Body width="150" height="150" density="15" />
+    <ItemContainer capacity="16" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
+      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="weapon,gun,gunsmith,mountableweapon" />
+      </SubContainer>
+      <SlotIcon slotindex="17" texture="%ModDir%/items/containers/containers.png" sourcerect="1843,1180,65,104" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="vest,tsm_ballisticplate_vest" />
+      </SubContainer>
+    </ItemContainer>
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="798,744,194,214" origin="0.75,0.50" scale="0.32" />
+      <SkillModifier skillidentifier="weapons" skillvalue="+5" />
+      <SkillModifier skillidentifier="mechanical" skillvalue="-5" />
+      <SkillModifier skillidentifier="electrical" skillvalue="-5" />
+    </Wearable>
+  </Item>
+  <Item name="大载物背包" identifier="tsm_bag_heavy" subcategory="tsm_bags" scale="0.2" category="Equipment" tags="mediumitem,backpack,mobilecontainer,securecrate" fireproof="true" waterproof="true" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Deconstruct time="5">
+      <Item identifier="organicfiber" amount="2" />
+      <Item identifier="ballisticfiber" amount="1" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredItem identifier="tsm_bag_big" amount="1" />
+      <RequiredItem identifier="organicfiber" amount="3" />
+      <RequiredItem identifier="ballisticfiber" amount="3" />
+      <RequiredItem identifier="tsm_hpc" amount="1" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="1439,534,161,283" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" depth="0.6" sourcerect="1072,350,339,474" origin="0.5,0.5" />
+    <Body width="150" height="200" density="15" />
+    <ItemContainer capacity="25" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
+      <SlotIcon slotindex="25" texture="%ModDir%/items/weapons/ui.png" sourcerect="1230,42,60,53" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="deepdiving,diving" excludeditems="deepdivinglarge" />
+      </SubContainer>
+      <SlotIcon slotindex="26" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SlotIcon slotindex="27" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="tsm_toolbox" />
+      </SubContainer>
+    </ItemContainer>
+    <Holdable slots="RightHand+LeftHand" holdpos="65,-30" handle1="-50,0" handle2="0,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="1072,350,339,474" origin="0.7,0.58" scale="0.2" />
+      <StatValue stattype="movementspeed" value="-0.15" />
+      <SkillModifier skillidentifier="weapons" skillvalue="-20" />
+      <SkillModifier skillidentifier="medical" skillvalue="-10" />
+    </Wearable>
+  </Item>
+  <Item name="打捞队背包" identifier="tsm_bag_heavy_big" subcategory="tsm_bags" scale="0.2" category="Equipment" tags="bigitem,backpack,mobilecontainer,securecrate" fireproof="true" waterproof="true" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Deconstruct time="5">
+      <Item identifier="organicfiber" amount="1" />
+      <Item identifier="ballisticfiber" amount="2" />
+      <Item identifier="titaniumaluminiumalloy" amount="1" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredItem identifier="tsm_bag_big" amount="1" />
+      <RequiredItem identifier="organicfiber" amount="2" />
+      <RequiredItem identifier="ballisticfiber" amount="4" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="432,361,184,155" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" depth="0.6" sourcerect="18,0,367,511" origin="0.5,0.5" />
+    <Body width="367" height="511" density="15" />
+    <ItemContainer capacity="6" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest,tsm_bag_heavy_big" />
+      <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/ui.png" sourcerect="1221,1137,73,41" origin="0.5,0.5" />
+      <SlotIcon slotindex="7" texture="%ModDir%/items/weapons/ui.png" sourcerect="1221,1137,73,41" origin="0.5,0.5" />
+      <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="securecrate,mobilecontainer,crate,ammobox" excludeditems="duffelbag,tsm_bag_heavy_big"/>
+      </SubContainer>
+      <SlotIcon slotindex="8" texture="%ModDir%/items/weapons/ui.png" sourcerect="1344,1129,102,57" origin="0.5,0.5" />
+      <SlotIcon slotindex="9" texture="%ModDir%/items/weapons/ui.png" sourcerect="1344,1129,102,57" origin="0.5,0.5" />
+      <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="duffelbag,ammobox" excludeditems="tsm_bag_heavy_big" />
+      </SubContainer>
+      <SlotIcon slotindex="10" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="mobilebattery">
+          <StatusEffect type="OnContaining" target="This,Character" setvalue="true" SpeedMultiplier="1" disabledeltatime="true" >
+            <Conditional condition="gt 0" targetslot="10" />
+          </StatusEffect>
+        </Containable>
+      </SubContainer>
+    </ItemContainer>
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" >
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.5" setvalue="true" />
+    </Holdable>
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="18,0,367,511" origin="0.75,0.75" scale="0.25" />
+      <sprite name="Backpack Torso" texture="dld_exo.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Right Lower Arm" texture="dld_exo.png" limb="RightArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Right Upper Arm" texture="dld_exo.png" limb="RightForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Left Lower Arm" texture="dld_exo.png" limb="LeftArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Left Upper Arm" texture="dld_exo.png" limb="LeftForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Right Thigh" texture="dld_exo.png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Right Leg" texture="dld_exo.png" limb="RightLeg" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Left Thigh" texture="dld_exo.png" limb="LeftThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Left Leg" texture="dld_exo.png" limb="LeftLeg" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Left Shoe" texture="dld_exo.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Backpack Right Shoe" texture="dld_exo.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <damagemodifier afflictionidentifiers="stun" armorsector="0.0,360.0" damagemultiplier="0.5" deflectprojectiles="true" />
+      <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true">
+        <TriggerAnimation Type="Walk" FileName="HumanWalkDivingSuit" priority="1" ExpectedSpecies="Human" />
+        <TriggerAnimation Type="Run" FileName="HumanRunDivingSuit" priority="10" ExpectedSpecies="Human" />
+        <Affliction identifier="tsm_buff_dsdj_exo_bag" strength="50" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained,Character" Condition="-0.05" interval="1" disabledeltatime="true" targetslot="10" comparison="Or">
+        <Conditional IsDead="false" />
+        <RequiredItem items="mobilebattery" targetslot="10" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="This,Character" setvalue="true" SpeedMultiplier="-10" disabledeltatime="true" >
+        <RequiredItem items="tsm_zw" matchonempty="true" type="Contained" targetslot="10" />
+      </StatusEffect>
+      <SkillModifier skillidentifier="weapons" skillvalue="-15" />
+      <SkillModifier skillidentifier="helm" skillvalue="-10" />
+    </Wearable>
+  </Item>
+  <Item name="战地医疗官医疗背包" identifier="tsm_bag_med" subcategory="tsm_bags" scale="0.23" category="Equipment" tags="mediumitem,backpack,mobilecontainer,securecrate" fireproof="true" waterproof="true" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredItem identifier="organicfiber" amount="3" />
+      <RequiredItem identifier="ballisticfiber" amount="3" />
+    </Fabricate>
+    <Deconstruct time="5">
+      <Item identifier="organicfiber" amount="1" />
+      <Item identifier="ballisticfiber" amount="1" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="777,1087,141,175" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" depth="0.6" sourcerect="305,958,307,328" origin="0.5,0.5" />
+    <Body width="307" height="328" density="15" />
+    <ItemContainer capacity="12" keepopenwhenequipped="false" movableframe="true">
+      <SlotIcon slotindex="0" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="2" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="3" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="4" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="5" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="6" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="7" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="8" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="9" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="10" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <SlotIcon slotindex="11" texture="Content/UI/CommandUIAtlas.png" sourcerect="1,129,126,126" origin="0.5,0.5" />
+      <Containable items="medical,chem,poison,syringe" />
+      <SubContainer capacity="4" containedspritedepth="0.5">
+        <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
+      </SubContainer>
+      <SlotIcon slotindex="16" texture="Content/Items/Alien/AlienRuins_Items.png" sourcerect="806,103,124,100" origin="0.5,0.5" />
+      <SubContainer capacity="1" containedspritedepth="0.5">
+        <Containable items="artifactcontainer"  />
+      </SubContainer>
+      <SlotIcon slotindex="17" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SubContainer capacity="1" containedspritedepth="0.5">
+        <Containable items="tsm_toolbox" />
+      </SubContainer>
+    </ItemContainer>
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="305,958,307,328" origin="0.62,0.48" scale="0.25" />
+      <sprite name="Backpack RightThigh Wearable" texture="%ModDir%/items/containers/containers.png" limb="RightThigh" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="61,835,126,100" origin="0.40,0.5" scale="0.23" />
+      <SkillModifier skillidentifier="weapons" skillvalue="-10" />
+      <SkillModifier skillidentifier="helm" skillvalue="-10" />
+      <SkillModifier skillidentifier="medical" skillvalue="10" />
+    </Wearable>
+  </Item>
+  <Item name="特种作业背包" identifier="tsm_bag_special" subcategory="tsm_bags" scale="0.25" category="Equipment" tags="mediumitem,backpack,mobilecontainer,securecrate" fireproof="true" waterproof="true" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Deconstruct time="5">
+      <Item identifier="organicfiber" amount="2" />
+      <Item identifier="titaniumaluminiumalloy" amount="1" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredItem identifier="tsm_bag_big" amount="1" />
+      <RequiredItem identifier="organicfiber" amount="3" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
+      <RequiredItem identifier="tsm_yx_crystallography" amount="1" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="760,411,178,213" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" depth="0.6" sourcerect="747,0,341,367" origin="0.5,0.5" />
+    <Body width="341" height="367" density="15" />
+    <ItemContainer capacity="16" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
+      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="weapon,gun,gunsmith,mountableweapon,biggun" />
+      </SubContainer>
+      <SlotIcon slotindex="18" texture="%ModDir%/items/containers/containers.png" sourcerect="1843,1180,65,104" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="vest,tsm_ballisticplate_vest" />
+      </SubContainer>
+      <SlotIcon slotindex="19" texture="%ModDir%/items/containers/containers.png" sourcerect="1765,1012,221,118" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox"  />
+      </SubContainer>
+    </ItemContainer>
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="747,0,341,367" origin="0.63,0.48" scale="0.25" />
+      <StatValue stattype="movementspeed" value="-0.1" />
+      <SkillModifier skillidentifier="mechanical" skillvalue="-5" />
+      <SkillModifier skillidentifier="electrical" skillvalue="-5" />
+    </Wearable>
+  </Item>
+  <Item name="原型特种定制背包" identifier="tsm_bag_single" subcategory="tsm_bags" scale="0.25" category="Equipment" tags="mediumitem,backpack,mobilecontainer,securecrate" fireproof="true" waterproof="true" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Deconstruct time="5">
+      <Item identifier="organicfiber" amount="5" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/items/containers/containers.png" sourcerect="1412,1048,180,212" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/containers.png" depth="0.6" sourcerect="1049,891,327,377" origin="0.5,0.5" />
+    <Body width="327" height="377" density="15" />
+    <ItemContainer capacity="16" keepopenwhenequipped="false" movableframe="true">
+      <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
+      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="weapon,gun,gunsmith,mountableweapon,biggun" />
+      </SubContainer>
+      <SlotIcon slotindex="18" texture="%ModDir%/items/containers/containers.png" sourcerect="1843,1180,65,104" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="vest,tsm_ballisticplate_vest" />
+      </SubContainer>
+      <SlotIcon slotindex="19" texture="%ModDir%/items/containers/containers.png" sourcerect="1765,1012,221,118" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox"  />
+      </SubContainer>
+      <SlotIcon slotindex="20" texture="%ModDir%/items/weapons/ui.png" sourcerect="1230,42,60,53" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="deepdiving,diving,deepdivinglarge" />
+      </SubContainer>
+      <SlotIcon slotindex="21" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
+        <Containable items="tsm_toolbox" />
+      </SubContainer>
+    </ItemContainer>
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
+    <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
+      <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="1049,891,327,377" origin="0.68,0.48" scale="0.25" />
+    </Wearable>
+  </Item>
+  <Item name="联盟武器盲盒" identifier="tsm_lm_lockbox" subcategory="tsm_bags" tags="crate,securecrate,bigitem" category="Equipment" fireproof="true" scale="0.2" impactsoundtag="impact_metal_heavy">
+    <InventoryIcon texture="%ModDir%/items/containers/blindbox.png" sourcerect="0,299,775,242" />
+    <Sprite texture="%ModDir%/items/containers/blindbox.png" depth="0.55" sourcerect="0,299,775,242" origin="0.5,0.5" />
+    <Price baseprice="2500" displaynonempty="true">
+      <Price storeidentifier="merchantarmory" minamount="1" maxamount="2" />
+      <Price storeidentifier="merchantcity" minamount="1" maxamount="2" />
+      <Price storeidentifier="merchantresearch" minamount="1" maxamount="2" />
+      <Reputation faction="coalition" min="0" />
+    </Price>
+    <Body width="750" height="220" density="30" />
+    <Holdable slots="LeftHand" controlpose="true" holdpos="2,25" handle1="48,28" handle2="48,28" aimable="false" holdangle="-15" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.2" setvalue="true" />
+      <StatusEffect type="OnUse" target="This" EventUserTag="itemusingplayer" condition="-15" oneshot="true" disabledeltatime="true">
+        <Conditional Condition="lte 1" />
+        <TriggerEvent identifier="tsm_openblindbox_lm" />
+        <particleemitter particle="tsm_confettifall" particleamount="20" emitinterval="1000" velocitymin="0" velocitymax="50" anglemin="0" anglemax="180" scalemin="2" scalemax="3" />
+        <particleemitter particle="tsm_confettifall" particleamount="20" emitinterval="1000" velocitymin="0" velocitymax="50" anglemin="0" anglemax="180" scalemin="2" scalemax="3" />
+        <Explosion range="500.0" force="5" shockwave="false" smoke="false" flames="false" flash="false" sparks="true" underwaterbubble="true" camerashake="50" />
+        <Sound file="%ModDir%/items/containers/Box_drop_lv1.ogg" range="5000" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <RangedWeapon />
+    <ItemContainer capacity="1" canbeselected="false" hideitems="true" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
+      <!--容器图标-->
+      <SlotIcon texture="%ModDir%/items/weapons/ui.png" sourcerect="1169,335,57,36" />
+      <!--权限卡解锁-->
+      <Containable items="tsm_mh_licences" excludeditems="none">
+        <StatusEffect type="OnContaining" targettype="This" condition="-15" drawinventory="false">
+          <Conditional Condition="gt 1" />
+          <Sound file="%ModDir%/items/containers/Box_Rollx.ogg" range="5000" loop="false" />
+          <Explosion range="200.0" force="0.3" shockwave="false" smoke="false" flames="false" flash="false" sparks="true" underwaterbubble="true" camerashake="5" />
+        </StatusEffect>
+      </Containable>
+    </ItemContainer>
+  </Item>
+  <Item name="反抗军武器盲盒" identifier="tsm_fkj_lockbox" subcategory="tsm_bags" tags="crate,securecrate,bigitem" category="Equipment" fireproof="true" scale="0.2" impactsoundtag="impact_metal_heavy">
+    <InventoryIcon texture="%ModDir%/items/containers/blindbox.png" sourcerect="0,598,775,242" />
+    <Sprite texture="%ModDir%/items/containers/blindbox.png" depth="0.55" sourcerect="0,598,775,242" origin="0.5,0.5" />
+    <Price baseprice="2500" displaynonempty="true">
+      <Price storeidentifier="merchantarmory" minamount="1" maxamount="2" />
+      <Price storeidentifier="merchantcity" minamount="1" maxamount="2" />
+      <Price storeidentifier="merchantresearch" minamount="1" maxamount="2" />
+      <Reputation faction="separatists" min="0" />
+    </Price>
+    <Body width="750" height="220" density="30" />
+    <Holdable slots="LeftHand" controlpose="true" holdpos="2,25" handle1="48,28" handle2="48,28" aimable="false" holdangle="-15" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.2" setvalue="true" />
+      <StatusEffect type="OnUse" target="This" EventUserTag="itemusingplayer" condition="-15" oneshot="true" disabledeltatime="true">
+        <Conditional Condition="lte 1" />
+        <TriggerEvent identifier="tsm_openblindbox_fkj" />
+        <particleemitter particle="tsm_confettifall" particleamount="20" emitinterval="1000" velocitymin="0" velocitymax="50" anglemin="0" anglemax="180" scalemin="2" scalemax="3" />
+        <particleemitter particle="tsm_confettifall" particleamount="20" emitinterval="1000" velocitymin="0" velocitymax="50" anglemin="0" anglemax="180" scalemin="2" scalemax="3" />
+        <Explosion range="500.0" force="5" shockwave="false" smoke="false" flames="false" flash="false" sparks="true" underwaterbubble="true" camerashake="50" />
+        <Sound file="%ModDir%/items/containers/Box_drop_lv1.ogg" range="5000" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <RangedWeapon />
+    <ItemContainer capacity="1" canbeselected="false" hideitems="true" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
+      <!--容器图标-->
+      <SlotIcon texture="%ModDir%/items/weapons/ui.png" sourcerect="1169,335,57,36" />
+      <!--权限卡解锁-->
+      <Containable items="tsm_mh_licences" excludeditems="none">
+        <StatusEffect type="OnContaining" targettype="This" condition="-15" drawinventory="false">
+          <Conditional Condition="gt 1" />
+          <Sound file="%ModDir%/items/containers/Box_Rollx.ogg" range="5000" loop="false" />
+          <Explosion range="200.0" force="0.3" shockwave="false" smoke="false" flames="false" flash="false" sparks="true" underwaterbubble="true" camerashake="5" />
+        </StatusEffect>
+      </Containable>
+    </ItemContainer>
+  </Item>
+  <Item name="奇迹之海武器盲盒" identifier="tsm_tsm_lockbox" subcategory="tsm_bags" tags="crate,securecrate,bigitem" category="Equipment" fireproof="true" scale="0.2" impactsoundtag="impact_metal_heavy">
+    <InventoryIcon texture="%ModDir%/items/containers/blindbox.png" sourcerect="0,0,775,242" />
+    <Sprite texture="%ModDir%/items/containers/blindbox.png" depth="0.55" sourcerect="0,0,775,242" origin="0.5,0.5" />
+    <Price baseprice="2500" displaynonempty="true">
+      <Price storeidentifier="merchantarmory" minamount="1" maxamount="2" />
+      <Price storeidentifier="merchantcity" minamount="1" maxamount="2" />
+      <Price storeidentifier="merchantresearch" minamount="1" maxamount="2" />
+      <Reputation faction="tsm" min="0" />
+    </Price>
+    <Body width="750" height="220" density="30" />
+    <Holdable slots="LeftHand" controlpose="true" holdpos="2,25" handle1="48,28" handle2="48,28" aimable="false" holdangle="-15" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.2" setvalue="true" />
+      <StatusEffect type="OnUse" target="This" EventUserTag="itemusingplayer" condition="-15" oneshot="true" disabledeltatime="true">
+        <Conditional Condition="lte 1" />
+        <TriggerEvent identifier="tsm_openblindbox_tsm" />
+        <particleemitter particle="tsm_confettifall" particleamount="20" emitinterval="1000" velocitymin="0" velocitymax="50" anglemin="0" anglemax="180" scalemin="2" scalemax="3" />
+        <particleemitter particle="tsm_confettifall" particleamount="20" emitinterval="1000" velocitymin="0" velocitymax="50" anglemin="0" anglemax="180" scalemin="2" scalemax="3" />
+        <Explosion range="500.0" force="5" shockwave="false" smoke="false" flames="false" flash="false" sparks="true" underwaterbubble="true" camerashake="50" />
+        <Sound file="%ModDir%/items/containers/Box_drop_lv1.ogg" range="5000" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </Holdable>
+    <RangedWeapon />
+    <ItemContainer capacity="1" canbeselected="false" hideitems="true" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
+      <!--容器图标-->
+      <SlotIcon texture="%ModDir%/items/weapons/ui.png" sourcerect="1169,335,57,36" />
+      <!--权限卡解锁-->
+      <Containable items="tsm_mh_licences" excludeditems="none">
+        <StatusEffect type="OnContaining" targettype="This" condition="-15" drawinventory="false">
+          <Conditional Condition="gt 1" />
+          <Sound file="%ModDir%/items/containers/Box_Rollx.ogg" range="5000" loop="false" />
+          <Explosion range="200.0" force="0.3" shockwave="false" smoke="false" flames="false" flash="false" sparks="true" underwaterbubble="true" camerashake="5" />
+        </StatusEffect>
+      </Containable>
+    </ItemContainer>
+  </Item>
+  <Item name="购物车" identifier="tsm_trolley" tags="container" allowattachitems="false" texturescale="1.0,1.0" scale="0.4" category="Equipment" canflipy="false">
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="weapons" level="25" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="rubber" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/containers/trolley.png" sourcerect="789,113,382,351" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/trolley.png" sourcerect="789,113,382,351" depth="0.5" origin="0.5,0.5" />
+    <ContainedSprite name="trolley" allowedcontainertags="depthchargeammosource" texture="%ModDir%/items/containers/trolley.png" sourcerect="504,113,331,351" depth="0.50" origin="0.5,0.5" />
+    <Body width="382" height="351" density="25" />
+    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Select" PickingTime="1.0" attachable="true" holdpos="100,-65" handle1="-130,110" handle2="-130,110" aimable="false" holdangle="3" msg="ItemMsgPickUpSelect">
+      <!-- slow down the character when holding the item -->
+      <StatValue stattype="MovementSpeed" value="-0.3" />
+    </Holdable>
+    <Controller UserPos="0,90" direction="Right" canbeselected="true" AllowSelectingWhenSelectedByBot="false" AllowSelectingWhenSelectedByOther="false" selectkey="Use" drawuserbehind="true" forceusertostayattached="true" msg="itemmsggoinside">
+      <limbposition limb="Head" position="120,30" />
+      <limbposition limb="Torso" position="130,-100" />
+      <limbposition limb="Waist" position="100,-120" />
+      <limbposition limb="RightLeg" position="300,-155" />
+      <limbposition limb="LeftLeg" position="300,-155" />
+      <limbposition limb="RightFoot" position="330,-100" />
+      <limbposition limb="LeftFoot" position="330,-100" />
+      <limbposition limb="RightHand" position="155,-120" />
+      <limbposition limb="LeftHand" position="155,-120" />
+    </Controller>
+    <ItemContainer capacity="1" selectkey="ToggleInventory" canbeselected="true" movableframe="true" hideitems="false" itempos="225,-200" iteminterval="0,60" itemsperrow="4" slotsperrow="2" scale="0.2" keepopenwhenequipped="true" showcontainedstateindicator="true" containedspritedepths="0.81,0.82,0.83,0.84,0.85,0.86">
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="1344,1129,102,57" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="1221,1137,73,41" origin="0.5,0.5" />
+      <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1344,1129,102,57" origin="0.5,0.5" />
+      <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="1221,1137,73,41" origin="0.5,0.5" />
+      <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="1344,1129,102,57" origin="0.5,0.5" />
+      <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="1221,1137,73,41" origin="0.5,0.5" />
+      <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/ui.png" sourcerect="1344,1129,102,57" origin="0.5,0.5" />
+      <SlotIcon slotindex="7" texture="%ModDir%/items/weapons/ui.png" sourcerect="765,733,43,44" origin="0.5,0.5" />
+      <Containable items="duffelbag,ammobox" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="securecrate,mobilecontainer,crate,ammobox" hide="false" excludeditems="duffelbag"/>
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="duffelbag,ammobox" hide="false" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="securecrate,mobilecontainer,crate,ammobox" hide="false" excludeditems="duffelbag"/>
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="duffelbag,ammobox" hide="false" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="securecrate,mobilecontainer,crate,ammobox" hide="false" excludeditems="duffelbag">
+        </Containable>
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="duffelbag,ammobox" hide="false" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="light" hide="false" />
+      </SubContainer>
+    </ItemContainer>
+  </Item>
+  <Item name="垃圾桶" identifier="tsm_trashcan" tags="trashcan" texturescale="1.0,1.0" scale="0.3" category="Machine" AllowStealingContainedItems="true">
+    <Price baseprice="111">
+      <Price storeidentifier="merchantoutpost" minavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="2" />
+      <Price storeidentifier="merchantresearch" minavailable="2" />
+      <Price storeidentifier="merchantmilitary" minavailable="2" />
+      <Price storeidentifier="merchantmine" minavailable="2" />
+    </Price>
+    <Deconstruct time="5">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="5">
+      <RequiredItem identifier="steel" />
+      <RequiredItem identifier="plastic" />
+    </Fabricate>
+    <sprite texture="%ModDir%/items/containers/trashcan.png" sourcerect="379,195,209,229" depth="0.85" premultiplyalpha="false" origin="0.5,0.5" />
+    <DecorativeSprite texture="%ModDir%/items/containers/trashcan.png" sourcerect="379,195,209,229" depth="0.845" origin="0.5,0.5">
+      <Conditional HasStatusTag="neq opened" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/items/containers/trashcan.png" sourcerect="85,96,203,328" depth="0.84" origin="0.5,0.65">
+      <Conditional HasStatusTag="opened" />
+    </DecorativeSprite>
+    <Controller canbeselected="true" selectkey="Select" hidehud="false" drawuserbehind="false" noninteractablewhenflippedy="false" allowingameediting="false" drawhudwhenequipped="false" comparison="And">
+      <StatusEffect type="OnActive" target="This" tags="opened" duration="0.1" />
+      <StatusEffect type="OnActive" target="This" targetitemcomponent="ItemComponent" IsActive="true" setvalue="true" />
+      <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
+    </Controller>
+    <Body height="209" width="250" density="23" />
+    <Holdable selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="itemmsgforceopencrowbar" PickingTime="5.0" aimpos="65,-10" handle1="0,0" attachable="true" aimable="true">
+      <RequiredItem tag="crowbaritem" type="Equipped" />
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.8" setvalue="true" />
+      <StatusEffect type="Always" target="This" disabledeltatime="true" stackable="false" setvalue="true" condition="100" allowwhenbroken="true">
+        <Conditional attached="false" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This">
+        <DropContainedItems />
+      </StatusEffect>
+    </Holdable>
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.5,0.5" anchor="Center" style="ItemUI" />
+    </ItemContainer>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+      <GuiFrame relativesize="0.15,0.1" anchor="CenterLeft" absoluteoffset="20,20" style="ItemUI" />
+      <Button text="滚出去">
+        <StatusEffect type="OnUse" targettype="Contained" disabledeltatime="true">
+          <Sound file="%ModDir%/items/containers/trashcan.ogg" type="OnUse" range="500" />
+          <Remove />
+        </StatusEffect>
+      </Button>
+    </CustomInterface>
+  </Item>
+  <!-- 快拆折叠钢柜 -->
+  <Item name="快拆折叠钢柜" identifier="tsm_qc_folding_cabinet" subcategory="tsm_containers" category="Machine"
+        tags="bigitem,container,tsm_qc_folding_cabinet"
+        scale="0.22" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+    <Deconstruct time="10">
+      <Item identifier="steel" amount="2" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="25">
+      <RequiredSkill identifier="mechanical" level="30" />
+      <RequiredItem identifier="steel" amount="4" />
+      <RequiredItem identifier="plastic" amount="2" />
+      <RequiredItem identifier="rubber" amount="2" />
+    </Fabricate>
+    <Price baseprice="420">
+      <Price storeidentifier="merchantoutpost" multiplier="1" minavailable="1" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="2" />
+      <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.2" minavailable="1" />
+      <Price storeidentifier="merchantmine" multiplier="1" minavailable="2" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/weapon box.png" sourcerect="347,370,609,528" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="347,370,609,528" origin="0.5,0.5" depth="0.7" />
+    <Body width="600" height="515" density="30" />
+    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use" controlpose="true" SpriteDepthWhenDropped="0.7"
+              attachable="true" AttachesToFloor="true" DisallowAttachingOverTags="container,planter"
+              PickingTime="2.0" holdpos="0,-40" handle1="-100,120" handle2="100,120" holdangle="0"
+              aimable="true" aimpos="60,-20" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2" />
+    </Holdable>
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true"
+                   keepopenwhenequipped="false" movableframe="true" showcontainedstateindicator="true"
+                   msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.25,0.45" anchor="Center" style="ItemUI" />
+      <Containable items="smallitem,mediumitem" excludedidentifiers="mobilecontainer" />
+      <SubContainer capacity="3" maxstacksize="1">
+        <SlotIcon texture="Content/UI/CommandUIAtlas.png" sourcerect="639,926,128,80" origin="0.5,0.5" />
+        <Containable items="mobilecontainer" />
+      </SubContainer>
+    </ItemContainer>
+  </Item>
+
+  <!-- 快拆弹药收纳箱（白色） -->
+  <Item name="快拆弹药收纳箱（白色）" identifier="tsm_qc_ammo_box_white" subcategory="tsm_containers" category="Machine"
+        tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box"
+        scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="18">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="plastic" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Price baseprice="300">
+      <Price storeidentifier="merchantoutpost" multiplier="1" minavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.2" minavailable="2" />
+      <Price storeidentifier="merchantmine" multiplier="1" minavailable="3" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/weapon box.png" sourcerect="1291,359,289,194" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1912,390,274,166" origin="0.5,0.5" depth="0.7" />
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1291,359,289,194" origin="0.5,0.56701" depth="0.69">
+      <Conditional HasStatusTag="neq opened" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1648,390,538,166" origin="0.745353,0.5" depth="0.69">
+      <Conditional HasStatusTag="opened" />
+    </DecorativeSprite>
+    <Controller canbeselected="true" selectkey="Select" InheritParentIsActive="false" hidehud="false" drawuserbehind="false" allowingameediting="false" drawhudwhenequipped="false">
+      <StatusEffect type="OnActive" target="This">
+        <Conditional HasStatusTag="neq opened" />
+        <Sound file="%ModDir%/items/containers/弹药箱打开.ogg" volume="1" range="400" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" tags="opened" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
+    </Controller>
+    <Body width="280" height="170" density="55" />
+    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7"
+              attachable="true" PickingTime="1.2" holdpos="10,-80" handle1="0,97" holdangle="0"
+              aimable="true" aimpos="55,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+      <StatValue stattype="MovementSpeed" value="-0.05" />
+    </Holdable>
+    <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true"
+                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
+                   msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
+    </ItemContainer>
+  </Item>
+
+  <!-- 快拆弹药收纳箱（棕色） -->
+  <Item name="快拆弹药收纳箱（棕色）" identifier="tsm_qc_ammo_box_brown" subcategory="tsm_containers" category="Machine"
+        tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box"
+        scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="18">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="plastic" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Price baseprice="300">
+      <Price storeidentifier="merchantoutpost" multiplier="1" minavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.2" minavailable="2" />
+      <Price storeidentifier="merchantmine" multiplier="1" minavailable="3" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/weapon box.png" sourcerect="1291,654,289,194" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1912,682,274,166" origin="0.5,0.5" depth="0.7" />
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1291,654,289,194" origin="0.5,0.56701" depth="0.69">
+      <Conditional HasStatusTag="neq opened" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1648,682,538,166" origin="0.745353,0.5" depth="0.69">
+      <Conditional HasStatusTag="opened" />
+    </DecorativeSprite>
+    <Controller canbeselected="true" selectkey="Select" InheritParentIsActive="false" hidehud="false" drawuserbehind="false" allowingameediting="false" drawhudwhenequipped="false">
+      <StatusEffect type="OnActive" target="This">
+        <Conditional HasStatusTag="neq opened" />
+        <Sound file="%ModDir%/items/containers/弹药箱打开.ogg" volume="1" range="400" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" tags="opened" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
+    </Controller>
+    <Body width="280" height="170" density="55" />
+    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7"
+              attachable="true" PickingTime="1.2" holdpos="10,-80" handle1="0,97" holdangle="0"
+              aimable="true" aimpos="55,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+      <StatValue stattype="MovementSpeed" value="-0.05" />
+    </Holdable>
+    <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true"
+                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
+                   msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
+    </ItemContainer>
+  </Item>
+
+  <!-- 快拆弹药收纳箱（蓝色） -->
+  <Item name="快拆弹药收纳箱（蓝色）" identifier="tsm_qc_ammo_box_blue" subcategory="tsm_containers" category="Machine"
+        tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box"
+        scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="18">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="plastic" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Price baseprice="300">
+      <Price storeidentifier="merchantoutpost" multiplier="1" minavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.2" minavailable="2" />
+      <Price storeidentifier="merchantmine" multiplier="1" minavailable="3" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/weapon box.png" sourcerect="1291,1011,289,194" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1912,1039,274,166" origin="0.5,0.5" depth="0.7" />
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1291,1011,289,194" origin="0.5,0.56701" depth="0.69">
+      <Conditional HasStatusTag="neq opened" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1648,1039,538,166" origin="0.745353,0.5" depth="0.69">
+      <Conditional HasStatusTag="opened" />
+    </DecorativeSprite>
+    <Controller canbeselected="true" selectkey="Select" InheritParentIsActive="false" hidehud="false" drawuserbehind="false" allowingameediting="false" drawhudwhenequipped="false">
+      <StatusEffect type="OnActive" target="This">
+        <Conditional HasStatusTag="neq opened" />
+        <Sound file="%ModDir%/items/containers/弹药箱打开.ogg" volume="1" range="400" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" tags="opened" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
+    </Controller>
+    <Body width="280" height="170" density="55" />
+    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7"
+              attachable="true" PickingTime="1.2" holdpos="10,-80" handle1="0,97" holdangle="0"
+              aimable="true" aimpos="55,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+      <StatValue stattype="MovementSpeed" value="-0.05" />
+    </Holdable>
+    <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true"
+                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
+                   msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
+    </ItemContainer>
+  </Item>
+
+  <!-- 快拆武器配件收纳箱 -->
+  <Item name="快拆武器配件收纳箱" identifier="tsm_qc_parts_box" subcategory="tsm_containers" category="Machine"
+        tags="mediumitem,mobilecontainer,container,tsm_qc_parts_box"
+        scale="0.25" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_light">
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="15">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="plastic" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Price baseprice="220">
+      <Price storeidentifier="merchantoutpost" multiplier="1" minavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.2" minavailable="2" />
+      <Price storeidentifier="merchantmine" multiplier="1" minavailable="3" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/weapon box.png" sourcerect="198,1942,444,174" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="686,1992,444,124" origin="0.5,0.298387" depth="0.7" />
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="198,1942,444,174" origin="0.5,0.5" depth="0.69">
+      <Conditional HasStatusTag="neq opened" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="686,1752,444,364" origin="0.5,0.760989" depth="0.69">
+      <Conditional HasStatusTag="opened" />
+    </DecorativeSprite>
+    <Controller canbeselected="true" selectkey="Select" InheritParentIsActive="false" hidehud="false" drawuserbehind="false" allowingameediting="false" drawhudwhenequipped="false">
+      <StatusEffect type="OnActive" target="This">
+        <Conditional HasStatusTag="neq opened" />
+        <Sound file="%ModDir%/items/containers/配件箱打开.ogg" volume="1" range="400" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" tags="opened" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
+    </Controller>
+    <Body width="430" height="165" density="20" />
+    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7"
+              attachable="true" PickingTime="1.2" holdpos="10,-20" handle1="0,30" holdangle="-5"
+              aimable="true" aimpos="70,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+      <StatValue stattype="MovementSpeed" value="-0.03" />
+    </Holdable>
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true"
+                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
+                   msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.25,0.35" anchor="Center" style="ItemUI" />
+      <Containable items="smallitem" />
+    </ItemContainer>
+  </Item>
+
+  <!-- 快拆枪械收纳箱 -->
+  <Item name="快拆枪械收纳箱" identifier="tsm_qc_weapon_box" subcategory="tsm_containers" category="Machine"
+        tags="mediumitem,mobilecontainer,mountableweapon,container,tsm_qc_weapon_box"
+        scale="0.22" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+    <Deconstruct time="10">
+      <Item identifier="steel" amount="2" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="20">
+      <RequiredSkill identifier="mechanical" level="30" />
+      <RequiredItem identifier="steel" amount="3" />
+      <RequiredItem identifier="plastic" amount="2" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Price baseprice="350">
+      <Price storeidentifier="merchantoutpost" multiplier="1" minavailable="1" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="2" />
+      <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.2" minavailable="2" />
+      <Price storeidentifier="merchantmine" multiplier="1" minavailable="2" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/weapon box.png" sourcerect="200,1455,728,193" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="991,1541,718,104" origin="0.5,0.072115" depth="0.7" />
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="200,1455,728,193" origin="0.5,0.73057" depth="0.69">
+      <Conditional HasStatusTag="opened" />
+    </DecorativeSprite>
+    <Controller canbeselected="true" selectkey="Select" InheritParentIsActive="false" hidehud="false" drawuserbehind="false" allowingameediting="false" drawhudwhenequipped="false">
+      <StatusEffect type="OnActive" target="This">
+        <Conditional HasStatusTag="neq opened" />
+        <Sound file="%ModDir%/items/containers/武器箱打开.ogg" volume="1" range="400" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" tags="opened" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
+    </Controller>
+    <Body width="715" height="185" density="25" />
+    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use" controlpose="true" SpriteDepthWhenDropped="0.7"
+              attachable="true" PickingTime="1.5" holdpos="0,-20" handle1="-150,20" handle2="150,20" holdangle="0"
+              aimable="true" aimpos="100,-20" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+      <StatValue stattype="MovementSpeed" value="-0.1" />
+    </Holdable>
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true"
+                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
+                   msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <Containable items="gun,gunsmith,mountableweapon" excludedidentifiers="tsm_qc_weapon_box" />
+    </ItemContainer>
+  </Item>
+
+  <!-- 快拆装备收纳箱 -->
+  <Item name="快拆装备收纳箱" identifier="tsm_qc_armor_box" subcategory="tsm_containers" category="Machine"
+        tags="mediumitem,mobilecontainer,container,tsm_qc_armor_box"
+        scale="0.22" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+    <Deconstruct time="10">
+      <Item identifier="steel" amount="2" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="18">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="steel" amount="3" />
+      <RequiredItem identifier="plastic" amount="2" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Price baseprice="320">
+      <Price storeidentifier="merchantoutpost" multiplier="1" minavailable="1" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="2" />
+      <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.2" minavailable="2" />
+      <Price storeidentifier="merchantmine" multiplier="1" minavailable="2" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/containers/weapon box.png" sourcerect="1903,1428,729,255" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1906,2132,729,225" origin="0.5,0.433333" depth="0.7" />
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1903,1428,729,255" origin="0.5,0.5" depth="0.69">
+      <Conditional HasStatusTag="neq opened" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="1906,1832,729,525" origin="0.5,0.757143" depth="0.69">
+      <Conditional HasStatusTag="opened" />
+    </DecorativeSprite>
+    <Controller canbeselected="true" selectkey="Select" InheritParentIsActive="false" hidehud="false" drawuserbehind="false" allowingameediting="false" drawhudwhenequipped="false">
+      <StatusEffect type="OnActive" target="This">
+        <Conditional HasStatusTag="neq opened" />
+        <Sound file="%ModDir%/items/containers/装备箱打开.ogg" volume="1" range="400" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" tags="opened" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
+    </Controller>
+    <Body width="715" height="245" density="25" />
+    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use" controlpose="true" SpriteDepthWhenDropped="0.7"
+              attachable="true" PickingTime="1.5" holdpos="0,-70" handle1="-150,30" handle2="150,30" holdangle="0"
+              aimable="true" aimpos="100,-20" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+      <StatValue stattype="MovementSpeed" value="-0.1" />
+    </Holdable>
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true"
+                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
+                   msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <Containable items="clothing,vest,helmet,tsm_clothing" />
+    </ItemContainer>
+  </Item>
+</Items>

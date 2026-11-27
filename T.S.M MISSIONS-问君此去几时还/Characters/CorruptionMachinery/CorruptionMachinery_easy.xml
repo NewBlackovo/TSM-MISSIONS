@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Charactervariant inherit="Corruptionmachinery" speciesname="Corruptionmachinery_easy" speciestranslationoverride="Corruptionmachinery">
+  <health vitality="4550" />
+</Charactervariant>
