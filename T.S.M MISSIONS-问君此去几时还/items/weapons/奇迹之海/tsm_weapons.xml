@@ -1519,6 +1519,10 @@
             <StatusEffect type="OnInserted" target="This" setvalue="true" condition="50" />
             <StatusEffect type="OnRemoved" target="This" setvalue="true" condition="100" />
           </Containable>
+          <Containable items="tsm_qbz191_skins_witch" hide="false" setactive="true" itempos="-3,3">
+            <StatusEffect type="OnInserted" target="This" setvalue="true" condition="50" />
+            <StatusEffect type="OnRemoved" target="This" setvalue="true" condition="100" />
+          </Containable>
           <Containable items="tsm_qbz191_skins" hide="false" setactive="true">
             <StatusEffect type="OnInserted" target="This" setvalue="true" condition="50" />
             <StatusEffect type="OnRemoved" target="This" setvalue="true" condition="100" />

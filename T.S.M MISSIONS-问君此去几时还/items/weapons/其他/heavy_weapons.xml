@@ -291,6 +291,10 @@
             <StatusEffect type="OnRemoved" target="This" setvalue="true" condition="100" />
             <Containable items="tsm_mg42_skins" hide="false" setactive="true" itempos="0,0" />
           </Containable>
+          <Containable items="tsm_mg42_skins_009" hide="false" setactive="true" itempos="-3,6">
+            <StatusEffect type="OnInserted" target="This" setvalue="true" condition="50" />
+            <StatusEffect type="OnRemoved" target="This" setvalue="true" condition="100" />
+          </Containable>
           <Containable items="tsm_mg42_skins" hide="false" setactive="true" itempos="4,4">
             <StatusEffect type="OnInserted" target="This" setvalue="true" condition="50" />
             <StatusEffect type="OnRemoved" target="This" setvalue="true" condition="100" />

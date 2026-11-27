@@ -4758,6 +4758,8 @@
         </SubContainer>
         <SubContainer capacity="1" maxstacksize="1">
           <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+          <Containable items="tsm_561a_skins_t044y" hide="false" itempos="0,2" setactive="true">
+          </Containable>
           <Containable items="tsm_561a_skins" hide="false" itempos="0,0" setactive="true">
           
         </Containable>
