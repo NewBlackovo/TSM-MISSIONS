@@ -1328,7 +1328,7 @@
         <ParticleEmitter particle="ammotrailwater" copyentityangle="true" anglemin="0" anglemax="0" particleamount="10" velocitymin="-10" velocitymax="-100" scalemin="0.5" scalemax="1" />
       </StatusEffect>
       <StatusEffect type="OnNotContained" target="This" stackable="false">
-        <Sound file="%ModDir%/Characters/AlbinismMoloch/eyi_xdq.ogg" type="OnUse" range="1500" />
+        <Sound file="%ModDir%/Characters/AlbinismMoloch/eyi_xdq.ogg" range="1500" />
       </StatusEffect>
       <StatusEffect type="OnImpact" target="UseTarget">
         <Conditional entitytype="eq Structure" />
@@ -3013,7 +3013,7 @@
         <ParticleEmitter particle="ammotrailwater" copyentityangle="true" anglemin="0" anglemax="0" particleamount="10" velocitymin="-10" velocitymax="-100" scalemin="0.5" scalemax="1" />
       </StatusEffect>
       <StatusEffect type="OnNotContained" target="This" stackable="false" delay="3">
-        <Sound file="%ModDir%/Characters/war/sight/登陆舱打开.ogg" type="OnUse" range="1500" />
+        <Sound file="%ModDir%/Characters/war/sight/登陆舱打开.ogg" range="1500" />
       </StatusEffect>
       <StatusEffect type="OnImpact" target="UseTarget">
         <Conditional entitytype="eq Structure" />
@@ -3047,7 +3047,7 @@
         <ParticleEmitter particle="ammotrailwater" copyentityangle="true" anglemin="0" anglemax="0" particleamount="10" velocitymin="-10" velocitymax="-100" scalemin="0.5" scalemax="1" />
       </StatusEffect>
       <StatusEffect type="OnNotContained" target="This" stackable="false" delay="3">
-        <Sound file="%ModDir%/Characters/war/sight/登陆舱打开.ogg" type="OnUse" range="1500" />
+        <Sound file="%ModDir%/Characters/war/sight/登陆舱打开.ogg" range="1500" />
       </StatusEffect>
       <StatusEffect type="OnImpact" target="UseTarget">
         <Conditional entitytype="eq Structure" />
@@ -3082,7 +3082,7 @@
         <ParticleEmitter particle="ammotrailwater" copyentityangle="true" anglemin="0" anglemax="0" particleamount="10" velocitymin="-10" velocitymax="-100" scalemin="0.5" scalemax="1" />
       </StatusEffect>
       <StatusEffect type="OnNotContained" target="This" stackable="false" delay="3">
-        <Sound file="%ModDir%/Characters/war/sight/登陆舱打开.ogg" type="OnUse" range="1500" />
+        <Sound file="%ModDir%/Characters/war/sight/登陆舱打开.ogg" range="1500" />
       </StatusEffect>
       <StatusEffect type="OnImpact" target="UseTarget">
         <Conditional entitytype="eq Structure" />

@@ -1,8 +1,8 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Charactervariant inherit="deadnoughtshell" speciesname="deadnoughtshell_easy" speciestranslationoverride="deadnoughtshell" >
   <StatusEffect type="OnDeath" target="This" targetlimb="Head">
-    <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" type="OnBroken" range="3000" selectionmode="All" />
-    <sound file="Content/Items/Weapons/ExplosionDebris1.ogg" type="OnBroken" range="3000" />
+    <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" range="3000" selectionmode="All" />
+    <sound file="Content/Items/Weapons/ExplosionDebris1.ogg" range="3000" />
     <Explosion range="700.0" structuredamage="250" stun="1" force="20.0" severlimbsprobability="0.5">
       <Affliction identifier="burn" strength="90" />
       <Affliction identifier="explosiondamage" strength="42" />

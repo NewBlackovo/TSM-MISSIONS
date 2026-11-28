@@ -14,8 +14,8 @@
     <Affliction identifier="internaldamage" strength="0.1" />
   </StatusEffect>
   <StatusEffect type="OnDeath" target="This" targetlimb="Head">
-    <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" type="OnBroken" range="3000" selectionmode="All" />
-    <sound file="Content/Items/Weapons/ExplosionDebris1.ogg" type="OnBroken" range="3000" />
+    <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" range="3000" selectionmode="All" />
+    <sound file="Content/Items/Weapons/ExplosionDebris1.ogg" range="3000" />
     <Explosion range="700.0" structuredamage="500" stun="3" force="20.0" severlimbsprobability="0.5">
       <Affliction identifier="burn" strength="150" />
       <Affliction identifier="explosiondamage" strength="75" />

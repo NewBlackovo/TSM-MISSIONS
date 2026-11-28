@@ -34,9 +34,9 @@
     <Affliction identifier="concealed" amount="1" />
   </StatusEffect-->
   <StatusEffect type="OnDeath" target="This" targetlimb="Head">
-    <sound file="Content/Items/Weapons/ExplosionSmall1.ogg" type="OnBroken" range="1000" selectionmode="All" volume="0.5" />
-    <sound file="Content/Items/Weapons/ExplosionSmall2.ogg" type="OnBroken" range="1000" volume="0.5" />
-    <sound file="Content/Items/Weapons/ExplosionSmall3.ogg" type="OnBroken" range="1000" volume="0.5" />
+    <sound file="Content/Items/Weapons/ExplosionSmall1.ogg" range="1000" selectionmode="All" volume="0.5" />
+    <sound file="Content/Items/Weapons/ExplosionSmall2.ogg" range="1000" volume="0.5" />
+    <sound file="Content/Items/Weapons/ExplosionSmall3.ogg" range="1000" volume="0.5" />
     <Explosion range="200.0" structuredamage="200" itemdamage="75" smoke="false" flames="false" force="0" sparks="false" shockwave="true" underwaterbubble="false" camerashake="0" flash="false" playtinnitus="false">
       <Affliction identifier="stun" strength="1.0" />
       <Affliction identifier="acidburn" strength="60" />
