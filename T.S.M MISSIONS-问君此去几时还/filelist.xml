@@ -1,8 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="T.S.M MISSIONS-问君此去几时还" modversion="1.1.328" corepackage="False" steamworkshopid="2852411866" gameversion="1.15.30.0">
-  <!-- 1.15.30 起支持依赖声明：缺少 LuaCs 时游戏会提示，并把 LuaCs 自动排到本模组上方。TSM 的 Lua 与 CSharp 全部依赖它。
-       注意：1.13.5 及更早版本不认识 Dependency，会因此跳过整个模组；本模组只面向 1.15（Companion Update）。 -->
-  <Dependency identifier="luacs" names="LuaCsForBarotrauma" ids="2559634234" isoptional="false" order="Above" />
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="T.S.M MISSIONS-问君此去几时还" modversion="1.1.329" corepackage="False" steamworkshopid="2852411866" gameversion="1.15.33.2" AccentColor="{R:255 G:255 B:255 A:255}">
+  <Dependency identifier="luacs" names="LuaCsForBarotrauma" ids="2559634234" SteamAppIds="" isoptional="False" order="Above" />
   <Character file="%ModDir%/Characters/实验体/T044Y/T044Y.xml" />
   <Character file="%ModDir%/Characters/实验体/T044Y/T044Y_easy.xml" />
   <Character file="%ModDir%/Characters/实验体/大地鬼哭/embi_t044y.xml" />
@@ -171,13 +169,10 @@
   <Wreck file="%ModDir%/sub/日暮山-落幕小队.sub" />
   <Character file="%ModDir%/Characters/eyi/wendigo/wendigo.xml" />
   <Character file="%ModDir%/Characters/eyi/wendigo/yehuo/yehuo.xml" />
-  <EnemySubmarine file="%ModDir%/sub/ARS-运输.sub" />
-  <EnemySubmarine file="%ModDir%/sub/pirates_tsm_1.sub" />
+  <NonPlayerSubmarine file="%ModDir%/sub/ARS-运输.sub" />
+  <NonPlayerSubmarine file="%ModDir%/sub/pirates_tsm_1.sub" />
   <Submarine file="%ModDir%/九州武库升级路线wiki.sub" />
-  <OutpostModule file="%ModDir%/module/tsm_military_docking_1.sub" />
   <Wreck file="%ModDir%/sub/血色残骸.sub" />
-  <OutpostModule file="%ModDir%/module/tsm_city_docking_1.sub" />
-  <OutpostModule file="%ModDir%/module/tsm_mine_docking_1.sub" />
   <Character file="%ModDir%/Characters/eyi/eyichimeras/Eyichimeras.xml" />
   <Character file="%ModDir%/Characters/eyi/Eyimudraptor/Eyimudraptor.xml" />
   <Submarine file="%ModDir%/【TSM】重型火力支援舰 '关外'.sub" />
@@ -194,4 +189,7 @@
   <Item file="%ModDir%/TSMQuartermaster/Terminal.xml" />
   <RandomEvents file="%ModDir%/TSMQuartermaster/Services.xml" />
   <Item file="%ModDir%/items/misc/videoscreen.xml" />
+  <OutpostModule file="%ModDir%/module/tsm_city_docking_1.sub" />
+  <OutpostModule file="%ModDir%/module/tsm_military_docking_1.sub" />
+  <OutpostModule file="%ModDir%/module/tsm_mine_docking_1.sub" />
 </contentpackage>

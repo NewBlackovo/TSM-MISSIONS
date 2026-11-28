@@ -31,13 +31,13 @@ namespace TSM.WeaponAttachments
     internal static class Buttstroke
     {
         // ---- 可调参数 ----
-        public const float StunSeconds = 0.15f;   // 眩晕秒数（原版 stun affliction 的强度就是秒数）
-        public const float TargetForce = 20f;     // 推力
+        public const float StunSeconds = 0.5f;   // 眩晕秒数（原版 stun affliction 的强度就是秒数）
+        public const float TargetForce = 40f;     // 推力
         public const float Range = 200f;          // 攻击距离（像素，100 ≈ 1 米），从攻击者躯干算起（约一臂 + 一个身位）
         public const float HalfAngle = 70f;       // 攻击扇形的半角（度），以准星方向为中心
         public const float CloseRange = 70f;      // 贴身距离：这个范围内不看准星角度，只要求目标在身前
         public const float Cooldown = 0.8f;       // 每两下之间的短间隔（秒）
-        public const float ComboWindow = 6f;      // 连击计数窗口（秒），从这一轮第一下开始算
+        public const float ComboWindow = 5f;      // 连击计数窗口（秒），从这一轮第一下开始算
         public const int MinCombo = 3;            // 每轮最少几下进入长冷却
         public const int MaxCombo = 5;            // 每轮最多几下进入长冷却（每轮在 MinCombo~MaxCombo 之间随机）
         public const float LongCooldown = 15f;    // 长冷却（秒）
@@ -416,11 +416,16 @@ namespace TSM.WeaponAttachments
         // 想更用力就加大"向前偏移"；想更收敛就把角度和偏移一起调小。
         private static readonly (float Time, float Forward, float Up, float Angle)[] JabKeys =
         {
-            (0.00f,   0f, 0f,  0f),  // 原始持枪姿势
-            (0.06f,  -6f, 4f, 12f),  // 蓄力：略后撤，枪口微抬
-            (0.12f,  26f, 2f, 28f),  // 顶出：整枪向前，枪口上扬让枪托下沿前顶
-            (0.17f,  22f, 2f, 26f),  // 停顿一下，打击感
-            (0.30f,   0f, 0f,  0f),  // 收回
+          (0.00f,   0f,  0f,   0f),  // 原始持枪姿势
+              (0.09f,   0f, 22f,  15f),  // 起手：手开始上抬，枪口微翘
+              (0.20f,   2f, 44f,  60f),  // 上举：手到脸前，枪身立起来
+              (0.30f,   3f, 56f, 120f),  // 举过头顶，枪身翻过竖直
+              (0.38f,   4f, 60f, 162f),  // 蓄力顶点＝截图姿势：枪托朝前下，枪口朝上后
+              (0.45f,  34f, 48f, 146f),  // 前砸：整枪前送，枪托向下前方挥出
+              (0.49f,  42f, 44f, 140f),  // 砸实：最大前伸，枪托砸到身前
+              (0.53f,  38f, 43f, 138f),  // 停顿一瞬，打击感
+              (0.66f,  10f, 20f,  60f),  // 收枪回位
+              (0.78f,   0f,  0f,   0f),  // 还原
         };
         private static float JabDuration => JabKeys[^1].Time;
 
