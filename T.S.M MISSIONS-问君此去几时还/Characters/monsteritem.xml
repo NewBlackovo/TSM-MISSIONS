@@ -1658,7 +1658,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.5" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -1720,7 +1720,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.5" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -1778,7 +1778,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_0.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_0.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -1835,7 +1835,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.6" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -1894,7 +1894,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_4.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_4.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.4" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -1942,7 +1942,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_5_0.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_5_0.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="5" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -1997,7 +1997,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_5_0.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_5_0.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="5" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -2080,7 +2080,7 @@
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="60,-50" aimpos="65,-35" handle1="-260,30" handle2="25,-5" holdangle="-10" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.4" setvalue="true" />
       <StatusEffect type="OnSecondaryUse" target="this" stackable="false">
-        <sound file="%ModDir%/items/weapons/木卫二联盟/minigun_reload.ogg" type="OnUse" range="500.0" volume="0.6" loop="true" />
+        <sound file="%ModDir%/items/weapons/木卫二联盟/minigun_reload.ogg" range="500.0" volume="0.6" loop="true" />
       </StatusEffect>
     </Holdable>
     <RangedWeapon reload="0.08" weapondamagemodifier="1.2" penetration="0.15" holdtrigger="true" barrelpos="270,-20" spread="12" unskilledspread="55" combatPriority="90" drawhudwhenequipped="true" crosshairscale="0.4">
@@ -2113,7 +2113,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_5_0.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_5_0.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="5" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="5" stackable="false">
@@ -2251,7 +2251,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_4_7.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_4_7.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="4.7" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -2306,7 +2306,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_5_6.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_5_6.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="5.6" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -2362,7 +2362,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_3_0.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_3_0.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="3.0" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -2414,7 +2414,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_4.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_4.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.4" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -2468,7 +2468,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_4.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_4.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.4" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -2520,7 +2520,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_2.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_2.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.2" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -2574,7 +2574,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_2.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_2.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.2" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -2627,7 +2627,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_2.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_2.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.2" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">
@@ -2680,7 +2680,7 @@
         <Conditional Condition="lte 0" TargetContainedItem="true" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This" delay="0.1">
-        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_4.ogg" type="OnInserted" range="200.0" loop="false"/>
+        <sound file="%ModDir%/items/weapons/reload_ogg/reload_2_4.ogg" range="200.0" loop="false"/>
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This,Contained" delay="2.4" condition="100" setvalue="true" />
       <StatusEffect type="OnNotContained" target="This" delay="1" stackable="false">

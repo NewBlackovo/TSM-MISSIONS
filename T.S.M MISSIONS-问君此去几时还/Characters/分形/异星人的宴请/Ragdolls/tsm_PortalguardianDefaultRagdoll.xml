@@ -98,10 +98,10 @@
         <Explosion range="500.0" force="1" shockwave="true" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="6.0" />
         <SpawnItem identifier="guardianlaserprojectile" spawnposition="This" count="1" aimspread="0" rotationtype="Limb" rotation="90" />
         <ParticleEmitter particle="muzzleflashguardianlaser" anglemin="0" anglemax="360" particleamount="10" velocitymin="0" scalemultiplier="0.65,0.65" colormultiplier="255,255,255,255" scalemin="0.25" scalemax="0.25" />
-        <sound file="Content/Items/Weapons/WEAPONS_laserGunShot1.ogg" range="5000" type="OnUse" selectionmode="random" />
-        <sound file="Content/Items/Weapons/WEAPONS_laserGunShot2.ogg" range="5000" type="OnUse" selectionmode="random" />
-        <sound file="Content/Items/Weapons/WEAPONS_laserGunShot3.ogg" range="5000" type="OnUse" selectionmode="random" />
-        <sound file="Content/Items/Weapons/WEAPONS_laserGunShot4.ogg" range="5000" type="OnUse" selectionmode="random" />
+        <sound file="Content/Items/Weapons/WEAPONS_laserGunShot1.ogg" range="5000" selectionmode="random" />
+        <sound file="Content/Items/Weapons/WEAPONS_laserGunShot2.ogg" range="5000" selectionmode="random" />
+        <sound file="Content/Items/Weapons/WEAPONS_laserGunShot3.ogg" range="5000" selectionmode="random" />
+        <sound file="Content/Items/Weapons/WEAPONS_laserGunShot4.ogg" range="5000" selectionmode="random" />
       </StatusEffect>
     </attack>
     <lightsource castshadows="true" Color="255,255,255,200" Range="800" Scale="1" Offset="-160,0" Rotation="-90" Directional="True" Flicker="0.3" FlickerSpeed="100" PulseFrequency="0.2" PulseAmount="0.8" BlinkFrequency="0">
