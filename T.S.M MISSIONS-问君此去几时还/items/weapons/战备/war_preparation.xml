@@ -781,8 +781,8 @@
       </StatusEffect>
       <!--引爆-->
       <StatusEffect type="OnBroken" target="This">
-        <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" type="OnUse" range="10000" selectionmode="All" />
-        <sound file="Content/Items/Weapons/ExplosionDebris1.ogg" type="OnUse" range="10000" />
+        <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" range="10000" selectionmode="All" />
+        <sound file="Content/Items/Weapons/ExplosionDebris1.ogg" range="10000" />
         <Explosion range="250" structuredamage="40" ballastfloradamage="200" itemdamage="500" force="10" severlimbsprobability="5" decal="explosion" decalsize="0.7" screencolor="0,0,0,255" screencolorrange="500" screencolorduration="10" penetration="0.7">
           <Affliction identifier="explosiondamage" strength="160" />
           <Affliction identifier="burn" strength="80" />

@@ -51,7 +51,7 @@
           <Conditional condition="gt 0" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This">
-          <sound file="%ModDir%/items/weapons/木卫二联盟/gun_broken.ogg" type="OnUse" range="600.0" loop="false" />
+          <sound file="%ModDir%/items/weapons/木卫二联盟/gun_broken.ogg" range="600.0" loop="false" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3" stackable="false" />
         <StatusEffect type="OnUse" target="This">
@@ -1480,7 +1480,7 @@
           <Conditional condition="gt 0" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This">
-          <sound file="%ModDir%/items/weapons/木卫二联盟/gun_broken.ogg" type="OnUse" range="600.0" loop="false" />
+          <sound file="%ModDir%/items/weapons/木卫二联盟/gun_broken.ogg" range="600.0" loop="false" />
         </StatusEffect>
         <StatusEffect type="OnBroken" target="This" Condition="50" disabledeltatime="true" delay="3" stackable="false" />
         <StatusEffect type="OnUse" delay="0.5" target="This" forceplaysounds="true">
@@ -5717,7 +5717,7 @@
           <Conditional condition="eq 5" />
         </StatusEffect>
         <StatusEffect type="OnSecondaryUse" target="this" stackable="false">
-          <sound file="%ModDir%/items/weapons/木卫二联盟/minigun_reload.ogg" type="OnUse" range="500.0" volume="0.6" loop="true" />
+          <sound file="%ModDir%/items/weapons/木卫二联盟/minigun_reload.ogg" range="500.0" volume="0.6" loop="true" />
         </StatusEffect>
       </Holdable>
       <RangedWeapon reload="0.095" weapondamagemodifier="1.2" penetration="0.15" holdtrigger="true" barrelpos="270,-20" spread="35" unskilledspread="55" combatPriority="90" drawhudwhenequipped="true" crosshairscale="0.4">
