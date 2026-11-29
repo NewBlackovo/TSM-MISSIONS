@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <TalentTrees>
   <TalentTree jobidentifier="tsm_soldier">
-
     <SubTree identifier="tsm_soldier_final" type="primary">
       <TalentOptions requiredtalents="1" maxchosentalents="1">
         <ShowCaseTalent identifier="tsm_biye">

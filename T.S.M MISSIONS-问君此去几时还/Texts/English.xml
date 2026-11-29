@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <infotexts language="English" nowhitespace="false" translatedname="English">
   <faction.tsm>T.S.M</faction.tsm>
   <faction.tsm.description>The Teamwork Secrecy Mercyn Company has gradually evolved into a significant faction. With its wide-reaching influence and resources, the company's role has expanded beyond mere commercial operations, extending into the political and military realms of the deep-sea world, forming a powerful faction with a profound impact on deep-sea exploration and regional security.</faction.tsm.description>
@@ -29,7 +29,6 @@
   <locationchange.none.changeto.tsm_military>[previousname] has been incorporated into the defensive depth; Armed Division fortifications are under construction.</locationchange.none.changeto.tsm_military>
   <locationchange.none.changeto.tsm_military>Combat engineers have moved into [previousname] and begun building a forward base.</locationchange.none.changeto.tsm_military>
   <locationchange.none.changeto.tsm_military>The Armed Division has taken over [previousname]; the beacon station and gun emplacements will be completed this month.</locationchange.none.changeto.tsm_military>
-
   <!--过关文书-->
   <eventtext.unlockpathgeneric.nomoney.tsm>"No reputation, no money, no passage. Don't waste my time."</eventtext.unlockpathgeneric.nomoney.tsm>
   <eventtext.unlockpath.refusebribe.tsm>"Forget it. We're not going."</eventtext.unlockpath.refusebribe.tsm>
@@ -58,7 +57,6 @@
   <eventtext.unlockpathgreatsea.tsmo1.tsmc1>"Easy there. Think it over."\nHe pulls the form back.\n"I've spent years watching people trade their lives for money. First time I've seen someone pay to throw theirs away."</eventtext.unlockpathgreatsea.tsmo1.tsmc1>
   <eventtext.unlockpathgreatsea.tsmo1.nomoney>"Then don't go. Stay alive, and the money will come."</eventtext.unlockpathgreatsea.tsmo1.nomoney>
   <eventtext.unlockpathgreatsea.tsmo2.tsmc1>"A lot of people have stood where you're standing. All of them just as brave."\nHe settles back into his chair.\n"Most of them never came back."</eventtext.unlockpathgreatsea.tsmo2.tsmc1>
-
   <!--站点事件对话-->
   <tsm_difficult_choose>Difficulty Selection
     Easy: In non-bounty missions, the number and quality of monsters are reduced; some boss mechanics are simplified; enemies at abandoned sites retain only basic buffs, with no additional damage-boost or resistance buffs. No changes to route instances for now (to be updated in a future patch).
@@ -72,7 +70,6 @@
   <tsm_choose_no>Let Me Think Again</tsm_choose_no>
   <entityname.tsm_difficult_choose>Difficulty Selector</entityname.tsm_difficult_choose>
   <entitydescription.tsm_difficult_choose>Hold it, aim with the right mouse button, then press the left mouse button to change the difficulty.</entitydescription.tsm_difficult_choose>
-
   <!--Bounty dispatcher-->
   <tsm.bounty.intro>The bounty dispatcher glances up and slides a stack of contracts across the counter.\n\n"Bounty work, sorted by the difficulty you picked. Interested?"</tsm.bounty.intro>
   <tsm.bounty.accept>"Let's hear it."</tsm.bounty.accept>
@@ -81,7 +78,6 @@
   <tsm.bounty.rejected>"Suit yourself. Come back when you're ready."\nHe pulls the contracts back.</tsm.bounty.rejected>
   <tsm.bounty.goodluck.normal>"Picked these for Normal difficulty."\n"The job's been sent to your navigation system. Good luck."</tsm.bounty.goodluck.normal>
   <tsm.bounty.goodluck.easy>"Picked these for Easy difficulty."\n"The job's been sent to your navigation system. Good luck."</tsm.bounty.goodluck.easy>
-
   <!--降临派裴拉文-->
   <tsm.a8>Hey, dude, welcome to our outpost. We've been having some trouble lately, can I ask you a favor?</tsm.a8>
   <tsm.a81>Though he wears a clown mask, his flamboyant attire allows you to instantly recognize him as a bishop wanted by both the Coalition and TSM. Looking around, you decided to listen to what kind of favor he's going to ask.</tsm.a81>
@@ -94,14 +90,12 @@
   <tsm.a8d>While you're still in a daze, you hear from a walkie-talkie, "Empty the room, leave no one alive!"</tsm.a8d>
   <tsm.b8>Ignore him and leave.</tsm.b8>
   <tsm.lq>Getting the job done</tsm.lq>
-
   <!--黑船-->
   <tsm_opdeco_hrflyers_1.c1>While you were strolling leisurely, a person dressed as an Coalition soldier called out to you from behind</tsm_opdeco_hrflyers_1.c1>
   <tsm_opdeco_hrflyers_1.o1>Are you calling me? What's the matter?</tsm_opdeco_hrflyers_1.o1>
   <tsm_opdeco_hrflyers_1.o1.c1>We need to take your ship to the next station. If you can take us, we can pay you 5000 mk</tsm_opdeco_hrflyers_1.o1.c1>
   <tsm_opdeco_hrflyers_1.o2>Well... I need to ask my crew. If it's possible, we will call you when we leave the port</tsm_opdeco_hrflyers_1.o2>
   <tsm_opdeco_hrflyers_1.o3>No problem, we will wait for your news</tsm_opdeco_hrflyers_1.o3>
-
   <!--摄魂空间对话-->
   <tsm_space_shehun_q1>Hello there, friend</tsm_space_shehun_q1>
   <tsm_space_shehun_q2>Yes, yes! Have you heard of the Dementonite Space?</tsm_space_shehun_q2>
@@ -121,7 +115,6 @@
   <tsm_space_shehun_a7>That sounds terrifying. Like, you could be asleep one second, then wake up in a whole different world.So what is this Gate, anyway? Do we have to find it, or can we build it ourselves?</tsm_space_shehun_a7>
   <tsm_space_shehun_a8>Oh right, I still don’t know your name.</tsm_space_shehun_a8>
   <tsm_space_shehun_a9>What a strange old man.</tsm_space_shehun_a9>
-
   <!--54区会议-->
   <tsm_eyi_54_jm>A broadcast blares from the communicator. "Calling all crew members of the newly docked vessel. Please proceed to the main office—your attendance is required at a meeting."</tsm_eyi_54_jm>
   <tsm_54_hy_q1>As you step into the conference room, you spot several personnel standing by, reviewing their respective communication panels. Catching sight of you, the controller immediately reports into their panel: "Chairman, all attendees have arrived."</tsm_54_hy_q1>
@@ -146,7 +139,6 @@
   <tsm_54_hy_a2>You open your mouth to add further clarification, but a voice suddenly interrupts the proceedings: "I have a suggestion."</tsm_54_hy_a2>
   <tsm_54_hy_a3>Just got lucky with handling a few tricky situations—that's all. Nothing worth mentioning.</tsm_54_hy_a3>
   <tsm_54_hy_a4>Just luck—I handled a few tricky incidents. Nothing worth mentioning.</tsm_54_hy_a4>
-
   <!--军需官对话-->
   <tsm.wait>Come back later.</tsm.wait>
   <tsm.wait1></tsm.wait1>
@@ -183,21 +175,17 @@
   <tsm.ammo_resupply>Exchange 5,000 marks for an ammunition resupply.</tsm.ammo_resupply>
   <tsm.ammo_resupply_next>Remember to use it somewhere safe. Once we see the signal, we'll drop your supplies: two Coalition ammunition crates, two separatist ammunition crates, and two Miracle Sea ammunition crates.</tsm.ammo_resupply_next>
   <tsm.bg2>Sir, the permit has been verified as authentic. Here is the core pack you requested—please keep it safe.</tsm.bg2>
-
   <!--test:航道封锁-->
   <tsm.warming1.1>This channel has been blocked by T.S.M. Please return immediately or we will expel you by force!</tsm.warming1.1>
   <tsm.warming1.2>Last warning! Please return to your flight immediately!</tsm.warming1.2>
-
   <!--test:站点入侵-->
   <tsm.outpost_invasions.1>You see a man sneaking around, so you go up to see what he's up to.</tsm.outpost_invasions.1>
   <tsm.outpost_invasions.cancel>Ignore him and walk away.</tsm.outpost_invasions.cancel>
   <tsm.outpost_invasions.1.1>What are you doing?” You're putting your hand on his shoulder as you talk.</tsm.outpost_invasions.1.1>
   <tsm.outpost_invasions.1.2>“Don't run!” You hadn't taken two steps in pursuit when the station began to sound an alarm</tsm.outpost_invasions.1.2>
   <tsm.outpost_invasions.1.3>T.S.M:\n has detected an invasion by unknown forces and has now activated the T-71 defense protocols, with the entire site in lockdown. All citizens are requested to remain calm and proceed immediately to the nearest safe haven. The Sunset Combat Department will be launching a full-scale cleanup operation against the invaders, so please refrain from acting without authorization and wait patiently for the situation to recover.</tsm.outpost_invasions.1.3>
-
   <!--test:任务事件-->
   <tsm_fire_water_1>You feel extraordinarily hot outside the submarine, and before long you're sweating profusely, reaching out to touch the outer shell only to be scalded and retract your hand...looks like there's something out there that's making the water boil? \n I guess I'll have to put on my wetsuit soon</tsm_fire_water_1>
-
   <!--test:角色-->
   <npctitle.TSMnpc_1>Captain of Wolf Falcon Squad</npctitle.TSMnpc_1>
   <charactername.TSMnpc_1>Lang</charactername.TSMnpc_1>
@@ -246,7 +234,6 @@
   <charactername.beowulf_ml>Marius</charactername.beowulf_ml>
   <character.huangxing_easy>Hung Xing</character.huangxing_easy>
   <character.sundownm>Sunset Squad</character.sundownm>
-
   <!--插板-->
   <entityname.tsm_armor_allbuff>TSM Tech - All-Purpose Armor Plate</entityname.tsm_armor_allbuff>
   <entitydescription.tsm_armor_allbuff>An all-purpose armor plate developed by Moer Yous, integrating various types of armor protection to achieve more comprehensive defensive effects. However, compared to single-type protection, it is more prone to damage and does not reach the highest level of protection.</entitydescription.tsm_armor_allbuff>
@@ -274,7 +261,6 @@
   <entitydescription.tsm_armor_poisons>Poison Protection Armor Plate\n\nDevelopment Location: Jiuzhou Arsenal\n\nProtection Type: Poison\n\nProtection Level: 80%-100%</entitydescription.tsm_armor_poisons>
   <entityname.tsm_armor_burn>TSM Tech - Burn Protection Plate</entityname.tsm_armor_burn>
   <entitydescription.tsm_armor_burn>Burn Protection Armor Plate\n\nDevelopment Location: Jiuzhou Arsenal\n\nProtection Type: Brun\n\nProtection Level: 50%-60%</entitydescription.tsm_armor_burn>
-
   <!--背包/容器-->
   <entityname.tsm_metalcrate>TSM Freight Crate</entityname.tsm_metalcrate>
   <entitydescription.tsm_metalcrate>Large capacity, multi-purpose, fireproof and waterproof, reliable quality.</entitydescription.tsm_metalcrate>
@@ -351,7 +337,6 @@
   <entitydescription.tsm_qc_weapon_box>A weapon containment case issued by the Armed Division. It can be installed anywhere aboard a submarine, or hung on a weapon rack to expand your armory. It stores all kinds of firearms, whether captured or legally acquired — the case does not care.\n20 weapon slots\nWall-mountable\nCan be hung on a weapon rack</entitydescription.tsm_qc_weapon_box>
   <entityname.tsm_qc_armor_box>Quick-Release Armor Case</entityname.tsm_qc_armor_box>
   <entitydescription.tsm_qc_armor_box>A gear storage case commonly used by the Armed Division. It can be installed anywhere aboard a submarine to store all kinds of protective equipment and keep them neatly organized.\n20 armor slots\nHolds clothing, body armor and helmets\nWall-mountable</entitydescription.tsm_qc_armor_box>
-
   <!--物品-->
   <entityname.tsm_lighter>Old Lighter</entityname.tsm_lighter>
   <entitydescription.tsm_lighter>Want to smoke a cigarette?</entitydescription.tsm_lighter>
@@ -369,7 +354,6 @@
   <entitydescription.tsm_universe_box>Smoke Cosmos, become a Europa person\nContains 6 Cosmos cigarettes</entitydescription.tsm_universe_box>
   <entityname.tsm_identifier>T.S.M Allied Identification Code</entityname.tsm_identifier>
   <entitydescription.tsm_identifier>A common identification code within T.S.M, which you can request various services from T.S.M logistics department</entitydescription.tsm_identifier>
-
   <!--恶疫相关-->
   <entityname.tsm_eyi_relics>Plague Organism</entityname.tsm_eyi_relics>
   <entitydescription.tsm_eyi_relics>A product not belonging to this world, might need an abnormal affairs containment box</entitydescription.tsm_eyi_relics>
@@ -411,7 +395,6 @@
   <entitydescription.tsm_eyi_stabilise_diminish_3>Stability enhancer, each use will‖color:0,255,110,255‖decrease stability by 3‖color:end‖</entitydescription.tsm_eyi_stabilise_diminish_3>
   <entityname.tsm_eyi_stabilise_diminish_4>Plague Weakening Enhancer IV</entityname.tsm_eyi_stabilise_diminish_4>
   <entitydescription.tsm_eyi_stabilise_diminish_4>Stability enhancer, each use will‖color:0,255,110,255‖decrease stability by 4‖color:end‖</entitydescription.tsm_eyi_stabilise_diminish_4>
-
   <!--矿物/金属-->
   <entityname.tsm_tungstenore>Tungsten Ore</entityname.tsm_tungstenore>
   <entitydescription.tsm_tungstenore></entitydescription.tsm_tungstenore>
@@ -431,7 +414,6 @@
   <entitydescription.tsm_yx_crystallography>Tempered from the streaming light of the deep sea into sharp crystal edges; cyan mist and abyssal blue twist into its grain, while starlit iridescence wraps the faint light of dawn and dusk. To touch it is like holding the sea within mist—hidden in its icy texture is the heartbeat of the tides.</entitydescription.tsm_yx_crystallography>
   <entityname.tsm_hengberley_star>Hengberley Star</entityname.tsm_hengberley_star>
   <entitydescription.tsm_hengberley_star>Indigo overlaps with dark emerald veins; the crystal surface ripples with the cold rainbow unique to the abyss. The algal traces tangled at its base are the silent palm lines of the deep sea. A brush of the fingertip feels like touching the tide floor unthawed for millennia—trapped in its frigid crystal core is the lingering echo of slumbering ocean currents.</entitydescription.tsm_hengberley_star>
-
   <!--杂物-->
   <entityname.tsm_pq>Paint</entityname.tsm_pq>
   <entitydescription.tsm_pq>The large industrial equipment at the site is capable of manufacturing it, and you can use it to apply your favorite paint job to firearms.</entitydescription.tsm_pq>
@@ -475,7 +457,6 @@
   <entitydescription.tsm_triton_bag>Seal the tritium core for use in crafting items related to the Tritium Bullet at the workbench. This packaging cannot completely prevent the leakage of the tritium core inside. It needs to be placed inside the TeraSynergy Matrix Anomalous Object Containment Box to avoid being burned.</entitydescription.tsm_triton_bag>
   <entityname.tsm_jdfxq>Near-Earth Vehicle</entityname.tsm_jdfxq>
   <entitydescription.tsm_jdfxq>As everyone knows, Europa's gravity is far lower than Earth's—so why not try flying? That's what Lin Heyin thought while repairing the towering submarine hull, and thus this simple handheld flyer was born. Find a spot with enough overhead clearance, blast a stream of chilled air downward, and you're airborne. Flip open the tail cap to load welding fuel tanks, pyro-welding tanks, or flamethrower tanks to refuel. But even after patenting the thing, not a single unit sold—nobody wanted to lift off only to slam into a steel wall and end up paralyzed.</entitydescription.tsm_jdfxq>
-
   <!--耳机-->
   <entityname.tsm_fkj_headset>Separatists Active Headset</entityname.tsm_fkj_headset>
   <entitydescription.tsm_fkj_headset>A standard communication system for Separatists special forces. It extends communication range while reducing overall weight.\nA channel filter can be inserted to listen on multiple channels at once; enter channel numbers separated by commas.</entitydescription.tsm_fkj_headset>
@@ -489,7 +470,6 @@
   <entitydescription.tsm_lm_adv_headset>A battlefield situational awareness system composed of tactical headset, individual radio, compact synchronization terminal and life detection module. Currently issued only to frontline units for field testing. With stable comms, battlefield intelligence is always within reach.\nA channel filter can be inserted to listen on multiple channels at once; enter channel numbers separated by commas.</entitydescription.tsm_lm_adv_headset>
   <entityname.tsm_adv_headset>TSM Advanced Multifunctional Tactical Headset</entityname.tsm_adv_headset>
   <entitydescription.tsm_adv_headset>A battlefield situational awareness system integrated with tactical headset, individual radio, compact synchronization terminal and life detection module. An indispensable core component of informationized combat operations.\nA channel filter can be inserted to listen on multiple channels at once; enter channel numbers separated by commas.</entitydescription.tsm_adv_headset>
-
   <!--制作台-->
   <entityname.tsm_fabricator>Ammunition and Weapon Fabricator</entityname.tsm_fabricator>
   <entitydescription.tsm_fabricator>Can be used to craft TSM weapons and ammunitions\nInstallation method: Hold it in your hand, right-click on the target, and then press the use key (default E key) to install. Remember to connect the power.</entitydescription.tsm_fabricator>
@@ -499,7 +479,6 @@
   <entitydescription.tsm_fabricator_quality>A workstation specifically designed for upgrading firearm quality or modifying firearms.\nInstallation method: Hold it in your hand, right-click on the target, and then press the use key (default E key) to install. Remember to connect the power.</entitydescription.tsm_fabricator_quality>
   <entityname.tsm_fabricator_skin>Skin Fabricator</entityname.tsm_fabricator_skin>
   <entitydescription.tsm_fabricator_skin>A workstation specifically designed for applying paint schemes to firearms, no power required.\nInstallation method: Hold it in your hand, right-click on the target, and then press the use key (default E key) to install.</entitydescription.tsm_fabricator_skin>
-
   <!--头盔用配件-->
   <entityname.tsm_helmet_thermalgoggles>Thermal goggles for helmets</entityname.tsm_helmet_thermalgoggles>
   <entitydescription.tsm_helmet_thermalgoggles>Unlock Thermal Camera Vision by putting it into your helmet.</entitydescription.tsm_helmet_thermalgoggles>
@@ -531,7 +510,6 @@
   <entitydescription.tsm_helmet_screen>A display that can be putted into a helmet to allow you to monitor the injury status of your crew in real-time.charge.</entitydescription.tsm_helmet_screen>
   <entityname.tsm_helmet_diving>Helmet Diving Mask</entityname.tsm_helmet_diving>
   <entitydescription.tsm_helmet_diving>A diving mask for a communication helmet, which can provide oxygen and can also be worn directly on the head.</entitydescription.tsm_helmet_diving>
-
   <!--药品-->
   <entityname.triton_9C_antidote>Specialized Wound Decontaminant</entityname.triton_9C_antidote>
   <entitydescription.triton_9C_antidote>A special med used to treat Tritium Poisoning,Triton wounds and Burst.</entitydescription.triton_9C_antidote>
@@ -545,7 +523,6 @@
   <entitydescription.tsm_ynby>Confidential formula. Promotes blood circulation, dissipates blood stasis, reduces swelling, and alleviates pain. For bruises, sprains, and traumatic injuries. Spray onto the affected area to effectively relieve blunt force trauma. Do not use on open bleeding soft tissue wounds!</entitydescription.tsm_ynby>
   <entityname.tsm_analgesic>Painkiller</entityname.tsm_analgesic>
   <entitydescription.tsm_analgesic>A bottle of potent fast-release painkillers, used to prevent the negative effects caused by limb injuries. Not intended for emergency treatment. One bottle, five courses of treatment. Addictive.</entitydescription.tsm_analgesic>
-
   <!--补给-->
   <entityname.tsm_pgcflare>Guardian Landing Pod Indicator</entityname.tsm_pgcflare>
   <entitydescription.tsm_pgcflare>'Remember the feeling of distress, call T.S.M'\n\nUsage: Throw it out and wait patiently. (Exists only in one round)</entitydescription.tsm_pgcflare>
@@ -564,7 +541,6 @@
   <entitydescription.tsm_mcrate_replenishment2>A common supply box in T.S.M, which randomly yields various common minerals when dismantled\nThese have just been packed and sent from the mines; if you think it's little, I think it's little too</entitydescription.tsm_mcrate_replenishment2>
   <entityname.tsm_mcrate_replenishment_med>T.S.M Medical Supply Box</entityname.tsm_mcrate_replenishment_med>
   <entitydescription.tsm_mcrate_replenishment_med>A common medical supply box in T.S.M, which randomly yields various medical supplies when dismantled\nUrgent! Urgent! The brothers on the front line are still waiting for rescue!</entitydescription.tsm_mcrate_replenishment_med>
-
   <!--装备：其他-->
   <entityname.tsm_suecide_vest>Suecide Vest</entityname.tsm_suecide_vest>
   <entitydescription.tsm_suecide_vest>Spreading fear to the world, a 10-second countdown begins once you put it on and activate it.</entitydescription.tsm_suecide_vest>
@@ -598,7 +574,6 @@
   <entitydescription.tsm_reload_speed>Also known as a 'magwell flare', this simple funnel-shaped device mounts below the magazine well and makes inserting straight magazines faster and smoother.\nFaster reload speed\n15% spread\n-3% movement speed</entitydescription.tsm_reload_speed>
   <entityname.tsm_yx>‖color:143,109,212,255‖Meteor‖color:end‖</entityname.tsm_yx>
   <entitydescription.tsm_yx>A grenade crossbow with a black-and-gold color scheme developed by the Miracle Sea. Driven by a high-energy module, it fires small cassette-fed grenades with better accuracy and a faster fire rate than most grenade launchers, combining the crossbow's stealth with the explosive area damage of a grenade launcher. Its unusual production cost has kept it from widespread deployment, but it is an ideal choice for special operations.</entitydescription.tsm_yx>
-
   <!--装备：奇迹之海-->
   <entityname.tsm_outpost_police>Outpost Police Uniform</entityname.tsm_outpost_police>
   <entitydescription.tsm_outpost_police>A symbol of T.S.M's order, combining comfort with clear law enforcement visibility.</entitydescription.tsm_outpost_police>
@@ -701,7 +676,6 @@
   <entitydescription.tsm_rz_3a>A heavy exoskeleton armor in full matte black, its bulky mecha-style structure wrapped in reinforced armor, with red patterns at the joints being the only bright visual accent in its stern appearance. Designed around the core of "firepower 1 protection", its outer alloy layer can withstand medium-to-heavy firepower impacts, while the built-in power module allows the wearer to easily carry heavy weapons — it is a tough piece of equipment in frontline assault missions that can act as both a "mobile bunker" and a "firepower turret".</entitydescription.tsm_rz_3a>
   <entityname.tsm_beret>Beret</entityname.tsm_beret>
   <entitydescription.tsm_beret></entitydescription.tsm_beret>
-
   <!--装备：木卫二联盟-->
   <entityname.lm_rapidreaction_helmet>Coalition Rapid Reaction Helmet</entityname.lm_rapidreaction_helmet>
   <entitydescription.lm_rapidreaction_helmet>A helmet specifically designed for rapid reaction forces, capable of withstanding direct bullet impacts and featuring night vision capabilities. Remember to replace the batteries in time to maintain equipment and information superiority.</entitydescription.lm_rapidreaction_helmet>
@@ -743,7 +717,6 @@
   <entitydescription.lm_stormyseas_uniform>A common combat uniform in the Coalition. Although it lacks magazine storage, its excellent quality control has ensured no negative reviews.</entitydescription.lm_stormyseas_uniform>
   <entityname.lm_vest_outpost>Coalition Station Security Officer Body Armor</entityname.lm_vest_outpost>
   <entitydescription.lm_vest_outpost>Exclusive Core Protection Gear for Station Security Officers.The torso is reinforced with top-tier armor plates to shield vital areas. Equipped with multiple mounting points for tactical attachments, it is lightweight and non-bulky — robust enough to withstand sudden threats, yet unobtrusive enough for daily patrols. A practical standard-issue gear for station security teams.</entitydescription.lm_vest_outpost>
-
   <!--装备：反抗军-->
   <entityname.fkj_anonymous_uniform>Separatist Sharp Raider Combat Uniform</entityname.fkj_anonymous_uniform>
   <entitydescription.fkj_anonymous_uniform>A combat uniform made from new materials. It sacrifices a bit of ballistic protection in exchange for corrosion resistance and the ability to prevent major bleeding. Four large pockets allow the wearer to carry more ammunition. However, the glove issue remains unresolved, and it is still not recommended for the wearer to use medical supplies.</entitydescription.fkj_anonymous_uniform>
@@ -777,7 +750,6 @@
   <entitydescription.fkj_rpd_mag>Holds 100 rounds of 7.62*39 ammunition.</entitydescription.fkj_rpd_mag>
   <entityname.fkj_rpd_cjmag>RPD AP Drum Magazine (7.62*39)</entityname.fkj_rpd_cjmag>
   <entitydescription.fkj_rpd_cjmag>Holds 100 rounds of 7.62*39 armor-piercing ammunition.</entitydescription.fkj_rpd_cjmag>
-
   <!--装备：降临派-->
   <entityname.adventists_uniform>Adventists' High Priest Robe</entityname.adventists_uniform>
   <entitydescription.adventists_uniform>A robe often worn by Adventists' leaders and chiefs, symbolizing their status. Surprisingly warm even under the cold ice.</entitydescription.adventists_uniform>
@@ -787,7 +759,6 @@
   <entitydescription.tsm_rz_pirent>The original Type 2B machine, modified by the thief, with enhanced protective and output capabilities.</entitydescription.tsm_rz_pirent>
   <entityname.tsm_rz_pirent_k>RongZhuang Type Thief</entityname.tsm_rz_pirent_k>
   <entitydescription.tsm_rz_pirent_k>The original Type 2B machine, modified by the thief, with enhanced protective and output capabilities.</entitydescription.tsm_rz_pirent_k>
-
   <!--杂项-->
   <entityname.tsm_soundplayer>Music Player</entityname.tsm_soundplayer>
   <entitydescription.tsm_soundplayer>Plays audio tapes obtained from creatures or purchased at outposts.</entitydescription.tsm_soundplayer>
@@ -805,19 +776,12 @@
   <entitydescription.tsm_daylight>Lights up the surroundings as bright as daytime on Earth</entitydescription.tsm_daylight>
   <entityname.tsm_lm_lockbox>Coalition Weapon Blindbox</entityname.tsm_lm_lockbox>
   <entitydescription.tsm_lm_lockbox>An excellent lottery mechanism with no guaranteed reward.This is Barotruama\nOpen it by using Blindbox code（take by wreck）\nWhen durability reaches 0, use the right-click and left-click combination to open it.</entitydescription.tsm_lm_lockbox>
-  
-  
   <entityname.tsm_fkj_lockbox>Separatists Weapon Blindbox</entityname.tsm_fkj_lockbox>
   <entitydescription.tsm_fkj_lockbox>An excellent lottery mechanism with no guaranteed reward.This is Barotruama\nOpen it by using Blindbox code（take by wreck）\nWhen durability reaches 0, use the right-click and left-click combination to open it.</entitydescription.tsm_fkj_lockbox>
-  
-  
   <entityname.tsm_tsm_lockbox>T.S.M Weapon Blindbox</entityname.tsm_tsm_lockbox>
   <entitydescription.tsm_tsm_lockbox>An excellent lottery mechanism with no guaranteed reward.This is Barotruama\nOpen it by using Blindbox code（take by wreck）\nWhen durability reaches 0, use the right-click and left-click combination to open it.</entitydescription.tsm_tsm_lockbox>
-  
-  
   <entityname.tsm_mh_licences>Blindbox code</entityname.tsm_mh_licences>
   <entitydescription.tsm_mh_licences>use to open Weapon Blindbox</entitydescription.tsm_mh_licences>
-
   <!--职业-->
   <jobname.tsm_soldier>T.S.M Soldier</jobname.tsm_soldier>
   <jobname.tsm_event_fzr>Person in Charge</jobname.tsm_event_fzr>
@@ -828,7 +792,6 @@
   <talentname.tsm_ammosaver>Jiuzhou Operations Department</talentname.tsm_ammosaver>
   <talentdescription.tsm_weaponmaster>Active while character level is above 16 and holding the matching weapon:\n‖color:gui.orange‖Sniper‖end‖: 115% damage on the first hit against each target, plus +20% movement speed.\n‖color:gui.orange‖Shotgun‖end‖: damage falls from 1.4x at 1 m to 0.8x at 15 m; slugs fall from 1.2x to 0.9x.\n‖color:gui.orange‖SMG‖end‖: 0.2% penetration per enemy hit, up to 12%.\n‖color:gui.orange‖Machine gun‖end‖: -15% spread, 5% movement speed.\n‖color:gui.orange‖Rifle‖end‖: 7% damage; spread is fixed to the midpoint of min/max +15% and no longer grows when firing.\n‖color:gui.orange‖Melee weapon‖end‖: 120% melee damage, 120% attack speed.\n‖color:gui.orange‖Pistol‖end‖: finish off downed enemies.</talentdescription.tsm_weaponmaster>
   <talentdescription.tsm_combat_sunset>Unyielding</talentdescription.tsm_combat_sunset>
-  
   <talentdescription.tsm_ammosaver>At character level 5 or above, each time you fire a weapon there is a ‖color:gui.green‖20%‖end‖ chance to not consume ammo.</talentdescription.tsm_ammosaver>
   <talentname.tsm_unyielding>Advanced Operations Department</talentname.tsm_unyielding>
   <talentdescription.tsm_unyielding>At character level 13 or above, upon entering the second health bar, stay conscious and downed for 15 seconds: -30% attack, -30% attack speed, +40% movement speed, +40% blunt trauma/bleeding resistance, and cure all poisons. Triggers at most once per round; if you also have Implacable, the first knockdown triggers Implacable and only the second triggers this talent.</talentdescription.tsm_unyielding>
@@ -856,7 +819,6 @@
   <talentdescription.tsm_holdtheline>When aiming a ranged weapon, gain a ‖color:gui.green‖5% ‖end‖resistance to Damage, inflict an additional ‖color:gui.green‖5% ‖end‖Stun, and deal ‖color:gui.green‖15% ‖end‖less damage to allies.</talentdescription.tsm_holdtheline>
   <talentname.tsm_dreadambusher>Dread Ambusher</talentname.tsm_dreadambusher>
   <talentdescription.tsm_dreadambusher>Increase damage dealt by ‖color:gui.green‖10% ‖end‖every 5 seconds, to a maximum of ‖color:gui.green‖30%‖end‖, and become less noticeable based on the strength of this effect. Lose the bonus after attacking.\nGain an extra ‖color:gui.green‖5 ‖end‖‖color:gui.orange‖Weapons‖end‖ Skill.\nUnlock Recipe:‖color:gui.orange‖Gravity Thrower‖end‖,‖color:gui.orange‖Gravity Protection Suit‖end‖.\nLose ‖color:gui.green‖5% ‖end‖‖color:gui.orange‖Max Health‖end‖.</talentdescription.tsm_dreadambusher>
-
   <!--先进作战部-->
   <talenttree.tsm_advanced>Advanced Operations</talenttree.tsm_advanced>
   <talentname.tsm_advanced>Miracle Escort</talentname.tsm_advanced>
@@ -879,7 +841,6 @@
   <talentdescription.tsm_weaknessanalysis>When aiming, gain ‖color:gui.green‖5% ‖end‖Spread Reduction per second, to a maximum of ‖color:gui.green‖50%‖end‖.\nAfter aiming for at least ‖color:gui.green‖5 ‖end‖seconds, inflict ‖color:gui.green‖1 ‖end‖‖color:gui.orange‖Armorbreak‖end‖ on hit with ‖color:gui.orange‖T.S.M Ammunition ‖end‖or ‖color:gui.orange‖5.8mm Ammunition‖end‖.</talentdescription.tsm_weaknessanalysis>
   <talentname.tsm_tripleaxel>Triple Axel</talentname.tsm_tripleaxel>
   <talentdescription.tsm_tripleaxel>Deal ‖color:gui.green‖15% ‖end‖more damage and gain ‖color:gui.green‖10% ‖end‖Armor Penetration on every third hit against the same Human target. \nThis effect is doubled against targets with at least ‖color:gui.green‖40 ‖end‖‖color:gui.orange‖Armorbreak‖end‖.\nGain an extra ‖color:gui.green‖5 ‖end‖‖color:gui.orange‖Weapons‖end‖ Skill.\nLose ‖color:gui.green‖5% ‖end‖‖color:gui.orange‖Max Health‖end‖.</talentdescription.tsm_tripleaxel>
-
   <!--九州作战部-->
   <talenttree.tsm_jiuzhou>Nine State Operations</talenttree.tsm_jiuzhou>
   <talentname.tsm_jiuzhou>Miracle Mercenary</talentname.tsm_jiuzhou>
@@ -900,7 +861,6 @@
   <talentdescription.tsm_suppression>Deal ‖color:gui.green‖5% ‖end‖ more damage to monsters.\nIncrease Turret Attack Speed by ‖color:gui.green‖10%‖end‖, and reduce energy cost by‖color:gui.green‖10%‖end‖.</talentdescription.tsm_suppression>
   <talentname.tsm_endlesshunting>Endless Hunting</talentname.tsm_endlesshunting>
   <talentdescription.tsm_endlesshunting>Inflict ‖color:gui.green‖10% ‖end‖more ‖color:gui.orange‖Gunshot Wound ‖end‖against monsters with more than ‖color:gui.green‖50% ‖end‖Health.\nIf Weapons Skill is at least ‖color:gui.orange‖80‖end‖, inflict ‖color:gui.green‖20% ‖end‖more instead.\nIf Weapons Skill is at least ‖color:gui.orange‖100‖end‖, inflict ‖color:gui.green‖30% ‖end‖more instead.\nGain an extra ‖color:gui.green‖5 ‖end‖‖color:gui.orange‖Weapons‖end‖ Skill.\nLose ‖color:gui.green‖5% ‖end‖‖color:gui.orange‖Max Health‖end‖.</talentdescription.tsm_endlesshunting>
-
   <!--原版天赋-->
   <talenttree.tsm_soldier_final>College graduation</talenttree.tsm_soldier_final>
   <talentname.tsm_biye>Internship</talentname.tsm_biye>
@@ -911,7 +871,6 @@
   <talentdescription.tsm_soldier_implacable>Gain one talent point.\nAt 13 levels or higher, Whenever you fall below 0 health, you will remain fully conscious and your attacks are 25% more powerful for 15 seconds. This effect won't trigger again until round end or respawn.</talentdescription.tsm_soldier_implacable>
   <talentname.tsm_soldier_warlord>Warlord</talentname.tsm_soldier_warlord>
   <talentdescription.tsm_soldier_warlord>Gain one talent point.\nAt 13 levels or higher, Inflict 10% more damage with ranged weapons for every nearby enemy. Up to 50%.</talentdescription.tsm_soldier_warlord>
-
   <!--状态-->
   <afflictionname.sharpshooter>Dread Ambusher</afflictionname.sharpshooter>
   <afflictionname.unbreakable>Unbreakable</afflictionname.unbreakable>
@@ -926,11 +885,9 @@
   <afflictionname.assistattack>Assist Attack</afflictionname.assistattack>
   <afflictiondescription.assistattack>Track Them to the End!</afflictiondescription.assistattack>
   <afflictionname.kizuna>Kizuna</afflictionname.kizuna>
-
   <!--mark-->
   <entityname.tsm_mark>Business Card (Mark)</entityname.tsm_mark>
   <entitydescription.tsm_mark>A fake illusionary business card, commonly used for various cosplays.</entitydescription.tsm_mark>
-
   <!--阿糖-->
   <entityname.tsm_suger>Business Card (Tom Suger)</entityname.tsm_suger>
   <entitydescription.tsm_suger>A fake illusionary business card, commonly used for various cosplays.</entitydescription.tsm_suger>
@@ -942,7 +899,6 @@
   <entitydescription.suger_boardingaxe>‖color:159,207,217,255‖Swing towards the enemy, and also towards one's former self.‖color:end‖</entitydescription.suger_boardingaxe>
   <entityname.tsmmissions_Icarus>‖color:159,207,217,255‖Hand Cannon Icarus‖color:end‖</entityname.tsmmissions_Icarus>
   <entitydescription.tsmmissions_Icarus>‖color:159,207,217,255‖Suger's sidearm, fires regular handcannon rounds. It was gifted by Commander Lerentine when Suger joined TSM, and has remained reliable through battles large and small. No one knows how a man of Suger's stature can single-handedly operate a pistol of this horrendously large caliber.\n\n“In mid-air, the wax of hypocrisy melted under the sun, and Icarus crashed into the sea”‖color:end‖</entitydescription.tsmmissions_Icarus>
-
   <!--莱伦汀-->
   <entityname.tsm_grey_pupils>‖color:221,106,29,255‖Gray Eyes‖color:end‖</entityname.tsm_grey_pupils>
   <entitydescription.tsm_grey_pupils>‖color:221,106,29,255‖Lerentine's sidearm, uses hand cannon rounds\nIt is said to be her squad leader's gun from when she was part of the Advanced Operations Department. During an ambush, the leader was shot and killed while saving her. She then took the gun, donned the leader's helmet, and gave the orders.\nShe became known as the "Child of Doom," TSM's child, and your last savior when death looms over you.‖color:end‖</entitydescription.tsm_grey_pupils>
@@ -952,7 +908,6 @@
   <entitydescription.tsm_lerentine_zhong>‖color:221,106,29,255‖Born with a shadow that does not follow my form, and in death my soul does not connect with my dreams‖color:end‖</entitydescription.tsm_lerentine_zhong>
   <entityname.tsm_zhong>‖color:221,106,29,255‖Tomb‖color:end‖</entityname.tsm_zhong>
   <entitydescription.tsm_zhong>‖color:221,106,29,255‖In life, your shadow never stayed by my side; in death, your soul never met me in my dreams.‖color:end‖</entitydescription.tsm_zhong>
-
   <!--幻下琅-->
   <entityname.tsmmissions_px18_pistols>‖color:150,0,0,255‖PX-18‖color:end‖</entityname.tsmmissions_px18_pistols>
   <entitydescription.tsmmissions_px18_pistols>Uses ‖color:150,0,0,255‖9mm‖color:end‖ pistol magazines.</entitydescription.tsmmissions_px18_pistols>
@@ -966,13 +921,11 @@
   <entitydescription.tsmmissions_hx870>Smile more</entitydescription.tsmmissions_hx870>
   <entityname.tsmmissions_hxl_ju>Gloom</entityname.tsmmissions_hxl_ju>
   <entitydescription.tsmmissions_hxl_ju>Grieve less</entitydescription.tsmmissions_hxl_ju>
-
   <!--妖梦-->
   <entityname.tsmmissions_TTI2011>‖color:100,0,0,255‖TTI2011‖color:end‖</entityname.tsmmissions_TTI2011>
   <entitydescription.tsmmissions_TTI2011>The only heirloom left by her Father, uses‖color:100,0,0,255‖9mm‖color:end‖ pistol magazines.</entitydescription.tsmmissions_TTI2011>
   <entityname.tsm_youmu>Business Card (Youmu)</entityname.tsm_youmu>
   <entitydescription.tsm_youmu></entitydescription.tsm_youmu>
-
   <!--林荷音-->
   <entityname.tsm_lin>Business Card (Lin Heiyin)</entityname.tsm_lin>
   <entityname.tsm_pucs_light>Lightweight Piezoelectric PUCS Suit</entityname.tsm_pucs_light>
@@ -1021,7 +974,6 @@
   <tsm_linhelp_t10>"Eh~ I'll just build a better one. The repair function has to go, though. That's as easy as diving for me. Electricity really has it out for me."\nAt the word 'electricity', a flicker of sorrow crosses her face—barely noticeable—before she's grinning and teasing you again.</tsm_linhelp_t10>
   <tsm_linhelp_t11>"See, the old ways exist for a reason—newer isn't always more reliable! Ship tools and electrical tools each rule their own domain... alright, enough rambling, take it. If it breaks or explodes, just chuck it in the deconstructor. Don't call me. If you want warranty service, I'm actually charging you."</tsm_linhelp_t11>
   <tsm_linhelp_p8>(Take the Piezoelectric Launcher)</tsm_linhelp_p8>
-
   <!--燕-->
   <entityname.tsm_scarl>SCAR-L CQC Lightweight Assault Rifle</entityname.tsm_scarl>
   <entitydescription.tsm_scarl>Uses Coalition ‖color:0,200,0,255‖5.56‖color:end‖ magazines, cannot be equipped with drum magazines. One of Yan Shuting's custom sidearms, with an FN40GL grenade launcher attached and a shorter barrel for easier carrying, providing timely fire support when the advisory team encounters danger.</entitydescription.tsm_scarl>
@@ -1033,7 +985,6 @@
   <entitydescription.tsm_1036_77_mag>Contains 7 standard 10.3*77 caliber sniper rifle bullets</entitydescription.tsm_1036_77_mag>
   <entityname.tsm_yan>Business Card（Yan）</entityname.tsm_yan>
   <entityname.tsm_pifu>Business Card（Pi Fu）</entityname.tsm_pifu>
-  
   <npctitle.tsm_yan>"Feline" Military Advisor</npctitle.tsm_yan>
   <entityname.tsm_yan_item1>Yan's notes-part one</entityname.tsm_yan_item1>
   <entitydescription.tsm_yan_item1>This is one of the notes from Yan,You can recruit her as long as you have gathered all four notes</entitydescription.tsm_yan_item1>
@@ -1065,7 +1016,6 @@
   <entitydescription.tsm_yan_story>It records some stories about Yan</entitydescription.tsm_yan_story>
   <entityname.tsm_yan_rp>Recorder</entityname.tsm_yan_rp>
   <entitydescription.tsm_yan_rp>Yan\n\nAt dawn, I dream of your birthday,\nLike a lamb rolling toward the east.\nAt dusk, I dream of my death,\nLike that lamb rolling toward the west.</entitydescription.tsm_yan_rp>
-
   <!--克里斯-->
   <entityname.tsm_chris>Business Card（Chris Evans）</entityname.tsm_chris>
   <npctitle.tsm_chris>Former Captain of the Beowulf Squad</npctitle.tsm_chris>
@@ -1108,10 +1058,8 @@
   <tsm_chris_dead_a1>Click to continue</tsm_chris_dead_a1>
   <tsm_chris_dead_a2>You can't stand listening to this anymore, so you cut in: "Hey! Chris died on my ship! Just accept it, guys!"</tsm_chris_dead_a2>
   <tsm_chris_dead_a3>Leave silently</tsm_chris_dead_a3>
-
   <!--子分类-->
   <subcategory.tsmmissions>T.S.M. MISSIONS - T.S.M</subcategory.tsmmissions>
-
   <!--建筑-->
   <entityname.tsm_fog>Fog</entityname.tsm_fog>
   <entityname.tsm_slogan>Slogan of the T.S.M</entityname.tsm_slogan>
@@ -1119,7 +1067,6 @@
   <entityname.tsm_bossitem>T.S.M Boss Drop Decoration</entityname.tsm_bossitem>
   <entityname.tsm_eyi_ornamental>Evil Plague Flesh Decoration</entityname.tsm_eyi_ornamental>
   <entityname.tsm_hf>Propaganda Banner</entityname.tsm_hf>
-
   <!--天赋-->
   <talentname.tsm_ei_talent_test>Experimental Evil Plague Normal State</talentname.tsm_ei_talent_test>
   <talentname.tsm_ei_talent_stabilise>Stable Evil Plague Normal State</talentname.tsm_ei_talent_stabilise>
@@ -1191,7 +1138,6 @@
 </talentdescription.tsm_gunskill_mastery_tsm>
   <talentname.tsm_lin_addedrecipe>Recipe Unlock</talentname.tsm_lin_addedrecipe>
   <talentdescription.tsm_lin_addedrecipe>Unlocks the recipe for the APC9,Lightweight Piezoelectric PUCS Suit,Piezoelectric Launcher</talentdescription.tsm_lin_addedrecipe>
-
   <!--伤害类型-->
   <afflictionname.tsm_ondeath>Dead Sea</afflictionname.tsm_ondeath>
   <afflictiondescription.tsm_ondeath>What are you seeking?</afflictiondescription.tsm_ondeath>
@@ -1260,7 +1206,6 @@
   <afflictioncauseofdeath.triton_7L>Your body and tissue has been seriously damaged because of the large amount of Tritium.</afflictioncauseofdeath.triton_7L>
   <afflictioncauseofdeathself.triton_7L>A large amount of Tritium stayed in your body,causing decay and putrefaction</afflictioncauseofdeathself.triton_7L>
   <afflictiondescription.triton_7L.low>It seems that the wound is not too bad for now, but there is a risk of deteriorate.</afflictiondescription.triton_7L.low>
-  
   <afflictionname.triton_9C>Tritium Poisoning</afflictionname.triton_9C>
   <afflictiondescription.triton_9C>The part that was hit began to rot, and you felt your stomach churning, with an urge to vomit.</afflictiondescription.triton_9C>
   <afflictiondescription.triton_9C.low.self>The wound began to feel like it was burning, as if it were on fire.</afflictiondescription.triton_9C.low.self>
@@ -1283,7 +1228,6 @@
   <afflictioncauseofdeath.tsm_bl>Your body has burst out.</afflictioncauseofdeath.tsm_bl>
   <afflictioncauseofdeathself.tsm_bl>Killed by high-explosive rounds</afflictioncauseofdeathself.tsm_bl>
   <afflictiondescription.tsm_bl.low>Some small fragments entered your body after the bullet exploded. It seems that if these wounds are not properly treated, the effectiveness of treating other injuries will be significantly reduced.</afflictiondescription.tsm_bl.low>
-  
   <afflictionname.tsm_aftermath_fast>Quick Treatment</afflictionname.tsm_aftermath_fast>
   <afflictiondescription.tsm_aftermath_fast>Wounds are hastily bandaged with only basic treatment applied. It impairs repairing, weapon handling and movement capabilities.
   -50% Repair Speed
@@ -1330,7 +1274,6 @@
   <afflictiondescription.tsm_burneyes_debuff>Overusing the telescope amplified by the radio booster pack will blur your vision, leaving you unable to see clearly. This effect will fade gradually.</afflictiondescription.tsm_burneyes_debuff>
   <afflictionname.tsm_analgesic_buff>Pain relief</afflictionname.tsm_analgesic_buff>
   <afflictiondescription.tsm_analgesic_buff>The pain in your injured limbs is numbed by medication, temporarily shielding you from their negative effects. But clearly, the injuries remain.</afflictiondescription.tsm_analgesic_buff>
-
   <!--站点-->
   <locationdescription.tsm_city>The largest city under the T.S.M, its alloy dome defends against the crushing pressure of the deep sea. Integrating munitions, command and garrison into a single fortified complex, it stands as an unyielding bulwark for T.S.M's order—and a home to tens of thousands of residents in the abyssal depths. Regular fleets may only dock at the outer harbors, and are barred from entering the core sectors.</locationdescription.tsm_city>
   <locationname.tsm_city>TSM Fortress City</locationname.tsm_city>
@@ -1382,7 +1325,6 @@
   <locationname.tsm_mine.7>Shenyue</locationname.tsm_mine.7>
   <locationname.tsm_mine.8>Yishan</locationname.tsm_mine.8>
   <biomename.tsm_sea>Miracle Sea</biomename.tsm_sea>
-
   <!--标识-->
   <tsm_hj>Welding Mode</tsm_hj>
   <tsm_qg>Cutting Mode</tsm_qg>
@@ -1391,7 +1333,6 @@
   <semi_auto>Semi-auto</semi_auto>
   <fullauto>Fullauto</fullauto>
   <burst>Burst</burst>
-  
   <nightvision>Activate the night vision</nightvision>
   <thermalgoggles>Activate the thermal goggles.</thermalgoggles>
   <tsm_mode>Fire mode switch toggle</tsm_mode>
@@ -1413,7 +1354,6 @@
   <displayname.防护服改造>[itemname] (Protective suit modification)</displayname.防护服改造>
   <tos>Turn off the sensor.</tos>
   <dm>Disarm the land mine</dm>
-  
   <tsm_on>Enable the function</tsm_on>
   <tsm_gun_up>overhead shooting</tsm_gun_up>
   <renou>Test Dummy</renou>
@@ -1430,16 +1370,13 @@
   <orange>orange</orange>
   <pink>pink</pink>
   <Indigo>Indigo</Indigo>
-
   <!--msg-->
   <itemmsgreactorfuelrequired>Fuel Rod Required</itemmsgreactorfuelrequired>
-
   <!--便携护具维修包 / CAT 战斗止血带-->
   <entityname.tsm_portable_armor_repair_kit>Portable Armor Repair Kit</entityname.tsm_portable_armor_repair_kit>
   <entitydescription.tsm_portable_armor_repair_kit>A professional armor repair kit in a portable case. It lets combat personnel recover from the negative effects of Broken Armor and Burst anytime, anywhere. Easy to carry. Requires basic instruction and mechanical experience.</entitydescription.tsm_portable_armor_repair_kit>
   <entityname.tsm_cat_tourniquet>CAT Combat Tourniquet</entityname.tsm_cat_tourniquet>
   <entitydescription.tsm_cat_tourniquet>A rapid hemostatic device for controlling severe bleeding in limbs; it can only be applied to limbs. Efficient and easy to use: wrap it around the limb beyond the bleeding site, pull it tight, and twist the windlass until the bleeding stops. Warning: careless operation can raise pressure inside the limb, damaging muscle and fascia, or even snapping the windlass.</entitydescription.tsm_cat_tourniquet>
-
   <!--加载界面-->
   <loadingscreentip>Crystallography can mainly be purchased at sites with a difficulty level of 36 or above. Of course, they might also be found in ruins-TSM</loadingscreentip>
   <loadingscreentip>Stellar Humbly can only be sold by merchants in cities or research institutes with a difficulty level of 40 or above. If you are lucky enough, you can also find them in ruins or shipwrecks—TSM</loadingscreentip>
@@ -1468,11 +1405,10 @@
   <entityname.tsm_channel_filter>Channel Filter</entityname.tsm_channel_filter>
   <entitydescription.tsm_channel_filter>Insert into a headset to enable multi-channel listening. Enter multiple channel numbers separated by commas (the default chat channel is 0).</entitydescription.tsm_channel_filter>
   <tsm_channel_filter.channels>Channels</tsm_channel_filter.channels>
-
   <!-- 2026-11-17 localization fill-in -->
-<entitydescription.tsm_lin>A business card from Lin Heiyin. Using it allows you to transform into her.</entitydescription.tsm_lin>
-<jobdescription.tsm_soldier>Soldiers in the service of the T.S.M Corporation, responsible for the security of outposts and waterways.</jobdescription.tsm_soldier>
-<talentdescription.tsm_eyi_instability>The evil plague dwelling within you has become dangerously unstable, granting unpredictable surges of power at the cost of your own stability.</talentdescription.tsm_eyi_instability>
+  <entitydescription.tsm_lin>A business card from Lin Heiyin. Using it allows you to transform into her.</entitydescription.tsm_lin>
+  <jobdescription.tsm_soldier>Soldiers in the service of the T.S.M Corporation, responsible for the security of outposts and waterways.</jobdescription.tsm_soldier>
+  <talentdescription.tsm_eyi_instability>The evil plague dwelling within you has become dangerously unstable, granting unpredictable surges of power at the cost of your own stability.</talentdescription.tsm_eyi_instability>
   <!-- 2026-11-20 tsm_rap_overlay -->
   <afflictionname.tsm_rap_overlay>Riot Advancer Tactical Projection</afflictionname.tsm_rap_overlay>
   <afflictiondescription.tsm_rap_overlay>A tactical projection interface built into the Riot Advancer armor, displayed on your visor while worn.</afflictiondescription.tsm_rap_overlay>

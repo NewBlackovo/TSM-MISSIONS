@@ -87,8 +87,6 @@
     <AITrigger state="Escape" duration="2" />
   </StatusEffect>
   <StatusEffect type="OnDeath" target="AllLimbs" Alpha="1.0" setvalue="true" />
-
-
   <!-- 首次活跃时隐形 -->
   <!--StatusEffect type="OnActive" target="This" Interval="7777.0" setvalue="true" multiplyafflictionsbymaxvitality="true">
     <Affliction identifier="invisible" strength="3" />

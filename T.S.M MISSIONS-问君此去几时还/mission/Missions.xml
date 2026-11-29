@@ -42,28 +42,28 @@
     <Reputation identifier="tsm" amount="4" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,0,234,234" color="255,255,255" />
     <message header="死亡丧钟" text="丧钟已经敲响了，但那是另外一个世界之门洞开的礼赞" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <MonsterMission name="残星孤火" identifier="tsmmission24" tags="tsm_mission,tsm_mission_2" type="Monster" commonness="100" reward="16500" sonarlabel="T044Y" maxsonarmarkerdistance="10000" spawntype="Abyss" difficulty="7">
     <monster character="T044Y" min="1" max="1" />
     <Reputation identifier="tsm" amount="4" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="790,1,234,234" color="255,255,255" />
     <message header="死者的烙印" text="深渊内，大地悲鸣，著我战时戎，星火而已。" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <MonsterMission name="残木成炬" identifier="tsmmission25" tags="tsm_mission,tsm_mission_2" type="Monster" commonness="100" reward="13500" sonarlabel="实验体009" maxsonarmarkerdistance="10000" spawntype="Abyss" difficulty="7">
     <monster character="Experiment009" min="1" max="1" />
     <Reputation identifier="tsm" amount="3" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="252,0,236,234" color="255,255,255" />
     <message header="不会生锈的觉悟" text="冰层中，荒疫席卷，持我手中枪，不过尔尔。" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <MonsterMission name="记忆爪牙" identifier="tsmmission26" tags="tsm_mission,tsm_mission_2" type="Monster" commonness="100" reward="18500" sonarlabel="T037α" maxsonarmarkerdistance="10000" spawntype="Abyss" difficulty="7">
     <monster character="T037α" min="1" max="1" />
     <Reputation identifier="tsm" amount="4" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="490,1,269,235" color="255,255,255" />
     <message header="渊面的黑暗" text="以我们的骨血诞生出新的世界" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <NestMission name="猎杀实验体003" identifier="tsmmission31" tags="tsm_mission,tsm_mission_2" type="Nest" spawntype="cave" reward="12000" itemspawnradius="800" approachitemsradius="800" monsterspawnradius="4000" nestobjectradius="1500" nestobjectamount="20" difficulty="3" commonness="100">
     <Items>
@@ -125,7 +125,7 @@
     <Reputation identifier="tsm" amount="4" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,0,234,234" color="255,255,255" />
     <message header="永恒的墓碑" text="" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <MonsterMission name="白化造物（一）" identifier="tsmmission38" type="Monster" tags="tsm_mission,tsm_mission_1" commonness="100" reward="14000" sonarlabel="白化棘刺" maxsonarmarkerdistance="30000" successmessage="白化家族首次现身" difficulty="5">
     <monster character="AlbinismSpineling_giant" min="4" max="6" />
@@ -137,7 +137,7 @@
     <message header="破晓白光" text="一场'雨'过后，血液海水互换了身份，抬头是满天划过的流星，足下尸山血海" />
   </MonsterMission>
   <MonsterMission name="那段漫漫136万里的归途" identifier="tsmmission39" type="Monster" tags="tsm_mission,tsm_mission_1" commonness="100" reward="11000" sonarlabel="" maxsonarmarkerdistance="30000" difficulty="5">
-    <monster character="CorruptionMachinery" min="2" max="2"/>
+    <monster character="CorruptionMachinery" min="2" max="2" />
     <monster character="CorruptionMachinery" min="2" max="3" multiplayeronly="true" />
     <Reputation identifier="location" amount="2" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,0,234,234" color="255,255,255" />
@@ -145,7 +145,7 @@
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_mission_fire_water" campaignonly="true" />
   </MonsterMission>
   <MonsterMission name="血肉运输" identifier="tsmmission40" type="Monster" tags="tsm_mission,tsm_mission_1" commonness="100" reward="12000" sonarlabel="" maxsonarmarkerdistance="30000" difficulty="5">
-    <monster character="AlbinismMoloch" min="2" max="2"/>
+    <monster character="AlbinismMoloch" min="2" max="2" />
     <monster character="AlbinismMoloch" min="3" max="4" multiplayeronly="true" />
     <Reputation identifier="tsm" amount="2" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,0,234,234" color="255,255,255" />
@@ -262,7 +262,7 @@
     <Reputation identifier="tsm" amount="4" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="490,1,269,235" color="255,255,255" />
     <message header="" text="" />
-    <Metadata identifier="tsm_npc_lin_mission_over" value="true"/>
+    <Metadata identifier="tsm_npc_lin_mission_over" value="true" />
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_npc_lin_3" campaignonly="true" />
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_npc_lin_4" campaignonly="true" />
   </MonsterMission>
@@ -280,16 +280,16 @@
       <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_qi" />
       <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_qi" />
       <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_qi" />
-      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_qi" multiplayeronly="true"/>
-      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_qi" multiplayeronly="true"/>
+      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_qi" multiplayeronly="true" />
+      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_qi" multiplayeronly="true" />
       <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_cheng" />
       <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_cheng" />
-      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_cheng" multiplayeronly="true"/>
-      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_zhuan" multiplayeronly="true"/>
+      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_cheng" multiplayeronly="true" />
+      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_zhuan" multiplayeronly="true" />
       <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_zhuan" />
       <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_zhuan" />
       <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_zhuan" />
-      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_zhong" multiplayeronly="true"/>
+      <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_zhong" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_beowulf" campaignonly="true" />
     <message header="" text="" />
@@ -304,28 +304,28 @@
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_qiuwu" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_tarler" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_milan" />
-      <Character requirekill="true" from="occupation_npcs" identifier="occupation_leader" multiplayeronly="true"/>
+      <Character requirekill="true" from="occupation_npcs" identifier="occupation_leader" multiplayeronly="true" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_hgfb" />
-      <Character requirekill="true" from="occupation_npcs" identifier="occupation_bp" multiplayeronly="true"/>
+      <Character requirekill="true" from="occupation_npcs" identifier="occupation_bp" multiplayeronly="true" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_pz" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_pz" />
-      <Character requirekill="true" from="occupation_npcs" identifier="occupation_pz" multiplayeronly="true"/>
+      <Character requirekill="true" from="occupation_npcs" identifier="occupation_pz" multiplayeronly="true" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_qx" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_qx" />
-      <Character requirekill="true" from="occupation_npcs" identifier="occupation_qx" multiplayeronly="true"/>
+      <Character requirekill="true" from="occupation_npcs" identifier="occupation_qx" multiplayeronly="true" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" />
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" />
-      <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" multiplayeronly="true"/>
-      <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" multiplayeronly="true"/>
+      <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" multiplayeronly="true" />
+      <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_occupation" campaignonly="true" />
     <message header="" text="" />
   </AbandonedOutpostMission>
-  <OutpostDestroyMission name="执法者" identifier="tsm_combat_coalition" tags="abandonedoutpost" type="OutpostDestroy" reward="8000" difficulty="5" commonness="85" allowretry="true" unhideentitysubcategories="abandonedhuman" minleveldifficulty="5" maxleveldifficulty="30" >
+  <OutpostDestroyMission name="执法者" identifier="tsm_combat_coalition" tags="abandonedoutpost" type="OutpostDestroy" reward="8000" difficulty="5" commonness="85" allowretry="true" unhideentitysubcategories="abandonedhuman" minleveldifficulty="5" maxleveldifficulty="30">
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="6,1129,345,344" color="255,255,255,255" />
     <LocationType identifier="Abandoned" />
     <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />
@@ -335,15 +335,15 @@
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_themohavemailman" />
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_syd" />
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_AloneFllen" />
-      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_leader" multiplayeronly="true"/>
+      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_leader" multiplayeronly="true" />
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition" />
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition" />
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition" />
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition" />
-      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_e" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_e" multiplayeronly="true"/>
+      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_e" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_e" multiplayeronly="true" />
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_e" />
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_e" />
       <Character requirekill="true" from="tsm_coalition_npcs" identifier="coalition_e" />
@@ -353,7 +353,7 @@
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_zfz" campaignonly="true" />
     <message header="" text="" />
   </OutpostDestroyMission>
-  <OutpostDestroyMission name="树立旗帜" identifier="tsm_combat_separatists" tags="abandonedoutpost" type="OutpostDestroy" reward="8000" difficulty="5" commonness="85" allowretry="true" unhideentitysubcategories="abandonedhuman" minleveldifficulty="5" maxleveldifficulty="30" >
+  <OutpostDestroyMission name="树立旗帜" identifier="tsm_combat_separatists" tags="abandonedoutpost" type="OutpostDestroy" reward="8000" difficulty="5" commonness="85" allowretry="true" unhideentitysubcategories="abandonedhuman" minleveldifficulty="5" maxleveldifficulty="30">
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="6,1487,345,344" color="214,50,48" />
     <LocationType identifier="Abandoned" />
     <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />
@@ -362,16 +362,16 @@
     <Characters>
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_rbq" />
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_000032" />
-      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_leader" multiplayeronly="true"/>
+      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_leader" multiplayeronly="true" />
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists" />
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists" />
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists" />
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists" />
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists" />
-      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_e" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_e" multiplayeronly="true"/>
+      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_e" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_e" multiplayeronly="true" />
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_e" />
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_e" />
       <Character requirekill="true" from="tsm_separatists_npcs" identifier="separatists_e" />
@@ -381,7 +381,7 @@
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_slqz" campaignonly="true" />
     <message header="" text="" />
   </OutpostDestroyMission>
-  <AbandonedOutpostMission name="突袭者-征服虚弱的灵魂" identifier="tsm_combat_Anonymous" tags="abandonedoutpost"  type="OutpostDestroy" reward="11000" difficulty="5" commonness="80" allowretry="true" targetitem="reactor" minleveldifficulty="20" maxleveldifficulty="50" unhideentitysubcategories="abandonedhuman">
+  <AbandonedOutpostMission name="突袭者-征服虚弱的灵魂" identifier="tsm_combat_Anonymous" tags="abandonedoutpost" type="OutpostDestroy" reward="11000" difficulty="5" commonness="80" allowretry="true" targetitem="reactor" minleveldifficulty="20" maxleveldifficulty="50" unhideentitysubcategories="abandonedhuman">
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="6,1487,345,344" color="255,255,255,255" />
     <LocationType identifier="Abandoned" />
     <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />
@@ -390,13 +390,13 @@
     <Characters>
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_xuefeng" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_geguji" />
-      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_jsb" multiplayeronly="true"/>
+      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_jsb" multiplayeronly="true" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_py" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_py" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_py" />
-      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_py" multiplayeronly="true"/>
+      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_py" multiplayeronly="true" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_xx" />
-      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_xx" multiplayeronly="true"/>
+      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_xx" multiplayeronly="true" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" />
@@ -407,9 +407,9 @@
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" />
       <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" />
-      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" multiplayeronly="true"/>
-      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" multiplayeronly="true"/>
-      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" multiplayeronly="true"/>
+      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" multiplayeronly="true" />
+      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" multiplayeronly="true" />
+      <Character requirekill="true" from="Anonymous_npcs" identifier="Anonymous_txz" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_Anonymous" campaignonly="true" />
     <message header="" text="" />
@@ -423,25 +423,25 @@
     <Characters>
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_cce" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_ffufu" />
-      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_xt" multiplayeronly="true"/>
+      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_xt" multiplayeronly="true" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_f" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_f" />
-      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_f" multiplayeronly="true"/>
+      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_f" multiplayeronly="true" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_l" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_l" />
-      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_l" multiplayeronly="true"/>
+      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_l" multiplayeronly="true" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_h" />
-      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_h" multiplayeronly="true"/>
+      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_h" multiplayeronly="true" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" />
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" />
-      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" multiplayeronly="true"/>
-      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" multiplayeronly="true"/>
-      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" multiplayeronly="true"/>
-      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" multiplayeronly="true"/>
+      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" multiplayeronly="true" />
+      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" multiplayeronly="true" />
+      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" multiplayeronly="true" />
+      <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_yehuo" campaignonly="true" />
     <message header="" text="" />
@@ -466,15 +466,15 @@
       <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" />
       <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" />
       <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" />
-      <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" multiplayeronly="true"/>
-      <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" multiplayeronly="true"/>
-      <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" multiplayeronly="true"/>
-      <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" multiplayeronly="true"/>
+      <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" multiplayeronly="true" />
+      <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" multiplayeronly="true" />
+      <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" multiplayeronly="true" />
+      <Character from="crosstalk_npcs" identifier="crosstalk" requirekill="true" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_crosstalk" campaignonly="true" />
     <message header="" text="" />
   </OutpostDestroyMission>
-  <OutpostDestroyMission name="制裁行动" identifier="tsm_combat_aria" tags="abandonedoutpost" type="OutpostDestroy" reward="13000" difficulty="6" commonness="70" allowretry="true" minleveldifficulty="20" maxleveldifficulty="50"  unhideentitysubcategories="abandonedhuman">
+  <OutpostDestroyMission name="制裁行动" identifier="tsm_combat_aria" tags="abandonedoutpost" type="OutpostDestroy" reward="13000" difficulty="6" commonness="70" allowretry="true" minleveldifficulty="20" maxleveldifficulty="50" unhideentitysubcategories="abandonedhuman">
     <Reputation identifier="coalition" amount="+3" />
     <Reputation identifier="tsm" amount="-5" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,761,345,354" color="255,255,255,255" />
@@ -489,19 +489,19 @@
       <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_csms" />
       <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_Finianna" />
       <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_ml" />
-      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_hl" multiplayeronly="true"/>
+      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_hl" multiplayeronly="true" />
       <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_tp" />
-      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_tp" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_tp" multiplayeronly="true"/>
+      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_tp" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_tp" multiplayeronly="true" />
       <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier_sm" />
       <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" />
       <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" />
       <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" />
       <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" />
-      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" multiplayeronly="true"/>
-      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" multiplayeronly="true"/>
+      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" multiplayeronly="true" />
+      <Character requirekill="true" from="tsm_npcs" identifier="tsm_soldier" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_aria" campaignonly="true" />
     <message header="" text="" />
@@ -522,20 +522,20 @@
       <Character from="tsm_npcs" identifier="tsm_advisers_bg" moduleflags="securitymodule" requirekill="true" />
       <Character from="tsm_npcs" identifier="tsm_advisers_ab" moduleflags="securitymodule" requirekill="true" />
       <Character from="tsm_npcs" identifier="tsm_advisers_ab" moduleflags="securitymodule" requirekill="true" />
-      <Character from="tsm_npcs" identifier="tsm_military_advisers" moduleflags="researchmodule" requirekill="true" multiplayeronly="true"/>
-      <Character from="tsm_npcs" identifier="tsm_advisers_bg" moduleflags="researchmodule" requirekill="true" multiplayeronly="true"/>
-      <Character from="tsm_npcs" identifier="tsm_advisers_ab" moduleflags="researchmodule" requirekill="true" multiplayeronly="true"/>
-      <Character from="tsm_npcs" identifier="tsm_advisers_ab" moduleflags="researchmodule" requirekill="true" multiplayeronly="true"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule" multiplayeronly="true"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule" multiplayeronly="true"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule" multiplayeronly="true"/>
-      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule" multiplayeronly="true"/>
+      <Character from="tsm_npcs" identifier="tsm_military_advisers" moduleflags="researchmodule" requirekill="true" multiplayeronly="true" />
+      <Character from="tsm_npcs" identifier="tsm_advisers_bg" moduleflags="researchmodule" requirekill="true" multiplayeronly="true" />
+      <Character from="tsm_npcs" identifier="tsm_advisers_ab" moduleflags="researchmodule" requirekill="true" multiplayeronly="true" />
+      <Character from="tsm_npcs" identifier="tsm_advisers_ab" moduleflags="researchmodule" requirekill="true" multiplayeronly="true" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule" multiplayeronly="true" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="crewmodule" multiplayeronly="true" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule" multiplayeronly="true" />
+      <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_advisers" campaignonly="true" />
     <message header="" text="" />
@@ -574,7 +574,7 @@
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_darkstormynight" campaignonly="true" />
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_cqb_combat_in_ship" campaignonly="true" />
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_indestructible_wall" campaignonly="true" />
-    <Metadata identifier="tsm_gunfire_over" value="true"/>
+    <Metadata identifier="tsm_gunfire_over" value="true" />
     <message header="" text="" />
   </OutpostDestroyMission>
   <OutpostDestroyMission name="地狱泅渡" identifier="tsm_combat_adventists" tags="abandonedoutpost" type="OutpostDestroy" reward="10000" difficulty="6" commonness="75" allowretry="true" minleveldifficulty="20" maxleveldifficulty="50" unhideentitysubcategories="abandonedhuman">
@@ -584,11 +584,11 @@
     <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />
     <Characters>
       <Character from="tsm_adventists_npcs" identifier="adventists_bmyl" requirekill="true" />
-      <Character from="tsm_adventists_npcs" identifier="adventists_tf" requirekill="true" multiplayeronly="true"/>
+      <Character from="tsm_adventists_npcs" identifier="adventists_tf" requirekill="true" multiplayeronly="true" />
       <Character from="tsm_adventists_npcs" identifier="adventists_leader" requirekill="true" />
       <Character from="tsm_adventists_npcs" identifier="adventists_leader" requirekill="true" />
       <Character from="tsm_adventists_npcs" identifier="adventists_leader" requirekill="true" />
-      <Character from="tsm_adventists_npcs" identifier="adventists_leader" requirekill="true" multiplayeronly="true"/>
+      <Character from="tsm_adventists_npcs" identifier="adventists_leader" requirekill="true" multiplayeronly="true" />
       <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" />
       <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" />
       <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" />
@@ -599,9 +599,9 @@
       <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" />
       <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" />
       <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" />
-      <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" multiplayeronly="true"/>
-      <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" multiplayeronly="true"/>
-      <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" multiplayeronly="true"/>
+      <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" multiplayeronly="true" />
+      <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" multiplayeronly="true" />
+      <Character from="tsm_adventists_npcs" identifier="adventists" requirekill="true" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_dyqd" campaignonly="true" />
     <message header="" text="" />
@@ -686,83 +686,62 @@
   </SubmarineEncounterMission>
   <!--原版覆盖-->
   <Override>
-    <AbandonedOutpostMission
-            identifier="abandonedoutpostrescue2"
-            tags="abandonedoutpost"
-            type="AbandonedOutpost"
-            reward="7000"
-            difficulty="4"
-            commonness="70"
-            allowretry="true"
-            hostageskilledmessage="hostageskilled"
-            unhideentitysubcategories="abandonedhuman"
-            minleveldifficulty="15"
-            maxleveldifficulty="35">
-      <Icon texture="Content/UI/MissionIcons.png" sourcerect="512,256,256,256" color="214,50,48"/>
+    <AbandonedOutpostMission identifier="abandonedoutpostrescue2" tags="abandonedoutpost" type="AbandonedOutpost" reward="7000" difficulty="4" commonness="70" allowretry="true" hostageskilledmessage="hostageskilled" unhideentitysubcategories="abandonedhuman" minleveldifficulty="15" maxleveldifficulty="35">
+      <Icon texture="Content/UI/MissionIcons.png" sourcerect="512,256,256,256" color="214,50,48" />
       <LocationType identifier="Abandoned" />
       <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />
       <Characters>
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule"/>
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" multiplayeronly="true"/>
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule"/>
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" />
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" multiplayeronly="true" />
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" />
         <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule" />
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule"  multiplayeronly="true"/>
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule" multiplayeronly="true" />
         <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule" />
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule"  multiplayeronly="true"/>
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule"/>
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule"/>
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule"/>
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule"/>
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule"  multiplayeronly="true"/>
-        <Character identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule"/>
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule" multiplayeronly="true" />
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule" />
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule" />
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule" />
         <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule" />
-        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader"/>
-        <Character identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader"  multiplayeronly="true"/>
-        <Character identifier="hostage" from="abandonedoutpostnpcs" asfaraspossible="true" requirerescue="true"/>
-        <Character identifier="hostage" from="abandonedoutpostnpcs" asfaraspossible="true" requirerescue="true"/>
-        <Character identifier="hostage" from="abandonedoutpostnpcs" asfaraspossible="true" requirerescue="true" multiplayeronly="true"/>
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule" multiplayeronly="true" />
+        <Character identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule" />
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule" />
+        <Character identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader" />
+        <Character identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader" multiplayeronly="true" />
+        <Character identifier="hostage" from="abandonedoutpostnpcs" asfaraspossible="true" requirerescue="true" />
+        <Character identifier="hostage" from="abandonedoutpostnpcs" asfaraspossible="true" requirerescue="true" />
+        <Character identifier="hostage" from="abandonedoutpostnpcs" asfaraspossible="true" requirerescue="true" multiplayeronly="true" />
       </Characters>
       <TriggerEvent state="0" delay="5" eventidentifier="tsm_hiredgun_1" campaignonly="true" />
-      <message header="" text=""/>
+      <message header="" text="" />
     </AbandonedOutpostMission>
-    <AbandonedOutpostMission
-            identifier="abandonedoutpostrescue3"
-            tags="abandonedoutpost"
-            type="OutpostDestroy"
-            reward="10000"
-            difficulty="4"
-            commonness="100"
-            allowretry="true"
-            unhideentitysubcategories="abandonedhuman"
-            minleveldifficulty="35"
-            maxleveldifficulty="65">
-      <Icon texture="Content/UI/MissionIcons.png" sourcerect="512,256,256,256" color="214,50,48"/>
+    <AbandonedOutpostMission identifier="abandonedoutpostrescue3" tags="abandonedoutpost" type="OutpostDestroy" reward="10000" difficulty="4" commonness="100" allowretry="true" unhideentitysubcategories="abandonedhuman" minleveldifficulty="35" maxleveldifficulty="65">
+      <Icon texture="Content/UI/MissionIcons.png" sourcerect="512,256,256,256" color="214,50,48" />
       <LocationType identifier="Abandoned" />
       <LocationTypeChange from="Abandoned" to="Outpost" requireddurationrange="2,3" cooldownafterchange="5" />
       <Characters>
         <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" />
-        <Character requirekill="true" identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" multiplayeronly="true"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_fire" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule"  multiplayeronly="true"/>
+        <Character requirekill="true" identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" multiplayeronly="true" />
+        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" />
+        <Character requirekill="true" identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" />
+        <Character requirekill="true" identifier="tsm_hiredgun_fire" from="tsm_abandonedoutpostnpcs" moduleflags="crewmodule" multiplayeronly="true" />
         <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule" />
         <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule" />
-        <Character requirekill="true" identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule"  multiplayeronly="true"/>
+        <Character requirekill="true" identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule" multiplayeronly="true" />
         <Character requirekill="true" identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" moduleflags="researchmodule" />
-        <Character requirekill="true" identifier="tsm_hiredgun_kybszc" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule"  multiplayeronly="true"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule"/>
-        <Character requirekill="true" identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule"  multiplayeronly="true"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule"/>
+        <Character requirekill="true" identifier="tsm_hiredgun_kybszc" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule" />
+        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule" multiplayeronly="true" />
+        <Character requirekill="true" identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule" />
+        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="engineeringmodule" />
+        <Character requirekill="true" identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule" />
+        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule" multiplayeronly="true" />
+        <Character requirekill="true" identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule" />
         <Character requirekill="true" identifier="tsm_hiredgun_dyqc" from="tsm_abandonedoutpostnpcs" moduleflags="securitymodule" />
-        <Character requirekill="true" identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader"  multiplayeronly="true"/>
-        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader"  multiplayeronly="true"/>
+        <Character requirekill="true" identifier="tsm_hiredgun" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader" />
+        <Character requirekill="true" identifier="tsm_hiredgun_med" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader" multiplayeronly="true" />
+        <Character requirekill="true" identifier="tsm_hiredgun_hard" from="tsm_abandonedoutpostnpcs" spawnpointtags="banditleader" multiplayeronly="true" />
       </Characters>
       <TriggerEvent state="0" delay="5" eventidentifier="tsm_hiredgun_2" campaignonly="true" />
-      <message header="" text=""/>
+      <message header="" text="" />
     </AbandonedOutpostMission>
   </Override>
 </Missions>

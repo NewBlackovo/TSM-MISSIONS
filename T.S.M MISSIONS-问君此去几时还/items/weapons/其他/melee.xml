@@ -386,7 +386,7 @@
       <QualityStat stattype="Condition" value="0.15" />
     </Quality>
   </Item>
-   <Item name="热能刀" identifier="tsm_thermal_knife" subcategory="tsm_melee" category="Weapon" Tags="smallitem,tsmweapon,mountableweapon,sharptool,provocativetohumanai" cargocontaineridentifier="metalcrate" scale="0.25" impactsoundtag="impact_metal_light" RequireAimToUse="True">
+  <Item name="热能刀" identifier="tsm_thermal_knife" subcategory="tsm_melee" category="Weapon" Tags="smallitem,tsmweapon,mountableweapon,sharptool,provocativetohumanai" cargocontaineridentifier="metalcrate" scale="0.25" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <InventoryIcon texture="%ModDir%/items/weapons/其他/近战.png" sourcerect="1841,266,158,157" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/近战.png" sourcerect="1194,386,411,114" depth="0.55" origin="0.5,0.5" />
     <Deconstruct time="10">

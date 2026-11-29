@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--握把类-->
   <Item name="直握把" identifier="tsm_grip_straight" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.25" impactsoundtag="impact_metal_light">
@@ -7,8 +7,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="31" height="48" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_straight_grip_buff" selectedempty="true" stabilize="true">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -41,8 +39,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="94" height="51" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_cqr_grip_buff" selectedempty="true">
           <Stat type="RangedSpreadReduction" value="0.4" />
@@ -77,8 +73,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="275" height="142" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_triangle_grip_buff" selectedempty="true">
           <Stat type="RangedSpreadReduction" value="0.25" />
@@ -114,8 +108,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="103" height="131" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_thumb_grip_buff" selectedempty="true">
           <Stat type="RangedSpreadReduction" value="0.1" />
@@ -148,8 +140,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="58" height="52" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_light_grip_buff" selectedempty="true">
           <Stat type="RangedSpreadReduction" value="0.2" />
@@ -218,8 +208,6 @@
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="579,1601,162,142" depth="0.56" origin="0.5,0.5" />
     <Body width="162" height="137" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_reload_grip_buff" selectedempty="true">
           <Stat type="RangedSpreadReduction" value="0.1" />
@@ -244,7 +232,6 @@
       <StatusEffect type="OnActive" targettype="Contained" Condition="-0.1">
         <RequiredItem items="mobilebattery" type="Contained" />
       </StatusEffect>
-      
       <LightComponent LightColor="0.5,0.5,0.5,1.0" directional="true" Flicker="0.02" range="800" powerconsumption="10" IsOn="true">
         <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.497" size="1.0,1.0" />
         <IsActive targetcontaineditem="true" condition="gt 1.0" />
@@ -253,7 +240,6 @@
         <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.7" size="1.0,1.0" />
         <IsActive targetcontaineditem="true" condition="lte 1.0" />
       </LightComponent>
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_straight_grip_buff" selectedempty="true" stabilize="true">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -300,8 +286,6 @@
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="1328,685,53,103" depth="0.545" origin="0.5,0.5" />
     <Body width="53" height="103" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_grip_rk1_buff" selectedempty="true">
           <Stat type="RangedSpreadReduction" value="-0.2" />
@@ -324,8 +308,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="67" height="40" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_reddot" selectedempty="true" zoomfactor="0.53" zoomcap="310" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.15" crosshair="806,2557,52,49" crosshairanchor="26,24" crosshairpointer="397,2492,277,169" crosshairpointeranchor="136,89">
           <Stat type="rangedattackspeed" value="0.15" />
@@ -357,8 +339,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="54" height="44" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_holographic" selectedempty="true" zoomfactor="0.53" zoomcap="310" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.165" crosshair="832,415,43,43" crosshairpointer="398,337,255,193" crosshairpointeranchor="122,95">
           <Stat type="rangedattackspeed" value="0.15" />
@@ -390,8 +370,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="470" height="184" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_double" selectedempty="true" zoomfactor="0.57" zoomcap="360" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.15" crosshair="816,775,43,43" crosshairpointer="379,649,297,296" crosshairpointeranchor="150,143">
           <Stat type="RangedSpreadReduction" value="0.1" />
@@ -423,8 +401,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="232" height="179" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_tripled" selectedempty="true" zoomfactor="0.57" zoomcap="375" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.165" crosshair="776,3092,185,96" crosshairanchor="92,4" crosshairpointer="379,2792,355,449" crosshairpointeranchor="150,299">
           <Stat type="RangedSpreadReduction" value="0.2" />
@@ -455,8 +431,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="173" height="88" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_pso" selectedempty="true" zoomfactor="0.63" zoomcap="390" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.15" crosshair="776,1109,168,89" crosshairanchor="83,28" crosshairpointer="360,969,311,345" crosshairpointeranchor="178,148">
           <Stat type="skillgainspeed" value="0.05" />
@@ -518,8 +492,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="109" height="47" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_c79" selectedempty="true" zoomfactor="0.65" zoomcap="400" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.15" crosshairpointerscale="0.281" crosshairpointer="373,3338,313,311" crosshairpointeranchor="155,156">
           <Stat type="RangedSpreadReduction" value="0.4" />
@@ -585,8 +557,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="88" height="57" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_acog" selectedempty="true" zoomfactor="0.6" zoomcap="390" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.15" crosshair="734,1839,205,110" crosshairanchor="103,6" crosshairpointer="366,1679,313,325" crosshairpointeranchor="168,188">
           <Stat type="RangedSpreadReduction" value="0.3" />
@@ -613,8 +583,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="187" height="79" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_thermal" mincondition="5" selectedempty="true" thermalrange="1500" />
       </TSMWeaponAttachment>
@@ -648,8 +616,6 @@
     <Sprite texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="2355,654,130,44" depth="0.54" origin="0.5,0.5" />
     <Body width="130" height="44" density="10" />
     <Holdable slots="Any" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_95" selectedempty="true" zoomfactor="0.57" zoomcap="365" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.2" crosshairpointerscale="0.281" crosshairpointer="373,4787,301,297" crosshairpointeranchor="148,147">
           <Stat type="skillgainspeed" value="0.25" />
@@ -677,8 +643,6 @@
     <Sprite texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="2346,836,134,44" depth="0.54" origin="0.5,0.5" />
     <Body width="134" height="44" density="10" />
     <Holdable slots="Any" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_03" selectedempty="true" zoomfactor="0.6" zoomcap="370" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.2" crosshairpointerscale="0.281" crosshairpointer="373,4457,301,297" crosshairpointeranchor="150,145">
           <Stat type="RangedSpreadReduction" value="0.2" />
@@ -705,8 +669,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="93" height="63" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_sight_qmk152" selectedempty="true" zoomfactor="0.63" zoomcap="390" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.15" crosshair="741,3848,205,111" crosshairanchor="103,6" crosshairpointer="362,3694,337,325" crosshairpointeranchor="181,185">
           <Stat type="WeaponsSkillBonus" value="5" />
@@ -732,8 +694,6 @@
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="588,472,115,64" depth="0.53" origin="0.5,0.5" />
     <Body width="115" height="64" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_straight_grip_buff" selectedempty="true" stabilize="true" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.15" crosshair="826,1484,13,13" crosshairpointer="433,1424,209,175" crosshairpointeranchor="104,89">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -788,8 +748,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="175" height="57" density="3" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_barrel1_buff" selectedempty="true">
           <Stat type="MovementSpeed" value="-0.03" />
@@ -821,8 +779,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="174" height="49" density="4" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_barrel_buff" selectedempty="true">
           <Stat type="AttackMultiplier" value="0.10" />
@@ -854,8 +810,6 @@
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="85,426,178,46" depth="0.532" origin="0.5,0.5" />
     <Body width="178" height="46" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_barrel_silencers_buff" selectedempty="true">
           <Stat type="SoundRangeMultiplier" value="-0.6" />
@@ -887,8 +841,6 @@
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="82,345,174,46" depth="0.53" origin="0.5,0.5" />
     <Body width="174" height="46" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_barrel_silencers_buff" selectedempty="true">
           <Stat type="SoundRangeMultiplier" value="-0.6" />
@@ -921,8 +873,6 @@
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="93,734,64,29" depth="0.53" origin="0.5,0.5" />
     <Body width="64" height="29" density="12" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_barrel_silencers_zz_buff" selectedempty="true">
           <Stat type="SoundRangeMultiplier" value="-0.6" />
@@ -955,8 +905,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="196" height="66" density="5" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_shotgun_compensate" selectedempty="true">
           <Stat type="AttackMultiplier" value="0.15" />
@@ -989,8 +937,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="229" height="58" density="5" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_shotgun_choke" selectedempty="true" pelletspread="0.35" />
       </TSMWeaponAttachment>
@@ -1020,8 +966,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="229" height="58" density="5" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_shotgun_recoil" selectedempty="true">
           <Stat type="RangedSpreadReduction" value="-0.2" />
@@ -1087,8 +1031,6 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="55" height="22" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_reload_speed_buff" selectedempty="true">
           <Stat type="RangedSpreadReduction" value="-0.05" />
@@ -1122,8 +1064,6 @@
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="0,505,283,142" depth="0.54" origin="0.5,0.5" />
     <Body width="283" height="142" density="15" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_pistols_stock_buff" selectedempty="true">
           <Stat type="RangedSpreadReduction" value="0.3" />
@@ -1163,7 +1103,8 @@
           <Stat type="MovementSpeed" value="-0.1" />
           <Resistance type="stun" value="0.2" />
         </Rule>
-      <Rule key="tsm_shotgun_bulletbag_reload" /></TSMWeaponAttachment>
+        <Rule key="tsm_shotgun_bulletbag_reload" />
+      </TSMWeaponAttachment>
     </Holdable>
     <Price baseprice="301" buyingpricemultiplier="1.2" minleveldifficulty="0">
       <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="2" />

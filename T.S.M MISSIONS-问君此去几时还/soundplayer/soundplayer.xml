@@ -38,7 +38,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/soundplayer/Adèsso e Fortuna.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/soundplayer/Adèsso e Fortuna.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -56,7 +56,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/震中/Armin Transformation x Pieck Squad Death.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/Characters/震中/Armin Transformation x Pieck Squad Death.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -67,7 +67,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/死无对证/Vanquish.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/Characters/死无对证/Vanquish.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -78,7 +78,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/魔女/玛娜的叙事诗其一 · 摩耶.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/Characters/魔女/玛娜的叙事诗其一 · 摩耶.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -89,7 +89,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/实验体/009/BEAST.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/Characters/实验体/009/BEAST.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -100,7 +100,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/war/Ship/Tears In Rain.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/Characters/war/Ship/Tears In Rain.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -111,7 +111,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/war/Ship/approach.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/Characters/war/Ship/approach.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -122,7 +122,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/实验体/T044Y/真实之棺.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/Characters/实验体/T044Y/真实之棺.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -140,7 +140,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/soundplayer/悲剧之城艾罗雷诺.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/soundplayer/悲剧之城艾罗雷诺.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -151,7 +151,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/实验体/雷龙/卡隆1.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/Characters/实验体/雷龙/卡隆1.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -162,7 +162,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/实验体/T037α/卡隆2.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/Characters/实验体/T037α/卡隆2.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>
@@ -180,7 +180,7 @@
     <ItemComponent characterusable="false">
       <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
         <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/soundplayer/CODE002.ogg" range="1000" loop="true" volume="1" stream="true"/>
+        <sound file="%ModDir%/soundplayer/CODE002.ogg" range="1000" loop="true" volume="1" stream="true" />
       </StatusEffect>
     </ItemComponent>
   </Item>

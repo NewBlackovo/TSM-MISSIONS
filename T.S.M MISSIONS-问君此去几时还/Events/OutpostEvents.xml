@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Randomevents>
   <EventSprites>
     <Sprite identifier="lin" texture="%ModDir%/Events/lin_photo.png" sourcerect="0,0,0,0" origin="0.5,0.5" />
@@ -1323,7 +1323,6 @@
               <GoTo name="beginningofthejourney" />
             </Interrupt>
           </ConversationAction>
-
           <Label name="yan_t2" />
           <ConversationAction targettag="triggerer_player" text="tsm_yan_t2" eventsprite="yan" waitforinteraction="false">
             <Option text="tsm_yan_p2" endconversation="false">
@@ -1352,7 +1351,6 @@
               <GoTo name="beginningofthejourney" />
             </Interrupt>
           </ConversationAction>
-
           <Label name="yan_t4" />
           <ConversationAction targettag="triggerer_player" text="tsm_yan_t4" eventsprite="yan" waitforinteraction="false">
             <Option text="tsm_yan_p_s1" endconversation="false">
@@ -1362,7 +1360,6 @@
               <GoTo name="beginningofthejourney" />
             </Interrupt>
           </ConversationAction>
-
           <Label name="yan_ts1" />
           <ConversationAction targettag="triggerer_player" text="tsm_yan_t_s1" eventsprite="yan" waitforinteraction="false">
             <Option text="tsm_yan_p_s2" endconversation="false">
@@ -1379,7 +1376,6 @@
               <GoTo name="beginningofthejourney" />
             </Interrupt>
           </ConversationAction>
-
           <Label name="yan_t4_fail" />
           <ConversationAction targettag="triggerer_player" text="tsm_yan_t4" waitforinteraction="false">
             <Option text="tsm_yan_p_f" endconversation="true">
@@ -1393,8 +1389,7 @@
           <!--招募成功的终点：跳到这里后事件直接结束，不会继续往下执行失败对话-->
           <Label name="yan_end" />
         </Failure>
-        <Success>
-        </Success>
+        <Success></Success>
       </CheckDataAction>
     </ScriptedEvent>
   </EventPrefabs>

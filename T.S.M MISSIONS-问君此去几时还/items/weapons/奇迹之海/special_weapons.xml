@@ -1,66 +1,65 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--三神丘-->
   <Item name="'三神丘'" identifier="tsm_kep" subcategory="TSM" category="Weapon" description="" cargocontaineridentifier="tsm_metalcrate" tags="mediumitem,weapon,gunsmith,mountableweapon,tsm_gun,provocativetohumanai" Scale="0.15" impactsoundtag="impact_metal_light">
-      <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
-      <Deconstruct time="10">
-        <Item identifier="steel" />
-        <Item identifier="plastic" />
-        <Item identifier="tin" />
-      </Deconstruct>
-      <Fabricate suitablefabricators="tsm_fabricator" requiredtime="25">
-        <RequiredSkill identifier="weapons" level="30" />
-        <RequiredItem identifier="fpgacircuit" amount="2" />
-        <RequiredItem identifier="physicorium" amount="3" />
-        <RequiredItem identifier="titaniumaluminiumalloy" amount="1" />
-        <RequiredItem identifier="tsm_plastic" amount="2" />
-      </Fabricate>
-      <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="214,120,459,260" origin="0.5,0.5" />
-      <Sprite texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="99,451,784,181" depth="0.55" origin="0.5,0.5" />
-      <Body width="784" height="181" density="25" />
-      <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-5" aimpos="65,5" handle1="-175,-35" handle2="30,30" holdangle="-45" msg="ItemMsgPickUpSelect">
-        <StatusEffect type="OnActive" target="Character">
-          <RequiredItem items="tsm_kep_battery" type="Contained" />
-          <Affliction identifier="tsm_kepbatteries_buff" strength="2" />
-        </StatusEffect>
-      </Holdable>
-      <RangedWeapon launchimpulse="25.0" weapondamagemodifier="1.0" barrelpos="150,10" spread="6" unskilledspread="20" combatPriority="100" reload="1" drawhudwhenequipped="true" crosshairscale="0.2">
-        <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
-        <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-        <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
-        <Sound file="%ModDir%/items/weapons/奇迹之海/kepfire.ogg" type="OnUse" range="1000" selectionmode="Random" />
-        <StatusEffect type="OnUse" target="This">
-          <Explosion range="150.0" force="2" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="6.0" />
-        </StatusEffect>
-        <StatusEffect type="OnUse" target="Contained" targetslot="1" Condition="-5" disabledeltatime="true">
-          <RequiredItem items="tsm_kep_battery" type="Contained" msg="ItemMsgBatteryCellRequired" />
-        </StatusEffect>
-        <RequiredItems items="harpoonammo" type="Contained" msg="ItemMsgSpearRequired" />
-        <RequiredSkill identifier="weapons" level="50" />
-        <StatusEffect type="OnUse" delay="0.5" target="This">
-          <Sound file="%ModDir%/items/weapons/奇迹之海/reload5.ogg" type="OnUse" range="500" />
-        </StatusEffect>
-      </RangedWeapon>
-      <ItemContainer capacity="1" maxstacksize="10" slotsperrow="2" hideitems="false" iteminterval="0,-4" itempos="27,10" containedstateindicatorstyle="spear" containedstateindicatorslot="0" containedspritedepth="0.56">
-        <Containable items="harpoonammo" hide="true">
-        </Containable>
-        <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="0,448,64,64" origin="0.5,0.5" />
-        <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
-        <SlotIcon slotindex="2" texture="Content/UI/StatusMonitorUI.png" sourcerect="320,448,64,64" origin="0.5,0.5" />
-        <SubContainer capacity="1" maxstacksize="1">
-          <Containable items="tsm_kep_battery" setactive="true" hide="true" itempos="-45,-1" rotation="20" />
-        </SubContainer>
-        <SubContainer capacity="1" maxstacksize="1">
-          <Containable items="flashlight" hide="false" itempos="36,5" setactive="true" />
-        </SubContainer>
-      </ItemContainer>
-      <aitarget sightrange="2000" soundrange="3000" fadeouttime="5" />
-      <Quality>
-        <QualityStat stattype="FirepowerMultiplier" value="0.1" />
-      </Quality>
-      <Upgrade gameversion="0.10.0.0" scale="0.5" />
-      <SkillRequirementHint identifier="weapons" level="50" />
-    </Item>
+    <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="plastic" />
+      <Item identifier="tin" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="tsm_fabricator" requiredtime="25">
+      <RequiredSkill identifier="weapons" level="30" />
+      <RequiredItem identifier="fpgacircuit" amount="2" />
+      <RequiredItem identifier="physicorium" amount="3" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="1" />
+      <RequiredItem identifier="tsm_plastic" amount="2" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="214,120,459,260" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="99,451,784,181" depth="0.55" origin="0.5,0.5" />
+    <Body width="784" height="181" density="25" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-5" aimpos="65,5" handle1="-175,-35" handle2="30,30" holdangle="-45" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnActive" target="Character">
+        <RequiredItem items="tsm_kep_battery" type="Contained" />
+        <Affliction identifier="tsm_kepbatteries_buff" strength="2" />
+      </StatusEffect>
+    </Holdable>
+    <RangedWeapon launchimpulse="25.0" weapondamagemodifier="1.0" barrelpos="150,10" spread="6" unskilledspread="20" combatPriority="100" reload="1" drawhudwhenequipped="true" crosshairscale="0.2">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <Sound file="%ModDir%/items/weapons/奇迹之海/kepfire.ogg" type="OnUse" range="1000" selectionmode="Random" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="2" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="6.0" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="Contained" targetslot="1" Condition="-5" disabledeltatime="true">
+        <RequiredItem items="tsm_kep_battery" type="Contained" msg="ItemMsgBatteryCellRequired" />
+      </StatusEffect>
+      <RequiredItems items="harpoonammo" type="Contained" msg="ItemMsgSpearRequired" />
+      <RequiredSkill identifier="weapons" level="50" />
+      <StatusEffect type="OnUse" delay="0.5" target="This">
+        <Sound file="%ModDir%/items/weapons/奇迹之海/reload5.ogg" type="OnUse" range="500" />
+      </StatusEffect>
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="10" slotsperrow="2" hideitems="false" iteminterval="0,-4" itempos="27,10" containedstateindicatorstyle="spear" containedstateindicatorslot="0" containedspritedepth="0.56">
+      <Containable items="harpoonammo" hide="true"></Containable>
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="0,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="2" texture="Content/UI/StatusMonitorUI.png" sourcerect="320,448,64,64" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="tsm_kep_battery" setactive="true" hide="true" itempos="-45,-1" rotation="20" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="flashlight" hide="false" itempos="36,5" setactive="true" />
+      </SubContainer>
+    </ItemContainer>
+    <aitarget sightrange="2000" soundrange="3000" fadeouttime="5" />
+    <Quality>
+      <QualityStat stattype="FirepowerMultiplier" value="0.1" />
+    </Quality>
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+    <SkillRequirementHint identifier="weapons" level="50" />
+  </Item>
   <!--三神丘弹药-->
   <Item name="穿刺长矛" identifier="tsm_kep_spear" subcategory="TSM" description="酒是穿肠毒药\n\n动能穿透器穿刺型长矛弹药，极其尖利的刺头，可以穿透一部分墙壁。" category="Weapon" maxstacksize="32" interactthroughwalls="true" cargocontaineridentifier="tsm_metalcrate" sonarsize="3" tags="mediumitem,kep_bolt,harpoonammo,handheldammo" Scale="0.13" impactsoundtag="impact_metal_heavy">
     <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="391,1000,557,49" origin="0.5,0.5" />
@@ -462,59 +461,58 @@
   </Item-->
   <!--陨星-->
   <Item name="'陨星'" identifier="tsm_yx" subcategory="TSM" category="Weapon" description="" cargocontaineridentifier="tsm_metalcrate" tags="mediumitem,weapon,gunsmith,mountableweapon,tsm_gun,provocativetohumanai" Scale="0.2" impactsoundtag="impact_metal_light">
-      <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
-      <Deconstruct time="10">
-        <Item identifier="steel" />
-        <Item identifier="plastic" />
-        <Item identifier="tin" />
-      </Deconstruct>
-      <Fabricate suitablefabricators="tsm_fabricator" requiredtime="25">
-        <RequiredSkill identifier="weapons" level="30" />
-        <RequiredItem identifier="fpgacircuit" amount="2" />
-        <RequiredItem identifier="physicorium" amount="1" />
-        <RequiredItem identifier="titaniumaluminiumalloy" amount="1" />
-        <RequiredItem tag="tsm_weaponbox" description="fabricationdescription.tsm_weaponbox" mincondition="1" />
-        <RequiredItem identifier="tsm_plastic" amount="2" />
-      </Fabricate>
-      <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="984,1243,223,247" origin="0.5,0.5" />
-      <Sprite texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="43,1258,584,182" depth="0.55" origin="0.5,0.5" />
-      <Body width="784" height="181" density="25" />
-      <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-5" aimpos="63,5" handle1="-110,-45" handle2="30,30" holdangle="-45" msg="ItemMsgPickUpSelect" />
-      <RangedWeapon launchimpulse="25.0" weapondamagemodifier="1.0" penetration="0.1" barrelpos="270,20" spread="6" unskilledspread="20" combatPriority="100" reload="0.75" drawhudwhenequipped="true" crosshairscale="0.2">
-        <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
-        <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
-        <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
-        <StatusEffect type="OnUse" target="This" forceplaysounds="true">
-          <Sound file="%ModDir%/items/weapons/奇迹之海/meteorite.ogg" type="OnUse" range="1500" />
-        </StatusEffect>
-        <StatusEffect type="OnUse" target="This">
-          <Explosion range="150.0" force="2" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="6.0" />
-        </StatusEffect>
-        <RequiredItems items="tsm_yx_ammo" type="Contained" msg="ItemMsgSpearRequired" />
-        <RequiredSkill identifier="weapons" level="50" />
-        <StatusEffect type="OnUse" target="Contained">
-          <Use />
-        </StatusEffect>
-        <StatusEffect type="OnUse" delay="0.3" target="This">
-          <Sound file="%ModDir%/items/weapons/奇迹之海/reload5.ogg" type="OnUse" range="500" />
-        </StatusEffect>
-      </RangedWeapon>
-      <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="spear" containedstateindicatorslot="0" containedspritedepth="0.56">
-        <Containable items="tsm_yx_ammo" hide="false" itempos="-9,-8">
-        </Containable>
-        <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="320,448,64,64" origin="0.5,0.5" />
-        <SubContainer capacity="1" maxstacksize="1">
-          <Containable items="flashlight" hide="false" itempos="20,-2" setactive="true" />
-        </SubContainer>
-      </ItemContainer>
-      <aitarget sightrange="1500" soundrange="2500" fadeouttime="5" />
-      <Quality>
-        <QualityStat stattype="FirepowerMultiplier" value="0.05" />
-        <QualityStat stattype="Firingratemultiplier" value="0.03" />
-      </Quality>
-      <Upgrade gameversion="0.10.0.0" scale="0.5" />
-      <SkillRequirementHint identifier="weapons" level="50" />
-    </Item>
+    <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+    <Deconstruct time="10">
+      <Item identifier="steel" />
+      <Item identifier="plastic" />
+      <Item identifier="tin" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="tsm_fabricator" requiredtime="25">
+      <RequiredSkill identifier="weapons" level="30" />
+      <RequiredItem identifier="fpgacircuit" amount="2" />
+      <RequiredItem identifier="physicorium" amount="1" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="1" />
+      <RequiredItem tag="tsm_weaponbox" description="fabricationdescription.tsm_weaponbox" mincondition="1" />
+      <RequiredItem identifier="tsm_plastic" amount="2" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="984,1243,223,247" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="43,1258,584,182" depth="0.55" origin="0.5,0.5" />
+    <Body width="784" height="181" density="25" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="60,-5" aimpos="63,5" handle1="-110,-45" handle2="30,30" holdangle="-45" msg="ItemMsgPickUpSelect" />
+    <RangedWeapon launchimpulse="25.0" weapondamagemodifier="1.0" penetration="0.1" barrelpos="270,20" spread="6" unskilledspread="20" combatPriority="100" reload="0.75" drawhudwhenequipped="true" crosshairscale="0.2">
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,256,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,256,256,256" />
+      <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
+      <StatusEffect type="OnUse" target="This" forceplaysounds="true">
+        <Sound file="%ModDir%/items/weapons/奇迹之海/meteorite.ogg" type="OnUse" range="1500" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="150.0" force="2" shockwave="false" smoke="false" flash="true" sparks="false" flames="false" underwaterbubble="false" camerashake="6.0" />
+      </StatusEffect>
+      <RequiredItems items="tsm_yx_ammo" type="Contained" msg="ItemMsgSpearRequired" />
+      <RequiredSkill identifier="weapons" level="50" />
+      <StatusEffect type="OnUse" target="Contained">
+        <Use />
+      </StatusEffect>
+      <StatusEffect type="OnUse" delay="0.3" target="This">
+        <Sound file="%ModDir%/items/weapons/奇迹之海/reload5.ogg" type="OnUse" range="500" />
+      </StatusEffect>
+    </RangedWeapon>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="spear" containedstateindicatorslot="0" containedspritedepth="0.56">
+      <Containable items="tsm_yx_ammo" hide="false" itempos="-9,-8"></Containable>
+      <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="320,448,64,64" origin="0.5,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="flashlight" hide="false" itempos="20,-2" setactive="true" />
+      </SubContainer>
+    </ItemContainer>
+    <aitarget sightrange="1500" soundrange="2500" fadeouttime="5" />
+    <Quality>
+      <QualityStat stattype="FirepowerMultiplier" value="0.05" />
+      <QualityStat stattype="Firingratemultiplier" value="0.03" />
+    </Quality>
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+    <SkillRequirementHint identifier="weapons" level="50" />
+  </Item>
   <Item name="陨星弹匣" identifier="tsm_yx_ammobox" subcategory="TSM" description="" scale="0.2" category="weapon" health="25" maxstacksize="6" cargocontaineridentifier="tsm_metalcrate" tags="tsm_yx_ammo,smallitem,sniper_58_zd,magazine,handheldammo" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/电磁穿透器.png" sourcerect="748,1333,112,67" origin="0.5,0.5" />

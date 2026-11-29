@@ -65,61 +65,39 @@
     <Hireable identifier="securityofficer" commonness="1" AlwaysAvailableIfMissingFromCrew="true" />
     <Hireable identifier="captain" commonness="1" AlwaysAvailableIfMissingFromCrew="true" />
     <Store maxreputationmodifier="0.1" sellpricemodifier="0.3" dailyspecialpricemodifier="0.5" requestgoodpricemodifier="2" initialbalance="10000" pricemodifierrange="5" />
-    <ChangeTo type="tsm_city"
-              RequiredDurationRange="3,5"
-              Probability="0.2"
-              RequiredLocations="tsm_city" RequiredProximity="3"
-              DisallowedAdjacentLocations="Lair,tsm_city"
-              DisallowedProximity="2"
-              MessageTag="locationchange.tsm_mine.changeto.tsm_city"/>
-    <ChangeTo type="tsm_military"
-              RequiredDurationRange="3,5"
-              Probability="0.2"
-              RequiredLocations="tsm_city" RequiredProximity="3"
-              DisallowedAdjacentLocations="Lair,tsm_military"
-              DisallowedProximity="2"
-              MessageTag="locationchange.tsm_mine.changeto.tsm_military"/>
+    <ChangeTo type="tsm_city" RequiredDurationRange="3,5" Probability="0.2" RequiredLocations="tsm_city" RequiredProximity="3" DisallowedAdjacentLocations="Lair,tsm_city" DisallowedProximity="2" MessageTag="locationchange.tsm_mine.changeto.tsm_city" />
+    <ChangeTo type="tsm_military" RequiredDurationRange="3,5" Probability="0.2" RequiredLocations="tsm_city" RequiredProximity="3" DisallowedAdjacentLocations="Lair,tsm_military" DisallowedProximity="2" MessageTag="locationchange.tsm_mine.changeto.tsm_military" />
     <ChangeTo type="Abandoned" RequiredDurationRange="5,7" MaxPopulation="0.25" Probability="1.0" MessageTag="locationchange.insufficientpopulation.abandoned" />
   </tsm_mine>
   <Override>
-    <None
-            identifier="None"
-            nameidentifiers="generic,alien"
-            hasoutpost="false"
-            beaconstationchance="0.5"
-            BiomeGate="Deny">
-
-      <AreaSettings zone="1" commonness="1.5"/>
-      <AreaSettings zone="2" commonness="3.0"/>
-      <AreaSettings zone="3" commonness="4.0"/>
-      <AreaSettings zone="4" commonness="5.0"/>
-      <AreaSettings zone="5" commonness="5.0"/>
-      <AreaSettings zone="6" commonness="0"/>
+    <None identifier="None" nameidentifiers="generic,alien" hasoutpost="false" beaconstationchance="0.5" BiomeGate="Deny">
+      <AreaSettings zone="1" commonness="1.5" />
+      <AreaSettings zone="2" commonness="3.0" />
+      <AreaSettings zone="3" commonness="4.0" />
+      <AreaSettings zone="4" commonness="5.0" />
+      <AreaSettings zone="5" commonness="5.0" />
+      <AreaSettings zone="6" commonness="0" />
       <Symbol texture="Content/Map/MapAtlas.png" sourcerect="640,640,128,128" color="128,206,175,255" />
-      <Portrait texture="Content/Map/LocationPortraits/NaturalFormations.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
-      <Portrait texture="Content/Map/LocationPortraits/NaturalFormations2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
-
+      <Portrait texture="Content/Map/LocationPortraits/NaturalFormations.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
+      <Portrait texture="Content/Map/LocationPortraits/NaturalFormations2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false" />
       <!-- 原版（1.15 原样复制）：空地 → 普通前哨站 -->
       <ChangeTo type="Outpost" RequiredDurationRange="1,2" DisallowedAdjacentLocations="Lair" MessageTag="locationchange.none.changeto.outpost">
-        <Modifier RequiredLocations="City" ProbabilityModifier="0.2" RequiredProximity="3" RequiredProximityForProbabilityIncrease="2" ProximityProbabilityIncrease="0.1"/>
-        <Modifier RequireBeaconStation="true" ProbabilityModifier="0.1" RequiredProximity="2" RequiredProximityForProbabilityIncrease="3" ProximityProbabilityIncrease="0.1"/>
+        <Modifier RequiredLocations="City" ProbabilityModifier="0.2" RequiredProximity="3" RequiredProximityForProbabilityIncrease="2" ProximityProbabilityIncrease="0.1" />
+        <Modifier RequireBeaconStation="true" ProbabilityModifier="0.1" RequiredProximity="2" RequiredProximityForProbabilityIncrease="3" ProximityProbabilityIncrease="0.1" />
         <Modifier Function="Multiply" RequireHuntingGrounds="true" ProbabilityModifier="0.0" RequiredProximity="0" />
       </ChangeTo>
-
       <!-- 新增：空地 → 奇迹之海军事前哨（靠近既有 TSM 站点） -->
       <ChangeTo type="tsm_military" RequiredDurationRange="1,2" DisallowedAdjacentLocations="Lair" MessageTag="locationchange.none.changeto.tsm_military">
-        <Modifier RequiredLocations="tsm_military" ProbabilityModifier="0.15" RequiredProximity="3" RequiredProximityForProbabilityIncrease="2" ProximityProbabilityIncrease="0.1"/>
-        <Modifier RequireBeaconStation="true" ProbabilityModifier="0.1" RequiredProximity="2" RequiredProximityForProbabilityIncrease="3" ProximityProbabilityIncrease="0.1"/>
+        <Modifier RequiredLocations="tsm_military" ProbabilityModifier="0.15" RequiredProximity="3" RequiredProximityForProbabilityIncrease="2" ProximityProbabilityIncrease="0.1" />
+        <Modifier RequireBeaconStation="true" ProbabilityModifier="0.1" RequiredProximity="2" RequiredProximityForProbabilityIncrease="3" ProximityProbabilityIncrease="0.1" />
         <Modifier Function="Multiply" RequireHuntingGrounds="true" ProbabilityModifier="0.0" RequiredProximity="0" />
       </ChangeTo>
-
       <!-- 新增：空地 → 奇迹之海矿业定居点（靠近既有 TSM 站点） -->
       <ChangeTo type="tsm_mine" RequiredDurationRange="1,2" DisallowedAdjacentLocations="Lair" MessageTag="locationchange.none.changeto.tsm_mine">
-        <Modifier RequiredLocations="tsm_mine" ProbabilityModifier="0.15" RequiredProximity="3" RequiredProximityForProbabilityIncrease="2" ProximityProbabilityIncrease="0.1"/>
-        <Modifier RequireBeaconStation="true" ProbabilityModifier="0.1" RequiredProximity="2" RequiredProximityForProbabilityIncrease="3" ProximityProbabilityIncrease="0.1"/>
+        <Modifier RequiredLocations="tsm_mine" ProbabilityModifier="0.15" RequiredProximity="3" RequiredProximityForProbabilityIncrease="2" ProximityProbabilityIncrease="0.1" />
+        <Modifier RequireBeaconStation="true" ProbabilityModifier="0.1" RequiredProximity="2" RequiredProximityForProbabilityIncrease="3" ProximityProbabilityIncrease="0.1" />
         <Modifier Function="Multiply" RequireHuntingGrounds="true" ProbabilityModifier="0.0" RequiredProximity="0" />
       </ChangeTo>
     </None>
-
   </Override>
 </locationtypes>

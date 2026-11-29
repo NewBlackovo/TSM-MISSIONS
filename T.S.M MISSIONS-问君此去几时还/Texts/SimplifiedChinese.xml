@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <infotexts language="Simplified Chinese" nowhitespace="true" translatedname="中文(简体)">
   <faction.tsm>奇迹之海</faction.tsm>
   <faction.tsm.description>奇迹之海公司逐渐演变为一个重要的阵营势力。凭借其广泛的影响力和资源，公司的角色不仅限于商业运营，还扩展到深海世界中的政治和军事领域，形成了一个强大的阵营，对深海探险和区域安全产生了深远的影响。</faction.tsm.description>
@@ -511,16 +511,6 @@
   <!--补给-->
   <entityname.tsm_pgcflare>护卫登陆舱指示器</entityname.tsm_pgcflare>
   <entitydescription.tsm_pgcflare>'记住求助的感觉，呼叫奇迹之海'\n\n使用方式：扔出去，耐心等待即可。(只存在一巡回)</entitydescription.tsm_pgcflare>
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <!--装备：其他-->
   <entityname.tsm_suecide_vest>自杀式背心</entityname.tsm_suecide_vest>
   <entitydescription.tsm_suecide_vest>向世人传播恐惧,当你穿上并启用后就开始10S倒计时</entitydescription.tsm_suecide_vest>
@@ -741,16 +731,10 @@
   <entitydescription.tsm_daylight>把周围照的跟地球上的白天一样</entitydescription.tsm_daylight>
   <entityname.tsm_lm_lockbox>联盟武器盲盒</entityname.tsm_lm_lockbox>
   <entitydescription.tsm_lm_lockbox>优秀抽奖机制，毫无保底的池子，这就是潜渊症\n使用盲盒识别码开启（盲盒识别码可在沉船处打捞获取）\n耐久为0后再使用右键+左键进行打开</entitydescription.tsm_lm_lockbox>
-  
-  
   <entityname.tsm_fkj_lockbox>反抗军武器盲盒</entityname.tsm_fkj_lockbox>
   <entitydescription.tsm_fkj_lockbox>优秀抽奖机制，毫无保底的池子，这就是潜渊症\n使用盲盒识别码开启（盲盒识别码可在沉船处打捞获取）\n耐久为0后再使用右键+左键进行打开</entitydescription.tsm_fkj_lockbox>
-  
-  
   <entityname.tsm_tsm_lockbox>奇迹之海武器盲盒</entityname.tsm_tsm_lockbox>
   <entitydescription.tsm_tsm_lockbox>优秀抽奖机制，毫无保底的池子\n使用盲盒识别码开启（盲盒识别码可在沉船处打捞获取）\n耐久为0后再使用右键+左键进行打开</entitydescription.tsm_tsm_lockbox>
-  
-  
   <entityname.tsm_mh_licences>盲盒识别码</entityname.tsm_mh_licences>
   <entitydescription.tsm_mh_licences>用于开启武器盲盒，武器盲盒可在站点处购买</entitydescription.tsm_mh_licences>
   <!--职业-->
@@ -762,7 +746,7 @@
   <talentdescription.tsm_onboarding>你将在三个部门中选择一个部门入职</talentdescription.tsm_onboarding>
   <talentname.tsm_weaponmaster>日暮山作战部</talentname.tsm_weaponmaster>
   <talentdescription.tsm_weaponmaster>武器大师
-    角色等级 >16 且手持对应武器时生效：\n‖color:gui.orange‖狙击枪‖end‖：对每个目标的第一击伤害 +15%，并获得 20% 移速加成。\n‖color:gui.orange‖霰弹枪‖end‖：1–15 米内伤害从 1.4 倍衰减到 0.8 倍；独头弹从 1.2 倍衰减到 0.9 倍。\n‖color:gui.orange‖冲锋枪‖end‖：每次命中敌方单位 +0.2% 穿甲，最多 +12%。\n‖color:gui.orange‖机枪‖end‖：散布 减少15%，移速 +5%。\n‖color:gui.orange‖步枪‖end‖：伤害 +7%，散布增加15%，不再随开火增减。\n‖color:gui.orange‖近战武器‖end‖：近战伤害 +20%，攻击速度 +20%。\n‖color:gui.orange‖手枪‖end‖：可以直接处决倒地的敌人。</talentdescription.tsm_weaponmaster>
+    角色等级 &gt;16 且手持对应武器时生效：\n‖color:gui.orange‖狙击枪‖end‖：对每个目标的第一击伤害 +15%，并获得 20% 移速加成。\n‖color:gui.orange‖霰弹枪‖end‖：1–15 米内伤害从 1.4 倍衰减到 0.8 倍；独头弹从 1.2 倍衰减到 0.9 倍。\n‖color:gui.orange‖冲锋枪‖end‖：每次命中敌方单位 +0.2% 穿甲，最多 +12%。\n‖color:gui.orange‖机枪‖end‖：散布 减少15%，移速 +5%。\n‖color:gui.orange‖步枪‖end‖：伤害 +7%，散布增加15%，不再随开火增减。\n‖color:gui.orange‖近战武器‖end‖：近战伤害 +20%，攻击速度 +20%。\n‖color:gui.orange‖手枪‖end‖：可以直接处决倒地的敌人。</talentdescription.tsm_weaponmaster>
   <talentname.tsm_ammosaver>九州作战部</talentname.tsm_ammosaver>
   <talentdescription.tsm_ammosaver>勤俭节约
     角色等级 5级及以上时，每次使用武器射击有 ‖color:gui.green‖20%‖end‖ 的概率不消耗子弹。</talentdescription.tsm_ammosaver>
@@ -951,7 +935,6 @@
   <entityname.tsm_pifu>名片（蚍蜉）</entityname.tsm_pifu>
   <!--燕-->
   <entityname.tsm_yan>名片（燕舒婷）</entityname.tsm_yan>
-  
   <npctitle.tsm_yan>‘猫科动物’军事顾问</npctitle.tsm_yan>
   <entityname.tsm_yan_item1>燕的小纸条·其一</entityname.tsm_yan_item1>
   <entitydescription.tsm_yan_item1>这是燕的一张小纸条，集齐四张纸条就能招募燕</entitydescription.tsm_yan_item1>
@@ -1223,7 +1206,6 @@
   <afflictioncauseofdeath.triton_7L>严重的氚核破坏了你身体的组织</afflictioncauseofdeath.triton_7L>
   <afflictioncauseofdeathself.triton_7L>氚核充满你的身体，你开始腐烂溃败。</afflictioncauseofdeathself.triton_7L>
   <afflictiondescription.triton_7L.low>目前造成的伤口看起来并不严重，但是有恶化风险</afflictiondescription.triton_7L.low>
-  
   <afflictionname.triton_9C>氚中毒</afflictionname.triton_9C>
   <afflictiondescription.triton_9C>被击中的部分开始腐烂，你感觉胃里在翻腾，想呕吐。</afflictiondescription.triton_9C>
   <afflictiondescription.triton_9C.low.self>伤口处开始出现灼烧感，感觉像是着火了一样</afflictiondescription.triton_9C.low.self>
@@ -1342,7 +1324,6 @@
   <semi_auto>半自动</semi_auto>
   <fullauto>全自动</fullauto>
   <burst>三连发</burst>
-  
   <nightvision>启用夜视仪</nightvision>
   <thermalgoggles>启用热成像</thermalgoggles>
   <tsm_mode>快慢机切换</tsm_mode>
@@ -1364,7 +1345,6 @@
   <displayname.防护服改造>[itemname] (防护服改造)</displayname.防护服改造>
   <tos>关闭传感器</tos>
   <dm>拆除地雷</dm>
-  
   <tsm_on>启用功能</tsm_on>
   <tsm_gun_up>撩枪射击</tsm_gun_up>
   <renou>测试人偶</renou>
@@ -1419,26 +1399,26 @@
   <entitydescription.tsm_channel_filter>插入耳机以启用多频道监听，输入多个频道号并用逗号隔开（默认聊天频道为0）</entitydescription.tsm_channel_filter>
   <tsm_channel_filter.channels>频道</tsm_channel_filter.channels>
   <!-- 2026-11-17 localization fill-in -->
-<afflictionname.tsm_anger>愤怒</afflictionname.tsm_anger>
-<afflictiondescription.tsm_anger>实验性注射\n\n研发单位：九州研究所\n\n强化类型：\n陆地/水中移动速度 +20%\n最大生命值 +20%\n近战攻击速度 +20%\n近战攻击伤害 +15%\n\n权限等级：Ⅱ</afflictiondescription.tsm_anger>
-<charactername.TSMnpc_8>黑市商人</charactername.TSMnpc_8>
-<charactername.tsmnpc_lin>林荷音</charactername.tsmnpc_lin>
-<entityname.rz_prototype>戎装原型机</entityname.rz_prototype>
-<entitydescription.rz_prototype>由于种种原因与日益严峻的局势，奇迹之海总部急需一款能够进入潜艇内部的火力支援平台。于是，代号“戎装”的重型火力支援平台原型机应运而生。</entitydescription.rz_prototype>
-<entityname.tsm_lerentine_zhong>‖color:221,106,29,255‖冢‖color:end‖</entityname.tsm_lerentine_zhong>
-<entitydescription.tsm_lerentine_zhong>‖color:221,106,29,255‖生时影不随形，死时魂不入梦‖color:end‖</entitydescription.tsm_lerentine_zhong>
-<entityname.tsm_blastshield_big>大型方盾</entityname.tsm_blastshield_big>
-<entityname.tsm_blastshield_small>小型圆盾</entityname.tsm_blastshield_small>
-<kg>切换</kg>
-<npctitle.doctors>？？？</npctitle.doctors>
-<talentname.tsm_operator_revolt>暴乱挺进</talentname.tsm_operator_revolt>
-<talentdescription.tsm_operator_revolt>穿戴“暴乱挺进”防护服并同时持有电棍与圆形防暴盾时，‖color:0,150,0,255‖眩晕与物理伤害抗性提升40%、移动速度提升20%、攻击速度提升200%‖color:end‖，但‖color:0,200,0,255‖伤害降低30%‖color:end‖</talentdescription.tsm_operator_revolt>
-<talentdescription.tsm_combat_sunset>不屈</talentdescription.tsm_combat_sunset>
-<tsm.outpost_invasions.1>你看到一个男人鬼鬼祟祟，于是上前想看看他到底在干什么。</tsm.outpost_invasions.1>
-<tsm.outpost_invasions.1.1>“你在干什么？”你一边说，一边把手搭上了他的肩膀。</tsm.outpost_invasions.1.1>
-<tsm.outpost_invasions.1.2>“别跑！”你追出去没两步，站点突然响起了警报。</tsm.outpost_invasions.1.2>
-<tsm.outpost_invasions.1.3>奇迹之海：\n检测到未知势力入侵，现已启动 T-71 防御协议，全站进入封锁状态。请全体市民保持冷静，立即前往最近的安全屋避难。落日战斗部将对入侵者展开全面清剿，请勿擅自行动，耐心等待局势恢复。</tsm.outpost_invasions.1.3>
-<tsm.outpost_invasions.cancel>无视他，转身离开。</tsm.outpost_invasions.cancel>
+  <afflictionname.tsm_anger>愤怒</afflictionname.tsm_anger>
+  <afflictiondescription.tsm_anger>实验性注射\n\n研发单位：九州研究所\n\n强化类型：\n陆地/水中移动速度 +20%\n最大生命值 +20%\n近战攻击速度 +20%\n近战攻击伤害 +15%\n\n权限等级：Ⅱ</afflictiondescription.tsm_anger>
+  <charactername.TSMnpc_8>黑市商人</charactername.TSMnpc_8>
+  <charactername.tsmnpc_lin>林荷音</charactername.tsmnpc_lin>
+  <entityname.rz_prototype>戎装原型机</entityname.rz_prototype>
+  <entitydescription.rz_prototype>由于种种原因与日益严峻的局势，奇迹之海总部急需一款能够进入潜艇内部的火力支援平台。于是，代号“戎装”的重型火力支援平台原型机应运而生。</entitydescription.rz_prototype>
+  <entityname.tsm_lerentine_zhong>‖color:221,106,29,255‖冢‖color:end‖</entityname.tsm_lerentine_zhong>
+  <entitydescription.tsm_lerentine_zhong>‖color:221,106,29,255‖生时影不随形，死时魂不入梦‖color:end‖</entitydescription.tsm_lerentine_zhong>
+  <entityname.tsm_blastshield_big>大型方盾</entityname.tsm_blastshield_big>
+  <entityname.tsm_blastshield_small>小型圆盾</entityname.tsm_blastshield_small>
+  <kg>切换</kg>
+  <npctitle.doctors>？？？</npctitle.doctors>
+  <talentname.tsm_operator_revolt>暴乱挺进</talentname.tsm_operator_revolt>
+  <talentdescription.tsm_operator_revolt>穿戴“暴乱挺进”防护服并同时持有电棍与圆形防暴盾时，‖color:0,150,0,255‖眩晕与物理伤害抗性提升40%、移动速度提升20%、攻击速度提升200%‖color:end‖，但‖color:0,200,0,255‖伤害降低30%‖color:end‖</talentdescription.tsm_operator_revolt>
+  <talentdescription.tsm_combat_sunset>不屈</talentdescription.tsm_combat_sunset>
+  <tsm.outpost_invasions.1>你看到一个男人鬼鬼祟祟，于是上前想看看他到底在干什么。</tsm.outpost_invasions.1>
+  <tsm.outpost_invasions.1.1>“你在干什么？”你一边说，一边把手搭上了他的肩膀。</tsm.outpost_invasions.1.1>
+  <tsm.outpost_invasions.1.2>“别跑！”你追出去没两步，站点突然响起了警报。</tsm.outpost_invasions.1.2>
+  <tsm.outpost_invasions.1.3>奇迹之海：\n检测到未知势力入侵，现已启动 T-71 防御协议，全站进入封锁状态。请全体市民保持冷静，立即前往最近的安全屋避难。落日战斗部将对入侵者展开全面清剿，请勿擅自行动，耐心等待局势恢复。</tsm.outpost_invasions.1.3>
+  <tsm.outpost_invasions.cancel>无视他，转身离开。</tsm.outpost_invasions.cancel>
   <!-- 2026-11-20 tsm_rap_overlay -->
   <afflictionname.tsm_rap_overlay>暴乱挺进者战术投影</afflictionname.tsm_rap_overlay>
   <afflictiondescription.tsm_rap_overlay>暴乱挺进者装甲内置的战术投影，穿上后视野中会显示作战投影界面。</afflictiondescription.tsm_rap_overlay>

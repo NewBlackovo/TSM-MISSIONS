@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <infotexts language="Traditional Chinese" nowhitespace="true" translatedname="中文(繁體)">
   <faction.tsm>奇蹟之海</faction.tsm>
   <faction.tsm.description>奇蹟之海公司逐漸演變為一個重要的陣營勢力。憑藉其廣泛的影響力和資源，公司的角色不僅限於商業運營，還擴展到深海世界中的政治和軍事領域，形成了一個強大的陣營，對深海探險和區域安全產生了深遠的影響。</faction.tsm.description>
@@ -331,7 +331,6 @@
   <entityname.tsm_virusstage_deep_inhibitory>惡疫強效清除劑</entityname.tsm_virusstage_deep_inhibitory>
   <entitydescription.tsm_virusstage_deep_inhibitory>用於強效清除惡疫（血肉胚胎二階段），代價是會對身體造成大量傷害。</entitydescription.tsm_virusstage_deep_inhibitory>
   <entityname.tsm_eyi_stabilise_reagent>惡疫常態</entityname.tsm_eyi_stabilise_reagent>
-  
   <entitydescription.tsm_eyi_stabilise_reagent>穩定態：在你體內沉睡，如果體內被注入活體惡疫則會加速轉化過程\n奇蹟之海研發針對人體增強的常態，不同階段會有不同的效果</entitydescription.tsm_eyi_stabilise_reagent>
   <entityname.tsm_eyi_stabilise_reagent_1>惡疫穩定輔助劑</entityname.tsm_eyi_stabilise_reagent_1>
   <entitydescription.tsm_eyi_stabilise_reagent_1>不知道何處來的輔助劑，也不能確定他是作為增加還是減少惡疫常態來使用的</entitydescription.tsm_eyi_stabilise_reagent_1>
@@ -425,7 +424,6 @@
   <entityname.tsm_ic>集成電路</entityname.tsm_ic>
   <entitydescription.tsm_ic>高精電路板，大多數都是存貨，用於製作各種儀器</entitydescription.tsm_ic>
   <entityname.tsm_hydrocarbons>桶裝油氣</entityname.tsm_hydrocarbons>
-  
   <entityname.tsm_radiojammer>電子串擾器</entityname.tsm_radiojammer>
   <entitydescription.tsm_radiojammer>扔出容器即可解除干擾</entitydescription.tsm_radiojammer>
   <entityname.tsm_blueprint>聯盟槍械藍圖</entityname.tsm_blueprint>
@@ -480,16 +478,6 @@
   <entityname.tsm_analgesic>止痛藥</entityname.tsm_analgesic>
   <entitydescription.tsm_analgesic>一瓶強效快釋止痛藥，用於防範因肢體受傷而造成的負面影響，不應用於急救。一瓶，五個療程，有成癮性。</entitydescription.tsm_analgesic>
   <!--補給-->
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
   <!--裝備：其他-->
   <entityname.tsm_suecide_vest>自殺式背心</entityname.tsm_suecide_vest>
   <entitydescription.tsm_suecide_vest>向世人傳播恐懼,當你穿上並啟用後就開始10S倒計時</entitydescription.tsm_suecide_vest>
@@ -625,7 +613,6 @@
   <entityname.lm_heavy_helmet>聯盟重型戰鬥頭盔</entityname.lm_heavy_helmet>
   <entitydescription.lm_heavy_helmet>加裝防彈面罩和護顎，獲得更好的防護</entitydescription.lm_heavy_helmet>
   <entityname.lm_fast_helmet_headset>聯盟突擊通訊頭盔</entityname.lm_fast_helmet_headset>
-  
   <entitydescription.lm_fast_helmet_headset>安裝有一副無線電耳機，讓軍官與同僚的聲音可以更快地傳遞到士兵耳中，搭配模組化設計，放入各種頭盔配件來獲得更多的戰術選擇\n第一格可放入物品：頭盔用防彈面罩、頭盔用熱成像/夜視儀/顯示屏/頭盔用防彈面罩（阿爾金）\n第二格可放入物品:頭盔用護顎/頭盔用潛水面罩\n第三格可放入物品：頭盔用識別儀\n按alt+g可快捷啟用頭盔功能</entitydescription.lm_fast_helmet_headset>
   <entityname.lm_fast_helmet_faceshield>聯盟突擊頭盔（防彈面罩）</entityname.lm_fast_helmet_faceshield>
   <entitydescription.lm_fast_helmet_faceshield>一大塊透明的防彈面罩被安裝在上面，使原本最為危險的面部也有了一定的防護。</entitydescription.lm_fast_helmet_faceshield>
@@ -711,16 +698,10 @@
   <entitydescription.tsm_daylight>把周圍照的跟地球上的白天一樣</entitydescription.tsm_daylight>
   <entityname.tsm_lm_lockbox>聯盟武器盲盒</entityname.tsm_lm_lockbox>
   <entitydescription.tsm_lm_lockbox>優秀抽獎機制，毫無保底的池子，這就是潛淵症\n使用盲盒識別碼開啟（盲盒識別碼可在沉船處打撈獲取）\n耐久為0後再使用右鍵+左鍵進行打開</entitydescription.tsm_lm_lockbox>
-  
-  
   <entityname.tsm_fkj_lockbox>反抗軍武器盲盒</entityname.tsm_fkj_lockbox>
   <entitydescription.tsm_fkj_lockbox>優秀抽獎機制，毫無保底的池子，這就是潛淵症\n使用盲盒識別碼開啟（盲盒識別碼可在沉船處打撈獲取）\n耐久為0後再使用右鍵+左鍵進行打開</entitydescription.tsm_fkj_lockbox>
-  
-  
   <entityname.tsm_tsm_lockbox>奇蹟之海武器盲盒</entityname.tsm_tsm_lockbox>
   <entitydescription.tsm_tsm_lockbox>優秀抽獎機制，毫無保底的池子\n使用盲盒識別碼開啟（盲盒識別碼可在沉船處打撈獲取）\n耐久為0後再使用右鍵+左鍵進行打開</entitydescription.tsm_tsm_lockbox>
-  
-  
   <entityname.tsm_mh_licences>盲盒識別碼</entityname.tsm_mh_licences>
   <entitydescription.tsm_mh_licences>用於開啟武器盲盒，武器盲盒可在站點處購買</entitydescription.tsm_mh_licences>
   <!--職業-->
@@ -757,7 +738,7 @@
     減少‖color:gui.green‖5%‖end‖‖color:gui.orange‖最大生命值‖end‖。</talentdescription.tsm_dreadambusher>
   <talentname.tsm_weaponmaster>日暮山作戰部</talentname.tsm_weaponmaster>
   <talentname.tsm_ammosaver>九州作戰部</talentname.tsm_ammosaver>
-  <talentdescription.tsm_weaponmaster>角色等級 >16 且手持對應武器時生效：\n‖color:gui.orange‖狙擊槍‖end‖：對每個目標的第一擊傷害 +15%，並獲得 20% 移速加成。\n‖color:gui.orange‖霰彈槍‖end‖：1–15 公尺內傷害從 1.4 倍衰減到 0.8 倍；獨頭彈從 1.2 倍衰減到 0.9 倍。\n‖color:gui.orange‖衝鋒槍‖end‖：每次命中敵方單位 +0.2% 穿甲，最多 +12%。\n‖color:gui.orange‖機槍‖end‖：散布 -15%，移速 +5%。\n‖color:gui.orange‖步槍‖end‖：傷害 +7%，散布增加15%，不再隨開火增減。\n‖color:gui.orange‖刀‖end‖：近戰傷害 +20%，攻擊速度 +20%。\n‖color:gui.orange‖手槍‖end‖：可以直接處決倒地的敵人。</talentdescription.tsm_weaponmaster>
+  <talentdescription.tsm_weaponmaster>角色等級 &gt;16 且手持對應武器時生效：\n‖color:gui.orange‖狙擊槍‖end‖：對每個目標的第一擊傷害 +15%，並獲得 20% 移速加成。\n‖color:gui.orange‖霰彈槍‖end‖：1–15 公尺內傷害從 1.4 倍衰減到 0.8 倍；獨頭彈從 1.2 倍衰減到 0.9 倍。\n‖color:gui.orange‖衝鋒槍‖end‖：每次命中敵方單位 +0.2% 穿甲，最多 +12%。\n‖color:gui.orange‖機槍‖end‖：散布 -15%，移速 +5%。\n‖color:gui.orange‖步槍‖end‖：傷害 +7%，散布增加15%，不再隨開火增減。\n‖color:gui.orange‖刀‖end‖：近戰傷害 +20%，攻擊速度 +20%。\n‖color:gui.orange‖手槍‖end‖：可以直接處決倒地的敵人。</talentdescription.tsm_weaponmaster>
   <!--先進作戰部-->
   <talenttree.tsm_advanced>先進作戰部</talenttree.tsm_advanced>
   <talentname.tsm_advanced>奇跡護航</talentname.tsm_advanced>
@@ -934,7 +915,6 @@
   <entityname.tsm_pifu>名片（蚍蜉）</entityname.tsm_pifu>
   <!--燕-->
   <entityname.tsm_yan>名片（燕舒婷）</entityname.tsm_yan>
-  
   <npctitle.tsm_yan>‘貓科動物’軍事顧問</npctitle.tsm_yan>
   <entityname.tsm_yan_item1>燕的小紙條·其一</entityname.tsm_yan_item1>
   <entitydescription.tsm_yan_item1>這是燕的一張小紙條，集齊四張紙條就能招募燕</entitydescription.tsm_yan_item1>
@@ -1284,7 +1264,6 @@
   <afflictioncauseofdeath.triton_7L>氚核徹底破壞體內組織</afflictioncauseofdeath.triton_7L>
   <afflictioncauseofdeathself.triton_7L>氚核侵蝕全身，軀體潰爛。</afflictioncauseofdeathself.triton_7L>
   <afflictiondescription.triton_7L.low>傷口尚淺，但具惡化風險</afflictiondescription.triton_7L.low>
-  
   <afflictionname.triton_9C>氚中毒</afflictionname.triton_9C>
   <afflictiondescription.triton_9C>傷口開始腐爛，噁心暈眩。</afflictiondescription.triton_9C>
   <afflictiondescription.triton_9C.low.self>創面發熱，如同起火</afflictiondescription.triton_9C.low.self>
@@ -1307,7 +1286,6 @@
   <afflictioncauseofdeath.tsm_bl>軀體炸裂</afflictioncauseofdeath.tsm_bl>
   <afflictioncauseofdeathself.tsm_bl>死於高爆彈</afflictioncauseofdeathself.tsm_bl>
   <afflictiondescription.tsm_bl.low>少量破片侵入體內，未修復則治療效果減半</afflictiondescription.tsm_bl.low>
-  
   <afflictionname.tsm_aftermath_fast>緊急包紮</afflictionname.tsm_aftermath_fast>
   <afflictiondescription.tsm_aftermath_fast>快速止血包紮，影響維修、武器操作與移動
     -50%維修速度
@@ -1412,7 +1390,6 @@
   <semi_auto>半自動</semi_auto>
   <fullauto>全自動</fullauto>
   <burst>三連發</burst>
-  
   <nightvision>開啟夜視鏡</nightvision>
   <thermalgoggles>開啟熱成像</thermalgoggles>
   <tsm_mode>快慢機切換</tsm_mode>
@@ -1436,7 +1413,6 @@
   <displayname.防護服改造>[物品名稱]（防護服改裝）</displayname.防護服改造>
   <tos>關閉感測器</tos>
   <dm>拆除地雷</dm>
-  
   <tsm_on>啟用功能</tsm_on>
   <tsm_gun_up>撩槍射擊</tsm_gun_up>
   <renou>測試人偶</renou>
@@ -1938,8 +1914,6 @@
     54區的工程師們在常規爆破彈基礎上進行激進改良，通過微量氚核心摻雜與特種合金彈殼的精密配比，顯著提升了彈體的穿甲層級與毀害效能。triton比例經嚴格校準，配合彈藥箱的屏蔽封裝結構，確保輻射零外洩，可安全攜帶與存儲。
   </entitydescription.tsm_coilgunammobox_bg>
   <!--戰備-->
-  
-  
   <entityname.tsm_jz_c4>C4炸藥</entityname.tsm_jz_c4>
   <entitydescription.tsm_jz_c4>你只需要把它扔到你需要的爆破的地方，剩下的交給按鈕</entitydescription.tsm_jz_c4>
   <entityname.tsm_jz_m57detonator>C4起爆器</entityname.tsm_jz_m57detonator>
@@ -2261,8 +2235,6 @@
   <entitydescription.lm_556_incendium_mag>裝填30發5.56燃素子彈，可以額外造成燒傷，同時點燃敵人。</entitydescription.lm_556_incendium_mag>
   <entityname.tsm_fragmentation_grenade>防禦手雷</entityname.tsm_fragmentation_grenade>
   <entitydescription.tsm_fragmentation_grenade>制式延時引信手榴彈，爆炸範圍6–10距離爆炸殺傷。手持右鍵後按 E 拉保險、釋放撞針。</entitydescription.tsm_fragmentation_grenade>
-  
-  
   <entityname.tsm_ai_grenade>震撼爆破手榴彈</entityname.tsm_ai_grenade>
   <entitydescription.tsm_ai_grenade>常規部隊配備，投擲後3.4秒引爆，中心造成強眩暈</entitydescription.tsm_ai_grenade>
   <entityname.tsm_sticky_grenade>手榴彈</entityname.tsm_sticky_grenade>
@@ -2877,8 +2849,6 @@
     傷害倍率：1.0
     射速：25
     穿透：0%</entitydescription.tsm_qlu11>
-  
-  
   <entityname.tsm_mg42>‖color:143,109,212,255‖MG42通用機槍‖color:end‖</entityname.tsm_mg42>
   <entitydescription.tsm_mg42>已遭歐羅巴公約禁止生產的重機槍，驚人射速在地球時代便被稱為獨裁者電鋸，使用‖color:0,200,0,255‖7.92 MG42彈鼓‖color:end‖。超高初速與貫穿力讓敵方掩體形同虛設，唯一缺點是續戰能力不足。
     傷害倍率：1.0
@@ -3336,7 +3306,6 @@
   <npctitle.tsm_advanced_zy>先進作戰部</npctitle.tsm_advanced_zy>
   <!--降臨派-->
   <npctitle.adventists_leader>降臨派頭目</npctitle.adventists_leader>
-  
   <npctitle.adventists_p>降臨派武裝教徒</npctitle.adventists_p>
   <npctitle.adventists_elite>降臨派-盜竊者</npctitle.adventists_elite>
   <!--其他-->
@@ -3397,7 +3366,7 @@
   <missionheader0.tsmmission11>已記錄邊界檔案，編號011。</missionheader0.tsmmission11>
   <missionmessage0.tsmmission11>吾等之地，不容任何生靈踐踏。</missionmessage0.tsmmission11>
   <missionsonarlabel.tsmmission11>盤星</missionsonarlabel.tsmmission11>
-<!-- tsmmission11_easy -->
+  <!-- tsmmission11_easy -->
   <missionname.tsmmission11_easy>邊界案例</missionname.tsmmission11_easy>
   <missiondescription.tsmmission11_easy>自從深淵門開啟後，便有眾多來客造訪淺灘深淵。上次觀測到這批存在後，我們已在遠處為其標記。如今竟在奇蹟之海的領域偵測到訊號。戰士們，既已手握刀劍，便戰鬥到底！</missiondescription.tsmmission11_easy>
   <missionsuccess.tsmmission11_easy>列星隕墜</missionsuccess.tsmmission11_easy>
@@ -3425,7 +3394,7 @@
   <missionheader0.tsmmission14>深淵機械</missionheader0.tsmmission14>
   <missionmessage0.tsmmission14>目標已清除</missionmessage0.tsmmission14>
   <missionsonarlabel.tsmmission14>儘速返航</missionsonarlabel.tsmmission14>
-<!-- tsmmission14_easy -->
+  <!-- tsmmission14_easy -->
   <missionname.tsmmission14_easy>賽博狂歡</missionname.tsmmission14_easy>
   <missiondescription.tsmmission14_easy>航道深淵偵測到數隻賽博蠕蟲，嚴重威脅航道安全。若你將其殲滅，我方將給予[reward]mk獎勵。</missiondescription.tsmmission14_easy>
   <missionsuccess.tsmmission14_easy>墜落諸神</missionsuccess.tsmmission14_easy>
@@ -3446,7 +3415,7 @@
   <missionheader0.tsmmission16>未降之衝擊</missionheader0.tsmmission16>
   <missionmessage0.tsmmission16>船長，做得好，你再度守護了這片海域。</missionmessage0.tsmmission16>
   <missionsonarlabel.tsmmission16>鉤捕獸</missionsonarlabel.tsmmission16>
-<!-- tsmmission16_easy -->
+  <!-- tsmmission16_easy -->
   <missionname.tsmmission16_easy>鉤捕獸來襲！</missionname.tsmmission16_easy>
   <missiondescription.tsmmission16_easy>奇蹟之海偵測到一群鉤捕獸正向此地逼近，成功將其擊退的船長，將獲得我方承諾的[reward]mk獎勵。</missiondescription.tsmmission16_easy>
   <missionsuccess.tsmmission16_easy>折斷鉤爪</missionsuccess.tsmmission16_easy>
@@ -3483,7 +3452,7 @@
   <missionheader0.tsmmission23>死亡喪鐘</missionheader0.tsmmission23>
   <missionmessage0.tsmmission23>喪鐘已鳴，那是另一個世界之門開啟的禮讚。</missionmessage0.tsmmission23>
   <missionsonarlabel.tsmmission23>新三王</missionsonarlabel.tsmmission23>
-<!-- tsmmission23_easy -->
+  <!-- tsmmission23_easy -->
   <missionname.tsmmission23_easy>EMBI試煉場(1)</missionname.tsmmission23_easy>
   <missiondescription.tsmmission23_easy>木衛二魔法生物科技公司發布挑戰，全新實驗體已投入測試，招募不畏生死的船員前來試驗其強度，並記錄戰鬥數據。若能活著歸來，將給予豐厚酬金。</missiondescription.tsmmission23_easy>
   <missionsuccess.tsmmission23_easy>「神明哀鳴……讓我聽聽，是誰在悲號——」</missionsuccess.tsmmission23_easy>
@@ -3499,7 +3468,7 @@
   <missionheader0.tsmmission24>亡者之烙印</missionheader0.tsmmission24>
   <missionmessage0.tsmmission24>深淵之下，大地悲鳴；身披戰鎧，不過星火。</missionmessage0.tsmmission24>
   <missionsonarlabel.tsmmission24>T044Y</missionsonarlabel.tsmmission24>
-<!-- tsmmission24_easy -->
+  <!-- tsmmission24_easy -->
   <missionname.tsmmission24_easy>深淵煉獄</missionname.tsmmission24_easy>
   <missiondescription.tsmmission24_easy>EMBI依據上次實戰數據改造T044Y實驗體，現招募船員前來挑戰，不知你是否有意。</missiondescription.tsmmission24_easy>
   <missionsuccess.tsmmission24_easy>「大地的慟哭迴盪於深淵之中，祂憤怒咆嘯，口器摩擦的銳嘯充斥海域，噴吐的烈焰不斷焚燒，永不止息……」</missionsuccess.tsmmission24_easy>
@@ -3515,7 +3484,7 @@
   <missionheader0.tsmmission25>永不鏽蝕之決心</missionheader0.tsmmission25>
   <missionmessage0.tsmmission25>冰層之上，荒疫橫行；手持槍刃，不足為懼。</missionmessage0.tsmmission25>
   <missionsonarlabel.tsmmission25>實驗體009</missionsonarlabel.tsmmission25>
-<!-- tsmmission25_easy -->
+  <!-- tsmmission25_easy -->
   <missionname.tsmmission25_easy>枯朽為燈</missionname.tsmmission25_easy>
   <missiondescription.tsmmission25_easy>EMBI依據上次實戰數據改造實驗體009，現招募船員前來挑戰，不知你是否有意。</missiondescription.tsmmission25_easy>
   <missionsuccess.tsmmission25_easy>「實驗體009的毒牙已被拔除，枯朽火炬徘徊深淵，冰層之中屍骸遍野，毋須畏懼，鋼鐵巨獸將庇護吾等。」</missionsuccess.tsmmission25_easy>
@@ -3531,7 +3500,7 @@
   <missionheader0.tsmmission26>淵面之黑暗</missionheader0.tsmmission26>
   <missionmessage0.tsmmission26>木衛二雷電交加，巨械轟鳴，防線依舊屹立。</missionmessage0.tsmmission26>
   <missionsonarlabel.tsmmission26>T037α</missionsonarlabel.tsmmission26>
-<!-- tsmmission26_easy -->
+  <!-- tsmmission26_easy -->
   <missionname.tsmmission26_easy>記憶之爪牙</missionname.tsmmission26_easy>
   <missiondescription.tsmmission26_easy>EMBI依據上次實戰數據改造T037α，現招募船員前來挑戰。</missiondescription.tsmmission26_easy>
   <missionsuccess.tsmmission26_easy>「吾將展示超越神明的造物。」</missionsuccess.tsmmission26_easy>
@@ -3547,7 +3516,7 @@
   <missionheader0.tsmmission31>狩獵完成</missionheader0.tsmmission31>
   <missionmessage0.tsmmission31>實驗體已處置完畢，感謝你的實戰數據。</missionmessage0.tsmmission31>
   <missionsonarlabel.tsmmission31>實驗體003</missionsonarlabel.tsmmission31>
-<!-- tsmmission31_easy -->
+  <!-- tsmmission31_easy -->
   <missionname.tsmmission31_easy>狩獵實驗體003</missionname.tsmmission31_easy>
   <missiondescription.tsmmission31_easy>EMBI釋放一批新實驗體進行測試，現已潛入洞窟，窟內設置數座信標基座。若你願意，請獵殺實驗體並摧毀信標，我方將擷取戰鬥數據作為參考。</missiondescription.tsmmission31_easy>
   <missionsuccess.tsmmission31_easy>數據已上傳</missionsuccess.tsmmission31_easy>
@@ -3561,7 +3530,7 @@
   <missionheader0.tsmmission32>待戰爭落幕</missionheader0.tsmmission32>
   <missionmessage0.tsmmission32>若有一日能如其造物者般離開木衛二，我想看看夕陽，感受四季。想必，她也是如此期盼。</missionmessage0.tsmmission32>
   <missionsonarlabel.tsmmission32>分型清理者</missionsonarlabel.tsmmission32>
-<!-- tsmmission32_easy -->
+  <!-- tsmmission32_easy -->
   <missionname.tsmmission32_easy>長存不滅的過往</missionname.tsmmission32_easy>
   <missiondescription.tsmmission32_easy>我方於洞窟內發現異星遺留的守衛與吊艙，其仍執行預設指令：清理洞窟、殲滅活物、摧毀吊艙。</missiondescription.tsmmission32_easy>
   <missionsuccess.tsmmission32_easy>這是遺棄者毀滅另一群遺棄者的故事。</missionsuccess.tsmmission32_easy>
@@ -3575,7 +3544,7 @@
   <missionheader0.tsmmission33>再添馬下魂</missionheader0.tsmmission33>
   <missionmessage0.tsmmission33>此航道終得暫時安寧。</missionmessage0.tsmmission33>
   <missionsonarlabel.tsmmission33>劍頭鯊群</missionsonarlabel.tsmmission33>
-<!-- tsmmission33_easy -->
+  <!-- tsmmission33_easy -->
   <missionname.tsmmission33_easy>波濤洶湧，巨浪滔天</missionname.tsmmission33_easy>
   <missiondescription.tsmmission33_easy>先前驅逐錘頭鯊群後，此地安寧未久，又有原生族群盤據航道。本次不可僅止驅趕，須殺一儆百，剿滅族群！我方將給予豐厚報酬。</missiondescription.tsmmission33_easy>
   <missionsuccess.tsmmission33_easy>戟尖血未冷</missionsuccess.tsmmission33_easy>
@@ -3589,7 +3558,7 @@
   <missionheader0.tsmmission34>無路可退</missionheader0.tsmmission34>
   <missionmessage0.tsmmission34>若夙願得償，便斬斷一切因果枷鎖。</missionmessage0.tsmmission34>
   <missionsonarlabel.tsmmission34>微型鉤捕獸</missionsonarlabel.tsmmission34>
-<!-- tsmmission34_easy -->
+  <!-- tsmmission34_easy -->
   <missionname.tsmmission34_easy>微觀戰爭</missionname.tsmmission34_easy>
   <missiondescription.tsmmission34_easy>測試微型武器時將部分鉤捕獸縮小，惟效果超出預期，防護失效導致實驗體逃逸。船長須在事態惡化前將其肅清，不論生死。</missiondescription.tsmmission34_easy>
   <missionsuccess.tsmmission34_easy>有趣的實驗</missionsuccess.tsmmission34_easy>
@@ -3603,7 +3572,7 @@
   <missionheader0.tsmmission35>大肅清完成</missionheader0.tsmmission35>
   <missionmessage0.tsmmission35>確認全殲，即刻返航！</missionmessage0.tsmmission35>
   <missionsonarlabel.tsmmission35>摩螺克族群</missionsonarlabel.tsmmission35>
-<!-- tsmmission35_easy -->
+  <!-- tsmmission35_easy -->
   <missionname.tsmmission35_easy>摩螺克狂潮</missionname.tsmmission35_easy>
   <missiondescription.tsmmission35_easy>偵測到異常摩螺克族群襲擊[location1]與[location2]之間的船隻。本次敵體異常凶殘，非普通摩螺克，務必謹慎！</missiondescription.tsmmission35_easy>
   <missionsuccess.tsmmission35_easy>摩螺克族群已清除。</missionsuccess.tsmmission35_easy>
@@ -3624,7 +3593,7 @@
   <missionheader0.tsmmission37>永恆墓碑</missionheader0.tsmmission37>
   <missionmessage0.tsmmission37>依薇拉任務報告，奇蹟之海遭聯軍攻破，伯倫希爾的導師索格拉迪斯因公義之名處決。此後伯倫希爾下落不明，被降臨派誘騙，成為融合魔女的鑰匙，巨型變異蠕蟲即為降臨派魔女的容器。猶憶學院同窗之時，她喜愛歌詠，常與我們訴說導師的遠見，如今卻再無緣聽聞。</missionmessage0.tsmmission37>
   <missionsonarlabel.tsmmission37>魔女</missionsonarlabel.tsmmission37>
-<!-- tsmmission37_easy -->
+  <!-- tsmmission37_easy -->
   <missionname.tsmmission37_easy>魔女狩獵</missionname.tsmmission37_easy>
   <missiondescription.tsmmission37_easy>已定位襲擊唱詩班船隻，遠距觀測顯示其發生二次變異。依薇拉情報，該變異蠕蟲疑似失蹤都尉─伯倫希爾的載體，失蹤期間經歷不明，薇拉尚未回傳詳細情報。不論真身為何，放任將招致更大災禍。</missiondescription.tsmmission37_easy>
   <missionsuccess.tsmmission37_easy>魔女之顎</missionsuccess.tsmmission37_easy>
@@ -3639,7 +3608,7 @@
   <missionheader0.tsmmission38>破曉白光</missionheader0.tsmmission38>
   <missionmessage0.tsmmission38>一場「雨」過，血海與滄海互換；抬眼流星滿天，足下屍山血海。</missionmessage0.tsmmission38>
   <missionsonarlabel.tsmmission38>白化脊刺</missionsonarlabel.tsmmission38>
-<!-- tsmmission38_easy -->
+  <!-- tsmmission38_easy -->
   <missionname.tsmmission38_easy>白化造物（壹）</missionname.tsmmission38_easy>
   <missiondescription.tsmmission38_easy>航道闖入不速之客，明顯非原生變異體，乃是人為造物。水手們，該清理雜物了。</missiondescription.tsmmission38_easy>
   <missionsuccess.tsmmission38_easy>白化族群首度現身</missionsuccess.tsmmission38_easy>
@@ -3659,7 +3628,7 @@
     爾後地球斷訊、人類內鬥、異獸侵襲，曾經充滿希望的開拓計畫，淪為恐懼的代名詞。住民須直面日趨頻繁的深海危機，設備毀損、潛艇失聯屢見不鮮。
     如今人類殖民謹小慎微，據點僅靠脆弱潛艇航道相連，每一次下潛皆是生死考驗。木衛二不再只是探索之地，而是危機四伏的未知世界。它是人類的未來，亦是愚昧與貪婪的象徵。相傳深淵盡頭，仍有未被觸及的祕密──異界生態，乃至難以想像的恐怖存在。」</missionmessage0.tsmmission39>
   <missionsonarlabel.tsmmission39>日令</missionsonarlabel.tsmmission39>
-<!-- tsmmission39_easy -->
+  <!-- tsmmission39_easy -->
   <missionname.tsmmission39_easy>一十三萬六千里的漫長歸途</missionname.tsmmission39_easy>
   <missiondescription.tsmmission39_easy>深海機械躁動、海水沸騰、龐大能量體啟動……此航道疑點重重，請船長前往探查。</missiondescription.tsmmission39_easy>
   <missionsuccess.tsmmission39_easy>太陽的來客</missionsuccess.tsmmission39_easy>
@@ -3679,7 +3648,7 @@
   <missionheader0.tsmmission40>惡疫的蔓延</missionheader0.tsmmission40>
   <missionmessage0.tsmmission40>觀測數據顯示，惡疫的宿主範圍已突破種屬限制。受感染生物呈現異常突變特徵，其攻擊性呈指數級增長。最新行為分析表明，這些變異體正在構建區域性侵蝕矩陣，目標疑似為海域生態系統的定向重組</missionmessage0.tsmmission40>
   <missionsonarlabel.tsmmission40>未知</missionsonarlabel.tsmmission40>
-<!-- tsmmission40_easy -->
+  <!-- tsmmission40_easy -->
   <missionname.tsmmission40_easy>無盡掠奪</missionname.tsmmission40_easy>
   <missiondescription.tsmmission40_easy>此前我方在該航道收容了一個存在時間不明的惡疫體。在後續清理受感染生物過程中，數隻摩洛克衝破防線逃脫。近日接到報告稱航道內出現新型摩洛克變種，需請你前往調查是否與先前逃脫個體存在關聯。</missiondescription.tsmmission40_easy>
   <missionsuccess.tsmmission40_easy>無名詛咒</missionsuccess.tsmmission40_easy>
@@ -3695,7 +3664,7 @@
   <missionheader0.tsmmission41>審判</missionheader0.tsmmission41>
   <missionmessage0.tsmmission41>我把歲月交給深淵，任它在我的坐騎下起起伏伏，我在雙眼裡挖掘我的墳墓。</missionmessage0.tsmmission41>
   <missionsonarlabel.tsmmission41>震中</missionsonarlabel.tsmmission41>
-<!-- tsmmission41_easy -->
+  <!-- tsmmission41_easy -->
   <missionname.tsmmission41_easy>地震</missionname.tsmmission41_easy>
   <missiondescription.tsmmission41_easy>該地區檢測到極強脈衝干擾，航道內出現劇烈震動，還請過往的船長暫時遠離這條航道，奇蹟之海將著手解決.</missiondescription.tsmmission41_easy>
   <missionsuccess.tsmmission41_easy>關於翻天覆地的變動已經臨頭了。</missionsuccess.tsmmission41_easy>
@@ -3716,7 +3685,7 @@
   <missionheader0.tsmmission43>逝去！無畏！</missionheader0.tsmmission43>
   <missionmessage0.tsmmission43>真正的無畏艦隊應該沉沒在巨艦墳場。</missionmessage0.tsmmission43>
   <missionsonarlabel.tsmmission43>無畏艦隊</missionsonarlabel.tsmmission43>
-<!-- tsmmission43_easy -->
+  <!-- tsmmission43_easy -->
   <missionname.tsmmission43_easy>無畏艦隊</missionname.tsmmission43_easy>
   <missiondescription.tsmmission43_easy>前些日子，聯盟的無畏艦隊隕落在該區域了，但是根據收集到信息來看，他們還『活』著，現在的任務就是確保他們真正死去，但請注意，這次最好是超機動作戰。</missiondescription.tsmmission43_easy>
   <missionsuccess.tsmmission43_easy>超機動作戰</missionsuccess.tsmmission43_easy>
@@ -3737,7 +3706,7 @@
   <missionheader0.tsmmission45>這其實是個悲哀的故事</missionheader0.tsmmission45>
   <missionmessage0.tsmmission45>文明與歷史使它變得沉重</missionmessage0.tsmmission45>
   <missionsonarlabel.tsmmission45>雙子</missionsonarlabel.tsmmission45>
-<!-- tsmmission45_easy -->
+  <!-- tsmmission45_easy -->
   <missionname.tsmmission45_easy>異相雙生</missionname.tsmmission45_easy>
   <missiondescription.tsmmission45_easy>我們在這片海域發現了兩個異星造物，據信，它們是由一對孿生子的大腦所驅動的戰鬥機械體。雖然不清楚這是一種怎樣的技術，但這無疑是極其不人道的。此異星造物大肆作亂，嚴重影響附近海域的人類活動，現在最好的應對措施就是超度這可憐的機械體。</missiondescription.tsmmission45_easy>
   <missionsuccess.tsmmission45_easy>操作者 暴亂者 始作俑者</missionsuccess.tsmmission45_easy>
@@ -3751,7 +3720,7 @@
   <missionheader0.tsmmission46>青冢末路</missionheader0.tsmmission46>
   <missionmessage0.tsmmission46>勝者不一定是尊重生命的人，真正的和諧共存也不可能存在。當最後一次的雷霆般的猛擊落下，洞穴深處的守護者也化為了這片大海的養料，最終什麼都不會留下。</missionmessage0.tsmmission46>
   <missionsonarlabel.tsmmission46>掠影</missionsonarlabel.tsmmission46>
-<!-- tsmmission46_easy -->
+  <!-- tsmmission46_easy -->
   <missionname.tsmmission46_easy>黃道掠影</missionname.tsmmission46_easy>
   <missiondescription.tsmmission46_easy>當飛翼化作遊魚，侵略的帷幕就此落下。他們居於幽深洞穴，如龍守寶，他們如雷霆般炸響。這是他們的王國，想要爭奪他們的子嗣，那戰爭便開始了。</missiondescription.tsmmission46_easy>
   <missionsuccess.tsmmission46_easy>鐵馬金戈</missionsuccess.tsmmission46_easy>
@@ -3765,7 +3734,7 @@
   <missionheader0.tsmmission47>血腥屠殺</missionheader0.tsmmission47>
   <missionmessage0.tsmmission47>船員拍了一張圖，這張圖記錄了人類最卑劣的一面，這記載著犯罪者對一個種族的謀殺....</missionmessage0.tsmmission47>
   <missionsonarlabel.tsmmission47>穿雲鯨</missionsonarlabel.tsmmission47>
-<!-- tsmmission47_easy -->
+  <!-- tsmmission47_easy -->
   <missionname.tsmmission47_easy>穿雲者</missionname.tsmmission47_easy>
   <missiondescription.tsmmission47_easy>人們發現了一種新的魚類，因其從容自若，遨游海中，姿態宛如飛鳥穿雲,故名之穿雲鯨。穿雲鯨群居洞穴，平日溫順無害，其肉稍加烹調，清鮮肥美，食之難忘，可稱金齏玉膾。但其蠻力不可小覷，受驚則蜂起圍攻驚其之物，嘗試捕撈的漁人往往死傷慘重，因此穿雲鯨肉是不可多得的珍饈美味,權貴們已然為此開出了令人瞠目結舌的高價。附近便有一處穿雲鯨棲息的洞穴，若我們解除穿雲鯨的威脅以及他們的蛋，漁民們就可以毫無顧忌的前往打撈了。</missiondescription.tsmmission47_easy>
   <missionsuccess.tsmmission47_easy>金錢是你的謊言</missionsuccess.tsmmission47_easy>
@@ -3779,7 +3748,7 @@
   <missionheader0.tsmmission60>不要溫和的走入那個良夜</missionheader0.tsmmission60>
   <missionmessage0.tsmmission60>“我所見過的事物，你們人類絕對無法置信。我目睹了戰艦再獵戶座的段沿起火燃燒，我看著C射線閃耀在唐懷瑟之門的黑暗中。而所有的時刻終會消逝，隨著時間...就像眼淚，消失在海中”</missionmessage0.tsmmission60>
   <missionsonarlabel.tsmmission60>HTC24—紅松石</missionsonarlabel.tsmmission60>
-<!-- tsmmission60_easy -->
+  <!-- tsmmission60_easy -->
   <missionname.tsmmission60_easy>人人秉持正義之名</missionname.tsmmission60_easy>
   <missiondescription.tsmmission60_easy>奇蹟之海封鎖了[location1]和[location2]之間的航道。而此刻你準備趟這趟渾水。</missiondescription.tsmmission60_easy>
   <missionsuccess.tsmmission60_easy>生命的消散，就如同水消失在水中。</missionsuccess.tsmmission60_easy>
@@ -4229,9 +4198,6 @@
   <talenttree.tsm_soldier_start>部門</talenttree.tsm_soldier_start>
   <talentname.tsm_onboarding>歡迎入職</talentname.tsm_onboarding>
   <talentdescription.tsm_onboarding>你將在三個部門中選擇一個部門入職</talentdescription.tsm_onboarding>
-  
-  
-
   <talentdescription.tsm_combat_sunset>不屈</talentdescription.tsm_combat_sunset>
   <talentdescription.tsm_ammosaver>勤儉節約
     角色等級 5級及以上時，每次使用武器射擊有 ‖color:gui.green‖20%‖end‖ 的機率不消耗子彈。</talentdescription.tsm_ammosaver>
@@ -4270,74 +4236,73 @@
   <entityname.tsm_channel_filter>頻道過濾器</entityname.tsm_channel_filter>
   <entitydescription.tsm_channel_filter>插入耳機以啟用多頻道監聽，輸入多個頻道號並用逗號隔開（預設聊天頻道為0）</entitydescription.tsm_channel_filter>
   <tsm_channel_filter.channels>頻道</tsm_channel_filter.channels>
-
   <!-- 2026-11-17 localization fill-in -->
-<afflictionname.tsm_anger>憤怒</afflictionname.tsm_anger>
-<afflictiondescription.tsm_anger>實驗性注射\n\n研發單位：九州研究所\n\n強化類型：\n陸地/水中移動速度 +20%\n最大生命值 +20%\n近戰攻擊速度 +20%\n近戰攻擊傷害 +15%\n\n權限等級：Ⅱ</afflictiondescription.tsm_anger>
-<character.adventists>降臨派武裝士兵</character.adventists>
-<character.adventists_heavy>降臨派重裝首領</character.adventists_heavy>
-<charactername.TSMnpc_8>黑市商人</charactername.TSMnpc_8>
-<charactername.tsmnpc_lin>林荷音</charactername.tsmnpc_lin>
-<entityname.rz_prototype>戎裝原型機</entityname.rz_prototype>
-<entitydescription.rz_prototype>由於種種原因與日益嚴峻的局勢，奇蹟之海總部急需一款能夠進入潛艇內部的火力支援平台。於是，代號「戎裝」的重型火力支援平台原型機應運而生。</entitydescription.rz_prototype>
-<entityname.tsm_12_dt>12號口徑APDS實心彈丸</entityname.tsm_12_dt>
-<entitydescription.tsm_12_dt>單發大質量高硬度碳化鎢彈丸，出膛後高速旋轉。別說是防彈衣，連潛艇外殼都擋不住這枚恐怖的彈丸。若能回收彈丸，可在工作台上回收再利用。</entitydescription.tsm_12_dt>
-<entityname.tsm_191_skins_zgws1>QBZ191皮膚：81192</entityname.tsm_191_skins_zgws1>
-<entitydescription.tsm_191_skins_zgws1>「81192，請返航」</entitydescription.tsm_191_skins_zgws1>
-<entityname.tsm_bg_licences>奇蹟之海氚彈藥許可證</entityname.tsm_bg_licences>
-<entitydescription.tsm_bg_licences>可在NPC處兌換氚核心補給包的憑證。</entitydescription.tsm_bg_licences>
-<entityname.tsm_healthscanner>奇蹟之海健康掃描晶片</entityname.tsm_healthscanner>
-<entitydescription.tsm_healthscanner>安裝在奇蹟之海頭盔中的晶片，用於解鎖健康掃描功能。</entitydescription.tsm_healthscanner>
-<entityname.tsm_helmet_diving1>奇蹟之海頭盔潛水面罩</entityname.tsm_helmet_diving1>
-<entitydescription.tsm_helmet_diving1>奇蹟之海通訊頭盔專用的潛水面罩，安裝在通訊頭盔上時提供氧氣，無法直接佩戴在頭上。</entitydescription.tsm_helmet_diving1>
-<entitydescription.tsm_land_wz_dy></entitydescription.tsm_land_wz_dy>
-<entityname.tsm_lerentine_zhong>‖color:221,106,29,255‖塚‖color:end‖</entityname.tsm_lerentine_zhong>
-<entitydescription.tsm_lerentine_zhong>‖color:221,106,29,255‖生時影不隨形，死時魂不入夢‖color:end‖</entitydescription.tsm_lerentine_zhong>
-<entityname.tsm_qc_ammo_box_blue>快拆彈藥收納箱（藍色）</entityname.tsm_qc_ammo_box_blue>
-<entitydescription.tsm_qc_ammo_box_blue>標準三防彈藥收納箱，可安裝在牆壁，也可以手提快速轉移，可容納較多彈藥與彈匣。後勤工作中常見的容器，多色塗裝可以更好地為彈藥分類。\n25個彈藥欄位\n可存放彈藥、彈匣與彈藥箱\n防水、防火</entitydescription.tsm_qc_ammo_box_blue>
-<entityname.tsm_qc_ammo_box_brown>快拆彈藥收納箱（棕色）</entityname.tsm_qc_ammo_box_brown>
-<entitydescription.tsm_qc_ammo_box_brown>標準三防彈藥收納箱，可安裝在牆壁，也可以手提快速轉移，可容納較多彈藥與彈匣。後勤工作中常見的容器，多色塗裝可以更好地為彈藥分類。\n25個彈藥欄位\n可存放彈藥、彈匣與彈藥箱\n防水、防火</entitydescription.tsm_qc_ammo_box_brown>
-<entityname.tsm_qc_ammo_box_white>快拆彈藥收納箱（白色）</entityname.tsm_qc_ammo_box_white>
-<entitydescription.tsm_qc_ammo_box_white>標準三防彈藥收納箱，可安裝在牆壁，也可以手提快速轉移，可容納較多彈藥與彈匣。後勤工作中常見的容器，多色塗裝可以更好地為彈藥分類。\n25個彈藥欄位\n可存放彈藥、彈匣與彈藥箱\n防水、防火</entitydescription.tsm_qc_ammo_box_white>
-<entityname.tsm_qc_armor_box>快拆裝備收納箱</entityname.tsm_qc_armor_box>
-<entitydescription.tsm_qc_armor_box>武裝部常用的裝備收納箱，可安裝在潛艇任何位置，用於存放各類護具裝備，讓它們井井有條。\n20個護具欄位\n可存放衣物、防彈衣與頭盔\n可安裝於牆壁</entitydescription.tsm_qc_armor_box>
-<entityname.tsm_qc_folding_cabinet>快拆摺疊鋼櫃</entityname.tsm_qc_folding_cabinet>
-<entitydescription.tsm_qc_folding_cabinet>奇蹟之海工程部出品。一款兼顧安全與便捷的小型鋼櫃，可以快速安裝在潛艇上任何位置。擁有23個單位的標準容量，可存放各類物品隨時取用，無論身在何處它都是理想的工作站。\n20個普通欄位\n3個手提箱欄位\n防水</entitydescription.tsm_qc_folding_cabinet>
-<entityname.tsm_qc_parts_box>快拆武器配件收納箱</entityname.tsm_qc_parts_box>
-<entitydescription.tsm_qc_parts_box>一個防水小箱子，20標準單位容量，較小可安裝在潛艇任何地方隨時拿取，用於存放整理槍械配件，但用來放其他小雜物也是可以接受的。\n20個小型物品欄位\n可安裝於牆壁</entitydescription.tsm_qc_parts_box>
-<entityname.tsm_qc_weapon_box>快拆槍械收納箱</entityname.tsm_qc_weapon_box>
-<entitydescription.tsm_qc_weapon_box>武裝部派發的槍械收容箱，可安裝在潛艇任何位置，也能掛在武器架為軍械庫擴容，能存放各類槍支，無論它們是繳獲還是合法獲取，箱子並不關心。\n20個槍械欄位\n可安裝於牆壁\n可掛載於武器架</entitydescription.tsm_qc_weapon_box>
-<entityname.tsm_rz_jz>底座</entityname.tsm_rz_jz>
-<entitydescription.tsm_rz_jz>被改裝過的戎裝（竊取版）殘骸</entitydescription.tsm_rz_jz>
-<entityname.tsm_sgshort>‖color:2,167,252,255‖分離主義鋸短雙管霰彈手槍‖color:end‖</entityname.tsm_sgshort>
-<entitydescription.tsm_sgshort>流傳了數百年的土製武器，海盜的標誌。可以雙持，讓所有人知道這是你的地盤——不過小心別把手腕震脫臼了。</entitydescription.tsm_sgshort>
-<entityname.tsm_sks_skins_christmas>M1加蘭德皮膚：聖誕</entityname.tsm_sks_skins_christmas>
-<entitydescription.tsm_sks_skins_christmas>2025聖誕限定版</entitydescription.tsm_sks_skins_christmas>
-<entityname.tsm_thermalgoggles>奇蹟之海熱成像晶片</entityname.tsm_thermalgoggles>
-<entitydescription.tsm_thermalgoggles>安裝在奇蹟之海頭盔中的晶片，用於解鎖熱成像功能。</entitydescription.tsm_thermalgoggles>
-<missionname.tsm_adventists_save>營救丘小姐</missionname.tsm_adventists_save>
-<missiondescription.tsm_adventists_save>我們找到了被綁架至[location1]的丘小姐，從現場的佈置來看，這似乎是降臨派所為。我們必須救出丘小姐，並將她安全護送到奇蹟之海站點，不惜一切代價確保她的安全。</missiondescription.tsm_adventists_save>
-<missionfailure.tsm_adventists_save></missionfailure.tsm_adventists_save>
-<missionheader0.tsm_adventists_save>初次相遇</missionheader0.tsm_adventists_save>
-<missionmessage0.tsm_adventists_save>離開時，她頻頻回頭，像是想把你的樣子記在心裡。</missionmessage0.tsm_adventists_save>
-<missionsuccess.tsm_adventists_save>任務完成，接下來的護送就交給我們吧。</missionsuccess.tsm_adventists_save>
-<missiondescription.tsmmission53>死亡的旋律迴盪在他們耳邊。來自深淵的靈魂爬進了站點，渾濁的雙眼什麼都看不見。「我睡了很久……現在，我醒了。」（目標：肅清所有生命，並摧毀反應堆。）</missiondescription.tsmmission53>
-<missionheader0.tsmmission53>未知的恐懼</missionheader0.tsmmission53>
-<missionmessage0.tsmmission53>軀殼中已無靈魂，歌聲卻仍未散去……她還在唱。</missionmessage0.tsmmission53>
-<missionname.tsmmission53>演唱會</missionname.tsmmission53>
-<missionsonarlabel.tsmmission53>歌姬</missionsonarlabel.tsmmission53>
-<missionsuccess.tsmmission53>亡者安魂曲</missionsuccess.tsmmission53>
-<npctitle.doctors>？？？</npctitle.doctors>
-<subcategory.tsm_containers>奇蹟之海快拆容器</subcategory.tsm_containers>
-<tsm.outpost_invasions.1>你看到一個男人鬼鬼祟祟，於是上前想看看他到底在幹什麼。</tsm.outpost_invasions.1>
-<tsm.outpost_invasions.1.1>「你在幹什麼？」你一邊說，一邊把手搭上了他的肩膀。</tsm.outpost_invasions.1.1>
-<tsm.outpost_invasions.1.2>「別跑！」你追出去沒兩步，站點突然響起了警報。</tsm.outpost_invasions.1.2>
-<tsm.outpost_invasions.1.3>奇蹟之海：\n檢測到未知勢力入侵，現已啟動 T-71 防禦協議，全站進入封鎖狀態。請全體市民保持冷靜，立即前往最近的安全屋避難。落日戰鬥部將對入侵者展開全面清剿，請勿擅自行動，耐心等待局勢恢復。</tsm.outpost_invasions.1.3>
-<tsm.outpost_invasions.cancel>無視他，轉身離開。</tsm.outpost_invasions.cancel>
-<tsm_combat_adventists_event_tsm.1>奇蹟之海2號站點突襲小隊：已到達指定位置，開始突擊。\n\n降臨派首領：不知死活的傢伙，竟敢送上門來。把我們的改造機器開出來！</tsm_combat_adventists_event_tsm.1>
-<tsm_escort_lm>情況有變，所有人放下武器投降。這艘船我們要徵用，作為軍事用途。</tsm_escort_lm>
-<tsm_escort_lm>軍事徵用，放下武器。</tsm_escort_lm>
-<tsm_escort_lm>開火，消滅這些混蛋！</tsm_escort_lm>
+  <afflictionname.tsm_anger>憤怒</afflictionname.tsm_anger>
+  <afflictiondescription.tsm_anger>實驗性注射\n\n研發單位：九州研究所\n\n強化類型：\n陸地/水中移動速度 +20%\n最大生命值 +20%\n近戰攻擊速度 +20%\n近戰攻擊傷害 +15%\n\n權限等級：Ⅱ</afflictiondescription.tsm_anger>
+  <character.adventists>降臨派武裝士兵</character.adventists>
+  <character.adventists_heavy>降臨派重裝首領</character.adventists_heavy>
+  <charactername.TSMnpc_8>黑市商人</charactername.TSMnpc_8>
+  <charactername.tsmnpc_lin>林荷音</charactername.tsmnpc_lin>
+  <entityname.rz_prototype>戎裝原型機</entityname.rz_prototype>
+  <entitydescription.rz_prototype>由於種種原因與日益嚴峻的局勢，奇蹟之海總部急需一款能夠進入潛艇內部的火力支援平台。於是，代號「戎裝」的重型火力支援平台原型機應運而生。</entitydescription.rz_prototype>
+  <entityname.tsm_12_dt>12號口徑APDS實心彈丸</entityname.tsm_12_dt>
+  <entitydescription.tsm_12_dt>單發大質量高硬度碳化鎢彈丸，出膛後高速旋轉。別說是防彈衣，連潛艇外殼都擋不住這枚恐怖的彈丸。若能回收彈丸，可在工作台上回收再利用。</entitydescription.tsm_12_dt>
+  <entityname.tsm_191_skins_zgws1>QBZ191皮膚：81192</entityname.tsm_191_skins_zgws1>
+  <entitydescription.tsm_191_skins_zgws1>「81192，請返航」</entitydescription.tsm_191_skins_zgws1>
+  <entityname.tsm_bg_licences>奇蹟之海氚彈藥許可證</entityname.tsm_bg_licences>
+  <entitydescription.tsm_bg_licences>可在NPC處兌換氚核心補給包的憑證。</entitydescription.tsm_bg_licences>
+  <entityname.tsm_healthscanner>奇蹟之海健康掃描晶片</entityname.tsm_healthscanner>
+  <entitydescription.tsm_healthscanner>安裝在奇蹟之海頭盔中的晶片，用於解鎖健康掃描功能。</entitydescription.tsm_healthscanner>
+  <entityname.tsm_helmet_diving1>奇蹟之海頭盔潛水面罩</entityname.tsm_helmet_diving1>
+  <entitydescription.tsm_helmet_diving1>奇蹟之海通訊頭盔專用的潛水面罩，安裝在通訊頭盔上時提供氧氣，無法直接佩戴在頭上。</entitydescription.tsm_helmet_diving1>
+  <entitydescription.tsm_land_wz_dy></entitydescription.tsm_land_wz_dy>
+  <entityname.tsm_lerentine_zhong>‖color:221,106,29,255‖塚‖color:end‖</entityname.tsm_lerentine_zhong>
+  <entitydescription.tsm_lerentine_zhong>‖color:221,106,29,255‖生時影不隨形，死時魂不入夢‖color:end‖</entitydescription.tsm_lerentine_zhong>
+  <entityname.tsm_qc_ammo_box_blue>快拆彈藥收納箱（藍色）</entityname.tsm_qc_ammo_box_blue>
+  <entitydescription.tsm_qc_ammo_box_blue>標準三防彈藥收納箱，可安裝在牆壁，也可以手提快速轉移，可容納較多彈藥與彈匣。後勤工作中常見的容器，多色塗裝可以更好地為彈藥分類。\n25個彈藥欄位\n可存放彈藥、彈匣與彈藥箱\n防水、防火</entitydescription.tsm_qc_ammo_box_blue>
+  <entityname.tsm_qc_ammo_box_brown>快拆彈藥收納箱（棕色）</entityname.tsm_qc_ammo_box_brown>
+  <entitydescription.tsm_qc_ammo_box_brown>標準三防彈藥收納箱，可安裝在牆壁，也可以手提快速轉移，可容納較多彈藥與彈匣。後勤工作中常見的容器，多色塗裝可以更好地為彈藥分類。\n25個彈藥欄位\n可存放彈藥、彈匣與彈藥箱\n防水、防火</entitydescription.tsm_qc_ammo_box_brown>
+  <entityname.tsm_qc_ammo_box_white>快拆彈藥收納箱（白色）</entityname.tsm_qc_ammo_box_white>
+  <entitydescription.tsm_qc_ammo_box_white>標準三防彈藥收納箱，可安裝在牆壁，也可以手提快速轉移，可容納較多彈藥與彈匣。後勤工作中常見的容器，多色塗裝可以更好地為彈藥分類。\n25個彈藥欄位\n可存放彈藥、彈匣與彈藥箱\n防水、防火</entitydescription.tsm_qc_ammo_box_white>
+  <entityname.tsm_qc_armor_box>快拆裝備收納箱</entityname.tsm_qc_armor_box>
+  <entitydescription.tsm_qc_armor_box>武裝部常用的裝備收納箱，可安裝在潛艇任何位置，用於存放各類護具裝備，讓它們井井有條。\n20個護具欄位\n可存放衣物、防彈衣與頭盔\n可安裝於牆壁</entitydescription.tsm_qc_armor_box>
+  <entityname.tsm_qc_folding_cabinet>快拆摺疊鋼櫃</entityname.tsm_qc_folding_cabinet>
+  <entitydescription.tsm_qc_folding_cabinet>奇蹟之海工程部出品。一款兼顧安全與便捷的小型鋼櫃，可以快速安裝在潛艇上任何位置。擁有23個單位的標準容量，可存放各類物品隨時取用，無論身在何處它都是理想的工作站。\n20個普通欄位\n3個手提箱欄位\n防水</entitydescription.tsm_qc_folding_cabinet>
+  <entityname.tsm_qc_parts_box>快拆武器配件收納箱</entityname.tsm_qc_parts_box>
+  <entitydescription.tsm_qc_parts_box>一個防水小箱子，20標準單位容量，較小可安裝在潛艇任何地方隨時拿取，用於存放整理槍械配件，但用來放其他小雜物也是可以接受的。\n20個小型物品欄位\n可安裝於牆壁</entitydescription.tsm_qc_parts_box>
+  <entityname.tsm_qc_weapon_box>快拆槍械收納箱</entityname.tsm_qc_weapon_box>
+  <entitydescription.tsm_qc_weapon_box>武裝部派發的槍械收容箱，可安裝在潛艇任何位置，也能掛在武器架為軍械庫擴容，能存放各類槍支，無論它們是繳獲還是合法獲取，箱子並不關心。\n20個槍械欄位\n可安裝於牆壁\n可掛載於武器架</entitydescription.tsm_qc_weapon_box>
+  <entityname.tsm_rz_jz>底座</entityname.tsm_rz_jz>
+  <entitydescription.tsm_rz_jz>被改裝過的戎裝（竊取版）殘骸</entitydescription.tsm_rz_jz>
+  <entityname.tsm_sgshort>‖color:2,167,252,255‖分離主義鋸短雙管霰彈手槍‖color:end‖</entityname.tsm_sgshort>
+  <entitydescription.tsm_sgshort>流傳了數百年的土製武器，海盜的標誌。可以雙持，讓所有人知道這是你的地盤——不過小心別把手腕震脫臼了。</entitydescription.tsm_sgshort>
+  <entityname.tsm_sks_skins_christmas>M1加蘭德皮膚：聖誕</entityname.tsm_sks_skins_christmas>
+  <entitydescription.tsm_sks_skins_christmas>2025聖誕限定版</entitydescription.tsm_sks_skins_christmas>
+  <entityname.tsm_thermalgoggles>奇蹟之海熱成像晶片</entityname.tsm_thermalgoggles>
+  <entitydescription.tsm_thermalgoggles>安裝在奇蹟之海頭盔中的晶片，用於解鎖熱成像功能。</entitydescription.tsm_thermalgoggles>
+  <missionname.tsm_adventists_save>營救丘小姐</missionname.tsm_adventists_save>
+  <missiondescription.tsm_adventists_save>我們找到了被綁架至[location1]的丘小姐，從現場的佈置來看，這似乎是降臨派所為。我們必須救出丘小姐，並將她安全護送到奇蹟之海站點，不惜一切代價確保她的安全。</missiondescription.tsm_adventists_save>
+  <missionfailure.tsm_adventists_save></missionfailure.tsm_adventists_save>
+  <missionheader0.tsm_adventists_save>初次相遇</missionheader0.tsm_adventists_save>
+  <missionmessage0.tsm_adventists_save>離開時，她頻頻回頭，像是想把你的樣子記在心裡。</missionmessage0.tsm_adventists_save>
+  <missionsuccess.tsm_adventists_save>任務完成，接下來的護送就交給我們吧。</missionsuccess.tsm_adventists_save>
+  <missiondescription.tsmmission53>死亡的旋律迴盪在他們耳邊。來自深淵的靈魂爬進了站點，渾濁的雙眼什麼都看不見。「我睡了很久……現在，我醒了。」（目標：肅清所有生命，並摧毀反應堆。）</missiondescription.tsmmission53>
+  <missionheader0.tsmmission53>未知的恐懼</missionheader0.tsmmission53>
+  <missionmessage0.tsmmission53>軀殼中已無靈魂，歌聲卻仍未散去……她還在唱。</missionmessage0.tsmmission53>
+  <missionname.tsmmission53>演唱會</missionname.tsmmission53>
+  <missionsonarlabel.tsmmission53>歌姬</missionsonarlabel.tsmmission53>
+  <missionsuccess.tsmmission53>亡者安魂曲</missionsuccess.tsmmission53>
+  <npctitle.doctors>？？？</npctitle.doctors>
+  <subcategory.tsm_containers>奇蹟之海快拆容器</subcategory.tsm_containers>
+  <tsm.outpost_invasions.1>你看到一個男人鬼鬼祟祟，於是上前想看看他到底在幹什麼。</tsm.outpost_invasions.1>
+  <tsm.outpost_invasions.1.1>「你在幹什麼？」你一邊說，一邊把手搭上了他的肩膀。</tsm.outpost_invasions.1.1>
+  <tsm.outpost_invasions.1.2>「別跑！」你追出去沒兩步，站點突然響起了警報。</tsm.outpost_invasions.1.2>
+  <tsm.outpost_invasions.1.3>奇蹟之海：\n檢測到未知勢力入侵，現已啟動 T-71 防禦協議，全站進入封鎖狀態。請全體市民保持冷靜，立即前往最近的安全屋避難。落日戰鬥部將對入侵者展開全面清剿，請勿擅自行動，耐心等待局勢恢復。</tsm.outpost_invasions.1.3>
+  <tsm.outpost_invasions.cancel>無視他，轉身離開。</tsm.outpost_invasions.cancel>
+  <tsm_combat_adventists_event_tsm.1>奇蹟之海2號站點突襲小隊：已到達指定位置，開始突擊。\n\n降臨派首領：不知死活的傢伙，竟敢送上門來。把我們的改造機器開出來！</tsm_combat_adventists_event_tsm.1>
+  <tsm_escort_lm>情況有變，所有人放下武器投降。這艘船我們要徵用，作為軍事用途。</tsm_escort_lm>
+  <tsm_escort_lm>軍事徵用，放下武器。</tsm_escort_lm>
+  <tsm_escort_lm>開火，消滅這些混蛋！</tsm_escort_lm>
   <!-- 2026-11-20 tsm_rap_overlay -->
   <afflictionname.tsm_rap_overlay>暴亂挺進者戰術投影</afflictionname.tsm_rap_overlay>
   <afflictiondescription.tsm_rap_overlay>暴亂挺進者裝甲內建的戰術投影，穿上後視野中會顯示作戰投影介面。</afflictiondescription.tsm_rap_overlay>

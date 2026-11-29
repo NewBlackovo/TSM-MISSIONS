@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Charactervariant inherit="deadnoughtshell" speciesname="deadnoughtshell_easy" speciestranslationoverride="deadnoughtshell" >
+<Charactervariant inherit="deadnoughtshell" speciesname="deadnoughtshell_easy" speciestranslationoverride="deadnoughtshell">
   <StatusEffect type="OnDeath" target="This" targetlimb="Head">
     <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" range="3000" selectionmode="All" />
     <sound file="Content/Items/Weapons/ExplosionDebris1.ogg" range="3000" />

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!-- 重度感染区：编辑器里放置的物品，可像 Hull 一样拖拽改大小（resizehorizontal / resizevertical）。
        hiddeningame="true"：游戏里物品本身不可见（雾的视觉效果由客户端雾贴图单独绘制，盖在玩家之上）。

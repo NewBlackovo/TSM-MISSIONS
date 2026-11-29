@@ -1,12 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
- <!--克里斯-->
+  <!--克里斯-->
   <Item name="克里斯" identifier="tsm_chris" subcategory="npc" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" cargocontaineridentifier="metalcrate" hideinmenus="true" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="crewcab" secondary="divingcab" />
     <InventoryIcon texture="%ModDir%/npc/chris/id_Chris_Evans.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
     <Sprite name="chris" texture="%ModDir%/npc/chris/id_Chris_Evans.png" depth="0.55" sourcerect="0,0,1200,675" />
     <Body width="1200" height="675" density="10" />
-    <Deconstruct time="5"/>
+    <Deconstruct time="5" />
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="5" requiresrecipe="false">
       <RequiredItem identifier="tsm_chris" amount="1" />
     </Fabricate>
@@ -33,7 +33,7 @@
   </Item>
   <Item name="联盟M7战斗步枪" identifier="tsm_m7" subcategory="npc" category="weapon" cargocontaineridentifier="tsm_metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,lm_gun,lm_guns,,provocativetohumanai,bulkyweapon,tsm_short_farsight,tsm_allowoverheadshooting" scale="0.165" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
-     <!--Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="20" requiresrecipe="false">
+    <!--Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="20" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="75" />
       <RequiredItem identifier="tsm_m7" amount="1" />
       <Item identifier="tsm_hpc" amount="1" />
@@ -50,7 +50,7 @@
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.7" setvalue="true" />
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.6" setvalue="true" />
       <StatusEffect type="OnUse" target="Character" SpeedMultiplier="0.45" setvalue="true" />
-      <StatusEffect type="OnActive" target="This" cameraaimoffset="360" setvalue="true" interval="1"/>
+      <StatusEffect type="OnActive" target="This" cameraaimoffset="360" setvalue="true" interval="1" />
       <StatusEffect type="OnActive" target="Character,Contained,This" setvalue="true">
         <Affliction identifier="tsm_headshoot_debuff" strength="5" />
         <Conditional HasTag="tsm_headshoot" />
@@ -155,8 +155,8 @@
     <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
       <GuiFrame relativesize="0.09,0.07" anchor="CenterRight" pivot="CenterRight" relativeoffset="-0.02,0.15" style="ItemUI" />
       <TickBox text="tsm_gun_up">
-        <StatusEffect type="OnUse" target="This,Character" aimpos="65,45" setvalue="true" IsOn="true" tags="tsm_headshoot"/>
-        <StatusEffect type="OnSecondaryUse" target="This" aimpos="70,8" setvalue="true" IsOn="false" tags=""/>
+        <StatusEffect type="OnUse" target="This,Character" aimpos="65,45" setvalue="true" IsOn="true" tags="tsm_headshoot" />
+        <StatusEffect type="OnSecondaryUse" target="This" aimpos="70,8" setvalue="true" IsOn="false" tags="" />
       </TickBox>
     </CustomInterface>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />

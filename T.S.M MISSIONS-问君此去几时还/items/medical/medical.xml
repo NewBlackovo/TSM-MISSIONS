@@ -30,7 +30,7 @@
     <Body width="35" height="65" density="10.2" waterdragcoefficient="1" />
     <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
       <RequiredSkill identifier="medical" level="50" />
-      <StatusEffect statuseffecttags="medical" type="OnUse"  Condition="-100.0" target="This" disabledeltatime="true"/>
+      <StatusEffect statuseffecttags="medical" type="OnUse" Condition="-100.0" target="This" disabledeltatime="true" />
       <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="20">
         <ReduceAffliction identifier="triton_9C" amount="5" />
         <ReduceAffliction identifier="triton_burn" amount="1.0" />
@@ -101,7 +101,7 @@
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
       <RequiredSkill identifier="medical" level="55" />
       <!-- 使用减少耐久和音效 -->
-      <StatusEffect statuseffecttags="medical" type="OnUse"  Condition="-30.0" target="This" disabledeltatime="true">
+      <StatusEffect statuseffecttags="medical" type="OnUse" Condition="-30.0" target="This" disabledeltatime="true">
         <Sound file="Content/Items/Medical/Bandage1.ogg" range="500" />
         <Sound file="Content/Items/Medical/Bandage2.ogg" range="500" />
       </StatusEffect>
@@ -167,7 +167,7 @@
     <Body width="190" height="125" density="10.05" />
     <Holdable canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="10" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
       <RequiredSkill identifier="medical" level="65" />
-      <StatusEffect statuseffecttags="medical" type="OnUse"  Condition="-40.0" target="This" disabledeltatime="true">
+      <StatusEffect statuseffecttags="medical" type="OnUse" Condition="-40.0" target="This" disabledeltatime="true">
         <Sound file="Content/Items/Medical/Bandage1.ogg" range="500" />
         <Sound file="Content/Items/Medical/Bandage2.ogg" range="500" />
       </StatusEffect>
@@ -195,7 +195,7 @@
     </Holdable>
     <SkillRequirementHint identifier="medical" level="65" />
   </MedicalKits>
-  <yunnanbaiyao name="云南白药" identifier="tsm_ynby" subcategory="TSM" category="Medical" Tags="smallitem,medical" maxstacksize="4" maxstacksizecharacterinventory="1" useinhealthinterface="true" cargocontaineridentifier="mediccrate" health="8" scale="0.08" impactsoundtag="impact_metal_light" RequireAimToUse="True" >
+  <yunnanbaiyao name="云南白药" identifier="tsm_ynby" subcategory="TSM" category="Medical" Tags="smallitem,medical" maxstacksize="4" maxstacksizecharacterinventory="1" useinhealthinterface="true" cargocontaineridentifier="mediccrate" health="8" scale="0.08" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="medcab" secondary="medcontainer" />
     <Price baseprice="157" maxavailable="2">
       <Price storeidentifier="merchantoutpost" />
@@ -205,7 +205,7 @@
       <Price storeidentifier="merchantmine" />
       <Price storeidentifier="merchantmedical" multiplier="0.9" />
     </Price>
-    <Fabricate suitablefabricators="vendingmachine" requiredtime="10" requiredmoney="162" fabricationlimitmin="2" fabricationlimitmax="3"/>
+    <Fabricate suitablefabricators="vendingmachine" requiredtime="10" requiredmoney="162" fabricationlimitmin="2" fabricationlimitmax="3" />
     <Deconstruct time="2" />
     <!-- AI的使用优先级 -->
     <SuitableTreatment type="blunttrauma" suitability="30" />
@@ -218,11 +218,11 @@
       <StatusEffect statuseffecttags="medical" type="OnUse" Condition="-1.0" target="This" disabledeltatime="true">
         <Sound file="%ModDir%/items/medical/ynby_use.ogg" range="500" />
       </StatusEffect>
-      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" >
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget">
         <Conditional bleeding="gte 10" />
         <Affliction identifier="bleeding" strength="10" />
       </StatusEffect>
-      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" >
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget">
         <Conditional bleeding="gte 10" />
         <Affliction identifier="bleeding" strength="18" />
       </StatusEffect>
@@ -241,7 +241,7 @@
     <!-- 需要技能等级 -->
     <SkillRequirementHint identifier="medical" level="15" />
   </yunnanbaiyao>
-  <Analgesic name="止痛药" identifier="tsm_analgesic" subcategory="TSM" category="Medical" Tags="smallitem,medical" maxstacksize="4" maxstacksizecharacterinventory="1" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.08" impactsoundtag="impact_metal_light" RequireAimToUse="True" >
+  <Analgesic name="止痛药" identifier="tsm_analgesic" subcategory="TSM" category="Medical" Tags="smallitem,medical" maxstacksize="4" maxstacksizecharacterinventory="1" useinhealthinterface="true" cargocontaineridentifier="mediccrate" scale="0.08" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <PreferredContainer primary="medcab" secondary="medcontainer" />
     <Fabricate suitablefabricators="medicalfabricator" requiredtime="10" amount="1">
       <RequiredSkill identifier="medical" level="30" />
@@ -273,7 +273,6 @@
     </Holdable>
     <SkillRequirementHint identifier="medical" level="35" />
   </Analgesic>
-
   <Armorrepair name="便携护具维修包" identifier="tsm_portable_armor_repair_kit" subcategory="TSM" category="Medical" Tags="smallitem,medical" maxstacksize="1" maxstacksizecharacterinventory="1" useinhealthinterface="true" cargocontaineridentifier="mediccrate" health="12" scale="0.18" impactsoundtag="impact_metal_light" RequireAimToUse="True">
     <Price baseprice="390">
       <Price storeidentifier="merchantarmory" multiplier="0.95" minavailable="1" maxavailable="3" />
@@ -369,5 +368,4 @@
     <SkillRequirementHint identifier="weapons" level="30" />
     <SkillRequirementHint identifier="medical" level="35" />
   </Tourniquet>
-
 </Items>

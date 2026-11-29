@@ -3,13 +3,12 @@
   <!--幻下琅-->
   <Item name="幻下琅幻化器" subcategory="tsmmissions" identifier="tsm_hxl" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" description="" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
     <Price baseprice="400" canbespecial="false" sold="false">
-      <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true">
-      </Price>
+      <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true"></Price>
     </Price>
     <InventoryIcon texture="%ModDir%/npc/hxl/id_hxl.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
     <Sprite name="hxl" texture="%ModDir%/npc/hxl/id_hxl.png" depth="0.55" sourcerect="0,0,1200,675" />
     <Body width="1200" height="675" density="10" />
-    <Deconstruct time="10"/>
+    <Deconstruct time="10" />
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="5" requiresrecipe="false">
       <RequiredItem identifier="tsm_hxl" amount="1" />
     </Fabricate>
@@ -29,7 +28,7 @@
       <sprite name="hxl Left Thigh" texture="%ModDir%/npc/hxl/hxlbody.png" limb="LeftThigh" depth="0.33" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" origin="0.47,0.51" />
       <sprite name="hxl Right Leg" texture="%ModDir%/npc/hxl/hxlbody.png" limb="RightLeg" depth="0.321" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" origin="0.31,0.43" />
       <sprite name="hxl Left Leg" texture="%ModDir%/npc/hxl/hxlbody.png" limb="LeftLeg" depth="0.331" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" origin="0.41,0.43" />
-      <sprite name="hxl Right Shoe" texture="%ModDir%/npc/hxl/hxlbody.png" limb="RightFoot"  depth="0.322" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" origin="0.46,0.465" />
+      <sprite name="hxl Right Shoe" texture="%ModDir%/npc/hxl/hxlbody.png" limb="RightFoot" depth="0.322" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" origin="0.46,0.465" />
       <sprite name="hxl Left Shoe" texture="%ModDir%/npc/hxl/hxlbody.png" limb="LeftFoot" depth="0.332" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" origin="0.45,0.465" />
       <sprite name="hxl Boobs" texture="%ModDir%/npc/hxl/hxlbody.png" limb="Tail" hidelimb="true" inherittexturescale="true" sourcerect="0,0,1,1" inheritorigin="true" />
       <sprite name="hxl Boobs" texture="%ModDir%/npc/hxl/hxlbody.png" limb="Jaw" hidelimb="true" inherittexturescale="true" sourcerect="0,0,1,1" inheritorigin="true" />
@@ -37,8 +36,7 @@
   </Item>
   <Item name="幻下的衣服" identifier="tsm_hxl_unform" subcategory="tsmmissions" category="Equipment" hideinmenus="true" tags="smallitem,clothing,vest" fireproof="false" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
     <Price baseprice="400" canbespecial="false" sold="false">
-      <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true">
-      </Price>
+      <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true"></Price>
     </Price>
     <Deconstruct time="10">
       <Item identifier="organicfiber" />
@@ -148,10 +146,9 @@
     </Quality>
     <SkillRequirementHint identifier="weapons" level="50" />
   </Item>
-  <Item name="雨琅的衣服" identifier="tsm_hxl_unform_yl" subcategory="tsmmissions" category="Equipment" hideinmenus="true" tags="smallitem,clothing,vest" fireproof="false" scale="0.5" impactsoundtag="impact_soft" >
+  <Item name="雨琅的衣服" identifier="tsm_hxl_unform_yl" subcategory="tsmmissions" category="Equipment" hideinmenus="true" tags="smallitem,clothing,vest" fireproof="false" scale="0.5" impactsoundtag="impact_soft">
     <Price baseprice="400" canbespecial="false" sold="false">
-      <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true">
-      </Price>
+      <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true"></Price>
     </Price>
     <Deconstruct time="10">
       <Item identifier="organicfiber" />

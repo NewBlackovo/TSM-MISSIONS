@@ -2,41 +2,4 @@
 <!-- Eyichimeras ground walk. Values modelled on Content/Characters/Husk_chimera/Animations/Husk_chimeraWalk.xml,
      adapted to this rig (JointScale="1", so HeadPosition/TorsoPosition/StepSize are metres and
      StepLiftAmount is centimetres). Foot limb IDs: 7 front-left, 10 front-right, 13 hind-left (RightFoot), 16 hind-right (LeftFoot) - diagonal trot. -->
-<EyichimerasWalk
-  AnimationType="Walk"
-  Flip="True"
-  FlipCooldown="1"
-  FlipDelay="0.5"
-  HeadMoveForce="10"
-  TorsoMoveForce="30"
-  FootMoveForce="8"
-  TailTorque="40"
-  LegTorque="0"
-  ColliderStandAngle="0"
-  FootAngles="7: 0, 10: 0, 13: 0, 16: 0"
-  TailAngle="-4"
-  StepSize="0.17, 0.18"
-  HeadPosition="1.82"
-  TorsoPosition="1.55"
-  StepLiftHeadMultiplier="1"
-  StepLiftAmount="5"
-  StepLiftOffset="0.25"
-  StepLiftFrequency="2"
-  BackwardsMovementMultiplier="0.75"
-  ClimbSpeed="1"
-  SlideSpeed="2"
-  ClimbBodyMoveForce="10.5"
-  ClimbHandMoveForce="5.2"
-  ClimbFootMoveForce="10"
-  ClimbStepHeight="30"
-  MovementSpeed="1.5"
-  CycleSpeed="6.3"
-  HeadAngle="15"
-  TorsoAngle="-6"
-  HeadTorque="100"
-  TorsoTorque="300"
-  FootTorque="60"
-  ArmIKStrength="1"
-  HandIKStrength="1" />
-
-
+<EyichimerasWalk AnimationType="Walk" Flip="True" FlipCooldown="1" FlipDelay="0.5" HeadMoveForce="10" TorsoMoveForce="30" FootMoveForce="8" TailTorque="40" LegTorque="0" ColliderStandAngle="0" FootAngles="7: 0, 10: 0, 13: 0, 16: 0" TailAngle="-4" StepSize="0.17, 0.18" HeadPosition="1.82" TorsoPosition="1.55" StepLiftHeadMultiplier="1" StepLiftAmount="5" StepLiftOffset="0.25" StepLiftFrequency="2" BackwardsMovementMultiplier="0.75" ClimbSpeed="1" SlideSpeed="2" ClimbBodyMoveForce="10.5" ClimbHandMoveForce="5.2" ClimbFootMoveForce="10" ClimbStepHeight="30" MovementSpeed="1.5" CycleSpeed="6.3" HeadAngle="15" TorsoAngle="-6" HeadTorque="100" TorsoTorque="300" FootTorque="60" ArmIKStrength="1" HandIKStrength="1" />

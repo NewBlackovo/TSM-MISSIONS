@@ -1,21 +1,46 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item name="问君扑克牌" identifier="tsm_poker_box" category="Equipment" tags="smallitem,tool,tsm_poker_anchor" scale="0.25" description="一副标准54张扑克牌。牌背与封套印有问君纹样。手持或靠近后按F6打开牌桌，也可使用打开牌桌按钮。支持斗地主与按座次发牌、出牌的自由玩法。">
     <InventoryIcon texture="%ModDir%/TSMCards/Textures/box.png" sourcerect="0,0,128,180" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/TSMCards/Textures/box.png" sourcerect="0,0,128,180" depth="0.6" origin="0.5,0.5" />
     <Body width="100" height="150" density="8" />
-    <Price baseprice="60"><Price storeidentifier="merchantoutpost" sold="true" /><Price storeidentifier="merchantcity" sold="true" /></Price>
-    <Fabricate suitablefabricators="fabricator" requiredtime="5"><RequiredItem identifier="organicfiber" amount="1" /></Fabricate>
+    <Price baseprice="60">
+      <Price storeidentifier="merchantoutpost" sold="true" />
+      <Price storeidentifier="merchantcity" sold="true" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="5">
+      <RequiredItem identifier="organicfiber" amount="1" />
+    </Fabricate>
     <Holdable slots="Any,RightHand,LeftHand" canbeselected="false" canbepicked="true" holdpos="20,-10" handle1="0,0" msg="ItemMsgPickUpSelect" />
-    <CustomInterface canbeselected="true" drawhudwhenequipped="true"><GuiFrame relativesize="0.14,0.06" anchor="BottomCenter" /><Button text="打开牌桌"><StatusEffect type="OnUse" target="This"><LuaHook name="tsm_poker.open" /></StatusEffect></Button></CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+      <GuiFrame relativesize="0.14,0.06" anchor="BottomCenter" />
+      <Button text="打开牌桌">
+        <StatusEffect type="OnUse" target="This">
+          <LuaHook name="tsm_poker.open" />
+        </StatusEffect>
+      </Button>
+    </CustomInterface>
   </Item>
   <Item name="舱内牌桌" identifier="tsm_poker_table" category="Decorative" tags="tsm_poker_anchor" scale="0.6" description="可供2至6名船员围坐的牌桌。靠近按F6打开；斗地主需要3名玩家。牌局不兑换马克或战役资源。">
     <InventoryIcon texture="%ModDir%/TSMCards/Textures/table.png" sourcerect="0,0,256,128" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/TSMCards/Textures/table.png" sourcerect="0,0,256,128" depth="0.8" origin="0.5,0.5" />
     <Body width="250" height="35" density="50" />
-    <Price baseprice="120"><Price storeidentifier="merchantoutpost" sold="true" /><Price storeidentifier="merchantcity" sold="true" /></Price>
-    <Fabricate suitablefabricators="fabricator" requiredtime="10"><RequiredItem identifier="steel" amount="1" /><RequiredItem identifier="organicfiber" amount="1" /></Fabricate>
+    <Price baseprice="120">
+      <Price storeidentifier="merchantoutpost" sold="true" />
+      <Price storeidentifier="merchantcity" sold="true" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="organicfiber" amount="1" />
+    </Fabricate>
     <Holdable slots="RightHand+LeftHand" canbeselected="false" canbepicked="true" holdpos="30,-20" handle1="-40,0" handle2="40,0" attachable="true" />
-    <CustomInterface canbeselected="true" drawhudwhenequipped="true"><GuiFrame relativesize="0.14,0.06" anchor="BottomCenter" /><Button text="打开牌桌"><StatusEffect type="OnUse" target="This"><LuaHook name="tsm_poker.open" /></StatusEffect></Button></CustomInterface>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+      <GuiFrame relativesize="0.14,0.06" anchor="BottomCenter" />
+      <Button text="打开牌桌">
+        <StatusEffect type="OnUse" target="This">
+          <LuaHook name="tsm_poker.open" />
+        </StatusEffect>
+      </Button>
+    </CustomInterface>
   </Item>
 </Items>

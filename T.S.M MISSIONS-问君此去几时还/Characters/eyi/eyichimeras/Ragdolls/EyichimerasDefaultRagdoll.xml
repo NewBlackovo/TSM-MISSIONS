@@ -6,13 +6,14 @@
   </limb>
   <limb Name="Head" ID="1" Type="Head" SecondaryType="None" Notes="" Scale="0.4" Flip="True" MirrorVertically="False" MirrorHorizontally="False" Hide="False" SpriteOrientation="NaN" InheritLimbDepth="None" SteerForce="0" Radius="60" Height="30" Width="0" Density="10" IgnoreCollisions="False" AngularDamping="7" AttackPriority="1" PullPos="0,0" StepOffset="0,0" RefJoint="-1" MouthPos="0,0" EatTorque="50" EatImpulse="2" ConstantTorque="0" ConstantAngle="0" AttackForceMultiplier="1" MinSeveranceDamage="1" CanBeSeveredAlive="True" SeveredFadeOutTime="10" ApplyTailAngle="False" ApplySineMovement="False" SineFrequencyMultiplier="1" SineAmplitudeMultiplier="1" BlinkFrequency="0" BlinkDurationIn="0.2" BlinkDurationOut="0.5" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="45" BlinkForce="50" OnlyBlinkInWater="False" UseTextureOffsetForBlinking="False" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" BlinkTransitionIn="Linear" BlinkTransitionOut="Linear" HealthIndex="0" Friction="0.3" Restitution="0.05" CanEnterSubmarine="True" InheritHiding="None">
     <sprite SourceRect="2068,11,130,161" Origin="0.5,0.5" Depth="0.52" Texture="" IgnoreTint="False" Color="255,255,255,255" DeadColor="255,255,255,255" DeadColorTime="0" />
-  <attack Context="Any" TargetType="Character" HitDetectionType="Distance" Range="105" DamageRange="77" Duration="0.24" CoolDown="2.8" RequiredAngle="28" Force="7" ApplyForceOnLimbs="0,1" TargetImpulse="18" AfterAttack="ReverseUntilCanAttack" AfterAttackSecondary="FallBack" Priority="3">
-  <Affliction Identifier="bitewounds" Strength="23" Probability="1" DivideByLimbCount="True" />
-  <Affliction Identifier="bleeding" Strength="13" Probability="1" DivideByLimbCount="True" />
-  <StatusEffect type="OnUse" target="This" disabledeltatime="true">
-    <sound file="%ModDir%/Characters/eyi/eyichimeras/attack1.ogg" range="1600" volume="0.8" />
-  </StatusEffect>
-</attack></limb>
+    <attack Context="Any" TargetType="Character" HitDetectionType="Distance" Range="105" DamageRange="77" Duration="0.24" CoolDown="2.8" RequiredAngle="28" Force="7" ApplyForceOnLimbs="0,1" TargetImpulse="18" AfterAttack="ReverseUntilCanAttack" AfterAttackSecondary="FallBack" Priority="3">
+      <Affliction Identifier="bitewounds" Strength="23" Probability="1" DivideByLimbCount="True" />
+      <Affliction Identifier="bleeding" Strength="13" Probability="1" DivideByLimbCount="True" />
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <sound file="%ModDir%/Characters/eyi/eyichimeras/attack1.ogg" range="1600" volume="0.8" />
+      </StatusEffect>
+    </attack>
+  </limb>
   <limb Name="Torso2" ID="2" Type="Torso" SecondaryType="None" Notes="" Scale="0.4" Flip="True" MirrorVertically="False" MirrorHorizontally="False" Hide="False" SpriteOrientation="NaN" InheritLimbDepth="None" SteerForce="0" Radius="100" Height="60" Width="0" Density="10" IgnoreCollisions="False" AngularDamping="7" AttackPriority="1" PullPos="0,0" StepOffset="0,0" RefJoint="-1" MouthPos="0,0" EatTorque="50" EatImpulse="2" ConstantTorque="0" ConstantAngle="0" AttackForceMultiplier="1" MinSeveranceDamage="1" CanBeSeveredAlive="True" SeveredFadeOutTime="10" ApplyTailAngle="False" ApplySineMovement="False" SineFrequencyMultiplier="1" SineAmplitudeMultiplier="1" BlinkFrequency="0" BlinkDurationIn="0.2" BlinkDurationOut="0.5" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="45" BlinkForce="50" OnlyBlinkInWater="False" UseTextureOffsetForBlinking="False" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" BlinkTransitionIn="Linear" BlinkTransitionOut="Linear" HealthIndex="0" Friction="0.3" Restitution="0.05" CanEnterSubmarine="True" InheritHiding="None">
     <sprite SourceRect="1960,601,226,233" Origin="0.5,0.5" Depth="0.525" Texture="" IgnoreTint="False" Color="255,255,255,255" DeadColor="255,255,255,255" DeadColorTime="0" />
   </limb>
@@ -41,14 +42,15 @@
   <limb Name="RightFoot_q" ID="10" Type="RightFoot" SecondaryType="None" Notes="" Scale="0.4" Flip="True" MirrorVertically="False" MirrorHorizontally="False" Hide="False" SpriteOrientation="NaN" InheritLimbDepth="None" SteerForce="0" Radius="60" Height="130" Width="0" Density="10" IgnoreCollisions="False" AngularDamping="7" AttackPriority="1" PullPos="0,0" StepOffset="0,0" RefJoint="-1" MouthPos="0,0" EatTorque="50" EatImpulse="2" ConstantTorque="0" ConstantAngle="0" AttackForceMultiplier="1" MinSeveranceDamage="1" CanBeSeveredAlive="True" SeveredFadeOutTime="10" ApplyTailAngle="False" ApplySineMovement="True" SineFrequencyMultiplier="2" SineAmplitudeMultiplier="0.25" BlinkFrequency="0" BlinkDurationIn="0.2" BlinkDurationOut="0.5" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="45" BlinkForce="50" OnlyBlinkInWater="False" UseTextureOffsetForBlinking="False" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" BlinkTransitionIn="Linear" BlinkTransitionOut="Linear" HealthIndex="0" Friction="0.3" Restitution="0.05" CanEnterSubmarine="True" InheritHiding="None">
     <sprite SourceRect="1687,843,160,269" Origin="0.4,0.5" Depth="0.5" Texture="" IgnoreTint="False" Color="255,255,255,255" DeadColor="255,255,255,255" DeadColorTime="0" />
     <sound Tag="footstep_armor_heavy" />
-  <attack Context="Ground" TargetType="Character" HitDetectionType="Distance" Range="145" MinRange="55" DamageRange="112" Duration="0.31" CoolDown="4.5" RequiredAngle="42" Force="5" ApplyForceOnLimbs="0,10" Torque="4" TargetImpulse="27" TargetImpulseWorld="3,5" AfterAttack="IdleUntilCanAttack" AfterAttackSecondary="FallBack" Priority="5">
-  <Affliction Identifier="lacerations" Strength="19" Probability="1" DivideByLimbCount="True" />
-  <Affliction Identifier="bleeding" Strength="8" Probability="1" DivideByLimbCount="True" />
-  <Affliction Identifier="stun" Strength="0.45" Probability="1" DivideByLimbCount="True" />
-  <StatusEffect type="OnUse" target="This" disabledeltatime="true">
-    <sound file="%ModDir%/Characters/eyi/eyichimeras/attack2.ogg" range="1600" volume="0.8" />
-  </StatusEffect>
-</attack></limb>
+    <attack Context="Ground" TargetType="Character" HitDetectionType="Distance" Range="145" MinRange="55" DamageRange="112" Duration="0.31" CoolDown="4.5" RequiredAngle="42" Force="5" ApplyForceOnLimbs="0,10" Torque="4" TargetImpulse="27" TargetImpulseWorld="3,5" AfterAttack="IdleUntilCanAttack" AfterAttackSecondary="FallBack" Priority="5">
+      <Affliction Identifier="lacerations" Strength="19" Probability="1" DivideByLimbCount="True" />
+      <Affliction Identifier="bleeding" Strength="8" Probability="1" DivideByLimbCount="True" />
+      <Affliction Identifier="stun" Strength="0.45" Probability="1" DivideByLimbCount="True" />
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <sound file="%ModDir%/Characters/eyi/eyichimeras/attack2.ogg" range="1600" volume="0.8" />
+      </StatusEffect>
+    </attack>
+  </limb>
   <limb Name="LeftThigh_h" ID="11" Type="LeftThigh" SecondaryType="None" Notes="" Scale="0.4" Flip="True" MirrorVertically="False" MirrorHorizontally="False" Hide="False" SpriteOrientation="NaN" InheritLimbDepth="None" SteerForce="0" Radius="60" Height="130" Width="0" Density="10" IgnoreCollisions="False" AngularDamping="7" AttackPriority="1" PullPos="0,0" StepOffset="0,0" RefJoint="-1" MouthPos="0,0" EatTorque="50" EatImpulse="2" ConstantTorque="0" ConstantAngle="0" AttackForceMultiplier="1" MinSeveranceDamage="1" CanBeSeveredAlive="True" SeveredFadeOutTime="10" ApplyTailAngle="False" ApplySineMovement="True" SineFrequencyMultiplier="1" SineAmplitudeMultiplier="1" BlinkFrequency="0" BlinkDurationIn="0.2" BlinkDurationOut="0.5" BlinkHoldTime="0" BlinkRotationIn="0" BlinkRotationOut="45" BlinkForce="50" OnlyBlinkInWater="False" UseTextureOffsetForBlinking="False" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" BlinkTransitionIn="Linear" BlinkTransitionOut="Linear" HealthIndex="0" Friction="0.3" Restitution="0.05" CanEnterSubmarine="True" InheritHiding="None">
     <sprite SourceRect="728,12,104,193" Origin="0.4,0.5" Depth="0.53" Texture="" IgnoreTint="False" Color="255,255,255,255" DeadColor="255,255,255,255" DeadColorTime="0" />
   </limb>

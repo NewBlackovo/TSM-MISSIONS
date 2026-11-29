@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--手炮子弹-->
   <Item name="手炮尖晶弹" identifier="tsm_handcannonround" category="Weapon" subcategory="TSM" maxstacksize="12" maxstacksizecharacterinventory="6" interactthroughwalls="true" cargocontaineridentifier="metalcrate" Scale="0.5" tags="smallitem,handcannonammo,pistolammoitem,tsmrifleammo" impactsoundtag="impact_metal_light">
@@ -822,7 +822,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_12_ld" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Price baseprice="80" buyingpricemultiplier="1" minleveldifficulty="0">
       <Price locationtype="outpost" minavailable="0" maxavailable="0" />
       <Price locationtype="city" minavailable="0" maxavailable="0" />
@@ -863,7 +863,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_12_bs" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
       <RequiredItem identifier="flashpowder" amount="1" />
@@ -897,7 +897,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_12_lx" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
       <RequiredItem identifier="incendium" amount="1" />
@@ -931,7 +931,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_12_hz" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="20" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
       <RequiredItem tag="munition_jacket" description="fabricationdescription.munition_jacket" amount="1" />
@@ -966,7 +966,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_sabot" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Price baseprice="112" buyingpricemultiplier="1" minleveldifficulty="0">
       <Price locationtype="outpost" minavailable="0" maxavailable="0" />
       <Price locationtype="city" minavailable="0" maxavailable="0" />
@@ -1007,7 +1007,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_12_ld" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Price baseprice="106" buyingpricemultiplier="1" minleveldifficulty="0">
       <Price locationtype="outpost" minavailable="0" maxavailable="0" />
       <Price locationtype="city" minavailable="0" maxavailable="0" />
@@ -1056,7 +1056,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_12_bs" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
       <RequiredItem identifier="flashpowder" amount="2" />
@@ -1097,7 +1097,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_12_lx" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
       <RequiredItem identifier="incendium" amount="1" />
@@ -1138,7 +1138,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_12_hz" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
       <RequiredItem tag="munition_jacket" description="fabricationdescription.munition_jacket" amount="2" />
@@ -1180,7 +1180,7 @@
       <StatusEffect type="OnUse" target="This,Character" condition="-1" disabledeltatime="true">
         <SpawnItem identifiers="tsm_sabot" spawnposition="ThisInventory" />
       </StatusEffect>
-      </ItemContainer>
+    </ItemContainer>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -3677,8 +3677,6 @@
       <Item identifier="copper" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -3771,8 +3769,6 @@
       <Item identifier="tsm_tungsten" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -3896,8 +3892,6 @@
       <Item identifier="tsm_oilshale" mincondition="0.95" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -3990,8 +3984,6 @@
       <Item identifier="tsm_tungsten" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -4061,8 +4053,6 @@
       <Item identifier="tsm_oilshale" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_xf_buff">
           <Stat type="MovementSpeed" value="-0.2" />
@@ -4147,8 +4137,6 @@
       <Item identifier="steel" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -4193,8 +4181,6 @@
       <Item identifier="steel" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -4287,8 +4273,6 @@
       <Item identifier="steel" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -4412,8 +4396,6 @@
       <Item identifier="flashpowder" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -4460,8 +4442,6 @@
       <Item identifier="flashpowder" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -4666,8 +4646,6 @@
       <Item identifier="zinc" mincondition="0.95" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -4709,8 +4687,6 @@
       <Item identifier="zinc" mincondition="0.95" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -4756,8 +4732,6 @@
       <Item identifier="zinc" mincondition="0.95" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -4808,8 +4782,6 @@
       <Item identifier="tsm_tungsten" mincondition="0.95" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -5642,8 +5614,6 @@
       <Item identifier="copper" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -5784,8 +5754,6 @@
       <Item identifier="tsm_tungsten" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -5945,8 +5913,6 @@
       <Item identifier="magnesium" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -5984,8 +5950,6 @@
       <Item identifier="magnesium" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -6064,8 +6028,6 @@
       <Item identifier="tsm_tungsten" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -7598,8 +7560,6 @@
       <Item identifier="copper" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -7645,8 +7605,6 @@
       <Item identifier="magnesium" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -7692,8 +7650,6 @@
       <Item identifier="magnesium" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -7786,8 +7742,6 @@
       <Item identifier="tsm_tungsten" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -7837,8 +7791,6 @@
       <Item identifier="magnesium" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -7927,8 +7879,6 @@
       <Item identifier="steel" commonness="0.1" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -8053,8 +8003,6 @@
       <Item identifier="flashpowder" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -8147,8 +8095,6 @@
       <Item identifier="tsm_tungsten" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -8434,8 +8380,6 @@
       <Item identifier="tsm_oilshale" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -8479,8 +8423,6 @@
       <Item identifier="tsm_oilshale" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_drum_buff">
           <Stat type="MovementSpeed" value="-0.15" />
@@ -8572,8 +8514,6 @@
       <Item identifier="steel" mincondition="0.9" />
     </Deconstruct>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -8842,8 +8782,6 @@
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />
@@ -8989,8 +8927,6 @@
       </StatusEffect>
     </ItemContainer>
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-      
-    
       <TSMWeaponAttachment>
         <Rule key="tsm_krmag_buff">
           <Stat type="MovementSpeed" value="-0.1" />

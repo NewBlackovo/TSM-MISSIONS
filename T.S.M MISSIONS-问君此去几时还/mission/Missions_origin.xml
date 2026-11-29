@@ -81,10 +81,9 @@
     <Reputation identifier="tsm" amount="3" />
     <message header="" text="" />
   </NestMission>
-  <CargoMission name="运送实验体003" identifier="tsmmission_origin12" tags="tsm_origin,tsm_origin_2" type="Cargo"
-  commonness="100" >
+  <CargoMission name="运送实验体003" identifier="tsmmission_origin12" tags="tsm_origin,tsm_origin_2" type="Cargo" commonness="100">
     <Items>
-      <Item identifier="tsm_experimental_003" reward="400" maxcount="5" spawnpointtype="cargo"/>
+      <Item identifier="tsm_experimental_003" reward="400" maxcount="5" spawnpointtype="cargo" />
     </Items>
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,257,234,234" color="255,255,255" />
     <Reputation identifier="tsm" amount="2" />
@@ -123,13 +122,13 @@
   <CargoMission name="运送材料" identifier="tsmmission_origin17" tags="tsm_origin,tsm_origin_1" type="Cargo" commonness="100">
     <Items>
       <Item identifier="metalcrate" reward="100" maxcount="25">
-        <Item identifier="magnesium" amount="5"/>
-        <Item identifier="copper" amount="5"/>
-        <Item identifier="steel" amount="5"/>
-        <Item identifier="lead" amount="5"/>
-        <Item identifier="aluminium" amount="5"/>
-        <Item identifier="iron" amount="10"/>
-        <Item identifier="titanium" amount="5"/>
+        <Item identifier="magnesium" amount="5" />
+        <Item identifier="copper" amount="5" />
+        <Item identifier="steel" amount="5" />
+        <Item identifier="lead" amount="5" />
+        <Item identifier="aluminium" amount="5" />
+        <Item identifier="iron" amount="10" />
+        <Item identifier="titanium" amount="5" />
       </Item>
     </Items>
     <Icon texture="Content/UI/MissionIcons2.png" sourcerect="0,256,256,256" color="243,146,55" />
@@ -141,12 +140,12 @@
   <CargoMission name="运送医疗物资" identifier="tsmmission_origin18" tags="tsm_origin,tsm_origin_1" type="Cargo" commonness="100">
     <Items>
       <Item identifier="mediccrate" reward="120" maxcount="20">
-        <Item identifier="antidama1" amount="5"/>
-        <Item identifier="antidama2" amount="5"/>
-        <Item identifier="antibloodloss1" amount="5"/>
-        <Item identifier="antibiotics" amount="5"/>
-        <Item identifier="antibleeding1" amount="16"/>
-        <Item identifier="antibleeding3" amount="6"/>
+        <Item identifier="antidama1" amount="5" />
+        <Item identifier="antidama2" amount="5" />
+        <Item identifier="antibloodloss1" amount="5" />
+        <Item identifier="antibiotics" amount="5" />
+        <Item identifier="antibleeding1" amount="16" />
+        <Item identifier="antibleeding3" amount="6" />
       </Item>
     </Items>
     <Icon texture="Content/UI/MissionIcons2.png" sourcerect="0,256,256,256" color="243,146,55" />
@@ -183,7 +182,7 @@
   </MonsterMission>
   <CargoMission identifier="tsmmission_origin22" tags="tsm_origin,tsm_origin_1" type="Cargo" difficulty="2" commonness="100">
     <Items>
-      <Item identifier="tsm_hydrocarbons" reward="200" maxcount="15"/>
+      <Item identifier="tsm_hydrocarbons" reward="200" maxcount="15" />
     </Items>
     <Reputation identifier="location" amount="1" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,0,234,234" color="243,146,55" />

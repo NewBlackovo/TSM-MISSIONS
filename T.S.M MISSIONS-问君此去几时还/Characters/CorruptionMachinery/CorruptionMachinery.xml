@@ -9,7 +9,7 @@
   <gibemitter Particle="heavygib" AngleMin="0" AngleMax="360" ScaleMin="2" ScaleMax="4" VelocityMin="50" VelocityMax="1000" EmitInterval="0" ParticlesPerSecond="0" ParticleAmount="20" HighQualityCollisionDetection="False" CopyEntityAngle="False" />
   <health Vitality="6500" DoesBleed="False" CrushDepth="Infinity" UseHealthWindow="False" BleedingReduction="0" BurnReduction="0" ConstantHealthRegeneration="0" HealthRegenerationWhenEating="0" StunImmunity="True" PoisonImmunity="True" PoisonVulnerability="1" EmpVulnerability="0" ApplyMovementPenalties="True" DieFromBeheading="True" AllowSeveringLegs="False" ApplyAfflictionColors="False" />
   <Inventory Slots="Any,Any,Any,Any,Any,Any,Any,Any" AccessibleWhenAlive="False" Commonness="100">
-    <Item identifier="aliencircuitry" amount="3"/>
+    <Item identifier="aliencircuitry" amount="3" />
     <Item identifier="oxygeniteshard" />
     <Item identifier="alienpowercell" />
   </Inventory>

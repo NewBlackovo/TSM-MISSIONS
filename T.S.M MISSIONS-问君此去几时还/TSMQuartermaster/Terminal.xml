@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item name="奇迹之海军需终端" identifier="tsmqm_terminal" description="奇迹之海站点军需终端。靠近后按使用键查看商品和兑换库存。" category="Machine" tags="tsmqm_terminal" scale="0.19" interactdistance="160" indestructible="true">
     <Sprite sourcerect="0,0,584,620" texture="%ModDir%/TSMQuartermaster/terminal.png" depth="0.82" origin="0.5,0.5" canflipx="false" canflipy="false" />

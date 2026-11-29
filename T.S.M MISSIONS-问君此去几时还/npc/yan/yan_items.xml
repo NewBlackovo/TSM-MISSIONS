@@ -6,7 +6,7 @@
     <InventoryIcon texture="%ModDir%/npc/yan/id_yan.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
     <Sprite name="yan" texture="%ModDir%/npc/yan/id_yan.png" depth="0.55" sourcerect="0,0,1200,675" />
     <Body width="1200" height="675" density="10" />
-    <Deconstruct time="5"/>
+    <Deconstruct time="5" />
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="5" requiresrecipe="false">
       <RequiredItem identifier="tsm_yan" amount="1" />
     </Fabricate>
@@ -48,7 +48,7 @@
     <Holdable slots="LeftHand+RightHand" controlpose="true" holdpos="70,-5" aimpos="80,2" handle1="-260,-20" handle2="80,20" holdangle="-45" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.5" setvalue="true" />
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.1" setvalue="true" />
-      <StatusEffect type="OnActive" target="This" cameraaimoffset="520" setvalue="true" interval="1"/>
+      <StatusEffect type="OnActive" target="This" cameraaimoffset="520" setvalue="true" interval="1" />
       <LightComponent LightColor="0,200,200,255" range="1000" powerconsumption="10" IsOn="true">
         <LightTexture texture="%ModDir%/items/weapons/战备/laser.png" origin="0.0, 0.48" size="1.0,0.12" />
       </LightComponent>
@@ -249,8 +249,8 @@
     <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
       <GuiFrame relativesize="0.09,0.07" anchor="CenterRight" pivot="CenterRight" relativeoffset="-0.02,0.15" style="ItemUI" />
       <TickBox text="tsm_gun_up">
-        <StatusEffect type="OnUse" target="This,Character" aimpos="60,40" setvalue="true"/>
-        <StatusEffect type="OnSecondaryUse" target="This" aimpos="60,8.5" setvalue="true"/>
+        <StatusEffect type="OnUse" target="This,Character" aimpos="60,40" setvalue="true" />
+        <StatusEffect type="OnSecondaryUse" target="This" aimpos="60,8.5" setvalue="true" />
       </TickBox>
     </CustomInterface>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />

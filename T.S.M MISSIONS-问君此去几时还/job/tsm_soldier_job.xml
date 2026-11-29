@@ -20,13 +20,13 @@
       <Item identifier="idcard" equip="true" showpreview="false" />
       <Item identifier="headset" equip="true" showpreview="false" />
       <Item identifier="tsm_advanced_95">
-        <Item identifier="tsm_58_mag" amount="3"/>
+        <Item identifier="tsm_58_mag" amount="3" />
       </Item>
       <Item identifier="tsm_stunbaton_melee" equip="false">
         <Item identifier="batterycell" showpreview="false" />
       </Item>
       <Item identifier="tsm_92_pistols">
-        <Item identifier="tsm_9_mag" amount="3"/>
+        <Item identifier="tsm_9_mag" amount="3" />
       </Item>
     </ItemSet>
     <AutonomousObjectives>

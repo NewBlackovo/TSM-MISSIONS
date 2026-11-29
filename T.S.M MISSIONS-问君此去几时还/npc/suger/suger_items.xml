@@ -3,12 +3,12 @@
   <!--suger-->
   <Item name="阿糖幻化器" subcategory="tsmmissions" identifier="tsm_suger" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" description="" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
     <Price baseprice="400" canbespecial="false" sold="false">
-      <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true"/>
+      <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true" />
     </Price>
     <InventoryIcon texture="%ModDir%/npc/suger/id_suger.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
     <Sprite name="Headset" texture="%ModDir%/npc/suger/id_suger.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
     <Body width="1200" height="675" density="10" />
-    <Deconstruct time="10"/>
+    <Deconstruct time="10" />
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="5" requiresrecipe="false">
       <RequiredItem identifier="tsm_suger" amount="1" />
     </Fabricate>

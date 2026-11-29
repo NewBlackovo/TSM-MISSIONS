@@ -1,9 +1,10 @@
-﻿<Charactervariant inherit="tsm_husk_pucs" speciesname="tsm_husk_pucs_easy" speciestranslationoverride="tsm_husk_pucs" >
-    <StatusEffect type="OnDamaged" target="This" requiredafflictions="damage" comparison="and" duration="3">
-        <Conditional isdead="False" />
-        <Conditional healthpercentage="lte 20" />
-        <sound file="%ModDir%/Characters/husk/tsm_husk_arm/pucsheal.ogg" range="1000" volume="1" selectionmode="Random" dontmuffle="false" />
-        <ReduceAffliction type="damage" strength="1" />
-        <Affliction identifier="huskinfection" amount="100" />
-    </StatusEffect>
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Charactervariant inherit="tsm_husk_pucs" speciesname="tsm_husk_pucs_easy" speciestranslationoverride="tsm_husk_pucs">
+  <StatusEffect type="OnDamaged" target="This" requiredafflictions="damage" comparison="and" duration="3">
+    <Conditional isdead="False" />
+    <Conditional healthpercentage="lte 20" />
+    <sound file="%ModDir%/Characters/husk/tsm_husk_arm/pucsheal.ogg" range="1000" volume="1" selectionmode="Random" dontmuffle="false" />
+    <ReduceAffliction type="damage" strength="1" />
+    <Affliction identifier="huskinfection" amount="100" />
+  </StatusEffect>
 </Charactervariant>

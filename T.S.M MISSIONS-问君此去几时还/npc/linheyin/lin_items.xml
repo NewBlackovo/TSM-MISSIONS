@@ -4,7 +4,7 @@
     <InventoryIcon texture="%ModDir%/npc/linheyin/id_lin.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
     <Sprite name="lin" texture="%ModDir%/npc/linheyin/id_lin.png" sourcerect="0,0,1200,675" depth="0.55" />
     <Body width="1200" height="675" density="10" />
-    <Deconstruct time="10"/>
+    <Deconstruct time="10" />
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="5" requiresrecipe="false">
       <RequiredItem identifier="tsm_lin" amount="1" />
     </Fabricate>
@@ -13,8 +13,8 @@
     <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect">
       <sprite name="lin Head" texture="%ModDir%/npc/linheyin/lin_head.png" limb="Head" depth="0.15" inheritdepth="false" inheritlimbdepth="true" inheritsourcerect="false" sourcerect="833,165,234,281" canbehiddenbyotherwearables="true" hidelimb="true" origin="0.65,0.35" inheritorigin="false" inheritscale="false" Scale="0.14" hideotherwearables="false" />
       <sprite name="lin Torso" texture="%ModDir%/npc/linheyin/lin.png" limb="Torso" depth="0.16" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="false" Scale="0.45" inheritlimbdepth="true" inheritorigin="true" origin="0.11,0.37" sourcerect="0,0,679,457" />
-      <sprite name="lin Right Hand" texture="%ModDir%/npc/linheyin/lin.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true"  />
-      <sprite name="lin Left Hand" texture="%ModDir%/npc/linheyin/lin.png" limb="LeftHand" depth="0.26" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true"  />
+      <sprite name="lin Right Hand" texture="%ModDir%/npc/linheyin/lin.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="lin Left Hand" texture="%ModDir%/npc/linheyin/lin.png" limb="LeftHand" depth="0.26" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
       <sprite name="lin Left Lower Arm" texture="%ModDir%/npc/linheyin/lin.png" limb="LeftForearm" depth="0.25" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
       <sprite name="lin Right Lower Arm" texture="%ModDir%/npc/linheyin/lin.png" limb="RightForearm" depth="0.11" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
       <sprite name="lin Left Upper Arm" texture="%ModDir%/npc/linheyin/lin.png" limb="LeftArm" depth="0.24" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
@@ -66,7 +66,7 @@
       <sprite name="pucs Right Hand" texture="pucssuit.png" limb="RightHand" hidelimb="true" inherittexturescale="true" sourcerect="290,157,26,37" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" origin="0.45,0.5" />
       <sprite name="pucs Left Hand" texture="pucssuit.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="pucs Right Upper Arm" texture="pucssuit.png" limb="RightArm" hidelimb="true" inherittexturescale="true" sourcerect="286,0,42,88" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" origin="0.45,0.5" />
-      <sprite name="pucs Left Upper Arm" texture="pucssuit.png" limb="LeftArm" hidelimb="true" inherittexturescale="true"  hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" sourcerect="350,1,42,88" origin="0.5,0.5" />
+      <sprite name="pucs Left Upper Arm" texture="pucssuit.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" sourcerect="350,1,42,88" origin="0.5,0.5" />
       <sprite name="pucs Right Lower Arm" texture="pucssuit.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="pucs Left Lower Arm" texture="pucssuit.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="pucs Waist" texture="pucssuit.png" limb="Waist" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="true" inheritsourcerect="true" />
@@ -180,7 +180,7 @@
         <Containable items="chem,syringe" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="loadable" hide="true"/>
+        <Containable items="loadable" hide="true" />
       </SubContainer>
     </ItemContainer>
     <aitarget maxsightrange="1500" />
@@ -220,8 +220,7 @@
   </Item>
   <Item name="压电发射器" subcategory="tsmmissions" identifier="tsm_lin_tool" hideinmenus="true" category="Weapon" Tags="smallitem,tool,weapon,gun,weldingequipment,cuttingequipment,mountableweapon" cargocontaineridentifier="metalcrate" Scale="0.2" impactsoundtag="impact_metal_light">
     <Price baseprice="1111" sold="false" />
-    <Deconstruct time="20">
-    </Deconstruct>
+    <Deconstruct time="20"></Deconstruct>
     <Fabricate suitablefabricators="fabricator" requiredtime="50" requiresrecipe="true" HideIfNoRecipe="true">
       <RequiredSkill identifier="weapons" level="60" />
       <RequiredSkill identifier="mechanical" level="80" />
@@ -239,7 +238,7 @@
     <!-- 焊接工具 -->
     <RepairTool firedamage="20.0" structurefixamount="5.0" range="150" barrelpos="52,2" particles="weld" repairmultiple="true" repairthroughwalls="false" combatpriority="10" levelwallfixamount="-0.425" targetforce="10">
       <RequiredItem items="reactorfuel" type="Contained" targetslot="0" msg="itemmsgreactorfuelrequired" />
-      <RequiredItems items="loadable" type="Contained" targetslot="1" msg="itemmsgbatterycellrequired"/>
+      <RequiredItems items="loadable" type="Contained" targetslot="1" msg="itemmsgbatterycellrequired" />
       <RequiredItems items="tsm_incendiumfueltank" type="Contained" targetslot="2" />
       <RequiredSkill identifier="mechanical" level="50" />
       <ParticleEmitter particle="weld" particlespersecond="50" copyentityangle="true" />
@@ -271,7 +270,7 @@
     <!-- 等离子切割工具 -->
     <RepairTool firedamage="20.0" structurefixamount="-1.25" range="150" barrelpos="68,2" combatpriority="20" repairmultiple="true" repairthroughwalls="false" maxoverlappingwalldist="0.0" repairthroughholes="true" levelwallfixamount="-5.0" targetforce="10">
       <RequiredItem items="reactorfuel" type="Contained" targetslot="0" msg="itemmsgreactorfuelrequired" />
-      <RequiredItems items="loadable" type="Contained" targetslot="1" msg="itemmsgbatterycellrequired"/>
+      <RequiredItems items="loadable" type="Contained" targetslot="1" msg="itemmsgbatterycellrequired" />
       <RequiredItems items="tsm_oxygenitetank" type="Contained" targetslot="2" />
       <RequiredSkill identifier="mechanical" level="50" />
       <ParticleEmitter particle="plasma" particlespersecond="50" copyentityangle="true" />
@@ -302,7 +301,7 @@
     <!-- 原型蒸汽炮 -->
     <RepairTool firedamage="70.0" structurefixamount="0.0" range="700" barrelpos="35,2" fireprobability="0.0" repairmultiple="true" repairthroughwalls="false" repairthroughholes="true" combatpriority="90" spread="25" unskilledspread="25">
       <RequiredItem items="reactorfuel" type="Contained" targetslot="0" msg="itemmsgreactorfuelrequired" />
-      <RequiredItems items="loadable" type="Contained" targetslot="1" msg="itemmsgbatterycellrequired"/>
+      <RequiredItems items="loadable" type="Contained" targetslot="1" msg="itemmsgbatterycellrequired" />
       <RequiredItems items="tsm_flamerunique" type="Contained" targetslot="2" />
       <RequiredSkill identifier="weapons" level="50" />
       <ParticleEmitterHitCharacter particle="fleshsmoke" particlespersecond="3" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="100" />
@@ -336,7 +335,7 @@
         <Use />
       </StatusEffect>
       <RequiredItem items="reactorfuel" type="Contained" targetslot="0" msg="itemmsgreactorfuelrequired" />
-      <RequiredItems items="loadable" type="Contained" targetslot="1" msg="itemmsgbatterycellrequired"/>
+      <RequiredItems items="loadable" type="Contained" targetslot="1" msg="itemmsgbatterycellrequired" />
       <RequiredItems items="tsm_nucleargun" type="Contained" targetslot="2" />
       <RequiredSkill identifier="weapons" level="30" />
       <RequiredSkill identifier="electrical" level="50" />
@@ -391,10 +390,10 @@
       <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="192,448,64,64" origin="0.5,0.5" />
       <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="reactorfuel" rotation="45" itempos="-21.5,-7"/>
+        <Containable items="reactorfuel" rotation="45" itempos="-21.5,-7" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="loadable" hide="true"/>
+        <Containable items="loadable" hide="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="tsm_oxygentank" hide="true" />

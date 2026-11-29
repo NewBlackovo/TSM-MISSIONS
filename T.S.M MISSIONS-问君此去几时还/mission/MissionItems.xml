@@ -199,38 +199,38 @@
     <Body width="150" height="70" density="50" />
     <Holdable slots="RightHand,LeftHand" holdpos="0,-80" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
     <Deconstruct time="8" chooserandom="true" amount="4">
-      <Item identifier="titanite" commonness="0.1" amount="3"/>
-      <Item identifier="brockite" commonness="0.1" amount="3"/>
-      <Item identifier="thorianite" commonness="0.1" amount="3"/>
-      <Item identifier="amblygonite" commonness="0.1" amount="3"/>
-      <Item identifier="sphalerite" commonness="0.1" amount="3"/>
-      <Item identifier="pyromorphite" commonness="0.1" amount="3"/>
-      <Item identifier="quartz" commonness="0.1" amount="3"/>
-      <Item identifier="diamond" commonness="0.1" amount="3"/>
-      <Item identifier="hydroxyapatite" commonness="0.1" amount="3"/>
-      <Item identifier="uraniumore" commonness="0.1" amount="3"/>
-      <Item identifier="ilmenite" commonness="0.1" amount="3"/>
-      <Item identifier="stannite" commonness="0.1" amount="3"/>
-      <Item identifier="chalcopyrite" commonness="0.1" amount="3"/>
-      <Item identifier="esperite" commonness="0.1" amount="3"/>
-      <Item identifier="galena" commonness="0.1" amount="3"/>
-      <Item identifier="triphylite" commonness="0.1" amount="3"/>
-      <Item identifier="langbeinite" commonness="0.1" amount="3"/>
-      <Item identifier="chamosite" commonness="0.1" amount="3"/>
-      <Item identifier="ironore" commonness="0.1" amount="3"/>
-      <Item identifier="polyhalite" commonness="0.1" amount="3"/>
-      <Item identifier="graphite" commonness="0.1" amount="3"/>
-      <Item identifier="sylvite" commonness="0.1" amount="3"/>
-      <Item identifier="lazulite" commonness="0.1" amount="3"/>
-      <Item identifier="bornite" commonness="0.1" amount="3"/>
-      <Item identifier="cassiterite" commonness="0.1" amount="3"/>
-      <Item identifier="cryolite" commonness="0.1" amount="3"/>
-      <Item identifier="aragonite" commonness="0.1" amount="3"/>
-      <Item identifier="chrysoprase" commonness="0.1" amount="3"/>
-      <Item identifier="tsm_tungstenore" commonness="0.1" amount="3"/>
-      <Item identifier="tsm_sulphurore" commonness="0.1" amount="3"/>
-      <Item identifier="tsm_kore" commonness="0.1" amount="3"/>
-      <Item identifier="tsm_oilshaleore" commonness="0.1" amount="3"/>
+      <Item identifier="titanite" commonness="0.1" amount="3" />
+      <Item identifier="brockite" commonness="0.1" amount="3" />
+      <Item identifier="thorianite" commonness="0.1" amount="3" />
+      <Item identifier="amblygonite" commonness="0.1" amount="3" />
+      <Item identifier="sphalerite" commonness="0.1" amount="3" />
+      <Item identifier="pyromorphite" commonness="0.1" amount="3" />
+      <Item identifier="quartz" commonness="0.1" amount="3" />
+      <Item identifier="diamond" commonness="0.1" amount="3" />
+      <Item identifier="hydroxyapatite" commonness="0.1" amount="3" />
+      <Item identifier="uraniumore" commonness="0.1" amount="3" />
+      <Item identifier="ilmenite" commonness="0.1" amount="3" />
+      <Item identifier="stannite" commonness="0.1" amount="3" />
+      <Item identifier="chalcopyrite" commonness="0.1" amount="3" />
+      <Item identifier="esperite" commonness="0.1" amount="3" />
+      <Item identifier="galena" commonness="0.1" amount="3" />
+      <Item identifier="triphylite" commonness="0.1" amount="3" />
+      <Item identifier="langbeinite" commonness="0.1" amount="3" />
+      <Item identifier="chamosite" commonness="0.1" amount="3" />
+      <Item identifier="ironore" commonness="0.1" amount="3" />
+      <Item identifier="polyhalite" commonness="0.1" amount="3" />
+      <Item identifier="graphite" commonness="0.1" amount="3" />
+      <Item identifier="sylvite" commonness="0.1" amount="3" />
+      <Item identifier="lazulite" commonness="0.1" amount="3" />
+      <Item identifier="bornite" commonness="0.1" amount="3" />
+      <Item identifier="cassiterite" commonness="0.1" amount="3" />
+      <Item identifier="cryolite" commonness="0.1" amount="3" />
+      <Item identifier="aragonite" commonness="0.1" amount="3" />
+      <Item identifier="chrysoprase" commonness="0.1" amount="3" />
+      <Item identifier="tsm_tungstenore" commonness="0.1" amount="3" />
+      <Item identifier="tsm_sulphurore" commonness="0.1" amount="3" />
+      <Item identifier="tsm_kore" commonness="0.1" amount="3" />
+      <Item identifier="tsm_oilshaleore" commonness="0.1" amount="3" />
     </Deconstruct>
   </Item>
   <Item identifier="tsm_mcrate_replenishment2" tags="crate" scale="0.5" linkable="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy" hideinmenus="true" impacttolerance="2.9">
@@ -238,18 +238,18 @@
     <Body width="150" height="75" density="50" />
     <Holdable slots="RightHand,LeftHand" holdpos="0,-80" handle1="-30,14" handle2="30,14" aimable="false" msg="ItemMsgPickUpSelect" />
     <Deconstruct time="8" chooserandom="true" amount="4">
-      <Item identifier="slimebacteria" commonness="0.1" amount="3"/>
-      <Item identifier="aquaticpoppy" commonness="0.1" amount="3"/>
-      <Item identifier="yeastshroom" commonness="0.1" amount="3"/>
-      <Item identifier="elastin" commonness="0.1" amount="3"/>
-      <Item identifier="fiberplant" commonness="0.1" amount="5"/>
-      <Item identifier="hallucinogenicbufotoxin" commonness="0.1" amount="3"/>
-      <Item identifier="mucusball" commonness="0.1" amount="3"/>
-      <Item identifier="swimbladder" commonness="0.1" amount="3"/>
-      <Item identifier="adrenalinegland" commonness="0.1" amount="3"/>
-      <Item identifier="paralyxis" commonness="0.1" amount="3"/>
-      <Item identifier="ethanol" commonness="0.1" amount="3"/>
-      <Item identifier="opium" commonness="0.1" amount="3"/>
+      <Item identifier="slimebacteria" commonness="0.1" amount="3" />
+      <Item identifier="aquaticpoppy" commonness="0.1" amount="3" />
+      <Item identifier="yeastshroom" commonness="0.1" amount="3" />
+      <Item identifier="elastin" commonness="0.1" amount="3" />
+      <Item identifier="fiberplant" commonness="0.1" amount="5" />
+      <Item identifier="hallucinogenicbufotoxin" commonness="0.1" amount="3" />
+      <Item identifier="mucusball" commonness="0.1" amount="3" />
+      <Item identifier="swimbladder" commonness="0.1" amount="3" />
+      <Item identifier="adrenalinegland" commonness="0.1" amount="3" />
+      <Item identifier="paralyxis" commonness="0.1" amount="3" />
+      <Item identifier="ethanol" commonness="0.1" amount="3" />
+      <Item identifier="opium" commonness="0.1" amount="3" />
     </Deconstruct>
   </Item>
   <Item identifier="tsm_mcrate_replenishment_med" tags="crate" scale="0.5" linkable="true" pickdistance="150" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy" hideinmenus="true" impacttolerance="2.9">
@@ -409,10 +409,10 @@
     </Holdable>
   </Item-->
   <!--实验体003-->
-  <Item name="沉睡的实验体003" identifier="tsm_experimental_003" category="misc" Tags="bigitem" scale="0.5" >
+  <Item name="沉睡的实验体003" identifier="tsm_experimental_003" category="misc" Tags="bigitem" scale="0.5">
     <Sprite texture="%ModDir%/mission/tsm_mission_item.png" depth="0.3" sourcerect="383,0,641,182" origin="0.5,0.5" />
     <Body width="641" height="182" density="40" />
-    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="-30,-60" handle1="30,14" handle2="30,14"  msg="ItemMsgPickUpSelect" >
+    <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="-30,-60" handle1="30,14" handle2="30,14" msg="ItemMsgPickUpSelect">
       <StatValue stattype="WalkingSpeed" value="-0.85" />
     </Holdable>
     <ItemContainer capacity="1" autofill="False" SpawnWithId="paralyzant">
@@ -420,22 +420,22 @@
       <StatusEffect type="OnActive" target="This" disabledeltatime="true" oneshot="true">
         <SpawnItem identifiers="paralyzant" spawnposition="ThisInventory" />
       </StatusEffect>
-      <StatusEffect type="Always" target="This" Condition="-5" >
+      <StatusEffect type="Always" target="This" Condition="-5">
         <RequiredItem items="tsm_zw" matchonempty="true" type="Contained" targetslot="0" />
       </StatusEffect>
       <StatusEffect type="Always" target="Contained" Condition="-0.25" targetslot="0">
-        <RequiredItems items="paralyzant" type="Contained" mincondition="0.0" targetslot="0"/>
+        <RequiredItems items="paralyzant" type="Contained" mincondition="0.0" targetslot="0" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">
         <SpawnCharacter speciesname="embi_003" count="1" spread="2" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" delay="0.2" >
+      <StatusEffect type="OnBroken" target="This" delay="0.2">
         <Remove />
       </StatusEffect>
     </ItemContainer>
   </Item>
   <!--会议触发-->
-  <Item name="会议触发" identifier="tsm_eyi_54_hycf" category="misc" Tags="bigitem" scale="0.5" >
+  <Item name="会议触发" identifier="tsm_eyi_54_hycf" category="misc" Tags="bigitem" scale="0.5">
     <Sprite texture="%ModDir%/mission/tsm_mission_item.png" depth="0.3" sourcerect="0,0,1,1" origin="0.5,0.5" />
     <Body width="5" height="5" density="10" />
     <ItemContainer capacity="1" autofill="False">
@@ -444,7 +444,7 @@
       <StatusEffect type="OnBroken" target="This">
         <TriggerEvent identifier="tsm_eyi_54_hy" />
       </StatusEffect>
-      <StatusEffect type="OnBroken" target="This" delay="0.2" >
+      <StatusEffect type="OnBroken" target="This" delay="0.2">
         <Remove />
       </StatusEffect>
     </ItemContainer>

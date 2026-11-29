@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Afflictions>
   <!-- 重度感染区 FogVeil：感染（独立伤情：掉血 + 噪点 + 循环噪声；区内由 C# 缓慢增长、区外由 C# 恢复，伤情自身不衰减） -->
   <Affliction name="感染" identifier="tsm_radiation_exposure" type="tsm_radiation_exposure" limbspecific="false" indicatorlimb="Torso" activationthreshold="0" showiconthreshold="0" maxstrength="100">
@@ -7,14 +7,14 @@
         <Sound file="Content/Sounds/RadioStatic.ogg" loop="True" volume="0.6" dontmuffle="true" />
       </StatusEffect>
     </Effect>
-    <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="896,768,128,128" color="195,136,60,255" origin="0,0"/>
+    <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="896,768,128,128" color="195,136,60,255" origin="0,0" />
   </Affliction>
   <!--生物用-->
   <Affliction name="趴下状态" identifier="tsm_crawlingset" isbuff="true" limbspecific="false" activationthreshold="0" showinhealthscannerthreshold="1000" showiconthreshold="1000" showicontoothersthreshold="1000" maxstrength="1">
     <Effect minstrength="0" maxstrength="1" strengthchange="0">
-        <StatusEffect target="Character">
-          <TriggerAnimation Type="Crouch" path="%ModDir%/animations/crawl.xml" priority="14" ExpectedSpecies="Human" />
-        </StatusEffect>
+      <StatusEffect target="Character">
+        <TriggerAnimation Type="Crouch" path="%ModDir%/animations/crawl.xml" priority="14" ExpectedSpecies="Human" />
+      </StatusEffect>
     </Effect>
   </Affliction>
   <Affliction name="死无对证无线电触发" identifier="tsm_deadnought_radio" type="gaze" limbspecific="false" indicatorlimb="Head" activationthreshold="0" showinhealthscannerthreshold="1000" showiconthreshold="1000" showicontoothersthreshold="1000" maxstrength="10">
@@ -27,8 +27,7 @@
     </Effect>
   </Affliction>
   <Affliction name="pucs加成" hideiconafterdelay="true" identifier="tsm_pucs_light" isbuff="true" limbspecific="false" activationthreshold="0" showinhealthscannerthreshold="50" showiconthreshold="50" showicontoothersthreshold="50" maxstrength="2">
-    <Effect minstrength="0" maxstrength="2" strengthchange="0" resistancefor="explosiondamage,burn" minresistance="0.5" maxresistance="0.5"  >
-    </Effect>
+    <Effect minstrength="0" maxstrength="2" strengthchange="0" resistancefor="explosiondamage,burn" minresistance="0.5" maxresistance="0.5"></Effect>
   </Affliction>
   <Affliction name="死海" identifier="tsm_ondeath" targets="human" type="tsm_ondeath" limbspecific="false" indicatorlimb="Torso" activationthreshold="0" showinhealthscannerthreshold="0" showiconthreshold="0" showicontoothersthreshold="0" maxstrength="1" basehealcost="3000" HealableInMedicalClinic="true">
     <Effect minstrength="0" maxstrength="1" multiplybymaxvitality="true" strengthchange="0.1">
@@ -106,34 +105,20 @@
       <StatusEffect target="Character" SpeedMultiplier="3.0" stackable="false" indetectable="true" invisibletimer="0.1" setvalue="true" />
     </Effect>
   </Affliction>
-  <Affliction name="embi003_exposed"
-          identifier="embi003_exposed"
-          limbspecific="false"
-          showiconthreshold="1000"
-          maxstrength="3"
-          targets="embi_003">
-    <Effect minstrength="0" maxstrength="3"
-            strengthchange="-1"
-            resistancefor="embi003_invisible"
-            minresistance="100"
-            maxresistance="100">
+  <Affliction name="embi003_exposed" identifier="embi003_exposed" limbspecific="false" showiconthreshold="1000" maxstrength="3" targets="embi_003">
+    <Effect minstrength="0" maxstrength="3" strengthchange="-1" resistancefor="embi003_invisible" minresistance="100" maxresistance="100">
       <StatusEffect target="AllLimbs" Alpha="0.5" />
     </Effect>
     <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="0,0,128,128" color="255,255,255,255" origin="0,0" />
   </Affliction>
-  <Affliction name="embi003_invisible"
-          identifier="embi003_invisible"
-          limbspecific="false"
-          showiconthreshold="1000"
-          maxstrength="3"
-          targets="embi_003">
+  <Affliction name="embi003_invisible" identifier="embi003_invisible" limbspecific="false" showiconthreshold="1000" maxstrength="3" targets="embi_003">
     <Effect minstrength="0" maxstrength="2">
       <StatusEffect target="AllLimbs" Alpha="-0.5" />
     </Effect>
     <Effect minstrength="2" maxstrength="3">
       <StatusEffect target="Character" SpeedMultiplier="3.0" indetectable="true" invisibletimer="0.1" setvalue="true" />
     </Effect>
-    <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="0,0,128,128" color="255,255,255,255" origin="0,0"/>
+    <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="0,0,128,128" color="255,255,255,255" origin="0,0" />
   </Affliction>
   <!--ai怪物用减抗-->
   <Affliction identifier="tsmmission_armorbreak_50" type="debuff" limbspecific="false" maxstrength="100" showiconthreshold="1000" showicontoothersthreshold="1000" showinhealthscannerthreshold="1000" affectmachines="false">
@@ -156,8 +141,8 @@
     </Effect>
     <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="768,640,128,128" color="195,104,60,255" origin="0,0" />
   </Affliction>
-  <Affliction identifier="tsm_t037_over" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2"  hideiconafterdelay="true">
-    <Effect minstrength="0" maxstrength="2" strengthchange="0" >
+  <Affliction identifier="tsm_t037_over" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="500" maxstrength="2" hideiconafterdelay="true">
+    <Effect minstrength="0" maxstrength="2" strengthchange="0">
       <StatusEffect type="OnDeath" target="Character" disabledeltatime="true">
         <TriggerEvent identifier="tsm_t037_over" />
       </StatusEffect>
@@ -175,18 +160,18 @@
     <icon texture="Content/UI/MainIconsAtlas.png" sourcerect="0,0,94,91" color="255,255,255,255" origin="0,0" />
   </Affliction>
   <Affliction name="三神丘辅助系统" type="tsm_kep_buff" identifier="tsm_kep_buff" isbuff="true" limbspecific="false" showiconthreshold="0" maxstrength="2">
-    <Effect minstrength="0" maxstrength="2" strengthchange="-1"/>
+    <Effect minstrength="0" maxstrength="2" strengthchange="-1" />
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="464,438,92,93" color="255,255,255,255" origin="0,0" />
   </Affliction>
   <Affliction name="三神丘辅助系统" type="tsm_kep_buff" identifier="tsm_kep_buff_2" isbuff="true" indicatorlimb="Head" limbspecific="false" showiconthreshold="infinity" maxstrength="2">
-    <Effect minstrength="0" maxstrength="2" strengthchange="-1" resistancefor="stun" minresistance="0.2" maxresistance="0.2" >
+    <Effect minstrength="0" maxstrength="2" strengthchange="-1" resistancefor="stun" minresistance="0.2" maxresistance="0.2">
       <StatValue stattype="RangedAttackSpeed" value="0.1" />
       <StatValue stattype="AttackMultiplier" value="0.2" />
       <StatValue stattype="MaximumHealthMultiplier" minvalue="-0.1" maxvalue="-0.12" />
     </Effect>
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="665,437,90,91" color="255,255,255,255" origin="0,0" />
   </Affliction>
-  <Affliction name="三神丘辅助系统" type="tsm_kep_buff" identifier="tsm_kep_buff_3" isbuff="true" indicatorlimb="Head" limbspecific="false" showiconthreshold="infinity" maxstrength="2" >
+  <Affliction name="三神丘辅助系统" type="tsm_kep_buff" identifier="tsm_kep_buff_3" isbuff="true" indicatorlimb="Head" limbspecific="false" showiconthreshold="infinity" maxstrength="2">
     <Effect minstrength="0" maxstrength="2" strengthchange="-1" ThermalOverlayRange="1500" ThermalOverlayColor="200,100,100,180">
       <AbilityFlag flagtype="ImmuneToPressure" />
     </Effect>
@@ -200,16 +185,14 @@
   </Affliction>
   <Affliction identifier="tsm_divingmask" type="buff" isbuff="true" limbspecific="false" showiconthreshold="100" showinhealthscannerthreshold="100" maxstrength="2">
     <Effect minstrength="0" maxstrength="2" strengthchange="-1">
-      <StatusEffect target="Character" usehulloxygen="false" needsair="false" setvalue="true">
-      </StatusEffect>
+      <StatusEffect target="Character" usehulloxygen="false" needsair="false" setvalue="true"></StatusEffect>
     </Effect>
   </Affliction>
-  <Affliction name="联盟热成像" type="tsm_helmet_thermal_lm" identifier="tsm_helmet_buff" isbuff="true" indicatorlimb="Head" limbspecific="false" showiconthreshold="infinity" maxstrength="1" >
-    <Effect minstrength="0" maxstrength="1" strengthchange="-1" ThermalOverlayRange="1500" ThermalOverlayColor="100,100,200,180"/>
+  <Affliction name="联盟热成像" type="tsm_helmet_thermal_lm" identifier="tsm_helmet_buff" isbuff="true" indicatorlimb="Head" limbspecific="false" showiconthreshold="infinity" maxstrength="1">
+    <Effect minstrength="0" maxstrength="1" strengthchange="-1" ThermalOverlayRange="1500" ThermalOverlayColor="100,100,200,180" />
   </Affliction>
-  <Affliction name="夜视效果" identifier="tsm_nightvision" type="none" isbuff="true" limbspecific="false" indicatorlimb="Head" maxstrength="100" showiconthreshold="infinity" >
-    <Effect minstrength="0" maxstrength="100" multiplybymaxvitality="true" graincolor="0,0,0,255" mingrainstrength="2.95" maxgrainstrength="3.05" minscreenblur="0.095" maxscreenblur="0.105" strengthchange="-50">
-    </Effect>
+  <Affliction name="夜视效果" identifier="tsm_nightvision" type="none" isbuff="true" limbspecific="false" indicatorlimb="Head" maxstrength="100" showiconthreshold="infinity">
+    <Effect minstrength="0" maxstrength="100" multiplybymaxvitality="true" graincolor="0,0,0,255" mingrainstrength="2.95" maxgrainstrength="3.05" minscreenblur="0.095" maxscreenblur="0.105" strengthchange="-50"></Effect>
   </Affliction>
   <triton_burn name="氚烧伤" identifier="triton_burn" type="burn" causeofdeathdescription="Burned to death" selfcauseofdeathdescription="You have burned to death." limbspecific="true" maxstrength="200" burnoverlayalpha="1" healcostmultiplier="2.25" WeaponsSkillGain="1.0">
     <Description textidentifier="afflictiondescription.burn.low" minstrength="0" maxstrength="30" />
@@ -218,7 +201,7 @@
     <Effect minstrength="0" maxstrength="200" multiplybymaxvitality="true" strengthchange="-0.05" minvitalitydecrease="0" maxvitalitydecrease="2" />
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="1112,26,90,91" color="255,255,255,255" origin="0,0" />
   </triton_burn>
-  <triton_9C name="氚中毒" identifier="triton_9C" type="triton_9C"  limbspecific="false" indicatorlimb="Torso" showiconthreshold="25" showinhealthscannerthreshold="5" karmachangeonapplied="-1" treatmentthreshold="25" maxstrength="200" affectmachines="false" grainburst="3" healcostmultiplier="4.0" MedicalSkillGain="1.0">
+  <triton_9C name="氚中毒" identifier="triton_9C" type="triton_9C" limbspecific="false" indicatorlimb="Torso" showiconthreshold="25" showinhealthscannerthreshold="5" karmachangeonapplied="-1" treatmentthreshold="25" maxstrength="200" affectmachines="false" grainburst="3" healcostmultiplier="4.0" MedicalSkillGain="1.0">
     <Description textidentifier="afflictiondescription.triton_9C.low.self" target="Self" minstrength="0" maxstrength="75" />
     <Description textidentifier="afflictiondescription.triton_9C.high.self" target="Self" minstrength="75" maxstrength="200" />
     <Description textidentifier="afflictiondescription.triton_9C" target="OtherCharacter" minstrength="0" maxstrength="75" />
@@ -294,25 +277,25 @@
       <StatusEffect target="Character">
         <Affliction identifier="triton_9C" amount="5" />
       </StatusEffect>
-      <StatusEffect target="Character" isdead="true" >
+      <StatusEffect target="Character" isdead="true">
         <Conditional triton_7L="eq 100.0" />
       </StatusEffect>
     </Effect>
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="314,559,133,130" color="255,255,255,255" origin="0,0" />
   </triton_7L>
-  <tsm_bl name="爆裂" identifier="tsm_bl" type="tsm_bl"  limbspecific="true" maxstrength="200" karmachangeonapplied="-1" damageoverlayalpha="2" WeaponsSkillGain="1.0">
+  <tsm_bl name="爆裂" identifier="tsm_bl" type="tsm_bl" limbspecific="true" maxstrength="200" karmachangeonapplied="-1" damageoverlayalpha="2" WeaponsSkillGain="1.0">
     <Description textidentifier="afflictiondescription.tsm_bl.low" minstrength="0" maxstrength="40" />
     <Description textidentifier="afflictiondescription.tsm_bl" minstrength="40" maxstrength="200" />
     <Effect minstrength="0" maxstrength="200" multiplybymaxvitality="true" minvitalitydecrease="0" maxvitalitydecrease="2" dialogflag="gunshotwound">
-        <statvalue stattype="MedicalItemEffectivenessMultiplier" value="-0.1" />
+      <statvalue stattype="MedicalItemEffectivenessMultiplier" value="-0.1" />
     </Effect>
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="898,548,92,92" color="70,10,10,200" origin="0,0" />
   </tsm_bl>
-  <zlqy name="重力牵引" identifier="zlqy" type="zlqy"  limbspecific="true" maxstrength="200" karmachangeonapplied="-1" damageoverlayalpha="2">
+  <zlqy name="重力牵引" identifier="zlqy" type="zlqy" limbspecific="true" maxstrength="200" karmachangeonapplied="-1" damageoverlayalpha="2">
     <Effect minstrength="0" maxstrength="200" multiplybymaxvitality="true" minvitalitydecrease="0" maxvitalitydecrease="2" dialogflag="zlqy" />
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="7,693,131,132" color="255,255,255,255" origin="0,0" />
   </zlqy>
-  <zlyz name="重力压制" identifier="zlyz" type="zlqy"  limbspecific="true" maxstrength="200" karmachangeonapplied="-1" damageoverlayalpha="2">
+  <zlyz name="重力压制" identifier="zlyz" type="zlqy" limbspecific="true" maxstrength="200" karmachangeonapplied="-1" damageoverlayalpha="2">
     <Effect minstrength="0" maxstrength="200" multiplybymaxvitality="true" minvitalitydecrease="0" maxvitalitydecrease="2" dialogflag="zlyz" />
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="7,832,131,132" color="255,255,255,255" origin="0,0" />
   </zlyz>
@@ -326,7 +309,7 @@
     </Effect>
   </tsm_68_51>
   <Affliction name="碎甲" identifier="tsm_armorbreak_jz" description="你的子弹更容易击穿护甲" type="debuff" limbspecific="false" maxstrength="120" affectmachines="false" multiplybymaxvitality="true">
-    <Effect minstrength="0" maxstrength="120" strengthchange="-2" resistancefor="damage" minresistance="0" maxresistance="-1.2" multiplybymaxvitality="true"/>
+    <Effect minstrength="0" maxstrength="120" strengthchange="-2" resistancefor="damage" minresistance="0" maxresistance="-1.2" multiplybymaxvitality="true" />
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="11,427,123,122" color="255,255,255,255" origin="0,0" />
   </Affliction>
   <Affliction identifier="tsm_armorbreak_30" type="debuff" limbspecific="false" maxstrength="30" showiconthreshold="1000" showicontoothersthreshold="1000" showinhealthscannerthreshold="1000" affectmachines="false">
@@ -340,36 +323,16 @@
   </Affliction>
   <Affliction name="医疗效果降低" identifier="tsm_medic_down" type="debuff" limbspecific="false" maxstrength="60" showiconthreshold="1000" showicontoothersthreshold="1000" showinhealthscannerthreshold="1000" affectmachines="false">
     <Effect minstrength="0" maxstrength="30" strengthchange="-1">
-        <statvalue stattype="MedicalItemEffectivenessMultiplier" value="-0.1" />
+      <statvalue stattype="MedicalItemEffectivenessMultiplier" value="-0.1" />
     </Effect>
   </Affliction>
   <!--肩甲-->
-  <AfflictionHusk
-          name="戎装3A肩甲"
-          identifier="tsm_rz_3a_rightarmor"
-          type="tsm_rz_3a_rightarmor"
-          limbspecific="false"
-          targets="human"
-          huskedspeciesname="[speciesname]Armor"
-          indicatorlimb="RightArm"
-          showiconthreshold="1000"
-          showinhealthscannerthreshold="1000"
-          needsair="true"
-          duration="1.0"
-          causespeechimpediment="false"
-          treatmentthreshold="1000"
-          dormantthreshold="0"
-          activethreshold="0"
-          transitionthreshold="1000"
-          transformthresholdondeath="1000"
-          sendmessages="false"
-          maxstrength="2">
-    <Effect minstrength="0" maxstrength="1"/>
+  <AfflictionHusk name="戎装3A肩甲" identifier="tsm_rz_3a_rightarmor" type="tsm_rz_3a_rightarmor" limbspecific="false" targets="human" huskedspeciesname="[speciesname]Armor" indicatorlimb="RightArm" showiconthreshold="1000" showinhealthscannerthreshold="1000" needsair="true" duration="1.0" causespeechimpediment="false" treatmentthreshold="1000" dormantthreshold="0" activethreshold="0" transitionthreshold="1000" transformthresholdondeath="1000" sendmessages="false" maxstrength="2">
+    <Effect minstrength="0" maxstrength="1" />
   </AfflictionHusk>
-
   <!--加兰德夹手用-->
   <tsm_m1_hithand name="加兰德夹手用" identifier="tsm_m1_hithands" type="tsm_gun_hit" limbspecific="false" indicatorlimb="RightHand" maxstrength="1" showiconthreshold="infinity">
-    <Effect minstrength="0" maxstrength="1" strengthchange="-1" >
+    <Effect minstrength="0" maxstrength="1" strengthchange="-1">
       <StatusEffect target="Character" targetlimbs="RightHand" disabledeltatime="true" setvalue="true">
         <Affliction identifier="blunttrauma" amount="5" />
       </StatusEffect>
@@ -380,7 +343,7 @@
     <Effect minstrength="0" maxstrength="2" strengthchange="-1" />
   </Affliction>
   <Affliction identifier="tsm_analgesic_buff" type="buff" isbuff="true" limbspecific="false" showiconthreshold="0" showinhealthscannerthreshold="0" maxstrength="300">
-    <Effect minstrength="0" maxstrength="300" strengthchange="-1" resistancefor="damage" minresistance="0.05" maxresistance="0.05"/>
+    <Effect minstrength="0" maxstrength="300" strengthchange="-1" resistancefor="damage" minresistance="0.05" maxresistance="0.05" />
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="615,588,91,97" color="195,136,60,255" origin="0,0" />
   </Affliction>
   <!-- 先进作战部：进入第二血条后强制清醒、倒地状态，持续 15 秒 -->

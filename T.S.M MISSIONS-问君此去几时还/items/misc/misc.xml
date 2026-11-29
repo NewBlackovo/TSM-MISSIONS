@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item name="测试防弹衣" identifier="tsm_bodyarmor_ai" category="Equipment" tags="smallitem,clothing" scale="0.35" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft" hideinmenus="true" nonplayerteaminteractable="True">
     <Upgrade gameversion="0.9.3.0" scale="0.35" />
@@ -29,7 +29,7 @@
     </Fabricate>
     <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="640,0,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Tools/tools.png" sourcerect="227,204,54,18" depth="0.55" origin="0.5,0.5" />
-    <Body width="50" height="15" density="10"/>
+    <Body width="50" height="15" density="10" />
     <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" holdangle="90" throwforce="2.0" aimpos="35,-10" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" launchimpulse="50" maxtargetstohit="3" sticktocharacters="false" sticktoitems="false" sticktostructures="false" friendlyfire="false" damagedoors="true">
       <StatusEffect type="OnNotContained" target="This" condition="-20" />
@@ -57,7 +57,7 @@
     </Fabricate>
     <InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="640,0,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Tools/tools.png" sourcerect="227,204,54,18" depth="0.55" origin="0.5,0.5" />
-    <Body width="50" height="15" density="10"/>
+    <Body width="50" height="15" density="10" />
     <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" holdangle="90" throwforce="2.0" aimpos="35,-10" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" launchimpulse="50" maxtargetstohit="3" sticktocharacters="false" sticktoitems="false" sticktostructures="false" friendlyfire="false" damagedoors="true">
       <StatusEffect type="OnNotContained" target="This" condition="-20" />
@@ -81,8 +81,7 @@
   </Item>
   <Item name="联盟枪械蓝图" identifier="tsm_blueprint" subcategory="tsm_coalition" cargocontaineridentifier="tsm_metalcrate" category="Material" scale="0.25" tags="smallitem,lm_item" impactsoundtag="impact_metal_light">
     <Body width="65" height="70" density="25" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.08" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
@@ -100,8 +99,7 @@
   </Item>
   <Item name="九州枪械蓝图" identifier="tsm_blueprint1" subcategory="TSM" category="Material" cargocontaineridentifier="tsm_metalcrate" scale="0.25" tags="smallitem" impactsoundtag="impact_metal_light">
     <Body width="120" height="83" density="0" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <!--wreckarmcab/wreckstoragecab/weaponholder/secarmcab/wrecksecarmcab/abandonedsecarmcab-->
     <!--残骸驾驶室/存储室/武器架/驾驶室/-->
     <Price baseprice="4022" buyingpricemultiplier="1" minleveldifficulty="37">
@@ -159,8 +157,7 @@
     <PreferredContainer secondary="tsm_cl" minamount="1" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="storagecab" />
     <Body width="46" height="61" density="25" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <!--wreckarmcab/wreckstoragecab/weaponholder/secarmcab/wrecksecarmcab/abandonedsecarmcab-->
     <!--残骸驾驶室/存储室/武器架/驾驶室/-->
     <Price baseprice="77" buyingpricemultiplier="1.3" minleveldifficulty="0">
@@ -194,8 +191,7 @@
       <RequiredItem identifier="tsm_yh_weaponbox" amount="1" />
     </Fabricate>
     <Body width="150" height="100" density="25" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.3" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.6" />
@@ -229,8 +225,7 @@
       <RequiredItem identifier="tsm_lm_weaponbox" amount="1" />
     </Fabricate>
     <Body width="150" height="100" density="25" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <PreferredContainer primary="wreckarmcab" minamount="0" maxamount="1" spawnprobability="0.3" />
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.1" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.6" />
@@ -269,7 +264,7 @@
     <Body width="150" height="100" density="25" />
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="888,220,170,117" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="888,220,170,117" origin="0.5,0.5" depth="0.55" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"/>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <Item name="进阶基础材料箱" identifier="tsm_jinjie_box" subcategory="TSM" maxstacksize="8" category="Misc" scale="0.4" tags="smallitem" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
@@ -290,9 +285,8 @@
     <Body width="150" height="100" density="25" />
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="888,220,170,117" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="888,220,170,117" origin="0.5,0.5" depth="0.55" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"/>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
-
   <Item name="手枪套件" identifier="tsm_handgun_box" subcategory="tsm_coalition" maxstacksize="6" cargocontaineridentifier="tsm_metalcrate" category="Material" scale="0.2" tags="smallitem" impactsoundtag="impact_metal_light">
     <PreferredContainer secondary="tsm_cl" minamount="1" maxamount="1" spawnprobability="0.1" />
     <Deconstruct time="5">
@@ -347,7 +341,7 @@
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="738,569,153,150" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="738,569,153,150" depth="0.55" origin="0.5,0.5" />
     <Body width="56" height="45" density="12" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"/>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <Item name="瓶装高级弹药推进剂" identifier="tsm_pyrotechnic" category="Material" subcategory="TSM" maxstacksize="32" maxstacksizecharacterinventory="8" Tags="smallitem" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
@@ -372,7 +366,7 @@
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="602,743,108,164" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="602,743,108,164" depth="0.55" origin="0.5,0.5" />
     <Body width="80" height="130" density="8" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"/>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
   </Item>
   <Item name="零件盒" identifier="tsm_item_box" category="Material" subcategory="TSM" Tags="smallitem" maxstacksize="8" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
@@ -402,8 +396,7 @@
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="908,596,130,115" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="908,596,130,115" depth="0.55" origin="0.5,0.5" />
     <Body width="110" height="95" density="18" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
   <Item name="高精枪械组件" identifier="tsm_hpc" category="Material" subcategory="TSM" maxstacksize="4" Tags="smallitem" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="storagecab" />
@@ -449,8 +442,7 @@
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="1059,600,114,112" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="1059,600,114,112" depth="0.55" origin="0.5,0.5" />
     <Body width="95" height="95" density="12" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
   <Item name="集成电路" identifier="tsm_ic" category="Material" subcategory="TSM" Tags="smallitem" maxstacksize="4" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_light">
     <PreferredContainer secondary="tsm_cl" minamount="1" maxamount="1" spawnprobability="0.1" />
@@ -479,8 +471,7 @@
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="1210,584,175,130" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="1210,584,175,130" depth="0.55" origin="0.5,0.5" />
     <Body width="155" height="100" density="7" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
   <Item name="桶装油" identifier="tsm_hydrocarbons" category="Material" subcategory="TSM" maxstacksize="1" Tags="smallitem,crate" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.5" health="100" impactsoundtag="impact_metal_light" damagedbyexplosions="true">
     <PreferredContainer primary="storagecab" />
@@ -496,7 +487,7 @@
       <RequiredItem identifier="iron" amount="1" />
     </Fabricate>
     <Deconstruct time="5">
-      <Item identifier="tsm_oilshale" amount="6" mincondition="1"/>
+      <Item identifier="tsm_oilshale" amount="6" mincondition="1" />
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="467,554,98,158" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="467,554,98,158" depth="0.55" origin="0.5,0.5" />
@@ -568,8 +559,7 @@
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="799,1460,225,140" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="799,1460,225,140" depth="0.55" origin="0.5,0.5" />
-    <Holdable slots="Any" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any" msg="ItemMsgPickUpSelect"></Holdable>
     <Body width="225" height="140" density="12" />
   </Item>
   <Item name="小型防弹面罩" identifier="tsm_ballistic_faceshield_small" category="Equipment" subcategory="TSM" Tags="smallitem,tsm_ballistic_faceshield" maxstacksize="4" canbepicked="true" cargocontaineridentifier="metalcrate" health="200" scale="0.2" impactsoundtag="impact_metal_light">
@@ -597,8 +587,7 @@
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="1088,1477,71,88" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="1088,1477,71,88" depth="0.55" origin="0.5,0.5" />
-    <Holdable slots="Any" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any" msg="ItemMsgPickUpSelect"></Holdable>
     <Body width="71" height="88" density="12" />
   </Item>
   <Item name="阿尔金面罩" identifier="tsm_ballistic_faceshield_aerjin" category="Equipment" subcategory="TSM" Tags="smallitem,tsm_ballistic_faceshield" maxstacksize="1" canbepicked="true" cargocontaineridentifier="metalcrate" health="300" scale="0.2" impactsoundtag="impact_metal_light">
@@ -618,8 +607,7 @@
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="1100,1237,107,85" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="1125,1046,175,159" depth="0.55" origin="0.5,0.5" />
-    <Holdable slots="Any" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any" msg="ItemMsgPickUpSelect"></Holdable>
     <Body width="175" height="159" density="20" />
   </Item>
   <Item name="头盔用潜水面罩" identifier="tsm_helmet_diving" category="Equipment" subcategory="TSM" Tags="smallitem,tsm_helmet_diving,diving,refillableoxygensource" canbepicked="true" cargocontaineridentifier="metalcrate" health="400" scale="0.15" impactsoundtag="impact_metal_light">
@@ -653,7 +641,7 @@
     <Body width="237" height="196" density="18" />
     <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
       <sprite name="Diving Mask Helmet" texture="%ModDir%/items/misc/misc.png" sourcerect="1337,1060,237,196" limb="Head" inheritlimbdepth="true" inheritscale="false" ignorelimbscale="true" scale="0.15" hidelimb="false" hideotherwearables="false" origin="0.5,0.35" hidewearablesoftype="moustache,beard" />
-      <StatusEffect type="OnWearing" target="This,Character" PressureProtection="100.0" OxygenAvailable="1000.0" UseHullOxygen="false" setvalue="true" disabledeltatime="true"/>
+      <StatusEffect type="OnWearing" target="This,Character" PressureProtection="100.0" OxygenAvailable="1000.0" UseHullOxygen="false" setvalue="true" disabledeltatime="true" />
       <StatusEffect type="OnWearing" target="This,Character" Condition="-0.2" comparison="Or">
         <Conditional IsDead="false" />
       </StatusEffect>
@@ -684,8 +672,7 @@
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="1223,1477,149,105" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="1223,1477,149,105" depth="0.55" origin="0.5,0.5" />
     <Body width="149" height="105" density="20" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
   <Item name="头盔用识别仪" identifier="tsm_helmet_flashlight" subcategory="TSM" category="Equipment" Tags="smallitem,tool,provocative,loadable" cargocontaineridentifier="tsm_metalcrate" Scale="0.2" impactsoundtag="impact_metal_light">
     <PreferredContainer secondary="wreckstorage,abandonedstoragecab" minamount="0" maxamount="1" spawnprobability="0.01" />
@@ -887,8 +874,7 @@
     <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="8,96,213,117" />
     <Sprite texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="8,96,213,117" depth="0.55" origin="0.5,0.5" />
     <Body width="213" height="117" density="12" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
   <Item name="战车部件" identifier="tsm_zc_2" category="Material" subcategory="TSM" Tags="smallitem,tsm_zc_item" maxstacksize="1" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.25" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -902,8 +888,7 @@
     <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="18,7,140,36" />
     <Sprite texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="18,7,140,36" depth="0.55" origin="0.5,0.5" />
     <Body width="140" height="36" density="12" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
   <Item name="战车部件" identifier="tsm_zc_3" category="Material" subcategory="TSM" Tags="smallitem,tsm_zc_item" maxstacksize="1" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.25" impactsoundtag="impact_metal_light">
     <PreferredContainer secondary="wreckstorage,abandonedstoragecab" minamount="1" maxamount="1" spawnprobability="0.025" />
@@ -917,8 +902,7 @@
     <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="11,272,101,69" />
     <Sprite texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="11,272,101,69" depth="0.55" origin="0.5,0.5" />
     <Body width="101" height="69" density="12" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
   <Item name="战车部件" identifier="tsm_zc_4" category="Material" subcategory="TSM" Tags="smallitem,tsm_zc_item" maxstacksize="1" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.25" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -932,8 +916,7 @@
     <InventoryIcon texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="221,272,58,26" />
     <Sprite texture="%ModDir%/items/weapons/奇迹之海/tsm.png" sourcerect="221,272,58,26" depth="0.55" origin="0.5,0.5" />
     <Body width="58" height="26" density="12" />
-    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect">
-    </Holdable>
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
   <Item name="爆裂" identifier="bl" resizehorizontal="true" resizevertical="true" minscale="0.01" scale="1" Size="92,92">
     <sprite texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="898,548,92,92" color="70,10,10,200" origin="0,0" />
@@ -973,7 +956,7 @@
   <!--枪械专精天赋-->
   <Item identifier="tsm_gunkill_lm" category="Medical" maxstacksizecharacterinventory="8" Tags="smallitem" allowasextracargo="true" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="medcab" />
-    <Fabricate suitablefabricators="vendingmachine" requiredtime="10" requiredmoney="632" fabricationlimitmin="1" fabricationlimitmax="2"/>
+    <Fabricate suitablefabricators="vendingmachine" requiredtime="10" requiredmoney="632" fabricationlimitmin="1" fabricationlimitmax="2" />
     <Deconstruct time="2" />
     <InventoryIcon texture="Content/Items/Medical/Medicines.png" sourcerect="448,256,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Medical/Medicines.png" sourcerect="303,310,35,67" depth="0.6" origin="0.5,0.5" />
@@ -1006,7 +989,7 @@
   </Item>
   <Item identifier="tsm_gunkill_fkj" category="Medical" maxstacksizecharacterinventory="8" Tags="smallitem" allowasextracargo="true" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="medcab" />
-    <Fabricate suitablefabricators="vendingmachine" requiredtime="10" requiredmoney="632" fabricationlimitmin="1" fabricationlimitmax="2"/>
+    <Fabricate suitablefabricators="vendingmachine" requiredtime="10" requiredmoney="632" fabricationlimitmin="1" fabricationlimitmax="2" />
     <Deconstruct time="2" />
     <InventoryIcon texture="Content/Items/Medical/Medicines.png" sourcerect="448,256,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Medical/Medicines.png" sourcerect="303,310,35,67" depth="0.6" origin="0.5,0.5" />
@@ -1039,7 +1022,7 @@
   </Item>
   <Item identifier="tsm_gunkill_tsm" category="Medical" maxstacksizecharacterinventory="8" Tags="smallitem" allowasextracargo="true" useinhealthinterface="true" scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="medcab" />
-    <Fabricate suitablefabricators="vendingmachine" requiredtime="10" requiredmoney="632" fabricationlimitmin="1" fabricationlimitmax="2"/>
+    <Fabricate suitablefabricators="vendingmachine" requiredtime="10" requiredmoney="632" fabricationlimitmin="1" fabricationlimitmax="2" />
     <Deconstruct time="2" />
     <InventoryIcon texture="Content/Items/Medical/Medicines.png" sourcerect="448,256,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Medical/Medicines.png" sourcerect="303,310,35,67" depth="0.6" origin="0.5,0.5" />
@@ -1350,56 +1333,26 @@
       <GuiFrame relativesize="0.75,0.75" anchor="Center" style="nightmare_paper" hidedragicons="true" />
     </Terminal>
   </Item>
-  <Item name="可破坏的灯" identifier="tsm_destructiblelamp" category="Electrical,Misc" subcategory="TSM" Tags="light" scale="0.5"
-        description="一盏不需要供电的常明灯。耐久低于 60% 后会熄灭并出现裂纹，完全损坏后可用螺丝刀修好。"
-        health="50"
-        damagedbyprojectiles="true"
-        damagedbymeleeweapons="true"
-        damagedbyexplosions="true"
-        explosiondamagemultiplier="1.0"
-        fireproof="true"
-        waterproof="true"
-        impactsoundtag="impact_metal_light"
-        allowrotatingineditor="true">
+  <Item name="可破坏的灯" identifier="tsm_destructiblelamp" category="Electrical,Misc" subcategory="TSM" Tags="light" scale="0.5" description="一盏不需要供电的常明灯。耐久低于 60% 后会熄灭并出现裂纹，完全损坏后可用螺丝刀修好。" health="50" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyexplosions="true" explosiondamagemultiplier="1.0" fireproof="true" waterproof="true" impactsoundtag="impact_metal_light" allowrotatingineditor="true">
     <Body width="128" height="96" density="10" bodytype="Static" />
     <StaticBody width="128" height="96" />
     <Sprite texture="%ModDir%/items/misc/tsm_destructiblelamp.png" sourcerect="0,0,128,96" depth="0.8" origin="0.5,0.5" />
-    <BrokenSprite texture="%ModDir%/items/misc/tsm_destructiblelamp_damaged.png" sourcerect="0,0,128,96"
-                  depth="0.8" origin="0.5,0.5" maxcondition="60" fadein="true" />
-    <BrokenSprite texture="%ModDir%/items/misc/tsm_destructiblelamp_broken.png" sourcerect="0,0,128,96"
-                  depth="0.8" origin="0.5,0.5" maxcondition="0" fadein="false" />
-    <LightComponent range="500" lightcolor="255,238,190,255"
-                    IsOn="true" powerconsumption="0"
-                    castshadows="true" alphablend="true" allowingameediting="false">
+    <BrokenSprite texture="%ModDir%/items/misc/tsm_destructiblelamp_damaged.png" sourcerect="0,0,128,96" depth="0.8" origin="0.5,0.5" maxcondition="60" fadein="true" />
+    <BrokenSprite texture="%ModDir%/items/misc/tsm_destructiblelamp_broken.png" sourcerect="0,0,128,96" depth="0.8" origin="0.5,0.5" maxcondition="0" fadein="false" />
+    <LightComponent range="500" lightcolor="255,238,190,255" IsOn="true" powerconsumption="0" castshadows="true" alphablend="true" allowingameediting="false">
       <IsActive condition="gt 30" />
       <LightTexture texture="Content/Lights/pointlight_bounce.png" origin="0.5,0.5" />
-      <sprite texture="%ModDir%/items/misc/tsm_destructiblelamp_glow.png" sourcerect="0,0,128,96"
-              depth="0.1" origin="0.5,0.5" alpha="1.0" />
+      <sprite texture="%ModDir%/items/misc/tsm_destructiblelamp_glow.png" sourcerect="0,0,128,96" depth="0.1" origin="0.5,0.5" alpha="1.0" />
     </LightComponent>
-    <Repairable selectkey="Action" canbeselected="true"
-                header="electricalrepairsheader"
-                deteriorationspeed="0"
-                RepairThreshold="100"
-                fixDurationHighSkill="4"
-                fixDurationLowSkill="12"
-                msg="ItemMsgRepairScrewdriver" hudpriority="10">
-      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280"
-                anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+    <Repairable selectkey="Action" canbeselected="true" header="electricalrepairsheader" deteriorationspeed="0" RepairThreshold="100" fixDurationHighSkill="4" fixDurationLowSkill="12" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
       <RequiredSkill identifier="electrical" level="20" />
       <RequiredItem items="screwdriver" type="Equipped" />
-      <ParticleEmitter particle="spark" particleamount="3" emitinterval="1" particlespersecond="4"
-                       anglemin="0" anglemax="360" distancemax="20"
-                       velocitymin="80" velocitymax="250" scalemin="0.4" scalemax="0.8"
-                       mincondition="0" maxcondition="20" />
-      <ParticleEmitter particle="MistSmoke" particlespersecond="8"
-                       anglemin="0" anglemax="360" distancemax="15"
-                       velocitymin="0" velocitymax="15" scalemin="0.4" scalemax="0.8"
-                       mincondition="0" maxcondition="20" />
+      <ParticleEmitter particle="spark" particleamount="3" emitinterval="1" particlespersecond="4" anglemin="0" anglemax="360" distancemax="20" velocitymin="80" velocitymax="250" scalemin="0.4" scalemax="0.8" mincondition="0" maxcondition="20" />
+      <ParticleEmitter particle="MistSmoke" particlespersecond="8" anglemin="0" anglemax="360" distancemax="15" velocitymin="0" velocitymax="15" scalemin="0.4" scalemax="0.8" mincondition="0" maxcondition="20" />
       <StatusEffect type="OnBroken" target="This">
         <Sound file="Content/Sounds/Damage/GlassBreak1.ogg" range="1200" />
-        <ParticleEmitter particle="spark" particleamount="15"
-                         anglemax="360" distancemax="30"
-                         velocitymin="100" velocitymax="300" scalemin="0.5" scalemax="1" />
+        <ParticleEmitter particle="spark" particleamount="15" anglemax="360" distancemax="30" velocitymin="100" velocitymax="300" scalemin="0.5" scalemax="1" />
       </StatusEffect>
     </Repairable>
   </Item>

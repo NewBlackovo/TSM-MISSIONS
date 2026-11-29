@@ -4,11 +4,11 @@
   <Item name="钨矿石" identifier="tsm_tungstenore" category="Material" subcategory="TSM" Tags="smallitem,ore" maxstacksize="32" maxstacksizecharacterinventory="8" canbepicked="true" description="黑乎乎的" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="mineralcab" secondary="storagecab" />
     <Price baseprice="188" sold="true">
-      <Price storeidentifier="merchantoutpost" multiplier="1.1" maxavailable="8"/>
-      <Price storeidentifier="merchantcity" multiplier="1.25" maxavailable="10"/>
-      <Price storeidentifier="merchantresearch" maxavailable="8"/>
-      <Price storeidentifier="merchantmilitary" maxavailable="8"/>
-      <Price storeidentifier="merchantmine" multiplier="0.75" maxavailable="15"/>
+      <Price storeidentifier="merchantoutpost" multiplier="1.1" maxavailable="8" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" maxavailable="10" />
+      <Price storeidentifier="merchantresearch" maxavailable="8" />
+      <Price storeidentifier="merchantmilitary" maxavailable="8" />
+      <Price storeidentifier="merchantmine" multiplier="0.75" maxavailable="15" />
     </Price>
     <!--分解-->
     <Deconstruct time="5">
@@ -136,7 +136,7 @@
       <Item identifier="tin" commonness="0.2" />
       <Item identifier="lead" commonness="0.15" />
       <Item identifier="copper" commonness="0.1" />
-      <Item identifier="aluminium" commonness="0.2"/>
+      <Item identifier="aluminium" commonness="0.2" />
       <Item identifier="iron" commonness="0.2" />
     </Deconstruct>
     <!--发光好找-->
@@ -255,7 +255,7 @@
     <Price baseprice="3011" sold="true" minleveldifficulty="36">
       <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="2" />
       <Price storeidentifier="merchantresearch" multiplier="1.1" minavailable="1" maxavailable="2" />
-      <Price storeidentifier="merchantmilitary" multiplier="1.3" maxavailable="2"/>
+      <Price storeidentifier="merchantmilitary" multiplier="1.3" maxavailable="2" />
       <Price storeidentifier="merchantmine" sold="true" multiplier="1" minavailable="1" maxavailable="2" />
     </Price>
     <InventoryIcon texture="%ModDir%/items/minerals/minerals.png" sourcerect="590,109,65,65" />

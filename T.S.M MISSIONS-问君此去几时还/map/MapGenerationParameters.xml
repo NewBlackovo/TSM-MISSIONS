@@ -56,7 +56,6 @@
     <MapTile texture="Content/Map/MapPieces/MapPieces.png" sourcerect="0,1536,512,512" origin="0.5,0.5" biome="endzone" />
     <MapTile texture="Content/Map/MapPieces/MapPieces.png" sourcerect="512,1536,512,512" origin="0.5,0.5" biome="endzone" />
     <MapTile texture="Content/Map/MapPieces/MapPieces.png" sourcerect="1024,1536,512,512" origin="0.5,0.5" biome="endzone" />
-
     <!--MapTile texture="Content/Map/MapPieces/MapPieces.png" sourcerect="0,1536,512,512" origin="0.5,0.5" biome="tsm_sea" />
     <MapTile texture="Content/Map/MapPieces/MapPieces.png" sourcerect="512,1536,512,512" origin="0.5,0.5" biome="tsm_sea" />
     <MapTile texture="Content/Map/MapPieces/MapPieces.png" sourcerect="1024,1536,512,512" origin="0.5,0.5" biome="tsm_sea" /-->

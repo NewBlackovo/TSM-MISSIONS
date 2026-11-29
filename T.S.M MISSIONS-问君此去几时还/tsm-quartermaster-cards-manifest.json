@@ -1,0 +1,32 @@
+{
+  "base": "TSM 1.1.326 / Workshop 2852411866 / manifest 2067525186079236217",
+  "cards": "0.1.4 + 256×360 card atlas",
+  "quartermaster": "0.4.0",
+  "terminalIdentifier": "tsmqm_terminal",
+  "officialBaseOutpostSha256": "a24f3ddb419ff4a80f9de9bbe236355dce1954bb1997e241d4cf67fa05843295",
+  "files": {
+    "CSharp/Client/StoreScreen.cs": "2a67eaedfe9857cc22b72161e4770fa15076fbd834a5acb31d8b0af3f778d43a",
+    "CSharp/Client/TSMQuartermasterWheel.cs": "c8b668307f262f591f9ce4f253a448a37c6bbf265e9b8d45078a87f40b7ee2aa",
+    "CSharp/Shared/Requisition.cs": "57450b584c1f87bb56a01a8282fef01e08824e092b112ff0659a60f2ad57b49c",
+    "CSharp/shared/TSMRequisitionTerminal.cs": "284c5a2b491c0c51660eae59b7423042d46b0583655b77ef896f0537e948b506",
+    "Events/OutpostEvents.xml": "20d401de6503c34d32bb5cf496eae1e2af873cd3c155515d5239f290227f6238",
+    "Lua/Autorun/tsm_poker.lua": "28cbf01169c01b26b77fd1ae74edd138a4b645a8ef5a62f483fde004e3b9684b",
+    "Lua/Cards/art.lua": "b13c3859bbda7b0181465684732663429209e247da54feb07cc20435c68ea233",
+    "Lua/Cards/core.lua": "ce35a561b83d8ce2bd8e477de2d42d11d0078cab4d2be294bb825c63448c0781",
+    "Lua/Cards/ui.lua": "8c811eec336bf92bbceb15755d2db1d65c50a45b058207674e9f2083eff4eac1",
+    "Lua/Cards/wire.lua": "5586c0e574841db0eefce92a7d6c8b7bd1ac35fa8d838e4fbb6267294bb310f9",
+    "TSMCards/Items/cards.xml": "143a75431f2ba83a132f2dc4b91e1a4c49ddb2ab28a7694404eeee6a30a13a3f",
+    "TSMCards/Textures/box.png": "af26766c076657c6ba249ad7aee706c138ab3fb1699cbda6f609510bfa260857",
+    "TSMCards/Textures/cards.png": "5265c8688a27d39df90c52dee5ca4cbf5c1ded90fae9bf0663819ad5a4502fa3",
+    "TSMCards/Textures/felt.png": "88e4a9f23d953372f82dc51cdb27121705ea781a13462fbad0a2fed1fc2be433",
+    "TSMCards/Textures/jokers.png": "77bc402f9bd28deb5255847837f78f743df4808e2389539a0b6a34f1ac4739b4",
+    "TSMCards/Textures/logo.png": "a9ff071824722824bbf5aa588655ed65fbd56f5a052ed1d03fd971b385d5fd9e",
+    "TSMCards/Textures/table.png": "8b61270ac50226c920632b87bc8702061af170aa12af8ac4f50d8deb5cde49df",
+    "TSMQuartermaster/Services.xml": "8be18729b6b95f04f3e93133f9c2d0f7e1394cf1741ace68612ce7c38c6b7407",
+    "TSMQuartermaster/Terminal.xml": "3f7dcfc20bbbe8b8a5844222e811a3660de93334fbc6f080cbae149e451e4bd0",
+    "TSMQuartermaster/terminal.png": "ecfc5721ec81d09f5281c801544b514fc8ecb720903744c8e729bd91b52fac23",
+    "filelist.xml": "f598589a361143018cb469281c216685b425c2a27175fb3ce5419e847da5f7d8",
+    "军需终端与牌桌说明.md": "43a69024d8cb1fafba28bd5aaeb46b38b538d86c0ffe63fdb9c1b7cca7106876",
+    "问君牌桌使用说明.md": "d85fea7fd6491575b812d125b08a21c331e5efb053b8bc5bf1da5761f32479a5"
+  }
+}

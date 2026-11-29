@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <infotexts language="English" nowhitespace="true" translatedname="英文">
   <!-- Skin-->
   <entityname.tsm_zc_skins_o>War Chariot's Skin:"Jiuzhou"</entityname.tsm_zc_skins_o>
@@ -7,7 +7,6 @@
   <entitydescription.tsm_fy_skins_o>A common Skin in TSM Combat Department</entitydescription.tsm_fy_skins_o>
   <entityname.tsm_m2_skins_9eagle>The M2's Skin:"9Eagle"</entityname.tsm_m2_skins_9eagle>
   <entitydescription.tsm_m2_skins_9eagle>To ALL BROTHERS IN EAGLE'S COMMUNITY</entitydescription.tsm_m2_skins_9eagle>
-
   <entityname.tsm_sks_skins_zjgz>The SKS Skin:"Adamantine Chrome"</entityname.tsm_sks_skins_zjgz>
   <entitydescription.tsm_sks_skins_zjgz>Thank you to CosmoChromE for providing English translation assistance for this mod. Custom Skin will be distributed.</entitydescription.tsm_sks_skins_zjgz>
   <entityname.tsm_rpk16_skins_zy>The RPK16 Skin:"The Broken Wings"</entityname.tsm_rpk16_skins_zy>
@@ -26,12 +25,10 @@
   <entitydescription.tsm_fy_skins_whitebird>A firearm skin of the Nest Squadron, finished in an all-white finish that resembles a soaring white dove. Adorned with olive branch-patterned engravings and a white feather pendant, it serves as a poignant reminder—even beneath the cold, desolate ice fields of Europa, the fervent yearning for peace still endures in the hearts of all.</entitydescription.tsm_fy_skins_whitebird>
   <entityname.tsm_fy_skins_bi>Winged Raven Skin:Bloodlust and Insanity</entityname.tsm_fy_skins_bi>
   <entitydescription.tsm_fy_skins_bi>Thanks to the great promotion by Damaged Dissonance, customized paint jobs are being distributed.</entitydescription.tsm_fy_skins_bi>
-
   <entityname.tsm_th_skins_tl>The Tong Hun's Skin:"Dragon Slayer"</entityname.tsm_th_skins_tl>
   <entitydescription.tsm_th_skins_tl>Customization for the Challenger Series\nKwkw has completed the Beowulf Challenge.</entitydescription.tsm_th_skins_tl>
   <entityname.tsm_xy_skins_wf>The Crescent Moon's Skin:Breeze</entityname.tsm_xy_skins_wf>
   <entitydescription.tsm_xy_skins_wf>Customization for the Challenger Series\nClmensMine has completed the all anandoned stations challenge.</entitydescription.tsm_xy_skins_wf>
-
   <entityname.tsm_vhs2_skins_t037a>The VHS2's Skin:Dragon of the Thunder</entityname.tsm_vhs2_skins_t037a>
   <entitydescription.tsm_vhs2_skins_t037a>To the most powerful warriors\nBeat the most dagerous creatrue-T037α,get the material to craft it</entitydescription.tsm_vhs2_skins_t037a>
   <entityname.tsm_hk433_skins_t037a>The HK433's Skin:Dragon of the Thunder</entityname.tsm_hk433_skins_t037a>
@@ -50,7 +47,6 @@
   <entitydescription.tsm_mg42_skins_009>To the most powerful warriors\nBeat the most dagerous creatrue-009,get the material to craft it</entitydescription.tsm_mg42_skins_009>
   <entityname.tsm_561a_skins_t044y>Type 56-1A Skin: Earth Wailer</entityname.tsm_561a_skins_t044y>
   <entitydescription.tsm_561a_skins_t044y>For the mightiest warriors\nDefeat Experiment T044Y - Earth Wailer to obtain materials for crafting</entitydescription.tsm_561a_skins_t044y>
-
   <entityname.tsm_hk416_skins_smgw>HK416 Skin: Life Consultant</entityname.tsm_hk416_skins_smgw>
   <entitydescription.tsm_hk416_skins_smgw>Earth, 2019 – Nairobi, Kenya. The DusitD2 hotel complex is under terrorist attack. On-site British SAS military advisor Christian Craighead, armed with an L119A2 carbine, broke through the kill zone more than the number of twelve, shot and confirmed killed multiple gunmen and rescued hundreds of civilians.</entitydescription.tsm_hk416_skins_smgw>
   <entityname.tsm_sks_skins_wood>SKS Skin:Classic wood</entityname.tsm_sks_skins_wood>
@@ -71,7 +67,6 @@
   <entitydescription.tsm_glock18_skins_mxbc>You love me, I love you, Mixue Ice Cream Tea is sweet and true!</entitydescription.tsm_glock18_skins_mxbc>
   <entityname.tsm_95_skins_54>Type 95 Skin: New Youth · 2026 May Fourth Youth Day Commemoration</entityname.tsm_95_skins_54>
   <entitydescription.tsm_95_skins_54>Patriotism, Progress, Democracy, Science</entitydescription.tsm_95_skins_54>
-
   <entityname.tsm_ak74_skins_qxz>The AK47's Skin:"The Shadow Walker"</entityname.tsm_ak74_skins_qxz>
   <entitydescription.tsm_ak74_skins_qxz>Customization for The Shadow Walker series\n"I do not know if what I have done is right or wrong, and perhaps I will never understand. But I have managed to do it, and perhaps I should be relieved..."</entitydescription.tsm_ak74_skins_qxz>
   <entityname.tsm_groza_skins_qxz>The OTS Groza-1's Skin:"The Shadow Walker"</entityname.tsm_groza_skins_qxz>
@@ -86,7 +81,6 @@
   <entitydescription.tsm_ks23_skins_qxz>Customization for The Shadow Walker series\n"I do not know if what I have done is right or wrong, and perhaps I will never understand. But I have managed to do it, and perhaps I should be relieved..."</entitydescription.tsm_ks23_skins_qxz>
   <entityname.tsm_svd_skins_qxz>The SVD's Skin:"The Shadow Walker"</entityname.tsm_svd_skins_qxz>
   <entitydescription.tsm_svd_skins_qxz>Customization for The Shadow Walker series\n"I do not know if what I have done is right or wrong, and perhaps I will never understand. But I have managed to do it, and perhaps I should be relieved..."</entitydescription.tsm_svd_skins_qxz>
-
   <entityname.tsm_g3_skins_xs>The G3A3's Skin:Rusted</entityname.tsm_g3_skins_xs>
   <entitydescription.tsm_g3_skins_xs>Customization for The Rusted series\nThe rust, like a persistent parasite clinging to the bone, gnaws its way into his chest.</entitydescription.tsm_g3_skins_xs>
   <entityname.tsm_fal_skins_xs>The Fal's Skin:Rusted</entityname.tsm_fal_skins_xs>
@@ -103,7 +97,6 @@
   <entitydescription.tsm_m16a4_skins_xs>Customization for The Rusted series\nThe rust, like a persistent parasite clinging to the bone, gnaws its way into his chest.</entitydescription.tsm_m16a4_skins_xs>
   <entityname.tsm_m240b_skins_xs>The M240B's Skin:Rusted</entityname.tsm_m240b_skins_xs>
   <entitydescription.tsm_m240b_skins_xs>Customization for The Rusted series\nThe rust, like a persistent parasite clinging to the bone, gnaws its way into his chest.</entitydescription.tsm_m240b_skins_xs>
-
   <entityname.tsm_evo3_skins_eva>The EVO3's Skin:EVA</entityname.tsm_evo3_skins_eva>
   <entitydescription.tsm_evo3_skins_eva>EVA series\n"Just need to smile"</entitydescription.tsm_evo3_skins_eva>
   <entityname.tsm_79_skins_eva>The MK79 Submachine gun's Skin:EVA</entityname.tsm_79_skins_eva>
@@ -124,7 +117,6 @@
   <entitydescription.tsm_ar15_skins_eva>EVA series\n"But I became an adult before you did."</entitydescription.tsm_ar15_skins_eva>
   <entityname.tsm_m110_skins_eva>The M110's Skin:EVA</entityname.tsm_m110_skins_eva>
   <entitydescription.tsm_m110_skins_eva>EVA series\n"But I became an adult before you did."</entitydescription.tsm_m110_skins_eva>
-
   <entityname.tsm_m4_skins_ods>M4 Skin: Desert Storm</entityname.tsm_m4_skins_ods>
   <entitydescription.tsm_m4_skins_ods>Desert Storm Series\n“A modern war that woke up the whole world”</entitydescription.tsm_m4_skins_ods>
   <entityname.tsm_mk18_skins_ods>MK18 Skin: Desert Storm</entityname.tsm_mk18_skins_ods>
@@ -143,7 +135,6 @@
   <entitydescription.tsm_m200_skins_ods>Desert Storm Series\n“A modern war that woke up the whole world”</entitydescription.tsm_m200_skins_ods>
   <entityname.tsm_up90_skins_ods>P90 Skin: Camo Desert Storm</entityname.tsm_up90_skins_ods>
   <entitydescription.tsm_up90_skins_ods>Desert Storm Series\n"This is a modern war that woke up the whole world"</entitydescription.tsm_up90_skins_ods>
-
   <entityname.tsm_gm6_skins_ht>GM6 Lynx Skin: Black Iron</entityname.tsm_gm6_skins_ht>
   <entitydescription.tsm_gm6_skins_ht>Black Iron Series</entitydescription.tsm_gm6_skins_ht>
   <entityname.tsm_ax338_skins_ht>AX-338 Skin:Black Iron</entityname.tsm_ax338_skins_ht>
@@ -154,7 +145,6 @@
   <entitydescription.tsm_scarh_skins_ht>Black Iron Series</entitydescription.tsm_scarh_skins_ht>
   <entityname.tsm_m200_skins_ht>M200 Skin:Black Iron</entityname.tsm_m200_skins_ht>
   <entitydescription.tsm_m200_skins_ht>Black Iron Series</entitydescription.tsm_m200_skins_ht>
-
   <entityname.tsm_de_skins_gold>The Desert Eagle's Skin:Gold</entityname.tsm_de_skins_gold>
   <entitydescription.tsm_de_skins_gold>Gold Series</entitydescription.tsm_de_skins_gold>
   <entityname.tsm_g3_skins_gold>G3A4 Skin:Gold</entityname.tsm_g3_skins_gold>
@@ -165,7 +155,6 @@
   <entitydescription.tsm_svd_skins_gold>Gold Series</entitydescription.tsm_svd_skins_gold>
   <entityname.tsm_akm_skins_gold>AKM Skin:Gold</entityname.tsm_akm_skins_gold>
   <entitydescription.tsm_akm_skins_gold>Gold Series</entitydescription.tsm_akm_skins_gold>
-
   <entityname.tsm_mp5sd_skins_61>MP5SD Skin:Playful Childhood</entityname.tsm_mp5sd_skins_61>
   <entitydescription.tsm_mp5sd_skins_61>A 2025 Children's Day Commemoration.Cute Yet Still Deadly</entitydescription.tsm_mp5sd_skins_61>
   <entityname.tsm_glock18_skins_61>Glock18 Skin:Playful Childhood</entityname.tsm_glock18_skins_61>
@@ -176,7 +165,6 @@
   <entitydescription.tsm_p90_skins_61>A 2025 Children's Day Commemoration.Cute Yet Still Deadly</entitydescription.tsm_p90_skins_61>
   <entityname.tsm_evo3_skins_61>EVO Skin:Playful Childhood</entityname.tsm_evo3_skins_61>
   <entitydescription.tsm_evo3_skins_61>A 2025 Children's Day Commemoration.Cute Yet Still Deadly</entitydescription.tsm_evo3_skins_61>
-
   <entityname.tsm_qbz191_skins_qgzs>QBZ191 Skin: Blue Steel Tactical</entityname.tsm_qbz191_skins_qgzs>
   <entitydescription.tsm_qbz191_skins_qgzs>Blue Steel Tactical Series: Texture, Coolness, Surpassing the Original</entitydescription.tsm_qbz191_skins_qgzs>
   <entityname.tsm_awm_skins_qgzs>AWM Skin: Blue Steel Tactical</entityname.tsm_awm_skins_qgzs>
@@ -187,15 +175,12 @@
   <entitydescription.tsm_m4_skins_qgzs>Blue Steel Tactical Series: Texture, Coolness, Surpassing the Original</entitydescription.tsm_m4_skins_qgzs>
   <entityname.tsm_qbu191_skins_qgzs>QBU191 Skin: Blue Steel Tactical</entityname.tsm_qbu191_skins_qgzs>
   <entitydescription.tsm_qbu191_skins_qgzs>Blue Steel Tactical Series: Texture, Coolness, Surpassing the Original</entitydescription.tsm_qbu191_skins_qgzs>
-
   <entityname.tsm_vk_skins_2>Victor Skin:Exusiai</entityname.tsm_vk_skins_2>
   <entitydescription.tsm_vk_skins_2>Boss, hook us up with some jobs~</entitydescription.tsm_vk_skins_2>
-
   <entityname.tsm_ar15_skins_white>AR15 Skin: Pure White</entityname.tsm_ar15_skins_white>
   <entitydescription.tsm_ar15_skins_white>Solid Color Series: Pure White, Pristine</entitydescription.tsm_ar15_skins_white>
   <entityname.tsm_vk_skins_white>Vector Skin: Pure White</entityname.tsm_vk_skins_white>
   <entitydescription.tsm_vk_skins_white>Solid Color Series: Pure White, Pristine</entitydescription.tsm_vk_skins_white>
-
   <entityname.tsm_ar15_skins_johnwick>AR15 Skin: John Wick</entityname.tsm_ar15_skins_johnwick>
   <entitydescription.tsm_ar15_skins_johnwick>John Wick Series: "Everything has a price."</entitydescription.tsm_ar15_skins_johnwick>
   <entityname.tsm_m1014_skins_johnwick>M1014 Skin: John Wick</entityname.tsm_m1014_skins_johnwick>
@@ -204,7 +189,6 @@
   <entitydescription.tsm_ksg_skins_johnwick>John Wick Series: "Everything has a price."</entitydescription.tsm_ksg_skins_johnwick>
   <entityname.tsm_apc9_skins_johnwick>APC9 Skin: John Wick</entityname.tsm_apc9_skins_johnwick>
   <entitydescription.tsm_apc9_skins_johnwick>John Wick Series: "Everything has a price."</entitydescription.tsm_apc9_skins_johnwick>
-
   <entityname.tsm_qbz191_skins_threebody>QBZ191 Skin: Phantom Countdown</entityname.tsm_qbz191_skins_threebody>
   <entitydescription.tsm_qbz191_skins_threebody>Three-Body Series:
     "Come on, finish this roll."
@@ -220,7 +204,6 @@
     "Come on, finish this roll."
     "What to shoot?"
     "Anything, shoot whatever you want."</entitydescription.tsm_mcx_skins_threebody>
-
   <entityname.tsm_m16_skins_bhd>M16A1 Skin:Black Hawk Down</entityname.tsm_m16_skins_bhd>
   <entitydescription.tsm_m16_skins_bhd>Black Hawk Down Series:
     You're going back in?
@@ -257,7 +240,6 @@
   <entitydescription.tsm_mk14_skins_bhd>Black Hawk Down Series:
     You're going back in?
     There are still men out there.</entitydescription.tsm_mk14_skins_bhd>
-
   <entityname.tsm_ak74_skins_tbih>AK74 Skin:The Best in Hell</entityname.tsm_ak74_skins_tbih>
   <entitydescription.tsm_ak74_skins_tbih>The Best in Hell Series:\nWe know that we are bond to go hell\nBut we will be the sharpest blade down there as well</entitydescription.tsm_ak74_skins_tbih>
   <entityname.tsm_ak74u_skins_tbih>AK74U Skin:The Best in Hell</entityname.tsm_ak74u_skins_tbih>
@@ -284,85 +266,71 @@
   <entitydescription.tsm_acr_skins_tbih>The Best in Hell Series:\nWe know that we are bond to go hell\nBut we will be the sharpest blade down there as well</entitydescription.tsm_acr_skins_tbih>
   <entityname.tsm_cz806_skins_tbih>CZ806 bren2 Skin:The Best in Hell</entityname.tsm_cz806_skins_tbih>
   <entitydescription.tsm_cz806_skins_tbih>The Best in Hell Series:\nWe know that we are bond to go hell\nBut we will be the sharpest blade down there as well</entitydescription.tsm_cz806_skins_tbih>
-
   <entityname.tsm_qbu10_skins_jiaolong>QBU-10 Skin: Jiaolong</entityname.tsm_qbu10_skins_jiaolong>
   <entitydescription.tsm_qbu10_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_qbu10_skins_jiaolong>
-
   <entityname.tsm_qbu202_skins_jiaolong>QBU-202 Skin: Jiaolong</entityname.tsm_qbu202_skins_jiaolong>
   <entitydescription.tsm_qbu202_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_qbu202_skins_jiaolong>
-
   <entityname.tsm_cslr4_skins_jiaolong>CS/LR4 Skin: Jiaolong</entityname.tsm_cslr4_skins_jiaolong>
   <entitydescription.tsm_cslr4_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_cslr4_skins_jiaolong>
-
   <entityname.tsm_qlu11_skins_jiaolong>QLU-11 Skin: Jiaolong</entityname.tsm_qlu11_skins_jiaolong>
   <entitydescription.tsm_qlu11_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_qlu11_skins_jiaolong>
-
   <entityname.tsm_88_skins_jiaolong>Type 88 Skin: Jiaolong</entityname.tsm_88_skins_jiaolong>
   <entitydescription.tsm_88_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_88_skins_jiaolong>
-
   <entityname.tsm_qbu191_skins_jiaolong>QBU-191 Skin: Jiaolong</entityname.tsm_qbu191_skins_jiaolong>
   <entitydescription.tsm_qbu191_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_qbu191_skins_jiaolong>
-
   <entityname.tsm_qbz191_skins_jiaolong>QBZ-191 Skin: Jiaolong</entityname.tsm_qbz191_skins_jiaolong>
   <entitydescription.tsm_qbz191_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_qbz191_skins_jiaolong>
-
   <entityname.tsm_79_skins_jiaolong>Type 79 Skin: Jiaolong</entityname.tsm_79_skins_jiaolong>
   <entitydescription.tsm_79_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_79_skins_jiaolong>
-
   <entityname.tsm_qbs09_skins_jiaolong>QBS-09 Skin: Jiaolong</entityname.tsm_qbs09_skins_jiaolong>
   <entitydescription.tsm_qbs09_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_qbs09_skins_jiaolong>
-
   <entityname.tsm_95_skins_jiaolong>Type 95 Skin: Jiaolong</entityname.tsm_95_skins_jiaolong>
   <entitydescription.tsm_95_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_95_skins_jiaolong>
-
   <entityname.tsm_03_skins_jiaolong>Type 03 Skin: Jiaolong</entityname.tsm_03_skins_jiaolong>
   <entitydescription.tsm_03_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_03_skins_jiaolong>
-
   <entityname.tsm_qjb201_skins_jiaolong>QJB-201 Skin: Jiaolong</entityname.tsm_qjb201_skins_jiaolong>
   <entitydescription.tsm_qjb201_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_qjb201_skins_jiaolong>
-
   <entityname.tsm_js9_skins_jiaolong>JS-9 Skin: Jiaolong</entityname.tsm_js9_skins_jiaolong>
   <entitydescription.tsm_js9_skins_jiaolong>Jiaolong Camouflage Series:
     Forged into a sharp blade to exceed standard specs
     Soar through the sky and dive the depths, outmatching all
     A fortress of steel to bolster our might</entitydescription.tsm_js9_skins_jiaolong>
-
   <entityname.tsm_de_skins_bqb>Desert Eagle Skin: Bikini Bottom</entityname.tsm_de_skins_bqb>
   <entitydescription.tsm_de_skins_bqb>Bikini Bottom Series:\nApril Fools' Day 2026 Commemoration</entitydescription.tsm_de_skins_bqb>
   <entityname.tsm_qjb_skins_bqb>QJB201 Skin: Bikini Bottom</entityname.tsm_qjb_skins_bqb>
@@ -371,7 +339,6 @@
   <entitydescription.tsm_ak105_skins_bqb>Bikini Bottom Series:\nApril Fools' Day 2026 Commemoration</entitydescription.tsm_ak105_skins_bqb>
   <entityname.tsm_cz3_skins_bqb>CZ Bren 3 Skin: Bikini Bottom</entityname.tsm_cz3_skins_bqb>
   <entitydescription.tsm_cz3_skins_bqb>Bikini Bottom Series:\nApril Fools' Day 2026 Commemoration</entitydescription.tsm_cz3_skins_bqb>
-
   <entityname.tsm_ak12_skins_bh>AK12 Skin:Betula platyphylla Sukaczev</entityname.tsm_ak12_skins_bh>
   <entitydescription.tsm_ak12_skins_bh></entitydescription.tsm_ak12_skins_bh>
   <entityname.tsm_95_skins_pj>Type95 Skin:pu Jie</entityname.tsm_95_skins_pj>
@@ -384,7 +351,6 @@
   <entitydescription.tsm_xy_skins_lldq>"No matter where the final outcome leads human history, we choose hope."</entitydescription.tsm_xy_skins_lldq>
   <entitydescription.tsm_xy_skins_lldq>"I believe we will see blue skies again, with flowers blooming on every branch."</entitydescription.tsm_xy_skins_lldq>
   <entitydescription.tsm_xy_skins_lldq>"Humanity's courage and perseverance will surely be inscribed under the stars."</entitydescription.tsm_xy_skins_lldq>
-
   <entityname.tsm_191_skins_zgws>QBZ191 Skin:81192</entityname.tsm_191_skins_zgws>
   <entitydescription.tsm_191_skins_zgws>“81192,Please Return to Base”</entitydescription.tsm_191_skins_zgws>
   <entityname.tsm_191_skins_zgws1>QBZ191 Skin:81192</entityname.tsm_191_skins_zgws1>
@@ -395,14 +361,12 @@
   <entitydescription.tsm_svd_skins_wood>Classic wood</entitydescription.tsm_svd_skins_wood>
   <entityname.tsm_mg42_skins_old>MG42 Skin:Our fathers’ war</entityname.tsm_mg42_skins_old>
   <entitydescription.tsm_mg42_skins_old>War’s final victory was like a swarm of flies—we fattened them with our own blood.</entitydescription.tsm_mg42_skins_old>
-
   <entityname.tsm_qbu191_skins_bo>QBU191 Skin: Black Ops</entityname.tsm_qbu191_skins_bo>
   <entitydescription.tsm_qbu191_skins_bo>Black Ops Series\nNo sacrifice, no victory</entitydescription.tsm_qbu191_skins_bo>
   <entityname.tsm_mcx_skins_bo>MCX Spear Skin: Black Ops</entityname.tsm_mcx_skins_bo>
   <entitydescription.tsm_mcx_skins_bo>Black Ops Series\nNo sacrifice, no victory</entitydescription.tsm_mcx_skins_bo>
   <entityname.tsm_p90_skins_bo>P90 Skin: Black Ops</entityname.tsm_p90_skins_bo>
   <entitydescription.tsm_p90_skins_bo>Black Ops Series\nNo sacrifice, no victory</entitydescription.tsm_p90_skins_bo>
-
   <entityname.tsm_pq>Paint</entityname.tsm_pq>
   <entitydescription.tsm_pq>The large industrial equipment at the site is capable of manufacturing it, and you can use it to apply your favorite paint job to firearms.</entitydescription.tsm_pq>
   <entityname.tsm_lm_weaponbox>Coalition Weaponbox</entityname.tsm_lm_weaponbox>
@@ -533,7 +497,6 @@
     -5% Movement Speed</entitydescription.tsm_gun_silencers>
   <entityname.tsm_gun_silencers_zz>homemade suppressor</entityname.tsm_gun_silencers_zz>
   <entitydescription.tsm_gun_silencers_zz>A makeshift suppressor made from an empty welding oil can, possibly the work of some assassin. It can conceal the sound of gunfire just like a regular suppressor. However, intense firing may cause it to melt, and there's a risk it might even explode.</entitydescription.tsm_gun_silencers_zz>
-
   <entityname.tsm_flashlight>High-Power Flashlight</entityname.tsm_flashlight>
   <entitydescription.tsm_flashlight>Provides a longer illumination range</entitydescription.tsm_flashlight>
   <entityname.tsm_flashlight_t>Tactical Flashlight</entityname.tsm_flashlight_t>
@@ -549,51 +512,41 @@
   <entityname.tsm_operatorassistancesystems>Operator Assistance System (OAS)</entityname.tsm_operatorassistancesystems>
   <entitydescription.tsm_operatorassistancesystems>Operator, Rioter, Instigator
     The Operator Assistance System provides necessary medical treatment in critical moments and also offers communication functions\nA channel filter can be inserted to listen on multiple channels at once; enter channel numbers separated by commas.</entitydescription.tsm_operatorassistancesystems>
-
   <entityname.tsm_grip_reload>Reload Grip</entityname.tsm_grip_reload>
   <entitydescription.tsm_grip_reload>Keeps your hand in a half-grip, half-support position for easier access to the release button during reloads.
     Increases reload speed
     -10% Spread
     -10% Movement Speed</entitydescription.tsm_grip_reload>
-
   <entityname.tsm_grip_straight_light>Straight Grip with Tactical Light</entityname.tsm_grip_straight_light>
   <entitydescription.tsm_grip_straight_light>Reduces arm shake when hit and provides illumination.
     -15% Movement Speed</entitydescription.tsm_grip_straight_light>
-
   <entityname.tsm_grip_straight>Straight Grip</entityname.tsm_grip_straight>
   <entitydescription.tsm_grip_straight>Reduces arm shake when hit.
     -15% Movement Speed</entitydescription.tsm_grip_straight>
-
   <entityname.tsm_grip_cqr>CQR Stop Grip</entityname.tsm_grip_cqr>
   <entitydescription.tsm_grip_cqr>Provides stability.
     -40% Spread
     -20% Movement Speed</entitydescription.tsm_grip_cqr>
-
   <entityname.tsm_grip_triangle>Triangle Grip</entityname.tsm_grip_triangle>
   <entitydescription.tsm_grip_triangle>Provides moderate stability.
     -25% Spread
     -10% Movement Speed
     +100% Water Resistance</entitydescription.tsm_grip_triangle>
-
   <entityname.tsm_grip_thumb>Thumb Grip</entityname.tsm_grip_thumb>
   <entitydescription.tsm_grip_thumb>Movement speed is not affected when legs are injured.
     -10% Spread
     +10% Movement Speed</entitydescription.tsm_grip_thumb>
-
   <entityname.tsm_grip_light>Shift Angled Grip</entityname.tsm_grip_light>
   <entitydescription.tsm_grip_light>Provides minor stability.
     -20% Spread
     +50% Water Resistance</entitydescription.tsm_grip_light>
-
   <entityname.tsm_grip_rk1>RK1 Angled Grip</entityname.tsm_grip_rk1>
   <entitydescription.tsm_grip_rk1>Uses your entire arm to stabilize the weapon, making it easier to hold. Ideal for aggressive or reckless Security Officers charging into battle.
     +20% Movement Speed
     +20% Spread
     Eliminates knockback when firing machine guns and shotguns</entitydescription.tsm_grip_rk1>
-
   <entityname.tsm_grip_mounts>Bipod</entityname.tsm_grip_mounts>
   <entitydescription.tsm_grip_mounts>Compatible firearms only. Movement speed −30%. Standing: about 17% less base spread and +20% stun resistance. Crouched: about 33% less base spread, +40% stun resistance, and no physical pushback from firing. Camera shake still plays.</entitydescription.tsm_grip_mounts>
-
   <entityname.tsm_sight_reddot>Red Dot Sight</entityname.tsm_sight_reddot>
   <entitydescription.tsm_sight_reddot>Slightly increases weapon sway when holding the weapon and reduces the reticle enlargement when firing
     +15% Attack Speed
@@ -646,26 +599,20 @@
     +10% Damage
     -5% Fire Rate
     -5% Movement Speed</entitydescription.tsm_recoil>
-
   <entityname.tsm_shotgun_compensate>Shotgun Muzzle Compensator</entityname.tsm_shotgun_compensate>
   <entitydescription.tsm_shotgun_compensate>A large rear-venting muzzle compensator, originally designed for old rifles. It counters recoil but slightly disrupts aim.
     +15% Damage
     +20% Spread
     -10% Fire Rate</entitydescription.tsm_shotgun_compensate>
-
   <entityname.tsm_shotgun_choke>Shotgun Choke</entityname.tsm_shotgun_choke>
   <entitydescription.tsm_shotgun_choke>A barrel extension for tighter pellet spread, but the extra length can be cumbersome.
     Greatly tightens shotgun pellet spread</entitydescription.tsm_shotgun_choke>
-
   <entityname.tsm_shotgun_recoil>Shotgun Recoil Pad</entityname.tsm_shotgun_recoil>
   <entitydescription.tsm_shotgun_recoil>On compatible shotguns: +15 percentage points of armor penetration, about 25% more base spread, and +10% fire rate.</entitydescription.tsm_shotgun_recoil>
-
   <entityname.tsm_shotgun_silencers>Shotgun Suppressor</entityname.tsm_shotgun_silencers>
   <entitydescription.tsm_shotgun_silencers>Reduces AI hearing range and switches to the suppressed sound where the firearm has one. About 10% less base spread, −5% fire rate, and resistance to concussion from firing.</entitydescription.tsm_shotgun_silencers>
-
   <entityname.tsm_shotgun_bulletbag>Shotgun Shell Bag</entityname.tsm_shotgun_bulletbag>
   <entitydescription.tsm_shotgun_bulletbag>A simple shell holder attached to the weapon, allowing faster access and reloading.</entitydescription.tsm_shotgun_bulletbag>
-
   <entityname.tsm_95_sight>Type 95 Longbow Sight</entityname.tsm_95_sight>
   <entitydescription.tsm_95_sight>Type 95 Longbow Sight, slightly increases weapon sway when holding the weapon
     +25% Weapon Handling Gain Speed
@@ -729,8 +676,6 @@
   <entityname.tsm_beowulf_melee>Executioner's Hammer</entityname.tsm_beowulf_melee>
   <entitydescription.tsm_beowulf_melee>A blood-stained war hammer, symbolizing the Beowulf Squad's ruthless suppression of extremists. Any enemy that falls into their hands will be mercilessly executed by hammering, demonstrating the Coalition's iron-fisted authority in the most direct way.
     Traitors, riot organizers, and terror propagandists... will all be sentenced to the hammer.</entitydescription.tsm_beowulf_melee>
-
-
   <!--弹药-->
   <entityname.tsm_12_ld>12-gauge Buckshot</entityname.tsm_12_ld>
   <entitydescription.tsm_12_ld>Fewer shot pellets, but with greater power.</entitydescription.tsm_12_ld>
@@ -750,53 +695,34 @@
   <entitydescription.tsm_20_ammo>It can be used with weapons of the corresponding caliber. You wouldn't use this to shoot humans, right...?</entitydescription.tsm_20_ammo>
   <entityname.tsm_12_bs>12-Gauge Flashbang Shell</entityname.tsm_12_bs>
   <entitydescription.tsm_12_bs>A round mixed with low-ignition chemical particles. It emits an intense flash upon firing to stun targets and provides temporary illumination, but contains fewer lethal pellets.</entitydescription.tsm_12_bs>
-
   <entityname.tsm_12_jx>12-Gauge Armor-Shredding Flechette Shell</entityname.tsm_12_jx>
   <entitydescription.tsm_12_jx>Loaded with high-strength sharp flechettes instead of standard pellets. While unable to fully penetrate body armor, they can completely tear and render it useless. The sharp blades also cause severe bleeding to limbs.</entitydescription.tsm_12_jx>
-
   <entityname.tsm_12_dt>12-Gauge APDS Solid Slug</entityname.tsm_12_dt>
   <entitydescription.tsm_12_dt>A single large high-strength tungsten carbide slug that spins at high velocity after firing. Even submarine hulls cannot stop this terrifying round, let alone body armor. If the slug can be recovered, it may be reclaimed at a workbench.</entitydescription.tsm_12_dt>
-
   <entityname.tsm_12_lx>12-Gauge Dragon's Breath Shell</entityname.tsm_12_lx>
   <entitydescription.tsm_12_lx>Loaded with a large amount of white phosphorus particles that ignite violently upon contact with air, setting enemies ablaze.</entitydescription.tsm_12_lx>
-
   <entityname.tsm_12_hz>12-Gauge Incendiary Mix Shell</entityname.tsm_12_hz>
   <entitydescription.tsm_12_hz>Causes deep tissue damage, with an additional small-area explosion effect.</entitydescription.tsm_12_hz>
-
   <entityname.tsm_shotgun_mag>Shotgun Magazine</entityname.tsm_shotgun_mag>
   <entitydescription.tsm_shotgun_mag>Universal magazine loaded with 10 rounds of standard shotgun shells, with optimized weight.</entitydescription.tsm_shotgun_mag>
-
   <entityname.tsm_shotgun_bs_mag>Shotgun Magazine (Flashbang)</entityname.tsm_shotgun_bs_mag>
   <entitydescription.tsm_shotgun_bs_mag>Universal magazine loaded with 10 rounds of flashbang shells, with optimized weight.</entitydescription.tsm_shotgun_bs_mag>
-
   <entityname.tsm_shotgun_lx_mag>Shotgun Magazine (Dragon's Breath)</entityname.tsm_shotgun_lx_mag>
   <entitydescription.tsm_shotgun_lx_mag>Universal magazine loaded with 10 rounds of dragon's breath shells, with optimized weight.</entitydescription.tsm_shotgun_lx_mag>
-
   <entityname.tsm_shotgun_hz_mag>Shotgun Magazine (Incendiary)</entityname.tsm_shotgun_hz_mag>
   <entitydescription.tsm_shotgun_hz_mag>Universal magazine loaded with 10 rounds of incendiary mix shells, with optimized weight.</entitydescription.tsm_shotgun_hz_mag>
-
   <entityname.tsm_shotgun_sabot_mag>Shotgun Magazine (Sabot Slug)</entityname.tsm_shotgun_sabot_mag>
   <entitydescription.tsm_shotgun_sabot_mag>A universal magazine loaded with 10 dual-wad sabot slugs, with optimized weight.</entitydescription.tsm_shotgun_sabot_mag>
-
-
   <entityname.tsm_shotgun_drum>Shotgun Drum Magazine</entityname.tsm_shotgun_drum>
   <entitydescription.tsm_shotgun_drum>The huge drum holds 20 standard shotgun shells. It is extremely bulky, and the unbalanced weight affects the user's aim.</entitydescription.tsm_shotgun_drum>
-
   <entityname.tsm_shotgun_bs_drum>Shotgun Drum Magazine (Flashbang)</entityname.tsm_shotgun_bs_drum>
   <entitydescription.tsm_shotgun_bs_drum>The huge drum holds 20 flashbang shells. It is extremely bulky, and the unbalanced weight affects the user's aim.</entitydescription.tsm_shotgun_bs_drum>
-
   <entityname.tsm_shotgun_lx_drum>Shotgun Drum Magazine (Dragon's Breath)</entityname.tsm_shotgun_lx_drum>
   <entitydescription.tsm_shotgun_lx_drum>The huge drum holds 20 dragon's breath shells. It is extremely bulky, and the unbalanced weight affects the user's aim.</entitydescription.tsm_shotgun_lx_drum>
-
   <entityname.tsm_shotgun_hz_drum>Shotgun Drum Magazine (Incendiary)</entityname.tsm_shotgun_hz_drum>
   <entitydescription.tsm_shotgun_hz_drum>The huge drum holds 20 incendiary shells. It is extremely bulky, and the unbalanced weight affects the user's aim.</entitydescription.tsm_shotgun_hz_drum>
-
   <entityname.tsm_shotgun_sabot_drum>Shotgun Drum Magazine (Sabot Slug)</entityname.tsm_shotgun_sabot_drum>
   <entitydescription.tsm_shotgun_sabot_drum>A universal magazine loaded with 20 dual-wad sabot slugs, with optimized weight.</entitydescription.tsm_shotgun_sabot_drum>
-
-
-
-
   <entityname.tsm_12_ld_box>12-Gauge Buckshot Ammunition Box</entityname.tsm_12_ld_box>
   <entitydescription.tsm_12_ld_box>32 rounds of 12-gauge buckshot.When held in hand, press the button to take out all ammunition at once</entitydescription.tsm_12_ld_box>
   <entityname.tsm_sabot_box>Sabot Slug Ammunition Box</entityname.tsm_sabot_box>
@@ -1588,25 +1514,21 @@
     WeaponDamageModifier: 0.9
     RPM: 571
     Penetration: 0%</entitydescription.tsm_pps43>
-
   <entityname.tsm_m3>‖color:50,150,50,255‖M3 "Grease Gun" Submachine Gun‖color:end‖</entityname.tsm_m3>
   <entitydescription.tsm_m3>A cheap firearm that any ordinary mechanic can cobble together with a length of pipe at a glance. It uses a ‖color:0,200,0,255‖Submachine Gun Magazine (.45 ACP)‖color:end‖. While it struggles to deal meaningful damage to armored targets, attaching a custom suppressor can muffle its report to quieter than an engine. If you want to avoid alerting the native sea creatures or drawing unwanted attention from security officers, this weapon is actually a solid choice.
     WeaponDamageModifier: 1.0
     RPM: 343
     Penetration: 0%</entitydescription.tsm_m3>
-
   <entityname.tsm_1921>‖color:50,150,50,255‖M1921 Thompson Submachine Gun‖color:end‖</entityname.tsm_1921>
   <entitydescription.tsm_1921>Gangsters? A "typewriter"? Or just another homicide waiting to happen? It can emerge from any dark corner to unleash ruthless suppressive fire. Though it lags behind the modular design philosophy of modern mainstream weapons, its exposed heavy barrel still delivers terrifying suppression. While it has been modified to be compatible with standard magazines, its crudely stamped metal components are prone to corrosion and deformation in the magazine well, making reloading a bit of a hassle. Uses a ‖color:0,200,0,255‖Submachine Gun Magazine (.45 ACP)‖color:end‖.
     WeaponDamageModifier: 1.15
     RPM: 500
     Penetration: 0%</entitydescription.tsm_1921>
-
   <entityname.tsm_171>‖color:253,250,5,255‖QCQ-171 Submachine Gun‖color:end‖</entityname.tsm_171>
   <entitydescription.tsm_171>The standard-issue submachine gun widely fielded by the TSM. Chambered for the ‖color:0,200,0,255‖9mm Submachine Gun Magazine‖color:end‖, its advanced design philosophy makes it suitable for both outpost security duties and any tactical scenario. Boasting excellent expandability and a low learning curve, it serves as the perfect first firearm for many recruits handling a gun for the very first time.
     WeaponDamageModifier: 1.2
     RPM: 545
     Penetration: 10%</entitydescription.tsm_171>
-
   <entityname.tsm_p90>‖color:2,167,252,255‖P90 Submachine Gun‖color:end‖</entityname.tsm_p90>
   <entitydescription.tsm_p90>This submachine gun boasts excellent penetration, maintaining significant effectiveness against high-grade body armor within its effective range, earning it the nickname "Body Armor Drill." Its simple and reliable operation, coupled with good shooting accuracy, make it popular among Europa's factions for its compact bullpup design and penetration power in tight submarine environments. Uses ‖color:0,200,0,255‖5.7*28mm bullets‖color:end‖.
     WeaponDamageModifier: 1.0
@@ -1793,7 +1715,6 @@
     WeaponDamageModifier: 1.0
     RPM: 71
     Penetration: 0%</entitydescription.tsm_fpss>
-
   <entityname.tsm_lm_spas12>‖color:2,167,252,255‖Franchi SPAS-12 Shotgun‖color:end‖</entityname.tsm_lm_spas12>
   <entitydescription.tsm_lm_spas12>An old, versatile shotgun that can fire both pump-action and semi-automatically. Its rate of fire is generally higher than ordinary shotguns. Few problems can't be solved with a few rounds from this weapon.
     WeaponDamageModifier (Semi-Automatic): 1.0
@@ -1802,83 +1723,63 @@
     WeaponDamageModifier (Pump-Action): 1.2
     RPM (Pump-Action): 75
     Penetration (Pump-Action): 0%</entitydescription.tsm_lm_spas12>
-
-  
-  
-
-  
-  
-
   <entityname.tsm_lm_dp12>‖color:162,26,26,255‖DP-12 Pump-Action Suppression Shotgun‖color:end‖</entityname.tsm_lm_dp12>
   <entitydescription.tsm_lm_dp12>A terrifying double-barreled beast. By the time enemies first see it, they're already blown into the wall. It grants absolute initial suppression for the team, creating space for allies to follow up. A favorite among squad vanguards and breach specialists.
     WeaponDamageModifier: 1.2
     RPM: 125
     Penetration: 5%</entitydescription.tsm_lm_dp12>
-
   <entityname.tsm_sg>‖color:2,167,252,255‖Separatists "Poacher" Double-Barreled Shotgun‖color:end‖</entityname.tsm_sg>
   <entitydescription.tsm_sg>A crudely built weapon with an enormous bore, using ‖color:0,200,0,255‖No.4 Shot‖color:end‖. Local fishermen once used it to hunt large creatures like hammerhead sharks. In the hands of outlaws, it became a fearsome anti-personnel weapon. Almost no armor can withstand two shots from it.
     WeaponDamageModifier: 1.4
     RPM: 113
     Penetration: 10%</entitydescription.tsm_sg>
-
   <entityname.tsm_lm_ks23>‖color:143,109,212,255‖KS-23 Pump-Action Suppression Shotgun‖color:end‖</entityname.tsm_lm_ks23>
   <entitydescription.tsm_lm_ks23>Uses ‖color:0,200,0,255‖No.4 Shot‖color:end‖, banned by the Europa Convention—and the gun itself is also prohibited. It boasts a terrifying 23mm caliber. If you can saw down a cannon barrel and combine three 12-gauge shells, you can make one yourself. Remember: no war has ever been changed by a humanitarian pact.
     WeaponDamageModifier: 1.0
     RPM: 125
     Penetration: 0%</entitydescription.tsm_lm_ks23>
-
   <entityname.tsm_fkj_striker4>‖color:143,109,212,255‖Separatists Striker4 "Striker" Revolver Shotgun‖color:end‖</entityname.tsm_fkj_striker4>
   <entitydescription.tsm_fkj_striker4>A massive revolver-classed as an illegal destructive weapon, using ‖color:0,200,0,255‖No.4 Shot‖color:end‖. Modified by Separatists with an enlarged bore, its huge cylinder holds 6 rounds. The design is extremely simple but outdated; the internal clock spring wears out constantly, making reloading very difficult.
     WeaponDamageModifier: 1.15
     RPM: 120
     Penetration: 10%</entitydescription.tsm_fkj_striker4>
-
   <entityname.tsm_sgshort>‖color:2,167,252,255‖Separatists Sawn-Off Double-Barreled Shotgun Pistol‖color:end‖</entityname.tsm_sgshort>
   <entitydescription.tsm_sgshort>A centuries-old improvised weapon and a trademark of pirates. Can be dual-wielded to show others this is your turf—but watch out for dislocating your wrist.</entitydescription.tsm_sgshort>
-
   <entityname.tsm_qbs>‖color:50,150,50,255‖QBS-09 Semi-Automatic Shotgun‖color:end‖</entityname.tsm_qbs>
   <entitydescription.tsm_qbs>A semi-automatic shotgun with excellent reliability and environmental adaptability. Whether in the muddy seabed or narrow stations, despite its short barrel, the chamber pressure it generates is powerful enough to sweep away enemies.
     WeaponDamageModifier: 1.1
     RPM: 109
     Penetration: 0%</entitydescription.tsm_qbs>
-
   <entityname.tsm_qba221>‖color:143,109,212,255‖TSM QBA-221 Automatic Shotgun‖color:end‖</entityname.tsm_qba221>
   <entitydescription.tsm_qba221>Uses ‖color:0,200,0,255‖Shotgun Magazine‖color:end‖. Developed by TSM on the 191 platform to counter the rising threat of bio-hostiles. This advanced automatic shotgun supports various tactical attachments and features a stable semi-auto fire mode. It was made to absolutely suppress infected targets. Officially not used against normal humans on humanitarian grounds—but exceptions always exist.
     WeaponDamageModifier: 1.15
     RPM: 128
     Penetration: 0%</entitydescription.tsm_qba221>
-
   <entityname.tsm_fkj_saiga12>‖color:2,167,252,255‖Separatists Saiga 12 Semi-Auto Shotgun‖color:end‖</entityname.tsm_fkj_saiga12>
   <entitydescription.tsm_fkj_saiga12>A battlefield bulldozer that plagues the Coalition. Uses ‖color:0,200,0,255‖Shotgun Magazine‖color:end‖. Its AK-based mechanism makes it one of the most reliable shotguns available. The downside is limited attachment support—though a modern handguard kit might be obtainable somewhere.
     WeaponDamageModifier: 1.1
     RPM: 95
     Penetration: 0%</entitydescription.tsm_fkj_saiga12>
-
   <entityname.tsm_lm_ecs12>‖color:2,167,252,255‖Coalition ECS12 Semi-Auto Shotgun‖color:end‖</entityname.tsm_lm_ecs12>
   <entitydescription.tsm_lm_ecs12>The Coalition's most common semi-automatic magazine-fed shotgun, using ‖color:0,200,0,255‖Shotgun Magazine‖color:end‖. Reissuing this rugged old model was a last resort. In escalating firefights, only high-capacity shotguns provide enough suppression. Its design is outdated and supports few attachments.
     WeaponDamageModifier: 1.0
     RPM: 107
     Penetration: 0%</entitydescription.tsm_lm_ecs12>
-
   <entityname.tsm_lm_gen12>‖color:143,109,212,255‖Coalition Gen12 "Dragonfire" Semi-Auto Shotgun‖color:end‖</entityname.tsm_lm_gen12>
   <entitydescription.tsm_lm_gen12>An advanced AR-based semi-automatic shotgun using ‖color:0,200,0,255‖Shotgun Magazine‖color:end‖. Compact and easy to use with uncompromising performance. Its modular design meets the Coalition Special Forces' diverse combat needs. A built-in suppressor greatly reduces noise to protect the user's hearing.
     WeaponDamageModifier: 1.25
     RPM: 115
     Penetration: 0%</entitydescription.tsm_lm_gen12>
-
   <entityname.tsm_fkj_origin12>‖color:143,109,212,255‖Separatists Origin12 "Origin" Semi-Auto Shotgun‖color:end‖</entityname.tsm_fkj_origin12>
   <entitydescription.tsm_fkj_origin12>Uses ‖color:0,200,0,255‖Shotgun Magazine‖color:end‖. A Separatist modular design inspired by Coalition weaponry—a battlefield bulldozer with extensive attachment support. Compact but with an extremely high rate of fire, only the strongest assault troops can wield it. The short barrel causes incomplete propellant burn, resulting in slightly lower muzzle energy.
     WeaponDamageModifier: 1.0
     RPM: 158
     Penetration: 0%</entitydescription.tsm_fkj_origin12>
-
   <entityname.tsm_fkj_aa12>‖color:162,26,26,255‖Separatists AA-12 Automatic Shotgun‖color:end‖</entityname.tsm_fkj_aa12>
   <entitydescription.tsm_fkj_aa12>A submarine-clearing powerhouse and a meat grinder in urban combat. Hold the trigger, and nothing standing in your way survives. Fed by ‖color:0,200,0,255‖Shotgun Magazine‖color:end‖.
     WeaponDamageModifier: 1.25
     RPM: 118
     Penetration: 10%</entitydescription.tsm_fkj_aa12>
-
-
   <!--三神丘-->
   <entityname.tsm_kep>‖color:255,100,100,255‖San ShenQiu‖color:end‖</entityname.tsm_kep>
   <entitydescription.tsm_kep>TSM Kinetic Penetrator
@@ -1907,19 +1808,15 @@
     Contributed by Crazy Thursday.</entitydescription.tsm_redemption>
   <entityname.tsm_redemption_RestraintBox>Redemption Energy Restraint Box</entityname.tsm_redemption_RestraintBox>
   <entitydescription.tsm_redemption_RestraintBox>Energy is restrained in this small box using [classified] methods. When paired with a specific emitter, the box can effectively unleash the energy's potential.</entitydescription.tsm_redemption_RestraintBox>
-
-
   <npctitle.rapidreaction_gcz>Rapid Reaction Force - Observer</npctitle.rapidreaction_gcz>
   <npctitle.rapidreaction_qmx>Rapid Reaction Force - Morning Star</npctitle.rapidreaction_qmx>
   <npctitle.rapidreaction_tsx>Rapid Reaction Force - Jupiter</npctitle.rapidreaction_tsx>
   <npctitle.rapidreaction_zx>Rapid Reaction Force - Saturn</npctitle.rapidreaction_zx>
-
   <npctitle.beowulf_he>Beowulf Squadron - Dormant</npctitle.beowulf_he>
   <npctitle.beowulf_qi>Beowulf Squadron - Assault</npctitle.beowulf_qi>
   <npctitle.beowulf_cheng>Beowulf Squadron - Firepower</npctitle.beowulf_cheng>
   <npctitle.beowulf_zhuan>Beowulf Squadron - Breacher</npctitle.beowulf_zhuan>
   <npctitle.beowulf_zhong>Beowulf Squadron - Demolition</npctitle.beowulf_zhong>
-
   <npctitle.separatists_leader>Captain</npctitle.separatists_leader>
   <npctitle.separatists>Soldier</npctitle.separatists>
   <npctitle.separatists_e>Soldier</npctitle.separatists_e>
@@ -1927,27 +1824,22 @@
   <npctitle.coalition_leader_e>Captain</npctitle.coalition_leader_e>
   <npctitle.coalition>Soldier</npctitle.coalition>
   <npctitle.coalition_e>Soldier</npctitle.coalition_e>
-
   <npctitle.Anonymous_jsb>Juggernaut</npctitle.Anonymous_jsb>
   <npctitle.Anonymous_py>Spewer</npctitle.Anonymous_py>
   <npctitle.Anonymous_txz>Raider</npctitle.Anonymous_txz>
   <npctitle.Anonymous_xx>Uproar</npctitle.Anonymous_xx>
-
   <npctitle.crosstalk_leader>Water Ghost</npctitle.crosstalk_leader>
   <npctitle.crosstalk>Soldier</npctitle.crosstalk>
-
   <npctitle.occupation_leader>Occupation Force - Tactical Knife</npctitle.occupation_leader>
   <npctitle.occupation_bp>Occupation Force - Demolition</npctitle.occupation_bp>
   <npctitle.occupation_qx>Occupation Force - Assault</npctitle.occupation_qx>
   <npctitle.occupation_pz>Occupation Force - Breacher</npctitle.occupation_pz>
   <npctitle.occupation_tj>Occupation Force - Raid</npctitle.occupation_tj>
   <npctitle.qjbd_jj>"Forward" Unit</npctitle.qjbd_jj>
-
   <npctitle.tsm_hiredgun>Mercenary Security Officer</npctitle.tsm_hiredgun>
   <npctitle.tsm_hiredgun_med>Mercenary Medic</npctitle.tsm_hiredgun_med>
   <npctitle.tsm_hiredgun_hard>Elite Mercenary Security Officer</npctitle.tsm_hiredgun_hard>
   <npctitle.tsm_hiredgun_fire>Mercenary Gunner</npctitle.tsm_hiredgun_fire>
-
   <npctitle.yehuo_xt>Wildfire - Howling Iron</npctitle.yehuo_xt>
   <npctitle.yehuo_f>Wildfire - Boning Knife</npctitle.yehuo_f>
   <npctitle.yehuo_h>Wildfire - Demolition</npctitle.yehuo_h>
@@ -1957,14 +1849,12 @@
   <npctitle.warhammer_f>Warhammer Squadron</npctitle.warhammer_f>
   <npctitle.warhammer_l>Warhammer Squadron</npctitle.warhammer_l>
   <npctitle.warhammer_h>Warhammer Squadron</npctitle.warhammer_h>
-
   <npctitle.tsm_advanced>Advanced Operations Department - Nest Squadron</npctitle.tsm_advanced>
   <npctitle.tsm_soldier_bg>Advanced Operations Department - Tritium</npctitle.tsm_soldier_bg>
   <npctitle.tsm_soldier_hl>Advanced Operations Department - Firepower</npctitle.tsm_soldier_hl>
   <npctitle.tsm_soldier_tp>Advanced Operations Department - Breacher</npctitle.tsm_soldier_tp>
   <npctitle.tsm_soldier_ss>Advanced Operations Department - Marksman</npctitle.tsm_soldier_ss>
   <npctitle.tsm_soldier>Advanced Operations Department - Soldier</npctitle.tsm_soldier>
-
   <npctitle.tsm_military_advisers>Feline Advisers</npctitle.tsm_military_advisers>
   <npctitle.tsm_advisers_ab>TSM Retinue Security</npctitle.tsm_advisers_ab>
   <npctitle.tsm_advisers_bg>TSM Retinue Security - Tritium</npctitle.tsm_advisers_bg>
@@ -1987,7 +1877,6 @@
   <npctitle.gunner_Passive>Gunner</npctitle.gunner_Passive>
   <npctitle.gunner_Patrol>Gunner</npctitle.gunner_Patrol>
   <npctitle.gunner_solomon>Solomon</npctitle.gunner_solomon>
-
   <!--定制-->
   <charactername.coalition_themohavemailman>莫哈维邮差</charactername.coalition_themohavemailman>
   <charactername.separatists_rbq>RBQ</charactername.separatists_rbq>
@@ -2025,8 +1914,6 @@
   <charactername.tsm_hiredgun_kybszc>跨越悲伤之城</charactername.tsm_hiredgun_kybszc>
   <charactername.Anonymous_xuefeng>雪风会保护大家的</charactername.Anonymous_xuefeng>
   <charactername.Anonymous_geguji>鸽咕鸡</charactername.Anonymous_geguji>
-
-
   <tsm_combat_tsm_event.1>Cat Consultant calling TSM, T-31-s emergency! T-31-s emergency! Requesting reinforcements</tsm_combat_tsm_event.1>
   <tsm_combat_tsm_event.2>Hold on, Advisor. The Chief Instructor has sent us to bring you all home</tsm_combat_tsm_event.2>
   <tsm_combat_occupation_event.1>The situation is not good. The nearby rapid response forces are moving towards this station. We need to speed up</tsm_combat_occupation_event.1>
@@ -2036,7 +1923,6 @@
   <tsm_darkstormynight.2>It doesn't seem like a good omen. Today is not a good day to die</tsm_darkstormynight.2>
   <tsm_darkstormynight.3>It's time for a real gunfight</tsm_darkstormynight.3>
   <tsm_combat_adventists_event_tsm.1>T.S.M Site 2 Raiding Squad: Arrived at the designated position, beginning the assault.\n\nAdventist Leader: What fools, daring to come to us. Bring out our modified machines!</tsm_combat_adventists_event_tsm.1>
-
   <!--任务-->
   <missionname.tsm_combat_qrf>Parting the Clouds</missionname.tsm_combat_qrf>
   <missiondescription.tsm_combat_qrf>The Coalition's Rapid Response Force is deploying at this abandoned site, preparing to raid a nearby hostile site. However, the nearby sites will not sit idly by. This is your moment to earn glory. Clear out all the rapid response forces and destroy the reactor!</missiondescription.tsm_combat_qrf>
@@ -2161,7 +2047,5 @@
   <tsm_escort_lm>Open fire, eliminate these basters</tsm_escort_lm>
   <tsm.hd.mc>Merry Christmas</tsm.hd.mc>
   <tsm.hd.mc1>This gift is for all the captains still fighting.</tsm.hd.mc1>
-
   <pump_action>pump-action</pump_action>
-
 </infotexts>

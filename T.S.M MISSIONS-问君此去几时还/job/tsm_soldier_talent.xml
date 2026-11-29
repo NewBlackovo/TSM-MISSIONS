@@ -1,948 +1,945 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Talents>
-    <!--日暮山作战部-->
-    <Talent identifier="tsm_sunset">
-        <Description tag="talentdescription.tsm_sunset" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="18,9,373,372" />
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGivePermanentStat statidentifier="weapon" stattype="IncreaseFabricationQuality" value="1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnGainMissionExperience">
-            <Conditions>
-                <AbilityConditionMission missiontype="Escort，Cargo" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyValue multiplyvalue="1.3" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnCrewGainMissionReputation">
-            <Conditions>
-                <AbilityConditionMission missiontype="Escort，Cargo" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyValue multiplyvalue="1.5" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_medicaltrainee">
-        <Description tag="talentdescription.tsm_medicaltrainee" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="410,9,373,372" />
-        <AbilityGroupEffect abilityeffecttype="OnGainSkillPoint">
-            <Conditions>
-                <AbilityConditionSkill skillidentifier="weapons" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityGainSimultaneousSkill skillidentifier="medical" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveFlag flagtype="MoveNormallyWhileDragging" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_versatile">
-        <Description tag="talentdescription.tsm_versatile" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,9,373,372" />
-        <AbilityGroupInterval interval="0.9">
-            <Abilities>
-                <CharacterAbilityModifyStatToSkill stattype="HelmSkillBonus" maxvalue="10" skillidentifier="weapons" />
-                <CharacterAbilityModifyStatToSkill stattype="MechanicalSkillBonus" maxvalue="10" skillidentifier="weapons" />
-                <CharacterAbilityModifyStatToSkill stattype="ElectricalSkillBonus" maxvalue="10" skillidentifier="weapons" />
-                <CharacterAbilityModifyStatToSkill stattype="MedicalSkillBonus" maxvalue="10" skillidentifier="weapons" />
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
-    <Talent identifier="tsm_dreadambusher">
-        <Description tag="talentdescription.tsm_dreadambusher" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,810,373,373" />
-        <AbilityGroupInterval interval="1">
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" multiplyafflictionsbymaxvitality="true" disabledeltatime="true">
-                            <Affliction identifier="sharpshooter" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionHasAffliction afflictionidentifier="sharpshooter" minimumpercentage="0.33" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.10" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionHasAffliction afflictionidentifier="sharpshooter" minimumpercentage="0.66" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.10" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionHasAffliction afflictionidentifier="sharpshooter" minimumpercentage="0.99" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.10" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnUseRangedWeapon">
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <!-- small delay so we don't remove the affliction before the attack is applied -->
-                        <StatusEffect type="OnAbility" target="This" delay="0.05" stackable="false" disabledeltatime="true">
-                            <ReduceAffliction identifier="sharpshooter" strength="15" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveStat stattype="MaximumHealthMultiplier" value="-0.05" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveStat stattype="WeaponsSkillBonus" value="5" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AddedRecipe itemidentifier="tsm_gravitythrower" />
-        <AddedRecipe itemidentifier="tsm_gtp_suit" />
-    </Talent>
-    <Talent identifier="tsm_unbreakable">
-        <Description tag="talentdescription.tsm_unbreakable" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,409,373,373" />
-        <AbilityGroupInterval interval="0.9">
-            <Conditions>
-                <AbilityConditionAllyNearby truthywhen="OneCharacterMatches" distance="600" />
-                <AbilityConditionInHull />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="unbreakable" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
-    <Talent identifier="tsm_lonefixer">
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,409,373,373" />
-        <Description tag="talentdescription.tsm_lonefixer" />
-        <AbilityGroupInterval interval="0.9">
-            <Conditions>
-                <AbilityConditionAllyNearby distance="1500" truthywhen="NoCharacterMatches" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="lonefixer" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
-    <Talent identifier="tsm_survivor">
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,409,373,373" />
-        <Description tag="talentdescription.tsm_survivor" />
-        <AbilityGroupInterval interval="0.9">
-            <Conditions>
-                <AbilityConditionAboveVitality invert="true" vitalitypercentage="0.5" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="survivorspeedboost" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="OnAnyMissionCompleted">
-            <Conditions>
-                <AbilityConditionNoCrewDied assistantsdontcount="false" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffectsToAllies requiresalive="true" allowself="true">
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
-                            <Affliction identifier="survivorheal" amount="5" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffectsToAllies>
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_kizuna">
-        <Description tag="talentdescription.tsm_kizuna" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,12,373,373" />
-        <AbilityGroupInterval interval="0.9">
-            <Conditions>
-                <AbilityConditionNoCrewDied invert="true" />
-                <AbilityConditionHasPermanentStat statidentifier="kizuna_activated" min="1" invert="true" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
-                            <Affliction identifier="kizuna" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-                <CharacterAbilityGivePermanentStat statidentifier="kizuna_activated" value="1" />
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="OnRoundEnd">
-            <Conditions>
-                <AbilityConditionHasPermanentStat statidentifier="kizuna_activated" min="1" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityResetPermanentStat statidentifier="kizuna_activated" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_fabricate">
-        <Description tag="talentdescription.tsm_fabricate" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,810,373,373" />
-        <AbilityGroupInterval interval="0.9">
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="tsmfabricate" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
-    <Talent identifier="tsm_holdtheline">
-        <Description tag="talentdescription.tsm_holdtheline" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,409,373,373" />
-        <AbilityGroupInterval interval="0.9">
-            <Conditions>
-                <AbilityConditionIsAiming />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="holdtheline" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
-            <Abilities>
-                <CharacterAbilityModifyAffliction afflictionidentifiers="stun" addedmultiplier="0.05" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <!--先进作战部-->
-    <Talent identifier="tsm_advanced">
-        <Description tag="talentdescription.tsm_advanced" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="813,810,373,373" />
-        <AbilityGroupInterval>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character">
-                            <ReduceAffliction identifier="bleeding" strength="0.5" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="OnGainMissionExperience">
-            <Conditions>
-                <AbilityConditionMission missiontype="Pirate,AbandonedOutpost" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyValue multiplyvalue="1.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnCrewGainMissionReputation">
-            <Conditions>
-                <AbilityConditionMission missiontype="Pirate,AbandonedOutpost" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyValue multiplyvalue="1.05" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_cornered">
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,1203,373,373" />
-        <Description tag="talentdescription.tsm_cornered" />
-        <AbilityGroupInterval interval="0.9">
-            <Conditions>
-                <AbilityConditionAllyNearby distance="500" truthywhen="NoCharacterMatches" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="cornered" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
-    <Talent identifier="tsm_advancedwarfare">
-        <Description tag="talentdescription.tsm_advancedwarfare" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,810,373,373" />
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveStat stattype="WeaponsSkillBonus" value="15" />
-                <CharacterAbilityGiveStat stattype="WeaponsSkillGainSpeed" value="0.3" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_endured">
-        <Description tag="talentdescription.tsm_endured" />
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="408,4,382,380" />
-        <AbilityGroupInterval interval="0.9">
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="endured" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="OnAttackedResult">
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="This" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="endured" amount="-10.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_weaknessanalysis">
-        <Description tag="talentdescription.tsm_weaknessanalysis" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,1203,373,373" />
-        <AbilityGroupInterval interval="0.9">
-            <Conditions>
-                <AbilityConditionIsAiming />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="weaknessanalysis" amount="2.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionHasAffliction afflictionidentifier="weaknessanalysis" minimumpercentage="0.5" />
-                <AbilityConditionAttackData tags="tsmrifleammo" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="UseTarget">
-                            <Affliction identifier="tsm_armorbreak_jz" strength="1" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_newammo">
-        <Description tag="talentdescription.tsm_newammo" />
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="20,4,380,380" />
-        <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
-            <Abilities>
-                <CharacterAbilityModifyAffliction afflictionidentifiers="triton_7L" addedmultiplier="0.15" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupInterval interval="0.9">
-            <Conditions></Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
-                            <Affliction identifier="tritonresist" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
-    <Talent identifier="tsm_burnitall">
-        <Description tag="talentdescription.tsm_burnitall" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1203,1203,373,373" />
-        <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
-            <Abilities>
-                <CharacterAbilityModifyAffliction afflictionidentifiers="burn" addedmultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AddedRecipe itemidentifier="tsm_rsmagazine" />
-        <AddedRecipe itemidentifier="tsm_grenade_fire" />
-    </Talent>
-    <Talent identifier="tsm_guerilla">
-        <Description tag="talentdescription.tsm_guerilla" />
-        <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,1203,373,373" />
-
-        <AbilityGroupInterval interval="0.9">
-            <Conditions>
-                <AbilityConditionIsAiming />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="guerilla" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
-            <Abilities>
-                <CharacterAbilityModifyAffliction afflictiontype="stun" addedmultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_silentassault">
-        <Icon texture="Content/UI/TalentsIcons2.png" sheetindex="5,4" sheetelementsize="128,128" />
-        <Description tag="talentdescription.tsm_silentassault" />
-        <AbilityGroupInterval interval="1">
-            <Conditions>
-                <AbilityConditionHasAffliction afflictionidentifier="tsm_silence_buff" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="silentassault" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupInterval interval="1">
-            <Conditions>
-                <AbilityConditionHasAffliction afflictionidentifier="tsm_barrel_silencers_buff" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="silentassault" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionHasAffliction afflictionidentifier="silentassault" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.07" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_tripleaxel">
-        <Description tag="talentdescription.tsm_tripleaxel" />
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1199,4,381,380" />
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="UseTarget" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="tripleaxel_mark" strength="1" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionCharacter>
-                    <Conditional speciesname="eq human" />
-                    <Conditional tripleaxel_mark="eq 3" />
-                </AbilityConditionCharacter>
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.15" />
-                <CharacterAbilityModifyAttackData addedpenetration="0.10" />
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <!-- small delay so we don't remove the affliction before the attack is applied -->
-                        <StatusEffect type="OnAbility" target="UseTarget" delay="0.05" stackable="false" disabledeltatime="true">
-                            <ReduceAffliction identifier="tripleaxel_mark" strength="3" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionCharacter>
-                    <Conditional speciesname="eq human" />
-                    <Conditional tripleaxel_mark="eq 3" />
-                    <Conditional tsm_armorbreak_jz="gte 40" />
-                </AbilityConditionCharacter>
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.15" />
-                <CharacterAbilityModifyAttackData addedpenetration="0.10" />
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <!-- small delay so we don't remove the affliction before the attack is applied -->
-                        <StatusEffect type="OnAbility" target="UseTarget" delay="0.05" stackable="false" disabledeltatime="true">
-                            <ReduceAffliction identifier="tripleaxel_mark" strength="3" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveStat stattype="WeaponsSkillBonus" value="5" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveStat stattype="MaximumHealthMultiplier" value="-0.05" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <!--九州作战部-->
-    <Talent identifier="tsm_jiuzhou">
-        <Description tag="talentdescription.tsm_jiuzhou" />
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="17,401,381,380" />
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveStat stattype="SwimmingSpeed" value="0.15" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnGainMissionExperience">
-            <Conditions>
-                <AbilityConditionMission missiontype="Monster,Nest" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyValue multiplyvalue="1.3" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnCrewGainMissionReputation">
-            <Conditions>
-                <AbilityConditionMission missiontype="Monster,Nest" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyValue multiplyvalue="1.5" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_hunter">
-        <Description tag="talentdescription.tsm_hunter" />
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="411,400,381,380" />
-        <AbilityGroupEffect abilityeffecttype="OnKillCharacter">
-            <Conditions>
-                <AbilityConditionCharacter targettypes="Enemy" />
-                <AbilityConditionHasPermanentStat statidentifier="hunterkills" min="16" invert="true" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityGiveMoney amount="50" />
-                <CharacterAbilityGivePermanentStat statidentifier="hunterkills" value="1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnRoundEnd">
-            <Conditions>
-                <AbilityConditionHasPermanentStat statidentifier="hunterkills" min="1" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityResetPermanentStat statidentifier="hunterkills" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_aquaspectre">
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="17,798,381,380" />
-        <Description tag="talentdescription.tsm_aquaspectre" />
-        <AbilityGroupInterval interval="1">
-            <Conditions>
-                <AbilityConditionInWater />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="aquaspectre" amount="2.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
-    <Talent identifier="tsm_bloodletting">
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="411,795,381,380" />
-        <Description tag="talentdescription.tsm_bloodletting" />
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionCharacter targettype="Monster">
-                    <Conditional InWater="true" />
-                </AbilityConditionCharacter>
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="UseTarget" disabledeltatime="true">
-                            <Affliction identifier="bloodletting" strength="1" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_battlecommand">
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="802,795,381,380" />
-        <Description tag="talentdescription.tsm_battlecommand" />
-        <AbilityGroupInterval interval="0.9">
-            <Abilities>
-                <CharacterAbilityModifyStatToSkill stattype="HelmSkillBonus" maxvalue="30" skillidentifier="weapons" />
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupInterval interval="0.9">
-            <Abilities>
-                <CharacterAbilityApplyStatusEffectsToLastOrderedCharacter>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
-                            <Affliction identifier="assistattack" amount="1.0" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffectsToLastOrderedCharacter>
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
-    <Talent identifier="tsm_suppression">
-        <Description tag="talentdescription.tsm_suppression" />
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1196,795,381,380" />
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveStat stattype="TurretAttackSpeed" value="0.1" />
-                <CharacterAbilityGiveStat stattype="TurretPowerCostReduction" value="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionCharacter>
-                    <Conditional speciesname="neq human" />
-                </AbilityConditionCharacter>
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.05" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_scavenging">
-        <Description tag="talentdescription.tsm_scavenging" />
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="800,402,382,380" />
-        <AbilityGroupEffect abilityeffecttype="OnOpenItemContainer">
-            <Conditions>
-                <AbilityConditionItemInSubmarine submarinetype="Wreck" />
-                <AbilityConditionItem tags="container" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilitySpawnItemsToContainer randomchance="0.1" oncepercontainer="true">
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="UseTarget">
-                            <SpawnItem identifiers="skillbooksubmarinewarfare" spawnposition="ThisInventory" spawnifcantbecontained="false" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilitySpawnItemsToContainer>
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_bonvoyage">
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1197,400,381,380" />
-        <Description tag="talentdescription.tsm_bonvoyage" />
-        <AbilityGroupEffect abilityeffecttype="OnAnyMissionCompleted">
-            <Conditions>
-                <AbilityConditionNoCrewDied assistantsdontcount="false" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
-                            <GiveSkill skillidentifier="weapons" amount="2" triggertalents="false" />
-                            <GiveSkill skillidentifier="helm" amount="2" triggertalents="false" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-                <CharacterAbilityApplyStatusEffectsToAllies requiresalive="true" allowself="false">
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
-                            <GiveSkill skillidentifier="weapons" amount="1" triggertalents="false" />
-                            <GiveSkill skillidentifier="helm" amount="1" triggertalents="false" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffectsToAllies>
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_endlesshunting">
-        <Description tag="talentdescription.tsm_endlesshunting" />
-        <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="19,1196,380,380" />
-        <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
-            <Conditions>
-                <AbilityConditionCharacter targettype="Monster">
-                    <Conditional HealthPercentage="gt 50" />
-                </AbilityConditionCharacter>
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAffliction afflictionidentifiers="gunshotwound" addedmultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
-            <Conditions>
-                <AbilityConditionHasSkill skillidentifier="weapons" minvalue="80" />
-                <AbilityConditionCharacter targettype="Monster">
-                    <Conditional HealthPercentage="gt 50" />
-                </AbilityConditionCharacter>
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAffliction afflictionidentifiers="gunshotwound" addedmultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
-            <Conditions>
-                <AbilityConditionHasSkill skillidentifier="weapons" minvalue="100" />
-                <AbilityConditionCharacter targettype="Monster">
-                    <Conditional HealthPercentage="gt 50" />
-                </AbilityConditionCharacter>
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAffliction afflictionidentifiers="gunshotwound" addedmultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveStat stattype="WeaponsSkillBonus" value="5" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveStat stattype="MaximumHealthMultiplier" value="-0.05" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <!--原版毕业天赋-->
-    <Talent identifier="tsm_biye">
-        <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="609,18,116,120" />
-        <Description tag="talentdescription.tsm_biye" />
-    </Talent>
-    <Talent identifier="tsm_soldier_specops">
-        <Icon texture="Content/UI/TalentsIcons2.png" sheetindex="5,0" sheetelementsize="128,128" />
-        <Description tag="talentdescription.tsm_soldier_specops" />
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionAttackData weapontype="Turret" invert="true" />
-                <AbilityConditionCharacter targettype="Enemy">
-                    <Conditional WasFullHealth="true" />
-                </AbilityConditionCharacter>
-                <AbilityConditionHasLevel minlevel="13" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveTalentPoints amount="1" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_soldier_implacable">
-        <Description tag="talentdescription.tsm_soldier_implacable" />
-        <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="2,3" sheetelementsize="128,128" />
-        <AbilityGroupInterval maxtriggercount="1">
-            <Conditions>
-                <AbilityConditionAboveVitality invert="true" vitalitypercentage="0" />
-                <AbilityConditionHasLevel minlevel="13" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" multiplyafflictionsbymaxvitality="true" disabledeltatime="true">
-                            <Affliction identifier="implacable" amount="15.0" />
-                        </StatusEffect>
-                        <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
-                            <Affliction identifier="tsm_implacable_triggered" amount="1" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveTalentPoints amount="1" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <Talent identifier="tsm_soldier_warlord">
-        <Description tag="talentdescription.tsm_soldier_warlord" />
-        <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="3,4" sheetelementsize="128,128" />
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionAttackData weapontype="handheldranged" />
-                <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="1" />
-                <AbilityConditionHasLevel minlevel="13" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionAttackData weapontype="handheldranged" />
-                <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="2" />
-                <AbilityConditionHasLevel minlevel="13" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionAttackData weapontype="handheldranged" />
-                <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="3" />
-                <AbilityConditionHasLevel minlevel="13" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionAttackData weapontype="handheldranged" />
-                <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="4" />
-                <AbilityConditionHasLevel minlevel="13" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="OnAttack">
-            <Conditions>
-                <AbilityConditionAttackData weapontype="handheldranged" />
-                <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="5" />
-                <AbilityConditionHasLevel minlevel="13" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
-            </Abilities>
-        </AbilityGroupEffect>
-        <AbilityGroupEffect abilityeffecttype="None">
-            <Abilities>
-                <CharacterAbilityGiveTalentPoints amount="1" />
-            </Abilities>
-        </AbilityGroupEffect>
-    </Talent>
-    <!--士兵毕业天赋-->
-    <Talent identifier="tsm_onboarding">
-        <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="25,711,140,173" />
-        <Description tag="talentdescription.tsm_onboarding" />
-    </Talent>
-    <Talent identifier="tsm_weaponmaster">
-        <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="455,592,204,299" />
-        <Description tag="talentdescription.tsm_weaponmaster" />
-
-        <!-- 机枪：散布 -40%，射速 +5% -->
-        <AbilityGroupInterval interval="1.0">
-            <Conditions>
-                <AbilityConditionHasLevel minlevel="16" />
-                <AbilityConditionHasItem tags="wm_machinegun" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyStat stattype="RangedSpreadReduction" value="0.15" />
-                <CharacterAbilityModifyStat stattype="MovementSpeed" value="0.05" />
-            </Abilities>
-        </AbilityGroupInterval>
-
-        <!-- 近战武器：近战伤害 +20%，攻击速度 +20% -->
-        <AbilityGroupInterval interval="1.0">
-            <Conditions>
-                <AbilityConditionHasLevel minlevel="16" />
-                <AbilityConditionHasItem tags="wm_melee" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityModifyStat stattype="MeleeAttackMultiplier" value="0.20" />
-                <CharacterAbilityModifyStat stattype="MeleeAttackSpeed" value="0.20" />
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
-    <Talent identifier="tsm_ammosaver">
-        <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="214,592,208,292" />
-        <Description tag="talentdescription.tsm_ammosaver" />
-    </Talent>
-    <Talent identifier="tsm_unyielding">
-        <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="693,595,206,286" />
-        <Description tag="talentdescription.tsm_unyielding" />
-        <!-- 没有破釜沉舟：第一次倒地就触发 -->
-        <AbilityGroupInterval maxtriggercount="1">
-            <Conditions>
-                <AbilityConditionAboveVitality invert="true" vitalitypercentage="0" />
-                <AbilityConditionHasLevel minlevel="13" />
-                <AbilityConditionHasTalent identifier="tsm_soldier_implacable" invert="true" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" multiplyafflictionsbymaxvitality="true" disabledeltatime="true">
-                            <Affliction identifier="tsm_unyielding_down" amount="1" />
-                            <ReduceAffliction type="poison" strength="1000" />
-                            <ReduceAffliction identifier="stun" strength="1000" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-        <!-- 有破釜沉舟：第一次倒地先触发破釜沉舟，第二次倒地才触发本天赋 -->
-        <AbilityGroupInterval maxtriggercount="1">
-            <Conditions>
-                <AbilityConditionAboveVitality invert="true" vitalitypercentage="0" />
-                <AbilityConditionHasLevel minlevel="13" />
-                <AbilityConditionHasTalent identifier="tsm_soldier_implacable" />
-                <AbilityConditionHasAffliction afflictionidentifier="tsm_implacable_triggered" />
-                <AbilityConditionHasAffliction afflictionidentifier="implacable" invert="true" />
-            </Conditions>
-            <Abilities>
-                <CharacterAbilityApplyStatusEffects>
-                    <StatusEffects>
-                        <StatusEffect type="OnAbility" target="Character" multiplyafflictionsbymaxvitality="true" disabledeltatime="true">
-                            <Affliction identifier="tsm_unyielding_down" amount="1" />
-                            <ReduceAffliction type="poison" strength="1000" />
-                            <ReduceAffliction identifier="stun" strength="1000" />
-                        </StatusEffect>
-                    </StatusEffects>
-                </CharacterAbilityApplyStatusEffects>
-            </Abilities>
-        </AbilityGroupInterval>
-    </Talent>
+  <!--日暮山作战部-->
+  <Talent identifier="tsm_sunset">
+    <Description tag="talentdescription.tsm_sunset" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="18,9,373,372" />
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGivePermanentStat statidentifier="weapon" stattype="IncreaseFabricationQuality" value="1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnGainMissionExperience">
+      <Conditions>
+        <AbilityConditionMission missiontype="Escort，Cargo" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyValue multiplyvalue="1.3" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnCrewGainMissionReputation">
+      <Conditions>
+        <AbilityConditionMission missiontype="Escort，Cargo" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyValue multiplyvalue="1.5" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_medicaltrainee">
+    <Description tag="talentdescription.tsm_medicaltrainee" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="410,9,373,372" />
+    <AbilityGroupEffect abilityeffecttype="OnGainSkillPoint">
+      <Conditions>
+        <AbilityConditionSkill skillidentifier="weapons" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityGainSimultaneousSkill skillidentifier="medical" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveFlag flagtype="MoveNormallyWhileDragging" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_versatile">
+    <Description tag="talentdescription.tsm_versatile" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,9,373,372" />
+    <AbilityGroupInterval interval="0.9">
+      <Abilities>
+        <CharacterAbilityModifyStatToSkill stattype="HelmSkillBonus" maxvalue="10" skillidentifier="weapons" />
+        <CharacterAbilityModifyStatToSkill stattype="MechanicalSkillBonus" maxvalue="10" skillidentifier="weapons" />
+        <CharacterAbilityModifyStatToSkill stattype="ElectricalSkillBonus" maxvalue="10" skillidentifier="weapons" />
+        <CharacterAbilityModifyStatToSkill stattype="MedicalSkillBonus" maxvalue="10" skillidentifier="weapons" />
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
+  <Talent identifier="tsm_dreadambusher">
+    <Description tag="talentdescription.tsm_dreadambusher" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,810,373,373" />
+    <AbilityGroupInterval interval="1">
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" multiplyafflictionsbymaxvitality="true" disabledeltatime="true">
+              <Affliction identifier="sharpshooter" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionHasAffliction afflictionidentifier="sharpshooter" minimumpercentage="0.33" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.10" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionHasAffliction afflictionidentifier="sharpshooter" minimumpercentage="0.66" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.10" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionHasAffliction afflictionidentifier="sharpshooter" minimumpercentage="0.99" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.10" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnUseRangedWeapon">
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <!-- small delay so we don't remove the affliction before the attack is applied -->
+            <StatusEffect type="OnAbility" target="This" delay="0.05" stackable="false" disabledeltatime="true">
+              <ReduceAffliction identifier="sharpshooter" strength="15" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveStat stattype="MaximumHealthMultiplier" value="-0.05" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveStat stattype="WeaponsSkillBonus" value="5" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AddedRecipe itemidentifier="tsm_gravitythrower" />
+    <AddedRecipe itemidentifier="tsm_gtp_suit" />
+  </Talent>
+  <Talent identifier="tsm_unbreakable">
+    <Description tag="talentdescription.tsm_unbreakable" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,409,373,373" />
+    <AbilityGroupInterval interval="0.9">
+      <Conditions>
+        <AbilityConditionAllyNearby truthywhen="OneCharacterMatches" distance="600" />
+        <AbilityConditionInHull />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="unbreakable" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
+  <Talent identifier="tsm_lonefixer">
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,409,373,373" />
+    <Description tag="talentdescription.tsm_lonefixer" />
+    <AbilityGroupInterval interval="0.9">
+      <Conditions>
+        <AbilityConditionAllyNearby distance="1500" truthywhen="NoCharacterMatches" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="lonefixer" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
+  <Talent identifier="tsm_survivor">
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,409,373,373" />
+    <Description tag="talentdescription.tsm_survivor" />
+    <AbilityGroupInterval interval="0.9">
+      <Conditions>
+        <AbilityConditionAboveVitality invert="true" vitalitypercentage="0.5" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="survivorspeedboost" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="OnAnyMissionCompleted">
+      <Conditions>
+        <AbilityConditionNoCrewDied assistantsdontcount="false" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffectsToAllies requiresalive="true" allowself="true">
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
+              <Affliction identifier="survivorheal" amount="5" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffectsToAllies>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_kizuna">
+    <Description tag="talentdescription.tsm_kizuna" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,12,373,373" />
+    <AbilityGroupInterval interval="0.9">
+      <Conditions>
+        <AbilityConditionNoCrewDied invert="true" />
+        <AbilityConditionHasPermanentStat statidentifier="kizuna_activated" min="1" invert="true" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
+              <Affliction identifier="kizuna" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+        <CharacterAbilityGivePermanentStat statidentifier="kizuna_activated" value="1" />
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="OnRoundEnd">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="kizuna_activated" min="1" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityResetPermanentStat statidentifier="kizuna_activated" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_fabricate">
+    <Description tag="talentdescription.tsm_fabricate" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,810,373,373" />
+    <AbilityGroupInterval interval="0.9">
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="tsmfabricate" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
+  <Talent identifier="tsm_holdtheline">
+    <Description tag="talentdescription.tsm_holdtheline" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,409,373,373" />
+    <AbilityGroupInterval interval="0.9">
+      <Conditions>
+        <AbilityConditionIsAiming />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="holdtheline" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
+      <Abilities>
+        <CharacterAbilityModifyAffliction afflictionidentifiers="stun" addedmultiplier="0.05" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <!--先进作战部-->
+  <Talent identifier="tsm_advanced">
+    <Description tag="talentdescription.tsm_advanced" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="813,810,373,373" />
+    <AbilityGroupInterval>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character">
+              <ReduceAffliction identifier="bleeding" strength="0.5" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="OnGainMissionExperience">
+      <Conditions>
+        <AbilityConditionMission missiontype="Pirate,AbandonedOutpost" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyValue multiplyvalue="1.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnCrewGainMissionReputation">
+      <Conditions>
+        <AbilityConditionMission missiontype="Pirate,AbandonedOutpost" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyValue multiplyvalue="1.05" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_cornered">
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,1203,373,373" />
+    <Description tag="talentdescription.tsm_cornered" />
+    <AbilityGroupInterval interval="0.9">
+      <Conditions>
+        <AbilityConditionAllyNearby distance="500" truthywhen="NoCharacterMatches" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="cornered" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
+  <Talent identifier="tsm_advancedwarfare">
+    <Description tag="talentdescription.tsm_advancedwarfare" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,810,373,373" />
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveStat stattype="WeaponsSkillBonus" value="15" />
+        <CharacterAbilityGiveStat stattype="WeaponsSkillGainSpeed" value="0.3" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_endured">
+    <Description tag="talentdescription.tsm_endured" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="408,4,382,380" />
+    <AbilityGroupInterval interval="0.9">
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="endured" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="OnAttackedResult">
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="This" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="endured" amount="-10.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_weaknessanalysis">
+    <Description tag="talentdescription.tsm_weaknessanalysis" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,1203,373,373" />
+    <AbilityGroupInterval interval="0.9">
+      <Conditions>
+        <AbilityConditionIsAiming />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="weaknessanalysis" amount="2.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionHasAffliction afflictionidentifier="weaknessanalysis" minimumpercentage="0.5" />
+        <AbilityConditionAttackData tags="tsmrifleammo" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="UseTarget">
+              <Affliction identifier="tsm_armorbreak_jz" strength="1" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_newammo">
+    <Description tag="talentdescription.tsm_newammo" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="20,4,380,380" />
+    <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
+      <Abilities>
+        <CharacterAbilityModifyAffliction afflictionidentifiers="triton_7L" addedmultiplier="0.15" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupInterval interval="0.9">
+      <Conditions></Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
+              <Affliction identifier="tritonresist" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
+  <Talent identifier="tsm_burnitall">
+    <Description tag="talentdescription.tsm_burnitall" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1203,1203,373,373" />
+    <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
+      <Abilities>
+        <CharacterAbilityModifyAffliction afflictionidentifiers="burn" addedmultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AddedRecipe itemidentifier="tsm_rsmagazine" />
+    <AddedRecipe itemidentifier="tsm_grenade_fire" />
+  </Talent>
+  <Talent identifier="tsm_guerilla">
+    <Description tag="talentdescription.tsm_guerilla" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,1203,373,373" />
+    <AbilityGroupInterval interval="0.9">
+      <Conditions>
+        <AbilityConditionIsAiming />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="guerilla" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
+      <Abilities>
+        <CharacterAbilityModifyAffliction afflictiontype="stun" addedmultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_silentassault">
+    <Icon texture="Content/UI/TalentsIcons2.png" sheetindex="5,4" sheetelementsize="128,128" />
+    <Description tag="talentdescription.tsm_silentassault" />
+    <AbilityGroupInterval interval="1">
+      <Conditions>
+        <AbilityConditionHasAffliction afflictionidentifier="tsm_silence_buff" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="silentassault" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupInterval interval="1">
+      <Conditions>
+        <AbilityConditionHasAffliction afflictionidentifier="tsm_barrel_silencers_buff" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="silentassault" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionHasAffliction afflictionidentifier="silentassault" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.07" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_tripleaxel">
+    <Description tag="talentdescription.tsm_tripleaxel" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1199,4,381,380" />
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="UseTarget" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="tripleaxel_mark" strength="1" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionCharacter>
+          <Conditional speciesname="eq human" />
+          <Conditional tripleaxel_mark="eq 3" />
+        </AbilityConditionCharacter>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.15" />
+        <CharacterAbilityModifyAttackData addedpenetration="0.10" />
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <!-- small delay so we don't remove the affliction before the attack is applied -->
+            <StatusEffect type="OnAbility" target="UseTarget" delay="0.05" stackable="false" disabledeltatime="true">
+              <ReduceAffliction identifier="tripleaxel_mark" strength="3" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionCharacter>
+          <Conditional speciesname="eq human" />
+          <Conditional tripleaxel_mark="eq 3" />
+          <Conditional tsm_armorbreak_jz="gte 40" />
+        </AbilityConditionCharacter>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.15" />
+        <CharacterAbilityModifyAttackData addedpenetration="0.10" />
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <!-- small delay so we don't remove the affliction before the attack is applied -->
+            <StatusEffect type="OnAbility" target="UseTarget" delay="0.05" stackable="false" disabledeltatime="true">
+              <ReduceAffliction identifier="tripleaxel_mark" strength="3" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveStat stattype="WeaponsSkillBonus" value="5" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveStat stattype="MaximumHealthMultiplier" value="-0.05" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <!--九州作战部-->
+  <Talent identifier="tsm_jiuzhou">
+    <Description tag="talentdescription.tsm_jiuzhou" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="17,401,381,380" />
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveStat stattype="SwimmingSpeed" value="0.15" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnGainMissionExperience">
+      <Conditions>
+        <AbilityConditionMission missiontype="Monster,Nest" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyValue multiplyvalue="1.3" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnCrewGainMissionReputation">
+      <Conditions>
+        <AbilityConditionMission missiontype="Monster,Nest" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyValue multiplyvalue="1.5" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_hunter">
+    <Description tag="talentdescription.tsm_hunter" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="411,400,381,380" />
+    <AbilityGroupEffect abilityeffecttype="OnKillCharacter">
+      <Conditions>
+        <AbilityConditionCharacter targettypes="Enemy" />
+        <AbilityConditionHasPermanentStat statidentifier="hunterkills" min="16" invert="true" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityGiveMoney amount="50" />
+        <CharacterAbilityGivePermanentStat statidentifier="hunterkills" value="1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnRoundEnd">
+      <Conditions>
+        <AbilityConditionHasPermanentStat statidentifier="hunterkills" min="1" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityResetPermanentStat statidentifier="hunterkills" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_aquaspectre">
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="17,798,381,380" />
+    <Description tag="talentdescription.tsm_aquaspectre" />
+    <AbilityGroupInterval interval="1">
+      <Conditions>
+        <AbilityConditionInWater />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="aquaspectre" amount="2.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
+  <Talent identifier="tsm_bloodletting">
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="411,795,381,380" />
+    <Description tag="talentdescription.tsm_bloodletting" />
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionCharacter targettype="Monster">
+          <Conditional InWater="true" />
+        </AbilityConditionCharacter>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="UseTarget" disabledeltatime="true">
+              <Affliction identifier="bloodletting" strength="1" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_battlecommand">
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="802,795,381,380" />
+    <Description tag="talentdescription.tsm_battlecommand" />
+    <AbilityGroupInterval interval="0.9">
+      <Abilities>
+        <CharacterAbilityModifyStatToSkill stattype="HelmSkillBonus" maxvalue="30" skillidentifier="weapons" />
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupInterval interval="0.9">
+      <Abilities>
+        <CharacterAbilityApplyStatusEffectsToLastOrderedCharacter>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true" multiplyafflictionsbymaxvitality="true">
+              <Affliction identifier="assistattack" amount="1.0" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffectsToLastOrderedCharacter>
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
+  <Talent identifier="tsm_suppression">
+    <Description tag="talentdescription.tsm_suppression" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1196,795,381,380" />
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveStat stattype="TurretAttackSpeed" value="0.1" />
+        <CharacterAbilityGiveStat stattype="TurretPowerCostReduction" value="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionCharacter>
+          <Conditional speciesname="neq human" />
+        </AbilityConditionCharacter>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.05" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_scavenging">
+    <Description tag="talentdescription.tsm_scavenging" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="800,402,382,380" />
+    <AbilityGroupEffect abilityeffecttype="OnOpenItemContainer">
+      <Conditions>
+        <AbilityConditionItemInSubmarine submarinetype="Wreck" />
+        <AbilityConditionItem tags="container" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilitySpawnItemsToContainer randomchance="0.1" oncepercontainer="true">
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="UseTarget">
+              <SpawnItem identifiers="skillbooksubmarinewarfare" spawnposition="ThisInventory" spawnifcantbecontained="false" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilitySpawnItemsToContainer>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_bonvoyage">
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1197,400,381,380" />
+    <Description tag="talentdescription.tsm_bonvoyage" />
+    <AbilityGroupEffect abilityeffecttype="OnAnyMissionCompleted">
+      <Conditions>
+        <AbilityConditionNoCrewDied assistantsdontcount="false" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
+              <GiveSkill skillidentifier="weapons" amount="2" triggertalents="false" />
+              <GiveSkill skillidentifier="helm" amount="2" triggertalents="false" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+        <CharacterAbilityApplyStatusEffectsToAllies requiresalive="true" allowself="false">
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
+              <GiveSkill skillidentifier="weapons" amount="1" triggertalents="false" />
+              <GiveSkill skillidentifier="helm" amount="1" triggertalents="false" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffectsToAllies>
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_endlesshunting">
+    <Description tag="talentdescription.tsm_endlesshunting" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="19,1196,380,380" />
+    <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
+      <Conditions>
+        <AbilityConditionCharacter targettype="Monster">
+          <Conditional HealthPercentage="gt 50" />
+        </AbilityConditionCharacter>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAffliction afflictionidentifiers="gunshotwound" addedmultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
+      <Conditions>
+        <AbilityConditionHasSkill skillidentifier="weapons" minvalue="80" />
+        <AbilityConditionCharacter targettype="Monster">
+          <Conditional HealthPercentage="gt 50" />
+        </AbilityConditionCharacter>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAffliction afflictionidentifiers="gunshotwound" addedmultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
+      <Conditions>
+        <AbilityConditionHasSkill skillidentifier="weapons" minvalue="100" />
+        <AbilityConditionCharacter targettype="Monster">
+          <Conditional HealthPercentage="gt 50" />
+        </AbilityConditionCharacter>
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAffliction afflictionidentifiers="gunshotwound" addedmultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveStat stattype="WeaponsSkillBonus" value="5" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveStat stattype="MaximumHealthMultiplier" value="-0.05" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <!--原版毕业天赋-->
+  <Talent identifier="tsm_biye">
+    <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="609,18,116,120" />
+    <Description tag="talentdescription.tsm_biye" />
+  </Talent>
+  <Talent identifier="tsm_soldier_specops">
+    <Icon texture="Content/UI/TalentsIcons2.png" sheetindex="5,0" sheetelementsize="128,128" />
+    <Description tag="talentdescription.tsm_soldier_specops" />
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionAttackData weapontype="Turret" invert="true" />
+        <AbilityConditionCharacter targettype="Enemy">
+          <Conditional WasFullHealth="true" />
+        </AbilityConditionCharacter>
+        <AbilityConditionHasLevel minlevel="13" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveTalentPoints amount="1" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_soldier_implacable">
+    <Description tag="talentdescription.tsm_soldier_implacable" />
+    <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="2,3" sheetelementsize="128,128" />
+    <AbilityGroupInterval maxtriggercount="1">
+      <Conditions>
+        <AbilityConditionAboveVitality invert="true" vitalitypercentage="0" />
+        <AbilityConditionHasLevel minlevel="13" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" multiplyafflictionsbymaxvitality="true" disabledeltatime="true">
+              <Affliction identifier="implacable" amount="15.0" />
+            </StatusEffect>
+            <StatusEffect type="OnAbility" target="Character" disabledeltatime="true">
+              <Affliction identifier="tsm_implacable_triggered" amount="1" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveTalentPoints amount="1" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <Talent identifier="tsm_soldier_warlord">
+    <Description tag="talentdescription.tsm_soldier_warlord" />
+    <Icon texture="Content/UI/TalentsIcons1.png" sheetindex="3,4" sheetelementsize="128,128" />
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionAttackData weapontype="handheldranged" />
+        <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="1" />
+        <AbilityConditionHasLevel minlevel="13" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionAttackData weapontype="handheldranged" />
+        <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="2" />
+        <AbilityConditionHasLevel minlevel="13" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionAttackData weapontype="handheldranged" />
+        <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="3" />
+        <AbilityConditionHasLevel minlevel="13" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionAttackData weapontype="handheldranged" />
+        <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="4" />
+        <AbilityConditionHasLevel minlevel="13" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="OnAttack">
+      <Conditions>
+        <AbilityConditionAttackData weapontype="handheldranged" />
+        <AbilityConditionNearbyCharacterCount distance="500" targettypes="Enemy" count="5" />
+        <AbilityConditionHasLevel minlevel="13" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyAttackData addeddamagemultiplier="0.1" />
+      </Abilities>
+    </AbilityGroupEffect>
+    <AbilityGroupEffect abilityeffecttype="None">
+      <Abilities>
+        <CharacterAbilityGiveTalentPoints amount="1" />
+      </Abilities>
+    </AbilityGroupEffect>
+  </Talent>
+  <!--士兵毕业天赋-->
+  <Talent identifier="tsm_onboarding">
+    <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="25,711,140,173" />
+    <Description tag="talentdescription.tsm_onboarding" />
+  </Talent>
+  <Talent identifier="tsm_weaponmaster">
+    <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="455,592,204,299" />
+    <Description tag="talentdescription.tsm_weaponmaster" />
+    <!-- 机枪：散布 -40%，射速 +5% -->
+    <AbilityGroupInterval interval="1.0">
+      <Conditions>
+        <AbilityConditionHasLevel minlevel="16" />
+        <AbilityConditionHasItem tags="wm_machinegun" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyStat stattype="RangedSpreadReduction" value="0.15" />
+        <CharacterAbilityModifyStat stattype="MovementSpeed" value="0.05" />
+      </Abilities>
+    </AbilityGroupInterval>
+    <!-- 近战武器：近战伤害 +20%，攻击速度 +20% -->
+    <AbilityGroupInterval interval="1.0">
+      <Conditions>
+        <AbilityConditionHasLevel minlevel="16" />
+        <AbilityConditionHasItem tags="wm_melee" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityModifyStat stattype="MeleeAttackMultiplier" value="0.20" />
+        <CharacterAbilityModifyStat stattype="MeleeAttackSpeed" value="0.20" />
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
+  <Talent identifier="tsm_ammosaver">
+    <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="214,592,208,292" />
+    <Description tag="talentdescription.tsm_ammosaver" />
+  </Talent>
+  <Talent identifier="tsm_unyielding">
+    <Icon texture="%ModDir%/job/skill_icon.png" sourcerect="693,595,206,286" />
+    <Description tag="talentdescription.tsm_unyielding" />
+    <!-- 没有破釜沉舟：第一次倒地就触发 -->
+    <AbilityGroupInterval maxtriggercount="1">
+      <Conditions>
+        <AbilityConditionAboveVitality invert="true" vitalitypercentage="0" />
+        <AbilityConditionHasLevel minlevel="13" />
+        <AbilityConditionHasTalent identifier="tsm_soldier_implacable" invert="true" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" multiplyafflictionsbymaxvitality="true" disabledeltatime="true">
+              <Affliction identifier="tsm_unyielding_down" amount="1" />
+              <ReduceAffliction type="poison" strength="1000" />
+              <ReduceAffliction identifier="stun" strength="1000" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+    <!-- 有破釜沉舟：第一次倒地先触发破釜沉舟，第二次倒地才触发本天赋 -->
+    <AbilityGroupInterval maxtriggercount="1">
+      <Conditions>
+        <AbilityConditionAboveVitality invert="true" vitalitypercentage="0" />
+        <AbilityConditionHasLevel minlevel="13" />
+        <AbilityConditionHasTalent identifier="tsm_soldier_implacable" />
+        <AbilityConditionHasAffliction afflictionidentifier="tsm_implacable_triggered" />
+        <AbilityConditionHasAffliction afflictionidentifier="implacable" invert="true" />
+      </Conditions>
+      <Abilities>
+        <CharacterAbilityApplyStatusEffects>
+          <StatusEffects>
+            <StatusEffect type="OnAbility" target="Character" multiplyafflictionsbymaxvitality="true" disabledeltatime="true">
+              <Affliction identifier="tsm_unyielding_down" amount="1" />
+              <ReduceAffliction type="poison" strength="1000" />
+              <ReduceAffliction identifier="stun" strength="1000" />
+            </StatusEffect>
+          </StatusEffects>
+        </CharacterAbilityApplyStatusEffects>
+      </Abilities>
+    </AbilityGroupInterval>
+  </Talent>
 </Talents>

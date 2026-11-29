@@ -296,9 +296,9 @@
       <TagAction criteria="structureidentifier:subfrontg2p3_Wrecked" tag="targetwall" submarinetype="outpost" continueifnotargetsfound="true" />
       <TagAction criteria="structureidentifier:largeplatformwrecked" tag="targetwall" submarinetype="outpost" continueifnotargetsfound="true" />
       <TagAction criteria="structureidentifier:platformwrecked" tag="targetwall" submarinetype="outpost" continueifnotargetsfound="true" />
-          <StatusEffectAction targettag="targetwall">
-            <StatusEffect target="This" indestructible="true" />
-          </StatusEffectAction>
+      <StatusEffectAction targettag="targetwall">
+        <StatusEffect target="This" indestructible="true" />
+      </StatusEffectAction>
     </ScriptedEvent>
     <!--进船ai下达入侵者-->
     <ScriptedEvent identifier="tsm_cqb_combat_in_ship">
@@ -415,7 +415,7 @@
     <!--沸腾之海-->
     <ScriptedEvent identifier="tsm_mission_fire_water">
       <TagAction criteria="player" tag="player" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true" />
-      <TagAction criteria="bot" tag="player" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true"/>
+      <TagAction criteria="bot" tag="player" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true" />
       <WaitAction time="1" />
       <ConversationAction text="tsm_fire_water_1" dialogtype="Small" />
       <StatusEffectAction targettag="player">
@@ -467,7 +467,7 @@
       <TagAction criteria="humanprefabidentifier:rapidreaction_yueying" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -476,15 +476,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -506,34 +505,33 @@
       <TagAction criteria="humanprefabidentifier:rapidreaction_yueying" tag="he" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="he" >
+          <StatusEffectAction targettag="he">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_beowulf_zhong" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="qi" >
+          <StatusEffectAction targettag="qi">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_beowulf_qi" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="cheng" >
+          <StatusEffectAction targettag="cheng">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_beowulf_cheng" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="zhuan" >
+          <StatusEffectAction targettag="zhuan">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_beowulf_zhuan" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="zhong" >
+          <StatusEffectAction targettag="zhong">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_beowulf_zhong" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf_buff_3">
@@ -545,19 +543,19 @@
       <TagAction criteria="humanprefabidentifier:beowulf_ml" tag="beowulf_complete" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="qrf" >
+          <StatusEffectAction targettag="qrf">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_qrf_buff" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="beowulf_complete" >
+          <StatusEffectAction targettag="beowulf_complete">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_beowulf_complete" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
         <Failure>
-          <StatusEffectAction targettag="beowulf_complete" >
+          <StatusEffectAction targettag="beowulf_complete">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_beowulf_complete" strength="50" />
             </StatusEffect>
@@ -566,15 +564,14 @@
       </CheckDataAction>
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
               <Affliction identifier="tsm_ai_burn_protect" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf_bb">
@@ -598,8 +595,7 @@
       </CheckVisibilityAction>
       <WaitAction time="1" />
       <CountTargetsAction targettag="player" MinAmount="2">
-        <Success>
-        </Success>
+        <Success></Success>
         <Failure>
           <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_single" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
@@ -641,8 +637,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_cqb_combat_in_ship" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf_spawn_enemy_23">
@@ -679,8 +674,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_cqb_combat_in_ship" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf_spawn_enemy_30">
@@ -719,8 +713,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_cqb_combat_in_ship" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf_qrf_spawn">
@@ -749,9 +742,9 @@
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_beowulf_buff_2" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_beowulf_buff_3" nextround="false"/>
+              <TriggerEventAction identifier="tsm_beowulf_buff_3" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Success>
             <Failure>
               <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_gcz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -772,9 +765,9 @@
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_beowulf_buff_2" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_beowulf_buff_3" nextround="false"/>
+              <TriggerEventAction identifier="tsm_beowulf_buff_3" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Failure>
           </CountTargetsAction>
         </Success>
@@ -794,7 +787,6 @@
           <TriggerEventAction identifier="tsm_beowulf_buff_2" nextround="false" />
         </Failure>
       </CountTargetsAction>
-
       <TriggerEventAction identifier="tsm_beowulf_buff_1" />
       <TriggerEventAction identifier="tsm_beowulf_buff_2" />
     </ScriptedEvent>
@@ -822,7 +814,7 @@
       <WaitAction time="1" />
       <StatusEffectAction targettag="crew">
         <StatusEffect target="This" enabledespawn="true">
-          <Sound file="%ModDir%/mission/beowulf_reinforcement.ogg" range="10000" stream="true"/>
+          <Sound file="%ModDir%/mission/beowulf_reinforcement.ogg" range="10000" stream="true" />
         </StatusEffect>
       </StatusEffectAction>
       <Label name="mainforce" />
@@ -844,7 +836,7 @@
       <GoTo name="mainforce" maxtimes="220" />
       <StatusEffectAction targettag="crew">
         <StatusEffect target="This" enabledespawn="true">
-          <Sound file="%ModDir%/mission/beowulf_reinforcement_arrived.ogg" range="10000" stream="true"/>
+          <Sound file="%ModDir%/mission/beowulf_reinforcement_arrived.ogg" range="10000" stream="true" />
         </StatusEffect>
       </StatusEffectAction>
       <WaitAction time="40" />
@@ -918,8 +910,7 @@
           <WaitAction time="2" />
           <TriggerEventAction identifier="tsm_beowulf_qrf_spawn" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf_arf_bgm">
@@ -946,7 +937,7 @@
       <TagAction criteria="humanprefabidentifier:separatists_000032" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -955,15 +946,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -983,19 +973,18 @@
       <TagAction criteria="humanprefabidentifier:separatists_000032" tag="leader" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="leader" >
+          <StatusEffectAction targettag="leader">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_zfz_slqz_captain" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="soldier" >
+          <StatusEffectAction targettag="soldier">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_zfz_slqz_soldier" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_zfz">
@@ -1025,10 +1014,9 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_pt_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_slqz">
@@ -1058,10 +1046,9 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_pt_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--尖锐突袭者-->
@@ -1074,7 +1061,7 @@
       <TagAction criteria="humanprefabidentifier:Anonymous_geguji" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -1083,15 +1070,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -1105,29 +1091,28 @@
       <TagAction criteria="humanprefabidentifier:Anonymous_geguji" tag="jsb" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="leader" >
+          <StatusEffectAction targettag="leader">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_anonymous_jsb" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="py" >
+          <StatusEffectAction targettag="py">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_anonymous_py" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="txz" >
+          <StatusEffectAction targettag="txz">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_anonymous_txz" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="xx" >
+          <StatusEffectAction targettag="xx">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true">
               <Affliction identifier="tsm_anonymous_xx" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_Anonymous">
@@ -1163,10 +1148,9 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_Anonymous_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--串扰-->
@@ -1177,7 +1161,7 @@
       <TagAction criteria="humanprefabidentifier:crosstalk_ckhs233" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -1186,15 +1170,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -1217,8 +1200,7 @@
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_crosstalk_buff_3">
@@ -1233,8 +1215,7 @@
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_crosstalk">
@@ -1281,7 +1262,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_pt_buff_3" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
         <Failure>
           <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1300,7 +1281,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_pt_buff_3" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Failure>
       </CountTargetsAction>
     </ScriptedEvent>
@@ -1313,7 +1294,7 @@
       <TagAction criteria="humanprefabidentifier:adventists_bmyl" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -1322,15 +1303,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -1364,8 +1344,7 @@
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_dyqd">
@@ -1384,7 +1363,6 @@
           <Goto name="waitforspotting" />
         </Failure>
       </CheckVisibilityAction>
-
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
           <Goto name="waitforspotting" />
@@ -1425,7 +1403,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_dyqd_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
         <Failure>
           <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1446,7 +1424,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_dyqd_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Failure>
       </CountTargetsAction>
     </ScriptedEvent>
@@ -1467,7 +1445,7 @@
       <TagAction criteria="humanprefabidentifier:qjbd_jj" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -1476,15 +1454,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -1505,39 +1482,38 @@
       <TagAction criteria="humanprefabidentifier:qjbd_jj" tag="jj" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="zsd" >
+          <StatusEffectAction targettag="zsd">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_occupation_zsd" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="bp" >
+          <StatusEffectAction targettag="bp">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_occupation_bp" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="pz" >
+          <StatusEffectAction targettag="pz">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_occupation_pz" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="qx" >
+          <StatusEffectAction targettag="qx">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_occupation_qx" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="jj" >
+          <StatusEffectAction targettag="jj">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_qjbd_jj" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="tj" >
+          <StatusEffectAction targettag="tj">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_occupation_tj" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_occupation_qjbd_spawn">
@@ -1564,7 +1540,7 @@
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_occupation_buff_2" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Success>
             <Failure>
               <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1583,7 +1559,7 @@
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_occupation_buff_2" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Failure>
           </CountTargetsAction>
         </Success>
@@ -1602,7 +1578,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_occupation_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Failure>
       </CountTargetsAction>
       <TriggerEventAction identifier="tsm_beowulf_buff_1" />
@@ -1644,7 +1620,7 @@
       <GoTo name="mainforce" maxtimes="300" />
       <StatusEffectAction targettag="crew">
         <StatusEffect target="This" enabledespawn="true">
-          <Sound file="%ModDir%/mission/Blood for the Blood.ogg" range="10000" stream="true"/>
+          <Sound file="%ModDir%/mission/Blood for the Blood.ogg" range="10000" stream="true" />
         </StatusEffect>
       </StatusEffectAction>
       <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_xlqf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1729,8 +1705,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_occupation_qjbd_spawn" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--雇佣兵-->
@@ -1743,7 +1718,7 @@
       <TagAction criteria="humanprefabidentifier:tsm_hiredgun_kybszc" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -1752,15 +1727,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -1774,29 +1748,28 @@
       <TagAction criteria="humanprefabidentifier:tsm_hiredgun_kybszc" tag="4" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="1" >
+          <StatusEffectAction targettag="1">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_hiredgun_1" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="2" >
+          <StatusEffectAction targettag="2">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_hiredgun_2" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="3" >
+          <StatusEffectAction targettag="3">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_hiredgun_3" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="3" >
+          <StatusEffectAction targettag="3">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_hiredgun_3" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_hiredgun_1">
@@ -1828,10 +1801,9 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_hiredgun_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_hiredgun_2">
@@ -1865,10 +1837,9 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_hiredgun_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--野火-->
@@ -1886,7 +1857,7 @@
       <TagAction criteria="humanprefabidentifier:warhammer_h" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -1895,15 +1866,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -1922,36 +1892,34 @@
       <TagAction criteria="humanprefabidentifier:warhammer_h" tag="h" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="xt" >
+          <StatusEffectAction targettag="xt">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_yehuo_xt" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="f" >
+          <StatusEffectAction targettag="f">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_yehuo_f" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="l" >
+          <StatusEffectAction targettag="l">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_yehuo_l" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="h" >
+          <StatusEffectAction targettag="h">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_yehuo_h" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="s" >
+          <StatusEffectAction targettag="s">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_yehuo_s" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
-
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_yehuo_warhammer_spawn">
       <TagAction criteria="crew" tag="crew" />
@@ -1979,7 +1947,7 @@
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_yehuo_buff_2" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Success>
             <Failure>
               <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -2000,7 +1968,7 @@
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_yehuo_buff_2" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Failure>
           </CountTargetsAction>
         </Success>
@@ -2023,10 +1991,9 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_yehuo_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Failure>
       </CountTargetsAction>
-
       <TriggerEventAction identifier="tsm_beowulf_buff_1" />
       <TriggerEventAction identifier="tsm_beowulf_buff_2" />
     </ScriptedEvent>
@@ -2066,7 +2033,7 @@
       <GoTo name="mainforce" maxtimes="300" />
       <StatusEffectAction targettag="crew">
         <StatusEffect target="This" enabledespawn="true">
-          <Sound file="%ModDir%/mission/Allied Combat Uprising.ogg" range="10000" stream="true"/>
+          <Sound file="%ModDir%/mission/Allied Combat Uprising.ogg" range="10000" stream="true" />
         </StatusEffect>
       </StatusEffectAction>
       <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -2113,7 +2080,7 @@
           <GoTo name="delay2" maxtimes="100" />
           <StatusEffectAction targettag="crew">
             <StatusEffect target="This" enabledespawn="true">
-              <Sound file="%ModDir%/mission/Battleground of the Bear.ogg" range="10000" stream="true"/>
+              <Sound file="%ModDir%/mission/Battleground of the Bear.ogg" range="10000" stream="true" />
             </StatusEffect>
           </StatusEffectAction>
           <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_h" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -2144,8 +2111,7 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_yehuo_warhammer_spawn" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--制裁行动-->
@@ -2166,7 +2132,7 @@
       <TagAction criteria="humanprefabidentifier:tsm_soldier" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -2175,15 +2141,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -2205,39 +2170,38 @@
       <TagAction criteria="humanprefabidentifier:tsm_soldier" tag="sb" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="nc" >
+          <StatusEffectAction targettag="nc">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_nc" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="bg" >
+          <StatusEffectAction targettag="bg">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_bg" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="hl" >
+          <StatusEffectAction targettag="hl">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_hl" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="tp" >
+          <StatusEffectAction targettag="tp">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_tp" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="ss" >
+          <StatusEffectAction targettag="ss">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ss" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="sb" >
+          <StatusEffectAction targettag="sb">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_sb" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_aria_bb">
@@ -2284,10 +2248,9 @@
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_aria_buff_2" nextround="false" />
           <WaitAction time="1" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--猫科动物-->
@@ -2306,7 +2269,7 @@
       <TagAction criteria="humanprefabidentifier:tsm_advanced_zy" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -2315,15 +2278,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -2343,34 +2305,33 @@
       <TagAction criteria="humanprefabidentifier:tsm_advanced_zy" tag="xj" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="gw" >
+          <StatusEffectAction targettag="gw">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_gw" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="ab" >
+          <StatusEffectAction targettag="ab">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ab" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="nj" >
+          <StatusEffectAction targettag="nj">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_outpost_3" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="xy" >
+          <StatusEffectAction targettag="xy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="fkj_xy" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="xj" >
+          <StatusEffectAction targettag="xj">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_outpost_xj" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_advisers_buff_3">
@@ -2383,14 +2344,13 @@
       <TagAction criteria="humanprefabidentifier:tsm_outpost_combat_nj_baidi" tag="stun" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="stun" >
+          <StatusEffectAction targettag="stun">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_qrf_buff" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_advisers_bb">
@@ -2431,7 +2391,7 @@
               <WaitAction time="2" />
               <TriggerEventAction identifier="tsm_advisers_buff_3" nextround="false" />
               <WaitAction time="2" />
-              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Success>
             <Failure>
               <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -2454,9 +2414,9 @@
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_beowulf_buff_2" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_beowulf_buff_3" nextround="false"/>
+              <TriggerEventAction identifier="tsm_beowulf_buff_3" nextround="false" />
               <WaitAction time="1" />
-              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+              <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Failure>
           </CountTargetsAction>
         </Success>
@@ -2477,7 +2437,7 @@
           <WaitAction time="2" />
           <TriggerEventAction identifier="tsm_advisers_buff_3" nextround="false" />
           <WaitAction time="2" />
-          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false"/>
+          <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Failure>
       </CountTargetsAction>
       <TriggerEventAction identifier="tsm_beowulf_buff_1" />
@@ -2521,7 +2481,7 @@
       <GoTo name="mainforce" maxtimes="240" />
       <StatusEffectAction targettag="crew">
         <StatusEffect target="This" enabledespawn="true">
-          <Sound file="%ModDir%/mission/四面楚歌.ogg" range="10000" stream="true"/>
+          <Sound file="%ModDir%/mission/四面楚歌.ogg" range="10000" stream="true" />
         </StatusEffect>
       </StatusEffectAction>
       <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_naiya" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -2626,8 +2586,7 @@
           <GoTo name="delay3" maxtimes="100" />
           <TriggerEventAction identifier="tsm_advisers_spawn" />
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--牛仔对决-->
@@ -2636,7 +2595,7 @@
       <TagAction criteria="humanprefabidentifier:gunner_solomon" tag="enemy" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_easy" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="enemy" >
+          <StatusEffectAction targettag="enemy">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_ai_protect" strength="50" />
             </StatusEffect>
@@ -2645,15 +2604,14 @@
         <Failure>
           <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
             <Success>
-              <StatusEffectAction targettag="enemy" >
+              <StatusEffectAction targettag="enemy">
                 <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
                   <Affliction identifier="tsm_ai_protect" strength="50" />
                   <Affliction identifier="tsm_ai_burn_protect" strength="50" />
                 </StatusEffect>
               </StatusEffectAction>
             </Success>
-            <Failure>
-            </Failure>
+            <Failure></Failure>
           </CheckDataAction>
         </Failure>
       </CheckDataAction>
@@ -2663,19 +2621,18 @@
       <TagAction criteria="humanprefabidentifier:gunner_solomon" tag="solomon" continueifnotargetsfound="true" />
       <CheckDataAction identifier="tsm_difficult_normal" condition="eq true">
         <Success>
-          <StatusEffectAction targettag="solomon" >
+          <StatusEffectAction targettag="solomon">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_solomon" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
-          <StatusEffectAction targettag="gunner" >
+          <StatusEffectAction targettag="gunner">
             <StatusEffect target="This" disabledeltatime="true" multiplybymaxvitality="true" enabledespawn="true">
               <Affliction identifier="tsm_gunner" strength="50" />
             </StatusEffect>
           </StatusEffectAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_darkstormynight">
@@ -2686,8 +2643,7 @@
           <ConversationAction text="tsm_darkstormynight.2" targettag="player" fadetoblack="true" continueconversation="true" />
           <ConversationAction text="tsm_darkstormynight.3" targettag="player" fadetoblack="true" />
           <CheckDataAction identifier="tsm_gunfire_over" condition="eq true">
-            <Success>
-            </Success>
+            <Success></Success>
             <Failure>
               <AfflictionAction targettag="player" affliction="tsm_darknight" strength="1" multiplybymaxvitality="true" />
               <Label name="eventloop" />
@@ -2721,8 +2677,7 @@
             </Failure>
           </CheckDataAction>
         </Success>
-        <Failure>
-        </Failure>
+        <Failure></Failure>
       </CheckDataAction>
     </ScriptedEvent>
     <!--航道跳帮人员事件-->
@@ -2749,7 +2704,7 @@
     <!--死海消除-->
     <ScriptedEvent identifier="tsm_ondeath_reduced">
       <TagAction criteria="player" tag="player" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true" />
-      <TagAction criteria="bot" tag="player" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true"/>
+      <TagAction criteria="bot" tag="player" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true" />
       <WaitAction time="1" />
       <StatusEffectAction targettag="player">
         <StatusEffect target="This">

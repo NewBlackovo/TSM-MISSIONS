@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item name="奇迹之海异常事物收容箱" identifier="tsm_danger_box" subcategory="TSM" category="Equipment" tags="mediumitem,mobilecontainer,artifactcontainer,poweredcontainer,tsm_danger_box" cargocontaineridentifier="tsm_metalcrate" showcontentsintooltip="true" Scale="0.23" fireproof="true" waterproof="true" mpactsoundtag="impact_metal_heavy" RequireAimToUse="True">
     <Deconstruct time="10">
@@ -128,7 +128,7 @@
     <Sprite texture="%ModDir%/items/containers/containers.png" sourcerect="0,1382,758,218" origin="0.5,0.5" depth="0.6" />
     <!--<Sprite texture="Content/Items/Containers/crates.png" depth="0.54" sourcerect="1,0,68,39"/>-->
     <Body width="700" height="200" density="20" />
-    <MeleeWeapon slots="RightHand,LeftHand" controlpose="true" aimpos="45,15" handle1="0,27" holdangle="90" reload="1" range="50" combatpriority="6" msg="ItemMsgPickUpSelect"/>
+    <MeleeWeapon slots="RightHand,LeftHand" controlpose="true" aimpos="45,15" handle1="0,27" holdangle="90" reload="1" range="50" combatpriority="6" msg="ItemMsgPickUpSelect" />
     <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
       <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="1107,1343,123,257" origin="0.7,0.5" scale="0.36" />
       <StatusEffect type="OnWearing" target="Character" SpeedMultiplier="0.9" setvalue="true" disabledeltatime="true" />
@@ -183,7 +183,7 @@
     <Sprite texture="%ModDir%/items/containers/containers.png" sourcerect="1100,48,596,148" origin="0.5,0.5" depth="0.6" />
     <!--<Sprite texture="Content/Items/Containers/crates.png" depth="0.54" sourcerect="1,0,68,39"/>-->
     <Body width="590" height="140" density="20" />
-    <MeleeWeapon slots="RightHand,LeftHand" controlpose="true" aimpos="45,15" handle1="-10,20" holdangle="90" reload="1" range="50" combatpriority="6" msg="ItemMsgPickUpSelect"/>
+    <MeleeWeapon slots="RightHand,LeftHand" controlpose="true" aimpos="45,15" handle1="-10,20" holdangle="90" reload="1" range="50" combatpriority="6" msg="ItemMsgPickUpSelect" />
     <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
       <sprite name="Backpack Wearable" texture="%ModDir%/items/containers/containers.png" limb="Torso" hidelimb="false" inheritlimbdepth="true" inherittexturescale="false" canbehiddenbyotherwearables="false" hideotherwearables="false" sourcerect="1727,14,148,596" origin="1.4,0.5" scale="0.23" />
       <StatusEffect type="OnWearing" target="Character" SpeedMultiplier="0.9" setvalue="true" disabledeltatime="true" />
@@ -349,7 +349,7 @@
       <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/ui.png" sourcerect="1221,1137,73,41" origin="0.5,0.5" />
       <SlotIcon slotindex="7" texture="%ModDir%/items/weapons/ui.png" sourcerect="1221,1137,73,41" origin="0.5,0.5" />
       <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
-        <Containable items="securecrate,mobilecontainer,crate,ammobox" excludeditems="duffelbag,tsm_bag_heavy_big"/>
+        <Containable items="securecrate,mobilecontainer,crate,ammobox" excludeditems="duffelbag,tsm_bag_heavy_big" />
       </SubContainer>
       <SlotIcon slotindex="8" texture="%ModDir%/items/weapons/ui.png" sourcerect="1344,1129,102,57" origin="0.5,0.5" />
       <SlotIcon slotindex="9" texture="%ModDir%/items/weapons/ui.png" sourcerect="1344,1129,102,57" origin="0.5,0.5" />
@@ -359,13 +359,13 @@
       <SlotIcon slotindex="10" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="mobilebattery">
-          <StatusEffect type="OnContaining" target="This,Character" setvalue="true" SpeedMultiplier="1" disabledeltatime="true" >
+          <StatusEffect type="OnContaining" target="This,Character" setvalue="true" SpeedMultiplier="1" disabledeltatime="true">
             <Conditional condition="gt 0" targetslot="10" />
           </StatusEffect>
         </Containable>
       </SubContainer>
     </ItemContainer>
-    <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" >
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false">
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.5" setvalue="true" />
     </Holdable>
     <Wearable limbtype="Torso" slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select" displaycontainedstatus="true">
@@ -391,7 +391,7 @@
         <Conditional IsDead="false" />
         <RequiredItem items="mobilebattery" targetslot="10" type="Contained" />
       </StatusEffect>
-      <StatusEffect type="OnWearing" target="This,Character" setvalue="true" SpeedMultiplier="-10" disabledeltatime="true" >
+      <StatusEffect type="OnWearing" target="This,Character" setvalue="true" SpeedMultiplier="-10" disabledeltatime="true">
         <RequiredItem items="tsm_zw" matchonempty="true" type="Contained" targetslot="10" />
       </StatusEffect>
       <SkillModifier skillidentifier="weapons" skillvalue="-15" />
@@ -429,7 +429,7 @@
       </SubContainer>
       <SlotIcon slotindex="16" texture="Content/Items/Alien/AlienRuins_Items.png" sourcerect="806,103,124,100" origin="0.5,0.5" />
       <SubContainer capacity="1" containedspritedepth="0.5">
-        <Containable items="artifactcontainer"  />
+        <Containable items="artifactcontainer" />
       </SubContainer>
       <SlotIcon slotindex="17" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
       <SubContainer capacity="1" containedspritedepth="0.5">
@@ -472,7 +472,7 @@
       </SubContainer>
       <SlotIcon slotindex="19" texture="%ModDir%/items/containers/containers.png" sourcerect="1765,1012,221,118" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
-        <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox"  />
+        <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox" />
       </SubContainer>
     </ItemContainer>
     <Holdable slots="RightHand+LeftHand" holdpos="0,-70" handle1="-5,0" handle2="10,-20" holdangle="0" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Select" allowswappingwhenpicked="false" />
@@ -503,7 +503,7 @@
       </SubContainer>
       <SlotIcon slotindex="19" texture="%ModDir%/items/containers/containers.png" sourcerect="1765,1012,221,118" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
-        <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox"  />
+        <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox" />
       </SubContainer>
       <SlotIcon slotindex="20" texture="%ModDir%/items/weapons/ui.png" sourcerect="1230,42,60,53" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
@@ -672,20 +672,19 @@
       <SlotIcon slotindex="7" texture="%ModDir%/items/weapons/ui.png" sourcerect="765,733,43,44" origin="0.5,0.5" />
       <Containable items="duffelbag,ammobox" />
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="securecrate,mobilecontainer,crate,ammobox" hide="false" excludeditems="duffelbag"/>
+        <Containable items="securecrate,mobilecontainer,crate,ammobox" hide="false" excludeditems="duffelbag" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="duffelbag,ammobox" hide="false" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="securecrate,mobilecontainer,crate,ammobox" hide="false" excludeditems="duffelbag"/>
+        <Containable items="securecrate,mobilecontainer,crate,ammobox" hide="false" excludeditems="duffelbag" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="duffelbag,ammobox" hide="false" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="securecrate,mobilecontainer,crate,ammobox" hide="false" excludeditems="duffelbag">
-        </Containable>
+        <Containable items="securecrate,mobilecontainer,crate,ammobox" hide="false" excludeditems="duffelbag"></Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="duffelbag,ammobox" hide="false" />
@@ -747,9 +746,7 @@
     </CustomInterface>
   </Item>
   <!-- 快拆折叠钢柜 -->
-  <Item name="快拆折叠钢柜" identifier="tsm_qc_folding_cabinet" subcategory="tsm_containers" category="Machine"
-        tags="bigitem,container,tsm_qc_folding_cabinet"
-        scale="0.22" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="快拆折叠钢柜" identifier="tsm_qc_folding_cabinet" subcategory="tsm_containers" category="Machine" tags="bigitem,container,tsm_qc_folding_cabinet" scale="0.22" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="10">
       <Item identifier="steel" amount="2" />
       <Item identifier="plastic" />
@@ -770,15 +767,10 @@
     <InventoryIcon texture="%ModDir%/items/containers/weapon box.png" sourcerect="347,370,609,528" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/containers/weapon box.png" sourcerect="347,370,609,528" origin="0.5,0.5" depth="0.7" />
     <Body width="600" height="515" density="30" />
-    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use" controlpose="true" SpriteDepthWhenDropped="0.7"
-              attachable="true" AttachesToFloor="true" DisallowAttachingOverTags="container,planter"
-              PickingTime="2.0" holdpos="0,-40" handle1="-100,120" handle2="100,120" holdangle="0"
-              aimable="true" aimpos="60,-20" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use" controlpose="true" SpriteDepthWhenDropped="0.7" attachable="true" AttachesToFloor="true" DisallowAttachingOverTags="container,planter" PickingTime="2.0" holdpos="0,-40" handle1="-100,120" handle2="100,120" holdangle="0" aimable="true" aimpos="60,-20" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
       <StatValue stattype="MovementSpeed" value="-0.2" />
     </Holdable>
-    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true"
-                   keepopenwhenequipped="false" movableframe="true" showcontainedstateindicator="true"
-                   msg="ItemMsgInteractSelect">
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="false" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
       <GuiFrame relativesize="0.25,0.45" anchor="Center" style="ItemUI" />
       <Containable items="smallitem,mediumitem" excludedidentifiers="mobilecontainer" />
       <SubContainer capacity="3" maxstacksize="1">
@@ -787,11 +779,8 @@
       </SubContainer>
     </ItemContainer>
   </Item>
-
   <!-- 快拆弹药收纳箱（白色） -->
-  <Item name="快拆弹药收纳箱（白色）" identifier="tsm_qc_ammo_box_white" subcategory="tsm_containers" category="Machine"
-        tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box"
-        scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="快拆弹药收纳箱（白色）" identifier="tsm_qc_ammo_box_white" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box" scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -826,23 +815,16 @@
       <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
     </Controller>
     <Body width="280" height="170" density="55" />
-    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7"
-              attachable="true" PickingTime="1.2" holdpos="10,-80" handle1="0,97" holdangle="0"
-              aimable="true" aimpos="55,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7" attachable="true" PickingTime="1.2" holdpos="10,-80" handle1="0,97" holdangle="0" aimable="true" aimpos="55,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
       <StatValue stattype="MovementSpeed" value="-0.05" />
     </Holdable>
-    <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true"
-                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
-                   msg="ItemMsgInteractSelect">
+    <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
       <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
       <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
     </ItemContainer>
   </Item>
-
   <!-- 快拆弹药收纳箱（棕色） -->
-  <Item name="快拆弹药收纳箱（棕色）" identifier="tsm_qc_ammo_box_brown" subcategory="tsm_containers" category="Machine"
-        tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box"
-        scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="快拆弹药收纳箱（棕色）" identifier="tsm_qc_ammo_box_brown" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box" scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -877,23 +859,16 @@
       <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
     </Controller>
     <Body width="280" height="170" density="55" />
-    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7"
-              attachable="true" PickingTime="1.2" holdpos="10,-80" handle1="0,97" holdangle="0"
-              aimable="true" aimpos="55,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7" attachable="true" PickingTime="1.2" holdpos="10,-80" handle1="0,97" holdangle="0" aimable="true" aimpos="55,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
       <StatValue stattype="MovementSpeed" value="-0.05" />
     </Holdable>
-    <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true"
-                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
-                   msg="ItemMsgInteractSelect">
+    <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
       <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
       <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
     </ItemContainer>
   </Item>
-
   <!-- 快拆弹药收纳箱（蓝色） -->
-  <Item name="快拆弹药收纳箱（蓝色）" identifier="tsm_qc_ammo_box_blue" subcategory="tsm_containers" category="Machine"
-        tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box"
-        scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="快拆弹药收纳箱（蓝色）" identifier="tsm_qc_ammo_box_blue" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box" scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -928,23 +903,16 @@
       <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
     </Controller>
     <Body width="280" height="170" density="55" />
-    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7"
-              attachable="true" PickingTime="1.2" holdpos="10,-80" handle1="0,97" holdangle="0"
-              aimable="true" aimpos="55,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7" attachable="true" PickingTime="1.2" holdpos="10,-80" handle1="0,97" holdangle="0" aimable="true" aimpos="55,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
       <StatValue stattype="MovementSpeed" value="-0.05" />
     </Holdable>
-    <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true"
-                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
-                   msg="ItemMsgInteractSelect">
+    <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
       <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
       <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
     </ItemContainer>
   </Item>
-
   <!-- 快拆武器配件收纳箱 -->
-  <Item name="快拆武器配件收纳箱" identifier="tsm_qc_parts_box" subcategory="tsm_containers" category="Machine"
-        tags="mediumitem,mobilecontainer,container,tsm_qc_parts_box"
-        scale="0.25" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_light">
+  <Item name="快拆武器配件收纳箱" identifier="tsm_qc_parts_box" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_parts_box" scale="0.25" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_light">
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -979,23 +947,16 @@
       <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
     </Controller>
     <Body width="430" height="165" density="20" />
-    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7"
-              attachable="true" PickingTime="1.2" holdpos="10,-20" handle1="0,30" holdangle="-5"
-              aimable="true" aimpos="70,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+    <Holdable slots="RightHand,LeftHand" selectkey="Select" pickkey="Use" SpriteDepthWhenDropped="0.7" attachable="true" PickingTime="1.2" holdpos="10,-20" handle1="0,30" holdangle="-5" aimable="true" aimpos="70,-15" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
       <StatValue stattype="MovementSpeed" value="-0.03" />
     </Holdable>
-    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true"
-                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
-                   msg="ItemMsgInteractSelect">
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
       <GuiFrame relativesize="0.25,0.35" anchor="Center" style="ItemUI" />
       <Containable items="smallitem" />
     </ItemContainer>
   </Item>
-
   <!-- 快拆枪械收纳箱 -->
-  <Item name="快拆枪械收纳箱" identifier="tsm_qc_weapon_box" subcategory="tsm_containers" category="Machine"
-        tags="mediumitem,mobilecontainer,mountableweapon,container,tsm_qc_weapon_box"
-        scale="0.22" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="快拆枪械收纳箱" identifier="tsm_qc_weapon_box" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,mountableweapon,container,tsm_qc_weapon_box" scale="0.22" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="10">
       <Item identifier="steel" amount="2" />
       <Item identifier="plastic" />
@@ -1027,23 +988,16 @@
       <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
     </Controller>
     <Body width="715" height="185" density="25" />
-    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use" controlpose="true" SpriteDepthWhenDropped="0.7"
-              attachable="true" PickingTime="1.5" holdpos="0,-20" handle1="-150,20" handle2="150,20" holdangle="0"
-              aimable="true" aimpos="100,-20" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use" controlpose="true" SpriteDepthWhenDropped="0.7" attachable="true" PickingTime="1.5" holdpos="0,-20" handle1="-150,20" handle2="150,20" holdangle="0" aimable="true" aimpos="100,-20" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
       <StatValue stattype="MovementSpeed" value="-0.1" />
     </Holdable>
-    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true"
-                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
-                   msg="ItemMsgInteractSelect">
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
       <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
       <Containable items="gun,gunsmith,mountableweapon" excludedidentifiers="tsm_qc_weapon_box" />
     </ItemContainer>
   </Item>
-
   <!-- 快拆装备收纳箱 -->
-  <Item name="快拆装备收纳箱" identifier="tsm_qc_armor_box" subcategory="tsm_containers" category="Machine"
-        tags="mediumitem,mobilecontainer,container,tsm_qc_armor_box"
-        scale="0.22" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="快拆装备收纳箱" identifier="tsm_qc_armor_box" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_armor_box" scale="0.22" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="10">
       <Item identifier="steel" amount="2" />
       <Item identifier="plastic" />
@@ -1078,14 +1032,10 @@
       <StatusEffect type="OnActive" target="This" targetitemcomponent="Controller" allowingameediting="false" setvalue="true" oneshot="true" />
     </Controller>
     <Body width="715" height="245" density="25" />
-    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use" controlpose="true" SpriteDepthWhenDropped="0.7"
-              attachable="true" PickingTime="1.5" holdpos="0,-70" handle1="-150,30" handle2="150,30" holdangle="0"
-              aimable="true" aimpos="100,-20" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
+    <Holdable slots="RightHand+LeftHand" selectkey="Select" pickkey="Use" controlpose="true" SpriteDepthWhenDropped="0.7" attachable="true" PickingTime="1.5" holdpos="0,-70" handle1="-150,30" handle2="150,30" holdangle="0" aimable="true" aimpos="100,-20" msg="ItemMsgDetach" MsgWhenDropped="ItemMsgPickupSelect">
       <StatValue stattype="MovementSpeed" value="-0.1" />
     </Holdable>
-    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true"
-                   keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true"
-                   msg="ItemMsgInteractSelect">
+    <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
       <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
       <Containable items="clothing,vest,helmet,tsm_clothing" />
     </ItemContainer>

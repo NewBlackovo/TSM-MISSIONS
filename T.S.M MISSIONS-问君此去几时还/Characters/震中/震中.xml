@@ -5,21 +5,21 @@
   <health vitality="10000" doesbleed="False" CrushDepth="Infinity" usehealthwindow="False" bleedingreduction="0" burnreduction="0" StunImmunity="True" constanthealthregeneration="0" healthregenerationwheneating="0" />
   <Inventory slots="Any, Any, Any, Any, Any ,Any, Any ,Any, Any" accessiblewhenalive="False" commonness="100">
     <Item identifier="tsm_music2" />
-    <Item identifier="diamond" amount="4"/>
-    <Item identifier="diamond" amount="4"/>
-    <Item identifier="diamond" amount="4"/>
+    <Item identifier="diamond" amount="4" />
+    <Item identifier="diamond" amount="4" />
+    <Item identifier="diamond" amount="4" />
   </Inventory>
   <Inventory slots="Any, Any, Any, Any, Any ,Any, Any ,Any, Any" accessiblewhenalive="False" commonness="100">
     <Item identifier="tsm_music2" />
-    <Item identifier="ilmenite" amount="3"/>
-    <Item identifier="ilmenite" amount="3"/>
-    <Item identifier="ilmenite" amount="3"/>
+    <Item identifier="ilmenite" amount="3" />
+    <Item identifier="ilmenite" amount="3" />
+    <Item identifier="ilmenite" amount="3" />
   </Inventory>
   <Inventory slots="Any, Any, Any, Any, Any ,Any, Any ,Any, Any" accessiblewhenalive="False" commonness="100">
     <Item identifier="tsm_music2" />
-    <Item identifier="ironore" amount="4"/>
-    <Item identifier="ironore" amount="4"/>
-    <Item identifier="ironore" amount="4"/>
+    <Item identifier="ironore" amount="4" />
+    <Item identifier="ironore" amount="4" />
+    <Item identifier="ironore" amount="4" />
   </Inventory>
   <sound file="%ModDir%/Characters/震中/idle1.ogg" state="Idle" range="10000" volume="10" gender="None" />
   <ai combatstrength="135000" sight="0.1" hearing="10" aggressionhurt="100" aggressiongreed="10" fleehealththreshold="0" attackwhenprovoked="False" avoidgunfire="False" aggressiveboarding="False" enforceaggressivebehaviorformissions="True" targetouterwalls="True" randomattack="False" avoidtime="3" minfleetime="20" canopendoors="False" avoidabyss="False" stayinabyss="False" startaggression="0" maxaggression="100" aggressioncumulation="0" walltargetingmethod="Target">
@@ -40,6 +40,6 @@
     <RemoveCharacter />
   </StatusEffect>
   <StatusEffect type="OnActive" target="this">
-    <Sound file="%ModDir%/Characters/震中/Armin Transformation x Pieck Squad Death.ogg" loop="true" range="30000" dontmuffle="true" Volume="2" stream="true"/>
+    <Sound file="%ModDir%/Characters/震中/Armin Transformation x Pieck Squad Death.ogg" loop="true" range="30000" dontmuffle="true" Volume="2" stream="true" />
   </StatusEffect>
 </Character>

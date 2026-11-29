@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="铁门" identifier="tsm_door_iron1" subcategory="tsmmissions" category="Decorative" tags="smallitem,button" allowedlinks="door" linkable="true" cargocontaineridentifier="metalcrate" scale="0.8" impactsoundtag="impact_metal_light" isshootable="true" >
+  <Item name="铁门" identifier="tsm_door_iron1" subcategory="tsmmissions" category="Decorative" tags="smallitem,button" allowedlinks="door" linkable="true" cargocontaineridentifier="metalcrate" scale="0.8" impactsoundtag="impact_metal_light" isshootable="true">
     <Sprite texture="%ModDir%/items/doors/doors.png" sourcerect="0,352,153,304" depth="0.8" origin="0.5,0.5" />
     <Controller direction="None" canbepicked="true" msg="ItemMsgPressSelect">
       <RequiredItem identifier="idcard" type="Picked" msg="ItemMsgUnauthorizedAccess" />
@@ -13,7 +13,7 @@
       <output name="signal_in" displayname="connection.signalin" />
     </ConnectionPanel>
   </Item>
-  <Item name="铁门" identifier="tsm_door_iron2" subcategory="tsmmissions" category="Decorative" tags="smallitem,button" allowedlinks="door" linkable="true" cargocontaineridentifier="metalcrate" scale="0.8" impactsoundtag="impact_metal_light" isshootable="true" >
+  <Item name="铁门" identifier="tsm_door_iron2" subcategory="tsmmissions" category="Decorative" tags="smallitem,button" allowedlinks="door" linkable="true" cargocontaineridentifier="metalcrate" scale="0.8" impactsoundtag="impact_metal_light" isshootable="true">
     <Sprite texture="%ModDir%/items/doors/doors.png" sourcerect="0,686,153,305" depth="0.8" origin="0.5,0.5" />
     <Controller direction="None" canbepicked="true" msg="ItemMsgPressSelect">
       <RequiredItem identifier="idcard" type="Picked" msg="ItemMsgUnauthorizedAccess" />
@@ -26,7 +26,7 @@
       <output name="signal_in" displayname="connection.signalin" />
     </ConnectionPanel>
   </Item>
-  <Item name="通道" identifier="tsm_door_cave1" subcategory="tsmmissions" category="Decorative" tags="smallitem,button" allowedlinks="door" linkable="true" cargocontaineridentifier="metalcrate" scale="0.4" impactsoundtag="impact_metal_light" isshootable="true" >
+  <Item name="通道" identifier="tsm_door_cave1" subcategory="tsmmissions" category="Decorative" tags="smallitem,button" allowedlinks="door" linkable="true" cargocontaineridentifier="metalcrate" scale="0.4" impactsoundtag="impact_metal_light" isshootable="true">
     <Sprite texture="%ModDir%/items/doors/doors.png" sourcerect="445,7,557,554" depth="0.8" origin="0.5,0.5" />
     <Controller direction="None" canbepicked="true" msg="ItemMsgPressSelect">
       <RequiredItem identifier="idcard" type="Picked" msg="ItemMsgUnauthorizedAccess" />

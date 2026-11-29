@@ -11,7 +11,7 @@
         <Item identifier="lm_vest_beowulf" equip="true" />
         <Item identifier="lm_beowulf_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
-        <Item identifier="tsm_beowulf_melee" >
+        <Item identifier="tsm_beowulf_melee">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_ash12" equip="true">
@@ -26,7 +26,7 @@
         <Item identifier="lm_vest_beowulf" equip="true" />
         <Item identifier="lm_beowulf_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
-        <Item identifier="tsm_beowulf_melee" >
+        <Item identifier="tsm_beowulf_melee">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_ash12" equip="true">
@@ -41,8 +41,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="lm_fast_helmet_faceshield" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="lm_fast_helmet_faceshield" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_lm_aug" equip="true">
           <Item identifier="tsm_grip_cqr" equip="true" />
@@ -55,8 +55,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="lm_fast_helmet_protectivejaw" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="lm_fast_helmet_protectivejaw" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_lm_aug" equip="true">
           <Item identifier="tsm_grip_light" equip="true" />
@@ -69,8 +69,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="lm_fast_helmet_faceshield" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="lm_fast_helmet_faceshield" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_lm_tavor21" equip="true">
           <Item identifier="tsm_grip_cqr" equip="true" />
@@ -84,8 +84,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="lm_fast_helmet_protectivejaw" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="lm_fast_helmet_protectivejaw" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_lm_tavor21" equip="true">
           <Item identifier="tsm_sight_holographic" equip="true" />
@@ -99,8 +99,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="lm_fast_helmet_protectivejaw" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="lm_fast_helmet_protectivejaw" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_honeybadger" equip="true">
           <Item identifier="tsm_grip_cqr" equip="true" />
@@ -115,7 +115,7 @@
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_beowulf" equip="true" />
         <Item identifier="lm_beowulf_helmet" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_mk48" equip="true">
@@ -128,7 +128,7 @@
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_beowulf" equip="true" />
         <Item identifier="lm_beowulf_helmet" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_m240b" equip="true">
@@ -141,11 +141,11 @@
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_beowulf" equip="true" />
         <Item identifier="lm_beowulf_helmet" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_m240b" equip="true">
-          <Item identifier="tsm_grip_mounts" equip="true"/>
+          <Item identifier="tsm_grip_mounts" equip="true" />
           <Item identifier="lm_762_51_mgmag_cj" amount="1" />
           <Item identifier="lm_762_51_mgmag" amount="1" />
         </Item>
@@ -155,7 +155,7 @@
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_beowulf" equip="true" />
         <Item identifier="lm_beowulf_helmet" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_mk48" equip="true">
@@ -170,8 +170,8 @@
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_fast_helmet_faceshield" equip="true" />
-        <Item identifier="tsm_beowulf_melee" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="tsm_beowulf_melee">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_lm_ecs12" equip="true">
           <Item identifier="tsm_shotgun_choke" equip="true" />
@@ -185,11 +185,11 @@
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_fast_helmet_protectivejaw" equip="true" />
-        <Item identifier="tsm_beowulf_melee" >
+        <Item identifier="tsm_beowulf_melee">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_lm_ecs12" equip="true">
-        <Item identifier="tsm_shotgun_compensate" equip="true" />
+          <Item identifier="tsm_shotgun_compensate" equip="true" />
           <Item identifier="tsm_shotgun_hz_drum" amount="1" />
           <Item identifier="tsm_shotgun_lx_drum" amount="1" />
           <Item identifier="tsm_shotgun_drum" amount="3" />
@@ -203,7 +203,7 @@
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_lm_ecs12" equip="true">
-        <Item identifier="tsm_shotgun_recoil" equip="true" />
+          <Item identifier="tsm_shotgun_recoil" equip="true" />
           <Item identifier="tsm_shotgun_lx_drum" amount="1" />
           <Item identifier="tsm_shotgun_bs_drum" amount="1" />
           <Item identifier="tsm_shotgun_drum" amount="3" />
@@ -215,7 +215,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="lm_fast_helmet_faceshield" equip="true" >
+        <Item identifier="lm_fast_helmet_faceshield" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_rpg" equip="true">
@@ -227,7 +227,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_beowulf_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="lm_fast_helmet_protectivejaw" equip="true" >
+        <Item identifier="lm_fast_helmet_protectivejaw" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_m32_launcher" equip="true">
@@ -251,23 +251,23 @@
       </ItemSet>
     </npc>
     <npc identifier="rapidreaction_gcz" tags="coalition" job="tsm_structuredefender" behavior="StayInHull" healthmultiplier="1.2" healthmultiplierinmultiplayer="1.25" aimspeed="30" aimaccuracy="1" reportrange="1300" skillmultiplier="5">
-    <ItemSet commonness="1">
-      <Item identifier="idcard" equip="true" />
-      <Item identifier="lm_rapidreaction_uniform" equip="true" />
-      <Item identifier="lm_rapidreaction_vest" equip="true" />
-      <Item identifier="lm_rapidreaction_helmet" equip="true" />
-      <Item identifier="tsm_jinjie_box" />
-      <Item identifier="triton_9C_antidote">
-        <Item identifier="tsm_medicalkits_s" />
-      </Item>
-      <Item identifier="tsm_lm_m16a4" equip="true">
-        <Item identifier="tsm_sight_holographic" equip="true" />
-        <Item identifier="40mmgrenade" equip="true" />
-        <Item identifier="40mmstungrenade" equip="true" />
-        <Item identifier="lm_556cj_krmag" amount="3" />
-        <Item identifier="lm_556kr_drum" amount="2" />
-      </Item>
-    </ItemSet>
+      <ItemSet commonness="1">
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="lm_rapidreaction_uniform" equip="true" />
+        <Item identifier="lm_rapidreaction_vest" equip="true" />
+        <Item identifier="lm_rapidreaction_helmet" equip="true" />
+        <Item identifier="tsm_jinjie_box" />
+        <Item identifier="triton_9C_antidote">
+          <Item identifier="tsm_medicalkits_s" />
+        </Item>
+        <Item identifier="tsm_lm_m16a4" equip="true">
+          <Item identifier="tsm_sight_holographic" equip="true" />
+          <Item identifier="40mmgrenade" equip="true" />
+          <Item identifier="40mmstungrenade" equip="true" />
+          <Item identifier="lm_556cj_krmag" amount="3" />
+          <Item identifier="lm_556kr_drum" amount="2" />
+        </Item>
+      </ItemSet>
       <ItemSet commonness="1">
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_rapidreaction_uniform" equip="true" />
@@ -366,7 +366,7 @@
         <Item identifier="lm_rapidreaction_vest" equip="true" />
         <Item identifier="lm_rapidreaction_helmet" equip="true" />
         <Item identifier="tsm_jichu_box" />
-        <Item identifier="tsm_ai_grenade" equip="true" >
+        <Item identifier="tsm_ai_grenade" equip="true">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_ar15" equip="true">
@@ -384,12 +384,12 @@
         <Item identifier="lm_rapidreaction_uniform" equip="true" />
         <Item identifier="lm_rapidreaction_vest" equip="true" />
         <Item identifier="tsm_medicalkits" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_rapidreaction_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_lm_97" equip="true">
-          <Item identifier="tsm_grip_reload" equip="true"/>
-          <Item identifier="tsm_recoil" equip="true"/>
+          <Item identifier="tsm_grip_reload" equip="true" />
+          <Item identifier="tsm_recoil" equip="true" />
           <Item identifier="lm_556_physicorium_mag" amount="2" />
           <Item identifier="lm_556_mag" amount="4" />
         </Item>
@@ -399,7 +399,7 @@
         <Item identifier="lm_rapidreaction_uniform" equip="true" />
         <Item identifier="lm_rapidreaction_vest" equip="true" />
         <Item identifier="tsm_medicalkits" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_rapidreaction_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_lm_czbren3" equip="true">
@@ -412,7 +412,7 @@
         <Item identifier="lm_rapidreaction_vest" equip="true" />
         <Item identifier="lm_rapidreaction_helmet" equip="true" />
         <Item identifier="tsm_jichu_box" />
-        <Item identifier="tsm_ai_grenade" equip="true" >
+        <Item identifier="tsm_ai_grenade" equip="true">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_drh" equip="true">
@@ -429,7 +429,7 @@
         <Item identifier="lm_rapidreaction_vest" equip="true" />
         <Item identifier="lm_rapidreaction_helmet" equip="true" />
         <Item identifier="tsm_jichu_box" />
-        <Item identifier="tsm_ai_grenade" equip="true" >
+        <Item identifier="tsm_ai_grenade" equip="true">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_drh" equip="true">
@@ -445,12 +445,12 @@
         <Item identifier="lm_rapidreaction_uniform" equip="true" />
         <Item identifier="lm_rapidreaction_vest" equip="true" />
         <Item identifier="tsm_medicalkits" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_rapidreaction_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_lm_97" equip="true">
-          <Item identifier="tsm_grip_reload" equip="true"/>
-          <Item identifier="tsm_recoil" equip="true"/>
+          <Item identifier="tsm_grip_reload" equip="true" />
+          <Item identifier="tsm_recoil" equip="true" />
           <Item identifier="lm_556_physicorium_mag" amount="2" />
           <Item identifier="lm_556_mag" amount="4" />
         </Item>
@@ -463,7 +463,7 @@
         <Item identifier="lm_rapidreaction_vest" equip="true" />
         <Item identifier="lm_rapidreaction_helmet" equip="true" />
         <Item identifier="tsm_jichu_box" />
-        <Item identifier="tsm_ai_grenade" equip="true" >
+        <Item identifier="tsm_ai_grenade" equip="true">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_mk46" equip="true">
@@ -478,7 +478,7 @@
         <Item identifier="lm_rapidreaction_uniform" equip="true" />
         <Item identifier="lm_rapidreaction_vest" equip="true" />
         <Item identifier="tsm_medicalkits" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_rapidreaction_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_lm_m249" equip="true">
@@ -491,8 +491,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_rapidreaction_uniform" equip="true" />
         <Item identifier="lm_rapidreaction_vest" equip="true" />
-        <Item identifier="lm_rapidreaction_helmet" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="lm_rapidreaction_helmet" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_m32_launcher" equip="true">
           <Item identifier="tsm_grenade_heat" amount="2" />
@@ -505,7 +505,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_rapidreaction_uniform" equip="true" />
         <Item identifier="lm_rapidreaction_vest" equip="true" />
-        <Item identifier="lm_rapidreaction_helmet" equip="true" >
+        <Item identifier="lm_rapidreaction_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_m32_launcher" equip="true">
@@ -527,10 +527,10 @@
           <Item identifier="tsm_jinjie_box" />
         </Item>
         <Item identifier="tsm_lm_vhs2" equip="true">
-          <Item identifier="tsm_grip_reload" equip="true"/>
-          <Item identifier="tsm_sight_tripled" equip="true"/>
-          <Item identifier="tsm_reload_speed" equip="true"/>
-          <Item identifier="tsm_recoil" equip="true"/>
+          <Item identifier="tsm_grip_reload" equip="true" />
+          <Item identifier="tsm_sight_tripled" equip="true" />
+          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_recoil" equip="true" />
           <Item identifier="lm_556gb_mag" amount="2" />
           <Item identifier="lm_556cj_mag" amount="6" />
           <Item identifier="tsm_beowulf" />
@@ -545,7 +545,7 @@
         <Item identifier="lm_beowulf_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
         <Item identifier="tsm_beowulf" />
-        <Item identifier="tsm_beowulf_melee" >
+        <Item identifier="tsm_beowulf_melee">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_ash12" equip="true">
@@ -560,7 +560,7 @@
         <Item identifier="lm_vest_beowulf" equip="true" />
         <Item identifier="lm_beowulf_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
-        <Item identifier="tsm_beowulf_melee" >
+        <Item identifier="tsm_beowulf_melee">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_ash12" equip="true">
@@ -578,7 +578,7 @@
         <Item identifier="lm_beowulf_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
         <Item identifier="tsm_beowulf" />
-        <Item identifier="tsm_beowulf_melee" >
+        <Item identifier="tsm_beowulf_melee">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_ash12" equip="true">
@@ -593,7 +593,7 @@
         <Item identifier="lm_vest_beowulf" equip="true" />
         <Item identifier="lm_beowulf_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
-        <Item identifier="tsm_beowulf_melee" >
+        <Item identifier="tsm_beowulf_melee">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_ash12" equip="true">
@@ -611,7 +611,7 @@
         <Item identifier="lm_beowulf_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
         <Item identifier="tsm_beowulf" />
-        <Item identifier="tsm_beowulf_melee" >
+        <Item identifier="tsm_beowulf_melee">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_ash12" equip="true">
@@ -626,7 +626,7 @@
         <Item identifier="lm_vest_beowulf" equip="true" />
         <Item identifier="lm_beowulf_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
-        <Item identifier="tsm_beowulf_melee" >
+        <Item identifier="tsm_beowulf_melee">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_ash12" equip="true">
@@ -659,7 +659,6 @@
         <Item identifier="lm_rapidreaction_uniform" equip="true" />
         <Item identifier="lm_rapidreaction_vest" equip="true" />
         <Item identifier="lm_rapidreaction_helmet" equip="true" />
-
         <Item identifier="tsm_jinjie_box" />
         <Item identifier="triton_9C_antidote">
           <Item identifier="tsm_medicalkits_s" />
@@ -700,7 +699,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mk14ebr" equip="true">
@@ -715,7 +714,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mk14ebr" equip="true">
@@ -730,7 +729,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_hk433" equip="true">
@@ -746,7 +745,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_hk433" equip="true">
@@ -765,7 +764,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mdr_c" equip="true">
@@ -778,7 +777,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
@@ -793,7 +792,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
@@ -811,7 +810,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mdr_c" equip="true">
@@ -824,7 +823,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
@@ -839,7 +838,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
@@ -857,7 +856,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mdr_c" equip="true">
@@ -870,7 +869,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
@@ -885,7 +884,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
@@ -903,7 +902,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mdr_c" equip="true">
@@ -916,7 +915,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
@@ -931,7 +930,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
@@ -949,7 +948,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mdr_c" equip="true">
@@ -962,7 +961,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
@@ -977,7 +976,7 @@
         <Item identifier="lm_vest_occupation" equip="true" />
         <Item identifier="lm_occupation_helmet" equip="true" />
         <Item identifier="tsm_steel_knife" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
@@ -993,8 +992,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-        <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
         </Item>
         <Item identifier="tsm_rpg" equip="true">
           <Item identifier="tsm_r_thermobaric" amount="1" />
@@ -1006,7 +1005,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
         </Item>
         <Item identifier="tsm_rpg" equip="true">
@@ -1019,7 +1018,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
         </Item>
         <Item identifier="tsm_m32_launcher" equip="true">
@@ -1034,7 +1033,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
         </Item>
         <Item identifier="tsm_m32_launcher" equip="true">
@@ -1049,7 +1048,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
         </Item>
         <Item identifier="tsm_rpg" equip="true">
@@ -1062,7 +1061,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
         </Item>
         <Item identifier="tsm_rpg" equip="true">
@@ -1077,7 +1076,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
         </Item>
         <Item identifier="tsm_m32_launcher" equip="true">
@@ -1092,7 +1091,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
         </Item>
         <Item identifier="tsm_m32_launcher" equip="true">
@@ -1108,7 +1107,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_gen12" equip="true">
@@ -1124,7 +1123,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_gen12" equip="true">
@@ -1140,7 +1139,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_gen12" equip="true">
@@ -1156,7 +1155,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_gen12" equip="true">
@@ -1172,7 +1171,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_lm_dp12" equip="true">
@@ -1187,7 +1186,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_ksg" equip="true">
@@ -1204,7 +1203,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_ksg" equip="true">
@@ -1221,7 +1220,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_ksg" equip="true">
@@ -1239,7 +1238,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_occupation" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_occupation_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_lm_minigun" equip="true">
@@ -1250,7 +1249,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_occupation" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_occupation_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_lm_xm250" equip="true">
@@ -1263,7 +1262,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_vest_occupation" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_occupation_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_lm_m60e6" equip="true">
@@ -1279,7 +1278,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_vest_elite" equip="true" />
         </Item>
         <Item identifier="tsm_lm_hk416" equip="true">
@@ -1294,7 +1293,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
         <Item identifier="tsm_ai_grenade" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_vest_elite" equip="true" />
         </Item>
         <Item identifier="tsm_lm_mdr" equip="true">
@@ -1309,7 +1308,7 @@
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
         <Item identifier="tsm_ai_grenade" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_vest_elite" equip="true" />
         </Item>
         <Item identifier="tsm_lm_vhs2" equip="true">
@@ -1324,7 +1323,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_vest_elite" equip="true" />
         </Item>
         <Item identifier="tsm_lm_g36ka4" equip="true">
@@ -1338,7 +1337,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_heavy_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_vest_elite" equip="true" />
         </Item>
         <Item identifier="tsm_lm_scarh" equip="true">
@@ -1354,7 +1353,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_occupation_uniform" equip="true" />
         <Item identifier="lm_fast_helmet_thermalgoggles" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_vest_elite" equip="true" />
         </Item>
         <Item identifier="tsm_lm_m82a1" equip="true">
@@ -1398,24 +1397,24 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_stormyseas_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_fast_helmet_protectivejaw" equip="true" />
         </Item>
-        <Item identifier="tsm_lm_car15" equip="true" >
-        <Item identifier="lm_556cj_mag" amount="1"/>
-        <Item identifier="lm_556_mag" amount="6"/>
+        <Item identifier="tsm_lm_car15" equip="true">
+          <Item identifier="lm_556cj_mag" amount="1" />
+          <Item identifier="lm_556_mag" amount="6" />
         </Item>
       </ItemSet>
       <ItemSet commonness="0.5">
         <Item identifier="idcard" equip="true" />
         <Item identifier="lm_stormyseas_uniform" equip="true" />
         <Item identifier="lm_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="lm_fast_helmet_faceshield" equip="true" />
         </Item>
         <Item identifier="tsm_lm_aug" equip="true">
-          <Item identifier="lm_556cj_mag" amount="1"/>
-          <Item identifier="lm_556_mag" amount="6"/>
+          <Item identifier="lm_556cj_mag" amount="1" />
+          <Item identifier="lm_556_mag" amount="6" />
         </Item>
       </ItemSet>
     </npc>
@@ -1771,8 +1770,8 @@
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
         <Item identifier="fkj_yehuo_helmet" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-        <Item identifier="tsm_medicalkits_s"/>
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_mg42" equip="true">
           <Item identifier="tsm_grip_mounts" equip="true" />
@@ -1785,8 +1784,8 @@
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
         <Item identifier="fkj_yehuo_helmet" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-          <Item identifier="tsm_medicalkits_s"/>
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_pkp" equip="true">
           <Item identifier="tsm_grip_mounts" equip="true" />
@@ -1799,8 +1798,8 @@
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
         <Item identifier="fkj_yehuo_helmet" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-          <Item identifier="tsm_medicalkits_s"/>
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_an94" equip="true">
           <Item identifier="tsm_sight_pso" equip="true" />
@@ -1816,8 +1815,8 @@
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
         <Item identifier="fkj_yehuo_helmet_yuzhao" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-          <Item identifier="tsm_medicalkits_s"/>
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_mg42" equip="true">
           <Item identifier="tsm_grip_mounts" equip="true" />
@@ -1830,8 +1829,8 @@
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
         <Item identifier="fkj_yehuo_helmet_yuzhao" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-          <Item identifier="tsm_medicalkits_s"/>
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_pkp" equip="true">
           <Item identifier="tsm_grip_mounts" equip="true" />
@@ -1844,8 +1843,8 @@
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
         <Item identifier="fkj_yehuo_helmet_xianzhi" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-          <Item identifier="tsm_medicalkits_s"/>
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_an94" equip="true">
           <Item identifier="tsm_sight_pso" equip="true" />
@@ -1861,8 +1860,8 @@
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
         <Item identifier="fkj_yehuo_helmet_yuzhao" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-          <Item identifier="tsm_medicalkits_s"/>
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_mg42" equip="true">
           <Item identifier="tsm_grip_mounts" equip="true" />
@@ -1875,8 +1874,8 @@
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
         <Item identifier="fkj_yehuo_helmet_xianzhi" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-          <Item identifier="tsm_medicalkits_s"/>
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_pkp" equip="true">
           <Item identifier="tsm_grip_mounts" equip="true" />
@@ -1889,8 +1888,8 @@
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
         <Item identifier="fkj_yehuo_helmet_xianzhi" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-          <Item identifier="tsm_medicalkits_s"/>
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_an94" equip="true">
           <Item identifier="tsm_sight_pso" equip="true" />
@@ -1904,8 +1903,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
-        <Item identifier="fkj_yehuo_helmet" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="fkj_yehuo_helmet" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_aa12" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
@@ -1919,7 +1918,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
-        <Item identifier="fkj_yehuo_helmet" equip="true" >
+        <Item identifier="fkj_yehuo_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_aa12" equip="true">
@@ -1934,7 +1933,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
-        <Item identifier="fkj_yehuo_helmet" equip="true" >
+        <Item identifier="fkj_yehuo_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_aa12" equip="true">
@@ -1949,7 +1948,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
-        <Item identifier="fkj_yehuo_helmet" equip="true" >
+        <Item identifier="fkj_yehuo_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_sg" equip="true">
@@ -1961,7 +1960,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
-        <Item identifier="fkj_yehuo_helmet" equip="true" >
+        <Item identifier="fkj_yehuo_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_striker4" equip="true">
@@ -1973,7 +1972,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
-        <Item identifier="fkj_yehuo_helmet" equip="true" >
+        <Item identifier="fkj_yehuo_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_origin12" equip="true">
@@ -1989,8 +1988,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="fkj_fast_helmet_reinforce" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="fkj_fast_helmet_reinforce" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_bazooka" equip="true">
           <Item identifier="tsm_b_rocket" amount="5" />
@@ -2003,8 +2002,8 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_heavy_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="tsm_medicalkits">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_561a" equip="true">
           <Item identifier="tsm_recoil" equip="true" />
@@ -2018,7 +2017,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_heavy_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
+        <Item identifier="tsm_medicalkits">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_rpd" equip="true">
@@ -2034,7 +2033,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_heavy_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
+        <Item identifier="tsm_medicalkits">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_rpk16" equip="true">
@@ -2050,7 +2049,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_heavy_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
+        <Item identifier="tsm_medicalkits">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_a545" equip="true">
@@ -2065,7 +2064,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_heavy_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
+        <Item identifier="tsm_medicalkits">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_a545" equip="true">
@@ -2079,7 +2078,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_heavy_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
+        <Item identifier="tsm_medicalkits">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_a545" equip="true">
@@ -2095,8 +2094,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="fkj_heavy_helmet" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_ak103_l" equip="true">
           <Item identifier="tsm_recoil" equip="true" />
@@ -2108,7 +2107,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_groza" equip="true">
@@ -2119,13 +2118,13 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_sg553" equip="true">
-        <Item identifier="tsm_grip_mounts" equip="true"/>
-          <Item identifier="tsm_sight_holographic" equip="true"/>
-          <Item identifier="tsm_recoil" equip="true"/>
+          <Item identifier="tsm_grip_mounts" equip="true" />
+          <Item identifier="tsm_sight_holographic" equip="true" />
+          <Item identifier="tsm_recoil" equip="true" />
           <Item identifier="fkj_762_51_ap_krmag" amount="6" />
         </Item>
       </ItemSet>
@@ -2133,13 +2132,13 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_ace52" equip="true">
-          <Item identifier="tsm_grip_mounts" equip="true"/>
-          <Item identifier="tsm_sight_reddot" equip="true"/>
-          <Item identifier="tsm_flame_arrester" equip="true"/>
+          <Item identifier="tsm_grip_mounts" equip="true" />
+          <Item identifier="tsm_sight_reddot" equip="true" />
+          <Item identifier="tsm_flame_arrester" equip="true" />
           <Item identifier="fkj_762_51_ap_krmag" amount="6" />
         </Item>
       </ItemSet>
@@ -2147,12 +2146,12 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_ak12" equip="true">
-          <Item identifier="tsm_grip_straight" equip="true"/>
-          <Item identifier="tsm_sight_reddot" equip="true"/>
+          <Item identifier="tsm_grip_straight" equip="true" />
+          <Item identifier="tsm_sight_reddot" equip="true" />
           <Item identifier="fkj_762hz_mag" amount="6" />
         </Item>
       </ItemSet>
@@ -2163,8 +2162,8 @@
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_heavy_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="tsm_medicalkits">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_mg42" equip="true">
           <Item identifier="tsm_grip_mounts" equip="true" />
@@ -2176,7 +2175,7 @@
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_heavy_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
+        <Item identifier="tsm_medicalkits">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_pkp" equip="true">
@@ -2192,7 +2191,7 @@
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_heavy_helmet" equip="true" />
         <Item identifier="tsm_medicalkits_s">
-        <Item identifier="tsm_jichu_box" />
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_bazooka" equip="true">
           <Item identifier="tsm_b_rocket" amount="5" />
@@ -2204,8 +2203,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
-        <Item identifier="tsm_jichu_box" />
+        <Item identifier="fkj_heavy_helmet" equip="true">
+          <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_am17" equip="true">
           <Item identifier="tsm_sight_holographic" equip="true" />
@@ -2216,7 +2215,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_asval" equip="true">
@@ -2228,7 +2227,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_rpd" equip="true">
@@ -2243,7 +2242,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_rpd" equip="true">
@@ -2260,7 +2259,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_aa12" equip="true">
@@ -2275,7 +2274,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_aa12" equip="true">
@@ -2290,7 +2289,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_aa12" equip="true">
@@ -2305,7 +2304,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_sg" equip="true">
@@ -2317,7 +2316,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_striker4" equip="true">
@@ -2329,7 +2328,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="fkj_heavy_helmet" equip="true" >
+        <Item identifier="fkj_heavy_helmet" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_origin12" equip="true">
@@ -2350,7 +2349,7 @@
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
-        <Item identifier="tsm_kaishan_knife" >
+        <Item identifier="tsm_kaishan_knife">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_svd" equip="true">
@@ -2363,7 +2362,7 @@
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
         <Item identifier="tsm_kaishan_knife" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_asval" equip="true">
@@ -2393,7 +2392,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_Anonymous_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_lm_ks23" equip="true">
@@ -2405,7 +2404,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_Anonymous_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_lm_ks23" equip="true">
@@ -2417,7 +2416,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_Anonymous_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_saiga12" equip="true">
@@ -2429,7 +2428,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_Anonymous_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_saiga12" equip="true">
@@ -2441,7 +2440,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_Anonymous_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_saiga12" equip="true">
@@ -2453,14 +2452,13 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_Anonymous_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_sg" equip="true">
           <Item identifier="tsm_shotgunammo_4" amount="16" />
         </Item>
       </ItemSet>
-
     </npc>
     <npc identifier="Anonymous_txz" tags="separatists" job="tsm_structuredefender" behavior="StayInHull" healthmultiplier="1.2" healthmultiplierinmultiplayer="1.25" aimspeed="10" aimaccuracy="0.8" reportrange="1300" skillmultiplier="3">
       <ItemSet commonness="0.6">
@@ -2468,7 +2466,7 @@
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="divingknife" />
         </Item>
         <Item identifier="tsm_fkj_am17" equip="true">
@@ -2481,7 +2479,7 @@
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="divingknife" />
         </Item>
         <Item identifier="tsm_fkj_ak103_l" equip="true">
@@ -2494,7 +2492,7 @@
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="divingknife" />
         </Item>
         <Item identifier="tsm_fkj_groza" equip="true">
@@ -2507,7 +2505,7 @@
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="divingknife" />
         </Item>
         <Item identifier="tsm_fkj_ace52" equip="true">
@@ -2522,7 +2520,7 @@
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="divingknife" />
         </Item>
         <Item identifier="tsm_fkj_sg553" equip="true">
@@ -2538,12 +2536,12 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_fast_helmet_reinforce" equip="true" />
         </Item>
         <Item identifier="tsm_ai_grenade" amount="2">
           <Item identifier="tsm_sticky_grenade" amount="1" />
-          <Item identifier="tsm_ai_grenade" amount="1"/>
+          <Item identifier="tsm_ai_grenade" amount="1" />
           <Item identifier="tsm_sticky_grenade" amount="1" />
         </Item>
       </ItemSet>
@@ -2551,12 +2549,12 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_anonymous_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_fast_helmet_reinforce" equip="true" />
         </Item>
         <Item identifier="tsm_sticky_grenade" amount="2">
           <Item identifier="tsm_ai_grenade" amount="1" />
-          <Item identifier="tsm_sticky_grenade" amount="1"/>
+          <Item identifier="tsm_sticky_grenade" amount="1" />
           <Item identifier="tsm_ai_grenade" amount="1" />
         </Item>
       </ItemSet>
@@ -2568,7 +2566,7 @@
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
-        <Item identifier="tsm_kaishan_knife" >
+        <Item identifier="tsm_kaishan_knife">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_svd" equip="true">
@@ -2581,7 +2579,7 @@
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
         <Item identifier="tsm_kaishan_knife" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_asval" equip="true">
@@ -2614,7 +2612,7 @@
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box" />
-        <Item identifier="tsm_kaishan_knife" >
+        <Item identifier="tsm_kaishan_knife">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_svd" equip="true">
@@ -2627,7 +2625,7 @@
         <Item identifier="fkj_heavy_vest" equip="true" />
         <Item identifier="fkj_Anonymous_helmet" equip="true" />
         <Item identifier="tsm_kaishan_knife" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_fkj_asval" equip="true">
@@ -2661,7 +2659,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="fkj_fast_helmet_reinforce" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_ak105_l" equip="true">
@@ -2673,7 +2671,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="fkj_fast_helmet_reinforce" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_sr3m" equip="true">
@@ -2685,7 +2683,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_elite" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="fkj_fast_helmet_reinforce" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_akm" equip="true">
@@ -2699,7 +2697,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_pt" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_fast_helmet_reinforce" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_ak74" equip="true">
@@ -2710,7 +2708,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_pt" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_fast_helmet_reinforce" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_ak74u" equip="true">
@@ -2721,7 +2719,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_pt" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_fast_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_saiga12" equip="true">
@@ -2733,7 +2731,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_pt" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_fast_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_jts" equip="true">
@@ -2746,7 +2744,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_pt" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_fast_helmet_reinforce" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_ak74" equip="true">
@@ -2757,7 +2755,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_pt" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_fast_helmet" equip="true" />
         </Item>
         <Item identifier="shotgun" equip="true">
@@ -2770,7 +2768,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_pt" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_fast_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_jts" equip="true">
@@ -2809,8 +2807,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_pt" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-        <Item identifier="fkj_fast_helmet" equip="true" />
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="fkj_fast_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_g3a4" equip="true">
           <Item identifier="fkj_762_51_mag" amount="7" />
@@ -2820,8 +2818,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_vest_pt" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-        <Item identifier="fkj_fast_helmet" equip="true" />
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="fkj_fast_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_fal" equip="true">
           <Item identifier="fkj_762_51_mag" amount="7" />
@@ -2838,7 +2836,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_zc" equip="true">
@@ -2852,7 +2850,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fy" equip="true">
@@ -2866,7 +2864,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_qbz_191" equip="true">
@@ -2883,7 +2881,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_zc" equip="true">
@@ -2897,7 +2895,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fy" equip="true">
@@ -2911,7 +2909,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_qbz_191" equip="true">
@@ -2928,7 +2926,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_zc" equip="true">
@@ -2942,7 +2940,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fy" equip="true">
@@ -2956,7 +2954,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_qbz_191" equip="true">
@@ -2973,7 +2971,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_zc" equip="true">
@@ -2987,7 +2985,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fy" equip="true">
@@ -3001,7 +2999,7 @@
         <Item identifier="tsm_niaochao_uniform" equip="true" />
         <Item identifier="tsm_niaochao_vest" equip="true" />
         <Item identifier="tsm_medicalkits_s" />
-        <Item identifier="tsm_identifier" >
+        <Item identifier="tsm_identifier">
           <Item identifier="tsm_niaochao_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_qbz_191" equip="true">
@@ -3017,7 +3015,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_heavycombat_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
+        <Item identifier="tsm_medicalkits">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_thbq" equip="true">
@@ -3029,7 +3027,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_jz_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits" >
+        <Item identifier="tsm_medicalkits">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_xylz" equip="true">
@@ -3043,7 +3041,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_jz_helmet" equip="true" />
-        <Item identifier="tsm_medicalkits_s" >
+        <Item identifier="tsm_medicalkits_s">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_xylz" equip="true">
@@ -3071,7 +3069,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_heavycombat_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qjy_201" equip="true">
@@ -3084,7 +3082,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_heavycombat_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qjb_201" equip="true">
@@ -3099,7 +3097,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_heavycombat_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qjy_201" equip="true">
@@ -3112,7 +3110,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_heavycombat_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qjb_201" equip="true">
@@ -3127,7 +3125,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_heavycombat_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qjy_201" equip="true">
@@ -3140,7 +3138,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_heavycombat_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qjb_201" equip="true">
@@ -3155,7 +3153,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_riotcontrol_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qbs" equip="true">
@@ -3168,7 +3166,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_riotcontrol_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qbs" equip="true">
@@ -3181,7 +3179,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_riotcontrol_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qbs" equip="true">
@@ -3193,7 +3191,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_riotcontrol_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_qbs" equip="true">
@@ -3207,7 +3205,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_jz_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_heavy_vest" equip="true" />
         </Item>
         <Item identifier="tsm_88" equip="true">
@@ -3221,14 +3219,14 @@
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_medic_helmet" equip="true" />
         <Item identifier="tsm_medical_vest" equip="true" />
-        <Item identifier="antibloodloss2" amount="6"/>
+        <Item identifier="antibloodloss2" amount="6" />
         <Item identifier="antidama2" amount="6">
-          <Item identifier="antibloodloss2"/>
+          <Item identifier="antibloodloss2" />
         </Item>
         <Item identifier="tsm_88" equip="true">
           <Item identifier="tsm_58ammo_mag" amount="3" />
-          <Item identifier="tsm_medicalkits" amount="1"/>
-          <Item identifier="antibleeding3" amount="2"/>
+          <Item identifier="tsm_medicalkits" amount="1" />
+          <Item identifier="antibleeding3" amount="2" />
         </Item>
       </ItemSet>
     </npc>
@@ -3237,7 +3235,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_old_uniform" equip="true" />
         <Item identifier="tsm_riotcontrol_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_old_vest" equip="true" />
         </Item>
         <Item identifier="tsm_thbq" equip="true">
@@ -3249,7 +3247,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_old_uniform" equip="true" />
         <Item identifier="tsm_riotcontrol_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_old_vest" equip="true" />
         </Item>
         <Item identifier="tsm_advanced_03" equip="true">
@@ -3264,7 +3262,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_old_uniform" equip="true" />
         <Item identifier="tsm_riotcontrol_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_old_vest" equip="true" />
         </Item>
         <Item identifier="tsm_thbq" equip="true">
@@ -3277,7 +3275,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_old_uniform" equip="true" />
         <Item identifier="tsm_riotcontrol_helmet" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_old_vest" equip="true" />
         </Item>
         <Item identifier="tsm_advanced_03" equip="true">
@@ -3288,14 +3286,14 @@
         </Item>
       </ItemSet>
     </npc>
-     <!--顾问-->
+    <!--顾问-->
     <npc identifier="tsm_military_advisers" tags="TSM" job="medicaldoctor" behavior="StayInHull" healthmultiplier="1.35" healthmultiplierinmultiplayer="1.5" aimspeed="28" aimaccuracy="1" reportrange="1700" skillmultiplier="5">
       <ItemSet commonness="0.5">
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advisers_uniform" equip="true" />
         <Item identifier="tsm_advisers_vest" equip="true" />
         <Item identifier="tsm_advisers_mask" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_gm6" equip="true">
@@ -3309,7 +3307,7 @@
         <Item identifier="tsm_advisers_uniform" equip="true" />
         <Item identifier="tsm_advisers_vest" equip="true" />
         <Item identifier="tsm_advisers_mask" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_gm6" equip="true">
@@ -3323,7 +3321,7 @@
         <Item identifier="tsm_advisers_uniform" equip="true" />
         <Item identifier="tsm_advisers_vest" equip="true" />
         <Item identifier="tsm_advisers_mask" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
+        <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits" />
         </Item>
         <Item identifier="tsm_gm6" equip="true">
@@ -3336,7 +3334,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_sundawn_uniform" equip="true" />
         <Item identifier="tsm_heavy_vest" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_helmet_respirator" equip="true" />
         </Item>
         <Item identifier="tsm_zc" equip="true">
@@ -3350,7 +3348,7 @@
         <Item identifier="tsm_sundawn_uniform" equip="true" />
         <Item identifier="tsm_heavy_vest" equip="true" />
         <Item identifier="tsm_helmet_respirator" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_pqc_melee" />
         </Item>
         <Item identifier="tsm_zc" equip="true">
@@ -3365,7 +3363,7 @@
         <Item identifier="tsm_sundawn_uniform" equip="true" />
         <Item identifier="tsm_heavy_vest" equip="true" />
         <Item identifier="tsm_helmet_respirator" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_pqc_melee" />
         </Item>
         <Item identifier="tsm_qbz_191" equip="true">
@@ -3382,7 +3380,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_sundawn_uniform" equip="true" />
         <Item identifier="tsm_heavy_vest" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_helmet_respirator" equip="true" />
         </Item>
         <Item identifier="tsm_thbq" equip="true">
@@ -3396,7 +3394,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_sundawn_uniform" equip="true" />
         <Item identifier="tsm_heavy_vest" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="tsm_helmet_respirator" equip="true" />
         </Item>
         <Item identifier="tsm_thbq" equip="true">
@@ -3410,12 +3408,12 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_heavy_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_aa12" equip="true">
-          <Item identifier="tsm_shotgun_choke" equip="true"/>
-          <Item identifier="tsm_grip_rk1" equip="true"/>
+          <Item identifier="tsm_shotgun_choke" equip="true" />
+          <Item identifier="tsm_grip_rk1" equip="true" />
           <Item identifier="tsm_shotgun_hz_drum" amount="1" />
           <Item identifier="tsm_shotgun_lx_drum" amount="1" />
           <Item identifier="tsm_shotgun_sabot_drum" amount="1" />
@@ -3425,11 +3423,11 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_heavy_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_pkp" equip="true">
-          <Item identifier="tsm_grip_mounts" equip="true"/>
+          <Item identifier="tsm_grip_mounts" equip="true" />
           <Item identifier="fkj_pkp_mag_cj" amount="3" />
         </Item>
       </ItemSet>
@@ -3437,12 +3435,12 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_heavy_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_sg553" equip="true">
-          <Item identifier="tsm_sight_reddot" equip="true"/>
-          <Item identifier="tsm_gun_silencers" equip="true"/>
+          <Item identifier="tsm_sight_reddot" equip="true" />
+          <Item identifier="tsm_gun_silencers" equip="true" />
           <Item identifier="fkj_762_51_ap_krmag" amount="5" />
         </Item>
       </ItemSet>
@@ -3450,12 +3448,12 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_heavy_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_ace52" equip="true">
-          <Item identifier="tsm_sight_holographic" equip="true"/>
-          <Item identifier="tsm_flame_arrester" equip="true"/>
+          <Item identifier="tsm_sight_holographic" equip="true" />
+          <Item identifier="tsm_flame_arrester" equip="true" />
           <Item identifier="fkj_762_51_ap_krmag" amount="5" />
         </Item>
       </ItemSet>
@@ -3463,11 +3461,11 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_heavy_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_ak103_l" equip="true">
-          <Item identifier="tsm_recoil" equip="true"/>
+          <Item identifier="tsm_recoil" equip="true" />
           <Item identifier="fkj_762hz_mag" amount="2" />
           <Item identifier="fkj_762cj_mag" amount="3" />
         </Item>
@@ -3476,7 +3474,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="fkj_abyssrambler_uniform" equip="true" />
         <Item identifier="fkj_heavy_vest" equip="true" />
-        <Item identifier="tsm_jichu_box" >
+        <Item identifier="tsm_jichu_box">
           <Item identifier="fkj_heavy_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_am17" equip="true">
@@ -3491,8 +3489,8 @@
         <Item identifier="tsm_nujiang_vest" equip="true" />
         <Item identifier="tsm_helmet_outpost_combat" equip="true" />
         <Item identifier="tsm_pmf_melee" />
-        <Item identifier="tsm_medicalkits_s" >
-        <Item identifier="tsm_radiojammer"/>
+        <Item identifier="tsm_medicalkits_s">
+          <Item identifier="tsm_radiojammer" />
         </Item>
         <Item identifier="tsm_79_smg" equip="true">
           <Item identifier="tsm_sight_reddot" equip="true" />
@@ -3507,8 +3505,8 @@
         <Item identifier="tsm_nujiang_vest" equip="true" />
         <Item identifier="tsm_helmet_outpost_combat" equip="true" />
         <Item identifier="tsm_pmf_melee" />
-        <Item identifier="tsm_medicalkits_s" >
-          <Item identifier="tsm_radiojammer"/>
+        <Item identifier="tsm_medicalkits_s">
+          <Item identifier="tsm_radiojammer" />
         </Item>
         <Item identifier="tsm_79_smg" equip="true">
           <Item identifier="tsm_sight_double" equip="true" />
@@ -3523,8 +3521,8 @@
         <Item identifier="tsm_nujiang_vest" equip="true" />
         <Item identifier="tsm_helmet_outpost_combat" equip="true" />
         <Item identifier="tsm_pqc_melee" />
-        <Item identifier="tsm_medicalkits_s" >
-          <Item identifier="tsm_radiojammer"/>
+        <Item identifier="tsm_medicalkits_s">
+          <Item identifier="tsm_radiojammer" />
         </Item>
         <Item identifier="tsm_ar57" equip="true">
           <Item identifier="tsm_sight_reddot" equip="true" />
@@ -3539,8 +3537,8 @@
         <Item identifier="tsm_nujiang_vest" equip="true" />
         <Item identifier="tsm_helmet_outpost_combat" equip="true" />
         <Item identifier="tsm_pqc_melee" />
-        <Item identifier="tsm_medicalkits_s" >
-          <Item identifier="tsm_radiojammer"/>
+        <Item identifier="tsm_medicalkits_s">
+          <Item identifier="tsm_radiojammer" />
         </Item>
         <Item identifier="tsm_ar57" equip="true">
           <Item identifier="tsm_sight_reddot" equip="true" />
@@ -3556,8 +3554,8 @@
         <Item identifier="tsm_nujiang_uniform" equip="true" />
         <Item identifier="tsm_nujiang_vest" equip="true" />
         <Item identifier="tsm_helmet_outpost_combat" equip="true" />
-        <Item identifier="tsm_medicalkits_s" >
-          <Item identifier="tsm_radiojammer"/>
+        <Item identifier="tsm_medicalkits_s">
+          <Item identifier="tsm_radiojammer" />
         </Item>
         <Item identifier="tsm_79_smg" equip="true">
           <Item identifier="tsm_sight_reddot" equip="true" />
@@ -3571,8 +3569,8 @@
         <Item identifier="tsm_nujiang_uniform" equip="true" />
         <Item identifier="tsm_nujiang_vest" equip="true" />
         <Item identifier="tsm_helmet_outpost_combat" equip="true" />
-        <Item identifier="tsm_medicalkits_s" >
-          <Item identifier="tsm_radiojammer"/>
+        <Item identifier="tsm_medicalkits_s">
+          <Item identifier="tsm_radiojammer" />
         </Item>
         <Item identifier="tsm_ar57" equip="true">
           <Item identifier="tsm_sight_reddot" equip="true" />
@@ -3589,8 +3587,8 @@
         <Item identifier="tsm_nujiang_vest" equip="true" />
         <Item identifier="tsm_helmet_outpost_combat" equip="true" />
         <Item identifier="triton_9C_antidote" />
-        <Item identifier="tsm_medicalkits_s" >
-          <Item identifier="tsm_radiojammer"/>
+        <Item identifier="tsm_medicalkits_s">
+          <Item identifier="tsm_radiojammer" />
         </Item>
         <Item identifier="tsm_thbq" equip="true">
           <Item identifier="tsm_magazinebg" amount="2" />
@@ -3605,8 +3603,8 @@
         <Item identifier="tsm_nujiang_vest" equip="true" />
         <Item identifier="tsm_helmet_outpost_combat" equip="true" />
         <Item identifier="triton_9C_antidote" />
-        <Item identifier="tsm_medicalkits_s" >
-          <Item identifier="tsm_radiojammer"/>
+        <Item identifier="tsm_medicalkits_s">
+          <Item identifier="tsm_radiojammer" />
         </Item>
         <Item identifier="tsm_thbq" equip="true">
           <Item identifier="tsm_magazinebg" amount="2" />
@@ -3620,11 +3618,11 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_rap_suit" equip="true" />
-        <Item identifier="tsm_medicalkits_s" >
+        <Item identifier="tsm_medicalkits_s">
           <Item identifier="tsm_heavycombat_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_qbu_191" equip="true">
-          <Item identifier="tsm_ai_grenade" amount="1"/>
+          <Item identifier="tsm_ai_grenade" amount="1" />
           <Item identifier="tsm_advanced_barrel" equip="true" />
           <Item identifier="tsm_grip_cqr" equip="true" />
           <Item identifier="tsm_58_drum_cj" amount="4" />
@@ -3634,7 +3632,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_rap_suit" equip="true" />
-        <Item identifier="tsm_medicalkits_s" >
+        <Item identifier="tsm_medicalkits_s">
           <Item identifier="tsm_heavycombat_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_qbu_191" equip="true">
@@ -3646,11 +3644,11 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_rap_suit" equip="true" />
-        <Item identifier="tsm_medicalkits_s" >
+        <Item identifier="tsm_medicalkits_s">
           <Item identifier="tsm_heavycombat_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_zc" equip="true">
-          <Item identifier="tsm_sight_reddot" equip="true"/>
+          <Item identifier="tsm_sight_reddot" equip="true" />
           <Item identifier="tsm_fire_gun" equip="true" />
           <Item identifier="tsm_magazine_physicorium" amount="2" />
           <Item identifier="tsm_magazinecj" amount="3" />
@@ -3660,12 +3658,12 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="tsm_advanced_uniform" equip="true" />
         <Item identifier="tsm_rap_suit" equip="true" />
-        <Item identifier="tsm_medicalkits_s" >
+        <Item identifier="tsm_medicalkits_s">
           <Item identifier="tsm_heavycombat_helmet" equip="true" />
         </Item>
         <Item identifier="tsm_qjy_201" equip="true">
-          <Item identifier="tsm_grip_mounts" equip="true"/>
-          <Item identifier="tsm_advanced_barrel" equip="true"/>
+          <Item identifier="tsm_grip_mounts" equip="true" />
+          <Item identifier="tsm_advanced_barrel" equip="true" />
           <Item identifier="lm_762_51_mgmag_cj" amount="2" />
         </Item>
       </ItemSet>
@@ -3677,8 +3675,8 @@
         <Item identifier="tsm_old_uniform" equip="true" />
         <Item identifier="tsm_heavy_vest" equip="true" />
         <Item identifier="tsm_helmet_respirator" equip="true" />
-        <Item identifier="tsm_medicalkits_s" >
-        <Item identifier="tsm_stunbaton_melee"/>
+        <Item identifier="tsm_medicalkits_s">
+          <Item identifier="tsm_stunbaton_melee" />
         </Item>
         <Item identifier="tsm_p90" equip="true">
           <Item identifier="tsm_57_smgmag" amount="5" />
@@ -3690,8 +3688,8 @@
         <Item identifier="tsm_old_uniform" equip="true" />
         <Item identifier="tsm_heavy_vest" equip="true" />
         <Item identifier="tsm_helmet_respirator" equip="true" />
-        <Item identifier="tsm_stunbaton_melee" >
-        <Item identifier="tsm_medicalkits_s" />
+        <Item identifier="tsm_stunbaton_melee">
+          <Item identifier="tsm_medicalkits_s" />
         </Item>
         <Item identifier="tsm_mp7" equip="true">
           <Item identifier="tsm_46_smgmag" amount="10" />
@@ -3730,7 +3728,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="adventists_Wind_proof" equip="true" />
         <Item identifier="bodyarmor" equip="true" />
-        <Item identifier="ballistichelmet1" equip="true" >
+        <Item identifier="ballistichelmet1" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="tsm_fkj_ak74" equip="true">
@@ -3741,7 +3739,7 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="adventists_Wind_proof" equip="true" />
         <Item identifier="bodyarmor" equip="true" />
-        <Item identifier="ballistichelmet1" equip="true" >
+        <Item identifier="ballistichelmet1" equip="true">
           <Item identifier="tsm_jichu_box" />
         </Item>
         <Item identifier="shotgun" equip="true">
@@ -3778,11 +3776,11 @@
         <Item identifier="adventists_Wind_proof" equip="true" />
         <Item identifier="tsm_rz_pirent_ai" equip="true" />
         <Item identifier="ballistichelmet3" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-        <Item identifier="oxygentank"  />
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="oxygentank" />
         </Item>
         <Item identifier="tsm_lm_minigun_ai" equip="true">
-          <Item identifier="tsm_miniammo" amount="3"  />
+          <Item identifier="tsm_miniammo" amount="3" />
         </Item>
       </ItemSet>
     </npc>
@@ -3792,11 +3790,11 @@
         <Item identifier="adventists_Wind_proof" equip="true" />
         <Item identifier="tsm_rz_pirent_ai" equip="true" />
         <Item identifier="ballistichelmet3" equip="true" />
-        <Item identifier="tsm_jinjie_box" >
-        <Item identifier="oxygentank"  />
+        <Item identifier="tsm_jinjie_box">
+          <Item identifier="oxygentank" />
         </Item>
         <Item identifier="tsm_lm_minigun_ai" equip="true">
-          <Item identifier="tsm_miniammo" amount="3"  />
+          <Item identifier="tsm_miniammo" amount="3" />
         </Item>
       </ItemSet>
     </npc>
@@ -3809,8 +3807,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform1" equip="true" />
         <Item identifier="bodyarmor" equip="true" />
-        <Item identifier="tsm_boonie_hat" equip="true" >
-        <Item identifier="steroids"/>
+        <Item identifier="tsm_boonie_hat" equip="true">
+          <Item identifier="steroids" />
         </Item>
         <Item identifier="handcannon" equip="true">
           <Item identifier="handcannonround" amount="12" />
@@ -3820,8 +3818,8 @@
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform2" equip="true" />
         <Item identifier="bodyarmor" equip="true" />
-        <Item identifier="tsm_boonie_hat" equip="true" >
-        <Item identifier="steroids"/>
+        <Item identifier="tsm_boonie_hat" equip="true">
+          <Item identifier="steroids" />
         </Item>
         <Item identifier="rifle" equip="true">
           <Item identifier="riflebullet" amount="18" />
@@ -3832,8 +3830,8 @@
       <ItemSet commonness="0.7">
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform1" equip="true" />
-        <Item identifier="piratebodyarmor" equip="true" >
-        <Item identifier="tsm_kl_hat" equip="true" />
+        <Item identifier="piratebodyarmor" equip="true">
+          <Item identifier="tsm_kl_hat" equip="true" />
         </Item>
         <Item identifier="handcannon" equip="true">
           <Item identifier="handcannonround" amount="12" />
@@ -3842,8 +3840,8 @@
       <ItemSet commonness="0.4">
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform2" equip="true" />
-        <Item identifier="piratebodyarmor" equip="true" >
-        <Item identifier="tsm_kl_hat" equip="true" />
+        <Item identifier="piratebodyarmor" equip="true">
+          <Item identifier="tsm_kl_hat" equip="true" />
         </Item>
         <Item identifier="assaultrifle" equip="true">
           <Item identifier="assaultriflemagazine" amount="6" />
@@ -3854,8 +3852,8 @@
       <ItemSet commonness="0.7">
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform2" equip="true" />
-        <Item identifier="piratebodyarmor" equip="true" >
-        <Item identifier="tsm_kl_hat" equip="true" />
+        <Item identifier="piratebodyarmor" equip="true">
+          <Item identifier="tsm_kl_hat" equip="true" />
         </Item>
         <Item identifier="autoshotgun" equip="true">
           <Item identifier="tsm_12_ld" amount="12" />
@@ -3864,8 +3862,8 @@
       <ItemSet commonness="0.4">
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform1" equip="true" />
-        <Item identifier="piratebodyarmor" equip="true" >
-        <Item identifier="tsm_kl_hat" equip="true" />
+        <Item identifier="piratebodyarmor" equip="true">
+          <Item identifier="tsm_kl_hat" equip="true" />
         </Item>
         <Item identifier="assaultrifle" equip="true">
           <Item identifier="assaultriflemagazine" amount="6" />
@@ -3876,8 +3874,8 @@
       <ItemSet commonness="0.7">
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform1" equip="true" />
-        <Item identifier="piratebodyarmor" equip="true" >
-        <Item identifier="tsm_mm_hat" equip="true"/>
+        <Item identifier="piratebodyarmor" equip="true">
+          <Item identifier="tsm_mm_hat" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_ak74" equip="true">
           <Item identifier="fkj_545_mag" amount="6" />
@@ -3886,8 +3884,8 @@
       <ItemSet commonness="0.4">
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform2" equip="true" />
-        <Item identifier="piratebodyarmor" equip="true" >
-        <Item identifier="tsm_mm_hat" equip="true"/>
+        <Item identifier="piratebodyarmor" equip="true">
+          <Item identifier="tsm_mm_hat" equip="true" />
         </Item>
         <Item identifier="tsm_lm_m16" equip="true">
           <Item identifier="lm_556_mag" amount="6" />
@@ -3898,8 +3896,8 @@
       <ItemSet commonness="0.7">
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform2" equip="true" />
-        <Item identifier="piratebodyarmor" equip="true" >
-        <Item identifier="tsm_mm2_hat" equip="true"/>
+        <Item identifier="piratebodyarmor" equip="true">
+          <Item identifier="tsm_mm2_hat" equip="true" />
         </Item>
         <Item identifier="tsm_fkj_ak74" equip="true">
           <Item identifier="fkj_545_mag" amount="6" />
@@ -3908,8 +3906,8 @@
       <ItemSet commonness="0.4">
         <Item identifier="idcard" equip="true" />
         <Item identifier="pmc_uniform1" equip="true" />
-        <Item identifier="piratebodyarmor" equip="true" >
-        <Item identifier="tsm_mm2_hat" equip="true"/>
+        <Item identifier="piratebodyarmor" equip="true">
+          <Item identifier="tsm_mm2_hat" equip="true" />
         </Item>
         <Item identifier="tsm_lm_m16" equip="true">
           <Item identifier="lm_556_mag" amount="6" />
@@ -3998,10 +3996,10 @@
         <Item identifier="bodyarmor" equip="true" />
         <Item identifier="ballistichelmet1" equip="true" />
         <Item identifier="deusizine">
-          <Item identifier="antibleeding1"/>
+          <Item identifier="antibleeding1" />
         </Item>
         <Item identifier="tsm_lm_czbren3">
-          <Item identifier="lm_762_35_mag" amount="6"/>
+          <Item identifier="lm_762_35_mag" amount="6" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4010,10 +4008,10 @@
         <Item identifier="bodyarmor" equip="true" />
         <Item identifier="tsm_kl_hat" equip="true" />
         <Item identifier="deusizine">
-          <Item identifier="antibleeding1"/>
+          <Item identifier="antibleeding1" />
         </Item>
         <Item identifier="tsm_fkj_akm">
-          <Item identifier="fkj_762_mag" amount="6"/>
+          <Item identifier="fkj_762_mag" amount="6" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4022,10 +4020,10 @@
         <Item identifier="bodyarmor" equip="true" />
         <Item identifier="tsm_mm_hat" equip="true" />
         <Item identifier="deusizine">
-          <Item identifier="antibleeding1"/>
+          <Item identifier="antibleeding1" />
         </Item>
         <Item identifier="tsm_lm_czbren3">
-          <Item identifier="lm_762_35_mag" amount="6"/>
+          <Item identifier="lm_762_35_mag" amount="6" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4034,11 +4032,11 @@
         <Item identifier="bodyarmor" equip="true" />
         <Item identifier="tsm_mm2_hat" equip="true" />
         <Item identifier="deusizine">
-          <Item identifier="antibleeding1"/>
+          <Item identifier="antibleeding1" />
         </Item>
         <Item identifier="tsm_fkj_fal">
-          <Item identifier="fkj_762_51_krmag" amount="1"/>
-          <Item identifier="fkj_762_51_mag" amount="5"/>
+          <Item identifier="fkj_762_51_krmag" amount="1" />
+          <Item identifier="fkj_762_51_mag" amount="5" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4047,11 +4045,11 @@
         <Item identifier="bodyarmor" equip="true" />
         <Item identifier="ballistichelmet1" equip="true" />
         <Item identifier="deusizine">
-          <Item identifier="antibleeding1"/>
+          <Item identifier="antibleeding1" />
         </Item>
         <Item identifier="tsm_fkj_g3a4">
-          <Item identifier="fkj_762_51_krmag" amount="1"/>
-          <Item identifier="fkj_762_51_mag" amount="5"/>
+          <Item identifier="fkj_762_51_krmag" amount="1" />
+          <Item identifier="fkj_762_51_mag" amount="5" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4060,11 +4058,11 @@
         <Item identifier="bodyarmor" equip="true" />
         <Item identifier="ballistichelmet1" equip="true" />
         <Item identifier="deusizine">
-          <Item identifier="antibleeding1"/>
+          <Item identifier="antibleeding1" />
         </Item>
         <Item identifier="tsm_lm_97">
-          <Item identifier="lm_556cj_mag" amount="2"/>
-          <Item identifier="lm_556_mag" amount="5"/>
+          <Item identifier="lm_556cj_mag" amount="2" />
+          <Item identifier="lm_556_mag" amount="5" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4073,10 +4071,10 @@
         <Item identifier="bodyarmor" equip="true" />
         <Item identifier="tsm_mm2_hat" equip="true" />
         <Item identifier="deusizine">
-          <Item identifier="antibleeding1"/>
+          <Item identifier="antibleeding1" />
         </Item>
         <Item identifier="tsm_lm_czbren3">
-          <Item identifier="lm_762_35_mag" amount="6"/>
+          <Item identifier="lm_762_35_mag" amount="6" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4085,11 +4083,11 @@
         <Item identifier="bodyarmor" equip="true" />
         <Item identifier="tsm_mm_hat" equip="true" />
         <Item identifier="deusizine">
-          <Item identifier="antibleeding1"/>
+          <Item identifier="antibleeding1" />
         </Item>
         <Item identifier="tsm_lm_cz805a1">
-          <Item identifier="lm_556cj_krmag" amount="2"/>
-          <Item identifier="lm_556_mag" amount="4"/>
+          <Item identifier="lm_556cj_krmag" amount="2" />
+          <Item identifier="lm_556_mag" amount="4" />
         </Item>
       </ItemSet>
     </npc>
@@ -4099,14 +4097,14 @@
         <Item identifier="medicseparatistsuniform1" equip="true" />
         <Item identifier="bodyarmor" equip="true" />
         <Item identifier="captainsseparatistcap2" equip="true" />
-        <Item identifier="antibloodloss2" amount="6"/>
+        <Item identifier="antibloodloss2" amount="6" />
         <Item identifier="antidama2" amount="7">
-        <Item identifier="antibloodloss2"/>
+          <Item identifier="antibloodloss2" />
         </Item>
         <Item identifier="tsm_mp5sd">
-          <Item identifier="tsm_9_smgmag_kr" amount="3"/>
-          <Item identifier="tsm_medicalkits" amount="2"/>
-          <Item identifier="antibleeding3" amount="2"/>
+          <Item identifier="tsm_9_smgmag_kr" amount="3" />
+          <Item identifier="tsm_medicalkits" amount="2" />
+          <Item identifier="antibleeding3" amount="2" />
         </Item>
       </ItemSet>
     </npc>
@@ -4117,11 +4115,11 @@
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="ballistichelmet1" equip="true" />
         <Item identifier="boardingaxe">
-          <Item identifier="tsm_57_smgmag"/>
+          <Item identifier="tsm_57_smgmag" />
         </Item>
         <Item identifier="tsm_p90">
           <Item identifier="tsm_ai_grenade" equip="true" />
-          <Item identifier="tsm_57_smgmag" amount="7"/>
+          <Item identifier="tsm_57_smgmag" amount="7" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4130,10 +4128,10 @@
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="ballistichelmet3" equip="true" />
         <Item identifier="ceremonialsword">
-          <Item identifier="tsm_46_smgmag"/>
+          <Item identifier="tsm_46_smgmag" />
         </Item>
         <Item identifier="tsm_mp7">
-          <Item identifier="tsm_46_smgmag" amount="8"/>
+          <Item identifier="tsm_46_smgmag" amount="8" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4142,10 +4140,10 @@
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="ballistichelmet3" equip="true" />
         <Item identifier="ceremonialsword">
-          <Item identifier="tsm_45_smgmag_kr"/>
+          <Item identifier="tsm_45_smgmag_kr" />
         </Item>
         <Item identifier="tsm_ump45">
-          <Item identifier="tsm_45_smgmag_kr" amount="7"/>
+          <Item identifier="tsm_45_smgmag_kr" amount="7" />
         </Item>
       </ItemSet>
       <ItemSet commonness="0.8">
@@ -4154,12 +4152,12 @@
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="piratehelmet" equip="true" />
         <Item identifier="boardingaxe">
-          <Item identifier="lm_556cj_krmag"/>
+          <Item identifier="lm_556cj_krmag" />
         </Item>
         <Item identifier="tsm_lm_czbren3">
-          <Item identifier="tsm_grip_straight" equip="true"/>
-          <Item identifier="tsm_sight_tripled" equip="true"/>
-          <Item identifier="lm_762_35_mag" amount="8"/>
+          <Item identifier="tsm_grip_straight" equip="true" />
+          <Item identifier="tsm_sight_tripled" equip="true" />
+          <Item identifier="lm_762_35_mag" amount="8" />
         </Item>
       </ItemSet>
       <ItemSet commonness="0.8">
@@ -4167,13 +4165,12 @@
         <Item identifier="captainseparatistsuniform3" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="ballistichelmet3" equip="true" />
-        <Item identifier="lm_762_51_ap_mag">
-        </Item>
+        <Item identifier="lm_762_51_ap_mag"></Item>
         <Item identifier="tsm_fkj_sg553">
           <Item identifier="tsm_ai_grenade" equip="true" />
-          <Item identifier="tsm_sight_reddot" equip="true"/>
-          <Item identifier="tsm_grip_mounts" equip="true"/>
-          <Item identifier="lm_762_51_drum" amount="3"/>
+          <Item identifier="tsm_sight_reddot" equip="true" />
+          <Item identifier="tsm_grip_mounts" equip="true" />
+          <Item identifier="lm_762_51_drum" amount="3" />
         </Item>
       </ItemSet>
       <ItemSet commonness="0.8">
@@ -4181,12 +4178,11 @@
         <Item identifier="captainseparatistsuniform1" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="piratehelmet" equip="true" />
-        <Item identifier="lm_762_51_ap_mag">
-        </Item>
+        <Item identifier="lm_762_51_ap_mag"></Item>
         <Item identifier="tsm_fkj_fal">
-          <Item identifier="tsm_flame_arrester" equip="true"/>
-          <Item identifier="tsm_grip_mounts" equip="true"/>
-          <Item identifier="lm_762_51_drum" amount="3"/>
+          <Item identifier="tsm_flame_arrester" equip="true" />
+          <Item identifier="tsm_grip_mounts" equip="true" />
+          <Item identifier="lm_762_51_drum" amount="3" />
         </Item>
       </ItemSet>
       <ItemSet commonness="0.8">
@@ -4194,12 +4190,11 @@
         <Item identifier="captainseparatistsuniform1" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="ballistichelmet1" equip="true" />
-        <Item identifier="lm_762_51_ap_mag">
-        </Item>
+        <Item identifier="lm_762_51_ap_mag"></Item>
         <Item identifier="tsm_fkj_g3a4">
-          <Item identifier="tsm_sight_tripled" equip="true"/>
-          <Item identifier="tsm_grip_mounts" equip="true"/>
-          <Item identifier="lm_762_51_drum" amount="3"/>
+          <Item identifier="tsm_sight_tripled" equip="true" />
+          <Item identifier="tsm_grip_mounts" equip="true" />
+          <Item identifier="lm_762_51_drum" amount="3" />
         </Item>
       </ItemSet>
     </npc>
@@ -4209,10 +4204,9 @@
         <Item identifier="pmc_uniform" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="captainsseparatistcap1" equip="true" />
-        <Item identifier="tsm_medicalkits" amount="1">
-        </Item>
+        <Item identifier="tsm_medicalkits" amount="1"></Item>
         <Item identifier="tsm_mg42">
-          <Item identifier="tsm_mg42_mag" amount="3"/>
+          <Item identifier="tsm_mg42_mag" amount="3" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4220,12 +4214,11 @@
         <Item identifier="pmc_uniform" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="piratehelmet" equip="true" />
-        <Item identifier="40mmgrenade" amount="1">
-        </Item>
+        <Item identifier="40mmgrenade" amount="1"></Item>
         <Item identifier="grenadelauncher">
-          <Item identifier="40mmnuke" amount="1"/>
-          <Item identifier="40mmgrenade" amount="4"/>
-          <Item identifier="40mmchemgrenade" amount="3"/>
+          <Item identifier="40mmnuke" amount="1" />
+          <Item identifier="40mmgrenade" amount="4" />
+          <Item identifier="40mmchemgrenade" amount="3" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4233,11 +4226,10 @@
         <Item identifier="pmc_uniform" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="piratehelmet" equip="true" />
-        <Item identifier="40mmnuke" equip="true">
-        </Item>
+        <Item identifier="40mmnuke" equip="true"></Item>
         <Item identifier="grenadelauncher">
-          <Item identifier="40mmgrenade" amount="4"/>
-          <Item identifier="40mmchemgrenade" amount="3"/>
+          <Item identifier="40mmgrenade" amount="4" />
+          <Item identifier="40mmchemgrenade" amount="3" />
         </Item>
       </ItemSet>
     </npc>
@@ -4247,10 +4239,9 @@
         <Item identifier="pmc_uniform" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="captainsseparatistcap1" equip="true" />
-        <Item identifier="tsm_medicalkits" amount="1">
-        </Item>
+        <Item identifier="tsm_medicalkits" amount="1"></Item>
         <Item identifier="tsm_mg42">
-          <Item identifier="tsm_mg42_mag" amount="3"/>
+          <Item identifier="tsm_mg42_mag" amount="3" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4258,12 +4249,11 @@
         <Item identifier="pmc_uniform" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="piratehelmet" equip="true" />
-        <Item identifier="40mmgrenade" amount="1">
-        </Item>
+        <Item identifier="40mmgrenade" amount="1"></Item>
         <Item identifier="grenadelauncher">
-          <Item identifier="40mmnuke" amount="1"/>
-          <Item identifier="40mmgrenade" amount="4"/>
-          <Item identifier="40mmchemgrenade" amount="3"/>
+          <Item identifier="40mmnuke" amount="1" />
+          <Item identifier="40mmgrenade" amount="4" />
+          <Item identifier="40mmchemgrenade" amount="3" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4271,11 +4261,10 @@
         <Item identifier="pmc_uniform" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="piratehelmet" equip="true" />
-        <Item identifier="40mmnuke" equip="true">
-        </Item>
+        <Item identifier="40mmnuke" equip="true"></Item>
         <Item identifier="grenadelauncher">
-          <Item identifier="40mmgrenade" amount="4"/>
-          <Item identifier="40mmchemgrenade" amount="3"/>
+          <Item identifier="40mmgrenade" amount="4" />
+          <Item identifier="40mmchemgrenade" amount="3" />
         </Item>
       </ItemSet>
     </npc>
@@ -4285,10 +4274,9 @@
         <Item identifier="pmc_uniform" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="captainsseparatistcap1" equip="true" />
-        <Item identifier="tsm_medicalkits" amount="1">
-        </Item>
+        <Item identifier="tsm_medicalkits" amount="1"></Item>
         <Item identifier="tsm_mg42">
-          <Item identifier="tsm_mg42_mag" amount="3"/>
+          <Item identifier="tsm_mg42_mag" amount="3" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4296,12 +4284,11 @@
         <Item identifier="pmc_uniform" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="piratehelmet" equip="true" />
-        <Item identifier="40mmgrenade" amount="1">
-        </Item>
+        <Item identifier="40mmgrenade" amount="1"></Item>
         <Item identifier="grenadelauncher">
-          <Item identifier="40mmnuke" amount="1"/>
-          <Item identifier="40mmgrenade" amount="4"/>
-          <Item identifier="40mmchemgrenade" amount="3"/>
+          <Item identifier="40mmnuke" amount="1" />
+          <Item identifier="40mmgrenade" amount="4" />
+          <Item identifier="40mmchemgrenade" amount="3" />
         </Item>
       </ItemSet>
       <ItemSet commonness="1">
@@ -4309,11 +4296,10 @@
         <Item identifier="pmc_uniform" equip="true" />
         <Item identifier="tsm_pmc_vest" equip="true" />
         <Item identifier="piratehelmet" equip="true" />
-        <Item identifier="40mmnuke" equip="true">
-        </Item>
+        <Item identifier="40mmnuke" equip="true"></Item>
         <Item identifier="grenadelauncher">
-          <Item identifier="40mmgrenade" amount="4"/>
-          <Item identifier="40mmchemgrenade" amount="3"/>
+          <Item identifier="40mmgrenade" amount="4" />
+          <Item identifier="40mmchemgrenade" amount="3" />
         </Item>
       </ItemSet>
     </npc>

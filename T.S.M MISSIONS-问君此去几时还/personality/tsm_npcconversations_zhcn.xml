@@ -1,5 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Conversations identifier="tsm_conversations" Language="Simplified Chinese" nowhitespace="True">
-<!--
+  <!--
 原版文件位置：
 Content\NPCConversations\SimplifiedChinese\NpcConversations_SimplifiedChinese.xml
 
@@ -34,24 +35,19 @@ OpiateWithdrawalLow OpiateWithdrawalMedium OpiateWithdrawalHigh 阿片戒断 20-
 这种对话只会随机触发，不会让npc立即报告情况
 
 -->
-
-<Conversation line="这是tsm_npc性格的人随机触发的对话。" speaker="0" speakertags="tsm_conversation">
-  <Conversation line="这是第二句话。" speaker="0">
-    <Conversation line="这是第三句话的第一种可能。" speaker="0">
-      <Conversation line="" speaker="0" /> <!-- 空白对话代表下面同级的对话可能不触发 -->
-      <Conversation line="这是有可能触发的 来自其他npc的回复。其他npc也可以通过相同方法筛选。" speaker="1" />
-	</Conversation>
-    <Conversation line="这是第三句话的第二种可能。" speaker="0" />
-    <Conversation line="这是第三句话的第三种可能。" speaker="0" />
+  <Conversation line="这是tsm_npc性格的人随机触发的对话。" speaker="0" speakertags="tsm_conversation">
+    <Conversation line="这是第二句话。" speaker="0">
+      <Conversation line="这是第三句话的第一种可能。" speaker="0">
+        <Conversation line="" speaker="0" />
+        <!-- 空白对话代表下面同级的对话可能不触发 -->
+        <Conversation line="这是有可能触发的 来自其他npc的回复。其他npc也可以通过相同方法筛选。" speaker="1" />
+      </Conversation>
+      <Conversation line="这是第三句话的第二种可能。" speaker="0" />
+      <Conversation line="这是第三句话的第三种可能。" speaker="0" />
+    </Conversation>
   </Conversation>
-</Conversation>
-
-<Conversation line="这是tsm_npc性格的人 枪伤>0 时随机触发的对话。我中枪啦！" speaker="0" speakertags="tsm_conversation" flags="GunshotWound" />
-
-<Conversation line="这是tsm_npc性格的人在水下巡回开始时随机触发的对话。下潜！" speaker="0" speakertags="tsm_conversation" flags="Initial" />
-
-<Conversation line="这是tsm_npc性格的人在潜艇超过压碎深度时随机触发的对话。致命压力！" speaker="0" speakertags="tsm_conversation" flags="SubmarineDeep" />
-
-<Conversation line="这是tsm_npc性格的人在intensity在0.3-0.5之间时随机触发的对话。" speaker="0" speakertags="tsm_conversation" minintensity="0.3" maxintensity="0.5" />
-
+  <Conversation line="这是tsm_npc性格的人 枪伤&gt;0 时随机触发的对话。我中枪啦！" speaker="0" speakertags="tsm_conversation" flags="GunshotWound" />
+  <Conversation line="这是tsm_npc性格的人在水下巡回开始时随机触发的对话。下潜！" speaker="0" speakertags="tsm_conversation" flags="Initial" />
+  <Conversation line="这是tsm_npc性格的人在潜艇超过压碎深度时随机触发的对话。致命压力！" speaker="0" speakertags="tsm_conversation" flags="SubmarineDeep" />
+  <Conversation line="这是tsm_npc性格的人在intensity在0.3-0.5之间时随机触发的对话。" speaker="0" speakertags="tsm_conversation" minintensity="0.3" maxintensity="0.5" />
 </Conversations>

@@ -117,7 +117,7 @@
         <ParticleEmitter particle="waterblood" particlespersecond="100" scalemin="1" scalemax="2" velocitymin="0" velocitymax="40" anglemin="0" anglemax="360" />
         <ParticleEmitter particle="tsm_redwaterblood" particlespersecond="100" scalemin="1" scalemax="2" velocitymin="0" velocitymax="40" anglemin="0" anglemax="360" />
       </StatusEffect>
-      <StatusEffect target="Character" comparison="and" >
+      <StatusEffect target="Character" comparison="and">
         <Conditional isdead="true" setvalue="true" />
         <Conditional eyiinfection="eq 100.0" />
         <Affliction identifier="internaldamage" amount="17" />
@@ -424,8 +424,7 @@ maxstrength="200"/-->
     <Effect minstrength="90" maxstrength="95" strengthchange="0">
       <StatValue stattype="MedicalItemEffectivenessMultiplier" value="2" />
     </Effect>
-    <Effect minstrength="95" maxstrength="100" strengthchange="0" resistancefor="huskinfection,oxygenlow,incrementalstun,tsm_stress,eyiinfection,tsm_virusstage" minresistance="0" maxresistance="1">
-    </Effect>
+    <Effect minstrength="95" maxstrength="100" strengthchange="0" resistancefor="huskinfection,oxygenlow,incrementalstun,tsm_stress,eyiinfection,tsm_virusstage" minresistance="0" maxresistance="1"></Effect>
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="255,133,122,123" color="255,255,255,255" origin="0,0" />
     <Description textidentifier="afflictiondescription.tsmmission_eyi_0_1" minstrength="0" maxstrength="1" />
     <Description textidentifier="afflictiondescription.tsmmission_eyi_1_4" minstrength="1" maxstrength="4" />

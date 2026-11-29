@@ -1,8 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Randomevents>
   <EventPrefabs>
     <ScriptedEvent identifier="tsm_personality_spawnnpc">
       <SpawnAction npcsetidentifier="tsm_personality_npcset" npcidentifier="tsm_example_npc" targettag="newnpc" spawnlocation="Outpost" targetmoduletags="airlock,cityairlock" />
       <NPCChangeTeamAction npctag="newnpc" teamid="Team1" addtocrew="true" />
-	</ScriptedEvent>
+    </ScriptedEvent>
   </EventPrefabs>
 </Randomevents>

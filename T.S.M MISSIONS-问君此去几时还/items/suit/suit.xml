@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--恶疫-->
   <Item name="恶疫防护头盔" identifier="tsm_eyi_helmet" subcategory="tsmmissions" aliases="divinghelmet" category="diving" tags="smallitem,helmet" cargocontaineridentifier="metalcrate" description="" impactsoundtag="impact_metal_heavy" scale="0.2">
@@ -585,7 +585,7 @@
         <Conditional IsDead="false" />
         <Affliction identifier="tsm_rap_overlay" amount="1" />
       </StatusEffect>
-      </TsmScalingWearable>
+    </TsmScalingWearable>
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Use">
       <Upgrade gameversion="0.1401.0.0" msg="ItemMsgPickUpUse" />
     </Holdable>

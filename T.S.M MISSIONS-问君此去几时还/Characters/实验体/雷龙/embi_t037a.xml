@@ -42,6 +42,6 @@
     <target Tag="leucocyte" State="Idle" Priority="1" ReactDistance="0" AttackDistance="0" Timer="0" IgnoreContained="False" IgnoreInside="False" IgnoreOutside="False" IgnoreTargetInside="False" IgnoreTargetOutside="False" IgnoreIfNotInSameSub="False" IgnoreIncapacitated="False" Threshold="0" ThresholdMin="-1" ThresholdMax="-1" PerceptionDistanceMultiplier="1" MaxPerceptionDistance="-1" Offset="0,0" AttackPattern="Straight" PrioritizeSubCenter="False" SweepDistance="0" SweepStrength="10" SweepSpeed="1" CircleStartDistance="5000" IgnoreTargetSize="False" CircleRotationSpeed="1" DynamicCircleRotationSpeed="False" CircleRandomRotationFactor="0" CircleStrikeDistanceMultiplier="5" CircleMaxRandomOffset="0" />
   </ai>
   <StatusEffect type="OnActive" target="this">
-    <Sound file="%ModDir%/Characters/实验体/雷龙/卡隆1.ogg" loop="true" range="20000" dontmuffle="true" Volume="2" stream="true"/>
+    <Sound file="%ModDir%/Characters/实验体/雷龙/卡隆1.ogg" loop="true" range="20000" dontmuffle="true" Volume="2" stream="true" />
   </StatusEffect>
 </Character>

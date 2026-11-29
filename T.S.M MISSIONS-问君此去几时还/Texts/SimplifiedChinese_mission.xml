@@ -225,7 +225,6 @@
   <missionheader0.tsmmission60>不要温和的走入那个良夜</missionheader0.tsmmission60>
   <missionmessage0.tsmmission60>“我所见过的事物，你们人类绝对无法置信。我目睹了战舰再猎户座的段沿起火燃烧，我看着C射线闪耀在唐怀瑟之门的黑暗中。而所有的时刻终会消逝，随着时间...就像眼泪，消失在海中”</missionmessage0.tsmmission60>
   <missionsonarlabel.tsmmission60>HTC24—红松石</missionsonarlabel.tsmmission60>
-
   <missionname.tsmattack>暗夜截杀</missionname.tsmattack>
   <missionheader0.tsmattack>开始行动，交火规则：格杀勿论</missionheader0.tsmattack>
   <missionmessage0.tsmattack>这个世界不缺少死亡</missionmessage0.tsmattack>
@@ -296,13 +295,11 @@
   <missionheader0.tsmmission_origin11>猎杀结束</missionheader0.tsmmission_origin11>
   <missionmessage0.tsmmission_origin11>恭喜你完成任务，[reward]mk会在你到达下个站点后发送到你账户，这强壮的体魄，低下的智力，到底是飞升成功还是失败了</missionmessage0.tsmmission_origin11>
   <missionsonarlabel.tsmmission_origin11>悬赏目标</missionsonarlabel.tsmmission_origin11>
-
   <missionname.tsmmission_origin12>赏金任务：运输实验体003</missionname.tsmmission_origin12>
   <missiondescription.tsmmission_origin12>EMBI公司开出大价钱，希望有人能够运输一批次的实验体，前往下一个地点，注意实验体003需要持续喂麻痹剂，否则会有苏醒风险</missiondescription.tsmmission_origin12>
   <missionsuccess.tsmmission_origin12>任务完成</missionsuccess.tsmmission_origin12>
   <missionheader0.tsmmission_origin12>完美到达</missionheader0.tsmmission_origin12>
   <missionmessage0.tsmmission_origin12>很好，这下研究进展可以加快了</missionmessage0.tsmmission_origin12>
-
   <missionname.tsmmission_origin20>赏金任务：爬行者歼灭战</missionname.tsmmission_origin20>
   <missiondescription.tsmmission_origin20>在航道内有一大群爬行者，我们多次驱赶，但效果甚微。他们连站点安保力量都不怕，这已经不是一般的爬行者了，必须要出重拳</missiondescription.tsmmission_origin20>
   <missionsuccess.tsmmission_origin20>爬行者督促潜艇驾驶，训练船员的射击技巧，真是煞费苦心</missionsuccess.tsmmission_origin20>
@@ -360,7 +357,6 @@
   <entitydescription.tsmmission_origin22>高度易燃的加压油气混合物。</entitydescription.tsmmission_origin22>
   <missionsuccess.tsmmission_origin22>有惊无险</missionsuccess.tsmmission_origin22>
   <missionfailure.tsmmission_origin22>爆炸就是艺术</missionfailure.tsmmission_origin22>
-
   <!--废弃站点任务-->
   <missionname.tsm_combat_qrf>拨云见日</missionname.tsm_combat_qrf>
   <missiondescription.tsm_combat_qrf>联盟的快速反应部队正在这个废弃站点进行部署，他们准备突袭附近的敌对站点。但是附近的站点不会坐以待毙，此刻你立功的时机到了。清理掉所有快反部队并炸掉反应堆！</missiondescription.tsm_combat_qrf>
@@ -457,7 +453,6 @@
     <missionfailure.abandonedoutpostrescue2>未能成功解救人质。</missionfailure.abandonedoutpostrescue2>
     <missionheader0.abandonedoutpostrescue2>营救成功</missionheader0.abandonedoutpostrescue2>
     <missionmessage0.abandonedoutpostrescue2>人质们都上舰了。该回去复命了。</missionmessage0.abandonedoutpostrescue2>
-
     <missionname.abandonedoutpostrescue3>战争荒野</missionname.abandonedoutpostrescue3>
     <missiondescription.abandonedoutpostrescue3>据侦察员确认，约一个中队规模的雇佣兵对[location1]实施定点摧毁并杀害站点民众，并且向邻近站点勒索高额保护费。经战术评估，该武装团体具备快速机动打击能力，威胁若不满足要求将沿补给线持续实施设施摧毁。受影响设施联盟已与船长达成战略合作协议，委托执行灭绝作战。</missiondescription.abandonedoutpostrescue3>
     <missionsuccess.abandonedoutpostrescue3>已确认所有雇佣兵死亡</missionsuccess.abandonedoutpostrescue3>
@@ -471,7 +466,6 @@
   <missionheader0.tsmmission51>塔尔塔洛斯</missionheader0.tsmmission51>
   <missionmessage0.tsmmission51>奇迹之海找到了这批货物的信息，但请给我们一点时间解密这些信息，到时候我们会找到幕后黑手的，并且会让他们付出代价。</missionmessage0.tsmmission51>
   <missionsonarlabel.tsmmission51>未知生命体</missionsonarlabel.tsmmission51>
-
   <missionname.tsmmission52>悲剧之城</missionname.tsmmission52>
   <missiondescription.tsmmission52>零号疫病体因为一个特殊的密令，被一支护送队从研究所带往一个未知的坐标。途径[location1]的时候他们短暂停留了一段时间，在等零号疫病体离开后不久，[location1]便失去了联系。我们的先遣部队在前往探寻发现，整个城都被恶疫感染，并且至少出现了2种不同程度的变异。所以这次任务目标是调查这支护送队在[location1]站点到底做了什么事情，同时处理站内所有生物并摧毁反应堆</missiondescription.tsmmission52>
   <missionsuccess.tsmmission52>任务完成</missionsuccess.tsmmission52>
@@ -536,7 +530,6 @@
   <character.埋骨>埋骨</character.埋骨>
   <character.震中>震中</character.震中>
   <character.欧罗巴之心>欧罗巴之心</character.欧罗巴之心>
-
   <character.embi_t044y_easy>大地鬼哭</character.embi_t044y_easy>
   <character.embi_009_easy>荒疫</character.embi_009_easy>
   <character.embi_t037a_easy>雷龙</character.embi_t037a_easy>
@@ -655,159 +648,159 @@
   <entityname.tsm_rz_3a_ai>戎装3号A型</entityname.tsm_rz_3a_ai>
   <entitydescription.tsm_rz_3a_ai>这件外骨骼在战斗中损坏了，很多功能都失效了</entitydescription.tsm_rz_3a_ai>
   <!-- 2026-11-17 localization fill-in -->
-<character.adventists>降临派武装士兵</character.adventists>
-<character.adventists_heavy>降临派重装首领</character.adventists_heavy>
-<missiondescription.tsmmission53>死亡的旋律回荡在他们耳边。来自深渊的灵魂爬进了站点，浑浊的双眼什么都看不见。“我睡了很久……现在，我醒了。”（目标：肃清所有生命，并摧毁反应堆。）</missiondescription.tsmmission53>
-<missionheader0.tsmmission53>未知的恐惧</missionheader0.tsmmission53>
-<missionmessage0.tsmmission53>躯壳中已无灵魂，歌声却仍未散去……她还在唱。</missionmessage0.tsmmission53>
-<missionname.tsmmission53>演唱会</missionname.tsmmission53>
-<missionsonarlabel.tsmmission53>歌姬</missionsonarlabel.tsmmission53>
-<missionsuccess.tsmmission53>亡者安魂曲</missionsuccess.tsmmission53>
-<missiondescription.tsmmission11_easy>自从深渊门打开后，就会有很多来客造访浅滩深渊，上次我们观测到这批客人之后，我们在远处给他们打上了印记。这次居然在奇迹之海的地盘检测到了信号。所以战士们既然已手握刀剑，那就战斗到底吧！</missiondescription.tsmmission11_easy>
-<missiondescription.tsmmission14_easy>侦测到航道内深渊有出现几只赛博蠕虫，这严重影响了航道的安全，我们保证如果你击杀他们就能获得[reward]mk奖励。</missiondescription.tsmmission14_easy>
-<missiondescription.tsmmission16_easy>奇迹之海观测到有一群捕钩兽正在朝这个地区袭来，我们许诺给予将其击退的船长[reward]mk奖励。</missiondescription.tsmmission16_easy>
-<missiondescription.tsmmission21_easy>EMBI公司运输的实验体001在这个航道失事了，部分实验体存活了下来在航道内游荡，实验体攻击性极高，目前已经封闭了航道，亟待有关部门去解决问题</missiondescription.tsmmission21_easy>
-<missiondescription.tsmmission23_easy>木卫二魔法生物科技公司发布了一个挑战，他们新的实验体已经可以投入使用了，正在招募勇敢不怕死的船员们去挑战新实验体的强度，他们会记录战斗时的数据。如果还有命回来的话，他们会提供一笔丰厚的奖金。</missiondescription.tsmmission23_easy>
-<missiondescription.tsmmission24_easy>EMBI公司根据上次实战的数据对T044Y实验体进行了改造，目前正在招募新的船员去挑战，不知道你是否对此感兴趣</missiondescription.tsmmission24_easy>
-<missiondescription.tsmmission25_easy>EMBI公司根据上次实战的数据对实验体009进行了改造，目前正在招募新的船员去挑战，不知道你是否对此感兴趣</missiondescription.tsmmission25_easy>
-<missiondescription.tsmmission26_easy>EMBI公司根据上次实战的数据对T037α进行了改造，目前正在招募新的船员去挑战。</missiondescription.tsmmission26_easy>
-<missiondescription.tsmmission31_easy>embi公司放出了一批新实验体需要测试。目前已经至洞穴内，洞穴内安放了几个信标基座，如果你有意愿就请猎杀这批实验体并摧毁信标基座，最后我们会提取作战数据用于参考。</missiondescription.tsmmission31_easy>
-<missiondescription.tsmmission32_easy>我们在一个洞穴内发现了异星生物遗留下来的守卫和吊舱，他们似乎还在执行着预设的任务-清理洞穴，消灭一切活物并毁掉吊舱。</missiondescription.tsmmission32_easy>
-<missiondescription.tsmmission33_easy>在前段时间我们驱赶了锤头鲨群后，可是这个地区还没有安宁多久，很快又来了一群新的原住民继续霸占这个航道，所以这次我们不能只是进行驱赶，而是要杀鸡儆猴。剿灭这群原住民！我们会给你丰厚的奖励。</missiondescription.tsmmission33_easy>
-<missiondescription.tsmmission34_easy>我们在试验微缩武器的过程中缩小了一些捕钩兽，但由于效果出乎意料，防护措施失效，实验体出逃。请船长在没有出现大乱子之前解决掉他们，生死不论。</missiondescription.tsmmission34_easy>
-<missiondescription.tsmmission35_easy>我们探测到一群不常规摩螺克正袭击在[location1]和[location2]之间行驶的船只。请注意，这次可能不是常规摩洛克，这些摩洛克异常残暴请小心！</missiondescription.tsmmission35_easy>
-<missiondescription.tsmmission37_easy>我们定位到袭击的唱诗班孩子的船了，通过远距离观测她好像发生了二次变异。根据薇拉传来的情报看，这个变异蠕虫似乎是之前失踪的都尉-伯伦希尔的载体，我们不清楚在失踪的期间究竟发生了什么，薇拉目前还没有传回来更多的情报。但无论蠕虫是谁，如果放任不管的话，会造成更大的破坏。</missiondescription.tsmmission37_easy>
-<missiondescription.tsmmission38_easy>航道内来了一群不速之客，但很明显这些生物并非普通变种，是某人的作品。好了水手们该清理垃圾了。</missiondescription.tsmmission38_easy>
-<missiondescription.tsmmission39_easy>深海机械的躁动，沸腾的海水，巨大能量体启动的声响...这个航道疑点重重，还请船长前去探查一番</missiondescription.tsmmission39_easy>
-<missiondescription.tsmmission40_easy>此前我方在该航道收容了一个存在时间不明的恶疫体。在后续清理受感染生物过程中，数只摩洛克冲破防线逃脱。近日接到报告称航道内出现新型摩洛克变种，需请你前往调查是否与先前逃脱个体存在关联。</missiondescription.tsmmission40_easy>
-<missiondescription.tsmmission41_easy>该地区检测到极强脉冲干扰，航道内出现剧烈震动，还请过往的船长暂时远离这条航道，奇迹之海将着手解决.</missiondescription.tsmmission41_easy>
-<missiondescription.tsmmission43_easy>前些日子，联盟的无畏舰队陨落在该区域了，但是根据收集到信息来看，他们还‘活’着，现在的任务就是确保他们真正死去，但请注意，这次最好是超机动作战。</missiondescription.tsmmission43_easy>
-<missiondescription.tsmmission45_easy>我们在这片海域发现了两个异星造物，据信，它们是由一对孪生子的大脑所驱动的战斗机械体。虽然不清楚这是一种怎样的技术，但这无疑是极其不人道的。此异星造物大肆作乱，严重影响附近海域的人类活动，现在最好的应对措施就是超度这可怜的机械体。</missiondescription.tsmmission45_easy>
-<missiondescription.tsmmission46_easy>当飞翼化作游鱼，侵略的帷幕就此落下。他们居于幽深洞穴，如龙守宝，他们如雷霆般炸响。这是他们的王国，想要争夺他们的子嗣，那战争便开始了。</missiondescription.tsmmission46_easy>
-<missiondescription.tsmmission47_easy>人们发现了一种新的鱼类，因其从容自若，遨游海中，姿态宛如飞鸟穿云,故名之穿云鲸。穿云鲸群居洞穴，平日温顺无害，其肉稍加烹调，清鲜肥美，食之难忘，可称金齑玉脍。但其蛮力不可小觑，受惊则蜂起围攻惊其之物，尝试捕捞的渔人往往死伤惨重，因此穿云鲸肉是不可多得的珍馐美味,权贵们已然为此开出了令人瞠目结舌的高价。附近便有一处穿云鲸栖息的洞穴，若我们解除穿云鲸的威胁以及他们的蛋，渔民们就可以毫无顾忌的前往打捞了。</missiondescription.tsmmission47_easy>
-<missiondescription.tsmmission60_easy>奇迹之海封锁了[location1]和[location2]之间的航道。而此刻你准备趟这趟浑水。</missiondescription.tsmmission60_easy>
-<missionfailure.tsmmission23_easy>你最终...没能完成实验...</missionfailure.tsmmission23_easy>
-<missionfailure.tsmmission24_easy>你最终...没能完成实验...</missionfailure.tsmmission24_easy>
-<missionfailure.tsmmission25_easy>你最终...没能完成实验...</missionfailure.tsmmission25_easy>
-<missionfailure.tsmmission26_easy>你最终...没能完成实验...</missionfailure.tsmmission26_easy>
-<missionfailure.tsmmission38_easy>死亡进行时</missionfailure.tsmmission38_easy>
-<missionfailure.tsmmission39_easy>沸腾之湖</missionfailure.tsmmission39_easy>
-<missionfailure.tsmmission40_easy>恶疫吞噬了船员</missionfailure.tsmmission40_easy>
-<missionheader0.tsmmission11_easy>已记录到边界档案，编号011.</missionheader0.tsmmission11_easy>
-<missionheader0.tsmmission14_easy>深渊机械</missionheader0.tsmmission14_easy>
-<missionheader0.tsmmission16_easy>未发生的冲击</missionheader0.tsmmission16_easy>
-<missionheader0.tsmmission21_easy>收容失效</missionheader0.tsmmission21_easy>
-<missionheader0.tsmmission23_easy>死亡丧钟</missionheader0.tsmmission23_easy>
-<missionheader0.tsmmission24_easy>死者的烙印</missionheader0.tsmmission24_easy>
-<missionheader0.tsmmission25_easy>不会生锈的觉悟</missionheader0.tsmmission25_easy>
-<missionheader0.tsmmission26_easy>渊面的黑暗</missionheader0.tsmmission26_easy>
-<missionheader0.tsmmission31_easy>猎杀完成</missionheader0.tsmmission31_easy>
-<missionheader0.tsmmission32_easy>等这场战争结束</missionheader0.tsmmission32_easy>
-<missionheader0.tsmmission33_easy>再添马下魂</missionheader0.tsmmission33_easy>
-<missionheader0.tsmmission34_easy>无法回头</missionheader0.tsmmission34_easy>
-<missionheader0.tsmmission35_easy>大清洗完成</missionheader0.tsmmission35_easy>
-<missionheader0.tsmmission37_easy>永恒的墓碑</missionheader0.tsmmission37_easy>
-<missionheader0.tsmmission38_easy>破晓白光</missionheader0.tsmmission38_easy>
-<missionheader0.tsmmission39_easy>来自人类的挣扎</missionheader0.tsmmission39_easy>
-<missionheader0.tsmmission40_easy>恶疫的蔓延</missionheader0.tsmmission40_easy>
-<missionheader0.tsmmission41_easy>审判</missionheader0.tsmmission41_easy>
-<missionheader0.tsmmission43_easy>逝去！无畏！</missionheader0.tsmmission43_easy>
-<missionheader0.tsmmission45_easy>这其实是个悲哀的故事</missionheader0.tsmmission45_easy>
-<missionheader0.tsmmission46_easy>青冢末路</missionheader0.tsmmission46_easy>
-<missionheader0.tsmmission47_easy>血腥屠杀</missionheader0.tsmmission47_easy>
-<missionheader0.tsmmission60_easy>不要温和的走入那个良夜</missionheader0.tsmmission60_easy>
-<missionmessage0.tsmmission11_easy>我们的土地，容不得任何生物践踏。</missionmessage0.tsmmission11_easy>
-<missionmessage0.tsmmission14_easy>目标已清除</missionmessage0.tsmmission14_easy>
-<missionmessage0.tsmmission16_easy>船长，做的好，你又一次保卫了这个地区。</missionmessage0.tsmmission16_easy>
-<missionmessage0.tsmmission21_easy>嘘！请噤音！</missionmessage0.tsmmission21_easy>
-<missionmessage0.tsmmission23_easy>丧钟已经敲响了，但那是另外一个世界之门洞开的礼赞</missionmessage0.tsmmission23_easy>
-<missionmessage0.tsmmission24_easy>深渊内，大地悲鸣，著我战时戎，星火而已。</missionmessage0.tsmmission24_easy>
-<missionmessage0.tsmmission25_easy>冰层中，荒疫席卷，持我手中枪，不过尔尔。</missionmessage0.tsmmission25_easy>
-<missionmessage0.tsmmission26_easy>木卫二，电闪雷鸣，巨械在咆哮，防线仍在。</missionmessage0.tsmmission26_easy>
-<missionmessage0.tsmmission31_easy>实验体已处理完毕，感谢你们的实战数据。</missionmessage0.tsmmission31_easy>
-<missionmessage0.tsmmission32_easy>如果有机会能够像这些机器的制造者一样离开木卫二的话，我想去看看夕阳，去感受四季，我想她的愿望也是这样吧。</missionmessage0.tsmmission32_easy>
-<missionmessage0.tsmmission33_easy>这个航道总算能安宁一阵子了</missionmessage0.tsmmission33_easy>
-<missionmessage0.tsmmission34_easy>如果真有一天得偿夙愿，斩断一切因果的锁链。</missionmessage0.tsmmission34_easy>
-<missionmessage0.tsmmission35_easy>已确认全部歼灭，请返航！</missionmessage0.tsmmission35_easy>
-<missionmessage0.tsmmission37_easy>根据薇拉的上交的任务报告来看，在奇迹之海被联盟冲破并用大义的名义处死了伯伦希尔的导师索格拉迪斯。伯伦希尔在这之后就失去了踪迹，她被降临派哄骗成为了融合魔女的钥匙，那个巨大的变异蠕虫就是降临派的魔女的载体。我还记着以前在学院里一起学习的时候，她是那么喜欢唱歌，我还是蛮喜欢她拉着我们一起讲她导师的想法多么多么伟大，只可惜，以后再也没有机会听到了。</missionmessage0.tsmmission37_easy>
-<missionmessage0.tsmmission38_easy>一场'雨'过后，血液海水互换了身份，抬头是满天划过的流星，足下尸山血海</missionmessage0.tsmmission38_easy>
-<missionmessage0.tsmmission40_easy>观测数据显示，恶疫的宿主范围已突破种属限制。受感染生物呈现异常突变特征，其攻击性呈指数级增长。最新行为分析表明，这些变异体正在构建区域性侵蚀矩阵，目标疑似为海域生态系统的定向重组</missionmessage0.tsmmission40_easy>
-<missionmessage0.tsmmission41_easy>我把岁月交给深渊，任它在我的坐骑下起起伏伏，我在双眼里挖掘我的坟墓。</missionmessage0.tsmmission41_easy>
-<missionmessage0.tsmmission43_easy>真正的无畏舰队应该沉没在巨舰坟场。</missionmessage0.tsmmission43_easy>
-<missionmessage0.tsmmission45_easy>文明与历史使它变得沉重</missionmessage0.tsmmission45_easy>
-<missionmessage0.tsmmission46_easy>胜者不一定是尊重生命的人，真正的和谐共存也不可能存在。当最后一次的雷霆般的猛击落下，洞穴深处的守护者也化为了这片大海的养料，最终什么都不会留下。</missionmessage0.tsmmission46_easy>
-<missionmessage0.tsmmission47_easy>船员拍了一张图，这张图记录了人类最卑劣的一面，这记载着犯罪者对一个种族的谋杀....</missionmessage0.tsmmission47_easy>
-<missionmessage0.tsmmission60_easy>“我所见过的事物，你们人类绝对无法置信。我目睹了战舰再猎户座的段沿起火燃烧，我看着C射线闪耀在唐怀瑟之门的黑暗中。而所有的时刻终会消逝，随着时间...就像眼泪，消失在海中”</missionmessage0.tsmmission60_easy>
-<missionname.tsmmission11_easy>边界案例</missionname.tsmmission11_easy>
-<missionname.tsmmission14_easy>赛博狂欢</missionname.tsmmission14_easy>
-<missionname.tsmmission16_easy>捕钩兽来袭！</missionname.tsmmission16_easy>
-<missionname.tsmmission21_easy>魔法生物科技公司实验体</missionname.tsmmission21_easy>
-<missionname.tsmmission23_easy>EMBI试炼场(1)</missionname.tsmmission23_easy>
-<missionname.tsmmission24_easy>深渊的炼狱</missionname.tsmmission24_easy>
-<missionname.tsmmission25_easy>枯朽为灯</missionname.tsmmission25_easy>
-<missionname.tsmmission26_easy>记忆的爪牙</missionname.tsmmission26_easy>
-<missionname.tsmmission31_easy>猎杀实验体003</missionname.tsmmission31_easy>
-<missionname.tsmmission32_easy>长存不灭的过去</missionname.tsmmission32_easy>
-<missionname.tsmmission33_easy>波涛汹涌，巨浪滔天</missionname.tsmmission33_easy>
-<missionname.tsmmission34_easy>微观战争</missionname.tsmmission34_easy>
-<missionname.tsmmission35_easy>摩螺克狂潮</missionname.tsmmission35_easy>
-<missionname.tsmmission37_easy>魔女狩猎</missionname.tsmmission37_easy>
-<missionname.tsmmission38_easy>白化造物（一）</missionname.tsmmission38_easy>
-<missionname.tsmmission39_easy>那段漫漫136万里的归途</missionname.tsmmission39_easy>
-<missionname.tsmmission40_easy>无尽掠夺</missionname.tsmmission40_easy>
-<missionname.tsmmission41_easy>地震</missionname.tsmmission41_easy>
-<missionname.tsmmission43_easy>无畏舰队</missionname.tsmmission43_easy>
-<missionname.tsmmission45_easy>异相双生</missionname.tsmmission45_easy>
-<missionname.tsmmission46_easy>黄道掠影</missionname.tsmmission46_easy>
-<missionname.tsmmission47_easy>穿云者</missionname.tsmmission47_easy>
-<missionname.tsmmission60_easy>人人秉持正义之名</missionname.tsmmission60_easy>
-<missionsonarlabel.tsmmission11_easy>盘星</missionsonarlabel.tsmmission11_easy>
-<missionsonarlabel.tsmmission14_easy>请尽快返航</missionsonarlabel.tsmmission14_easy>
-<missionsonarlabel.tsmmission16_easy>捕钩兽</missionsonarlabel.tsmmission16_easy>
-<missionsonarlabel.tsmmission21_easy>实验体1号</missionsonarlabel.tsmmission21_easy>
-<missionsonarlabel.tsmmission23_easy>新三王</missionsonarlabel.tsmmission23_easy>
-<missionsonarlabel.tsmmission24_easy>T044Y</missionsonarlabel.tsmmission24_easy>
-<missionsonarlabel.tsmmission25_easy>实验体009</missionsonarlabel.tsmmission25_easy>
-<missionsonarlabel.tsmmission26_easy>T037α</missionsonarlabel.tsmmission26_easy>
-<missionsonarlabel.tsmmission31_easy>实验体003</missionsonarlabel.tsmmission31_easy>
-<missionsonarlabel.tsmmission32_easy>分型清理者</missionsonarlabel.tsmmission32_easy>
-<missionsonarlabel.tsmmission33_easy>剑头鲨群</missionsonarlabel.tsmmission33_easy>
-<missionsonarlabel.tsmmission34_easy>微型捕勾兽</missionsonarlabel.tsmmission34_easy>
-<missionsonarlabel.tsmmission35_easy>摩螺克群</missionsonarlabel.tsmmission35_easy>
-<missionsonarlabel.tsmmission37_easy>魔女</missionsonarlabel.tsmmission37_easy>
-<missionsonarlabel.tsmmission38_easy>白化棘刺</missionsonarlabel.tsmmission38_easy>
-<missionsonarlabel.tsmmission39_easy>日令</missionsonarlabel.tsmmission39_easy>
-<missionsonarlabel.tsmmission40_easy>未知</missionsonarlabel.tsmmission40_easy>
-<missionsonarlabel.tsmmission41_easy>震中</missionsonarlabel.tsmmission41_easy>
-<missionsonarlabel.tsmmission43_easy>无畏舰队</missionsonarlabel.tsmmission43_easy>
-<missionsonarlabel.tsmmission45_easy>双子</missionsonarlabel.tsmmission45_easy>
-<missionsonarlabel.tsmmission46_easy>掠影</missionsonarlabel.tsmmission46_easy>
-<missionsonarlabel.tsmmission47_easy>穿云鲸</missionsonarlabel.tsmmission47_easy>
-<missionsonarlabel.tsmmission60_easy>HTC24—红松石</missionsonarlabel.tsmmission60_easy>
-<missionsuccess.tsmmission11_easy>列星陨坠</missionsuccess.tsmmission11_easy>
-<missionsuccess.tsmmission14_easy>将众神击落</missionsuccess.tsmmission14_easy>
-<missionsuccess.tsmmission16_easy>折断捕勾。</missionsuccess.tsmmission16_easy>
-<missionsuccess.tsmmission21_easy>这次任务务必保密</missionsuccess.tsmmission21_easy>
-<missionsuccess.tsmmission23_easy>“神明在哀悼！让我听听...是谁在悲鸣——”</missionsuccess.tsmmission23_easy>
-<missionsuccess.tsmmission24_easy>“大地的哭声回荡在深渊内，祂愤怒的咆哮着，口器不断摩擦出尖锐的啸声充斥着附近的海域，口中喷出的焰火在不断的燃烧着，不断的燃烧着......”</missionsuccess.tsmmission24_easy>
-<missionsuccess.tsmmission25_easy>“实验体009的毒牙已被拔下，枯朽的炬火在深渊中徘徊，冰层之中尽是尸骸，但切莫害怕，因为我们钢铁巨兽在保佑着我们。”</missionsuccess.tsmmission25_easy>
-<missionsuccess.tsmmission26_easy>“我会向你们展示我那超越神明的造物”</missionsuccess.tsmmission26_easy>
-<missionsuccess.tsmmission31_easy>数据已上传</missionsuccess.tsmmission31_easy>
-<missionsuccess.tsmmission32_easy>这是一个被遗弃者毁灭另一个被遗弃者的故事。</missionsuccess.tsmmission32_easy>
-<missionsuccess.tsmmission33_easy>戟尖血未冷</missionsuccess.tsmmission33_easy>
-<missionsuccess.tsmmission34_easy>有趣的实验</missionsuccess.tsmmission34_easy>
-<missionsuccess.tsmmission35_easy>摩螺克群已被清除。</missionsuccess.tsmmission35_easy>
-<missionsuccess.tsmmission37_easy>魔女的下颚</missionsuccess.tsmmission37_easy>
-<missionsuccess.tsmmission38_easy>白化家族首次现身</missionsuccess.tsmmission38_easy>
-<missionsuccess.tsmmission39_easy>太阳的来客</missionsuccess.tsmmission39_easy>
-<missionsuccess.tsmmission40_easy>无名诅咒</missionsuccess.tsmmission40_easy>
-<missionsuccess.tsmmission41_easy>关于翻天覆地的变动已经临头了。</missionsuccess.tsmmission41_easy>
-<missionsuccess.tsmmission43_easy>超机动作战</missionsuccess.tsmmission43_easy>
-<missionsuccess.tsmmission45_easy>操作者 暴乱者 始作俑者</missionsuccess.tsmmission45_easy>
-<missionsuccess.tsmmission46_easy>铁马金戈</missionsuccess.tsmmission46_easy>
-<missionsuccess.tsmmission47_easy>金钱是你的谎言</missionsuccess.tsmmission47_easy>
-<missionsuccess.tsmmission60_easy>生命的消散，就如同水消失在水中。</missionsuccess.tsmmission60_easy>
-<missionmessage0.tsmmission39_easy>“你知道吗，木卫二的地下海洋蕴藏着无尽的未知，而它的冰层足足有几十公里厚，像是为深海秘密加上的最后一道锁。”
+  <character.adventists>降临派武装士兵</character.adventists>
+  <character.adventists_heavy>降临派重装首领</character.adventists_heavy>
+  <missiondescription.tsmmission53>死亡的旋律回荡在他们耳边。来自深渊的灵魂爬进了站点，浑浊的双眼什么都看不见。“我睡了很久……现在，我醒了。”（目标：肃清所有生命，并摧毁反应堆。）</missiondescription.tsmmission53>
+  <missionheader0.tsmmission53>未知的恐惧</missionheader0.tsmmission53>
+  <missionmessage0.tsmmission53>躯壳中已无灵魂，歌声却仍未散去……她还在唱。</missionmessage0.tsmmission53>
+  <missionname.tsmmission53>演唱会</missionname.tsmmission53>
+  <missionsonarlabel.tsmmission53>歌姬</missionsonarlabel.tsmmission53>
+  <missionsuccess.tsmmission53>亡者安魂曲</missionsuccess.tsmmission53>
+  <missiondescription.tsmmission11_easy>自从深渊门打开后，就会有很多来客造访浅滩深渊，上次我们观测到这批客人之后，我们在远处给他们打上了印记。这次居然在奇迹之海的地盘检测到了信号。所以战士们既然已手握刀剑，那就战斗到底吧！</missiondescription.tsmmission11_easy>
+  <missiondescription.tsmmission14_easy>侦测到航道内深渊有出现几只赛博蠕虫，这严重影响了航道的安全，我们保证如果你击杀他们就能获得[reward]mk奖励。</missiondescription.tsmmission14_easy>
+  <missiondescription.tsmmission16_easy>奇迹之海观测到有一群捕钩兽正在朝这个地区袭来，我们许诺给予将其击退的船长[reward]mk奖励。</missiondescription.tsmmission16_easy>
+  <missiondescription.tsmmission21_easy>EMBI公司运输的实验体001在这个航道失事了，部分实验体存活了下来在航道内游荡，实验体攻击性极高，目前已经封闭了航道，亟待有关部门去解决问题</missiondescription.tsmmission21_easy>
+  <missiondescription.tsmmission23_easy>木卫二魔法生物科技公司发布了一个挑战，他们新的实验体已经可以投入使用了，正在招募勇敢不怕死的船员们去挑战新实验体的强度，他们会记录战斗时的数据。如果还有命回来的话，他们会提供一笔丰厚的奖金。</missiondescription.tsmmission23_easy>
+  <missiondescription.tsmmission24_easy>EMBI公司根据上次实战的数据对T044Y实验体进行了改造，目前正在招募新的船员去挑战，不知道你是否对此感兴趣</missiondescription.tsmmission24_easy>
+  <missiondescription.tsmmission25_easy>EMBI公司根据上次实战的数据对实验体009进行了改造，目前正在招募新的船员去挑战，不知道你是否对此感兴趣</missiondescription.tsmmission25_easy>
+  <missiondescription.tsmmission26_easy>EMBI公司根据上次实战的数据对T037α进行了改造，目前正在招募新的船员去挑战。</missiondescription.tsmmission26_easy>
+  <missiondescription.tsmmission31_easy>embi公司放出了一批新实验体需要测试。目前已经至洞穴内，洞穴内安放了几个信标基座，如果你有意愿就请猎杀这批实验体并摧毁信标基座，最后我们会提取作战数据用于参考。</missiondescription.tsmmission31_easy>
+  <missiondescription.tsmmission32_easy>我们在一个洞穴内发现了异星生物遗留下来的守卫和吊舱，他们似乎还在执行着预设的任务-清理洞穴，消灭一切活物并毁掉吊舱。</missiondescription.tsmmission32_easy>
+  <missiondescription.tsmmission33_easy>在前段时间我们驱赶了锤头鲨群后，可是这个地区还没有安宁多久，很快又来了一群新的原住民继续霸占这个航道，所以这次我们不能只是进行驱赶，而是要杀鸡儆猴。剿灭这群原住民！我们会给你丰厚的奖励。</missiondescription.tsmmission33_easy>
+  <missiondescription.tsmmission34_easy>我们在试验微缩武器的过程中缩小了一些捕钩兽，但由于效果出乎意料，防护措施失效，实验体出逃。请船长在没有出现大乱子之前解决掉他们，生死不论。</missiondescription.tsmmission34_easy>
+  <missiondescription.tsmmission35_easy>我们探测到一群不常规摩螺克正袭击在[location1]和[location2]之间行驶的船只。请注意，这次可能不是常规摩洛克，这些摩洛克异常残暴请小心！</missiondescription.tsmmission35_easy>
+  <missiondescription.tsmmission37_easy>我们定位到袭击的唱诗班孩子的船了，通过远距离观测她好像发生了二次变异。根据薇拉传来的情报看，这个变异蠕虫似乎是之前失踪的都尉-伯伦希尔的载体，我们不清楚在失踪的期间究竟发生了什么，薇拉目前还没有传回来更多的情报。但无论蠕虫是谁，如果放任不管的话，会造成更大的破坏。</missiondescription.tsmmission37_easy>
+  <missiondescription.tsmmission38_easy>航道内来了一群不速之客，但很明显这些生物并非普通变种，是某人的作品。好了水手们该清理垃圾了。</missiondescription.tsmmission38_easy>
+  <missiondescription.tsmmission39_easy>深海机械的躁动，沸腾的海水，巨大能量体启动的声响...这个航道疑点重重，还请船长前去探查一番</missiondescription.tsmmission39_easy>
+  <missiondescription.tsmmission40_easy>此前我方在该航道收容了一个存在时间不明的恶疫体。在后续清理受感染生物过程中，数只摩洛克冲破防线逃脱。近日接到报告称航道内出现新型摩洛克变种，需请你前往调查是否与先前逃脱个体存在关联。</missiondescription.tsmmission40_easy>
+  <missiondescription.tsmmission41_easy>该地区检测到极强脉冲干扰，航道内出现剧烈震动，还请过往的船长暂时远离这条航道，奇迹之海将着手解决.</missiondescription.tsmmission41_easy>
+  <missiondescription.tsmmission43_easy>前些日子，联盟的无畏舰队陨落在该区域了，但是根据收集到信息来看，他们还‘活’着，现在的任务就是确保他们真正死去，但请注意，这次最好是超机动作战。</missiondescription.tsmmission43_easy>
+  <missiondescription.tsmmission45_easy>我们在这片海域发现了两个异星造物，据信，它们是由一对孪生子的大脑所驱动的战斗机械体。虽然不清楚这是一种怎样的技术，但这无疑是极其不人道的。此异星造物大肆作乱，严重影响附近海域的人类活动，现在最好的应对措施就是超度这可怜的机械体。</missiondescription.tsmmission45_easy>
+  <missiondescription.tsmmission46_easy>当飞翼化作游鱼，侵略的帷幕就此落下。他们居于幽深洞穴，如龙守宝，他们如雷霆般炸响。这是他们的王国，想要争夺他们的子嗣，那战争便开始了。</missiondescription.tsmmission46_easy>
+  <missiondescription.tsmmission47_easy>人们发现了一种新的鱼类，因其从容自若，遨游海中，姿态宛如飞鸟穿云,故名之穿云鲸。穿云鲸群居洞穴，平日温顺无害，其肉稍加烹调，清鲜肥美，食之难忘，可称金齑玉脍。但其蛮力不可小觑，受惊则蜂起围攻惊其之物，尝试捕捞的渔人往往死伤惨重，因此穿云鲸肉是不可多得的珍馐美味,权贵们已然为此开出了令人瞠目结舌的高价。附近便有一处穿云鲸栖息的洞穴，若我们解除穿云鲸的威胁以及他们的蛋，渔民们就可以毫无顾忌的前往打捞了。</missiondescription.tsmmission47_easy>
+  <missiondescription.tsmmission60_easy>奇迹之海封锁了[location1]和[location2]之间的航道。而此刻你准备趟这趟浑水。</missiondescription.tsmmission60_easy>
+  <missionfailure.tsmmission23_easy>你最终...没能完成实验...</missionfailure.tsmmission23_easy>
+  <missionfailure.tsmmission24_easy>你最终...没能完成实验...</missionfailure.tsmmission24_easy>
+  <missionfailure.tsmmission25_easy>你最终...没能完成实验...</missionfailure.tsmmission25_easy>
+  <missionfailure.tsmmission26_easy>你最终...没能完成实验...</missionfailure.tsmmission26_easy>
+  <missionfailure.tsmmission38_easy>死亡进行时</missionfailure.tsmmission38_easy>
+  <missionfailure.tsmmission39_easy>沸腾之湖</missionfailure.tsmmission39_easy>
+  <missionfailure.tsmmission40_easy>恶疫吞噬了船员</missionfailure.tsmmission40_easy>
+  <missionheader0.tsmmission11_easy>已记录到边界档案，编号011.</missionheader0.tsmmission11_easy>
+  <missionheader0.tsmmission14_easy>深渊机械</missionheader0.tsmmission14_easy>
+  <missionheader0.tsmmission16_easy>未发生的冲击</missionheader0.tsmmission16_easy>
+  <missionheader0.tsmmission21_easy>收容失效</missionheader0.tsmmission21_easy>
+  <missionheader0.tsmmission23_easy>死亡丧钟</missionheader0.tsmmission23_easy>
+  <missionheader0.tsmmission24_easy>死者的烙印</missionheader0.tsmmission24_easy>
+  <missionheader0.tsmmission25_easy>不会生锈的觉悟</missionheader0.tsmmission25_easy>
+  <missionheader0.tsmmission26_easy>渊面的黑暗</missionheader0.tsmmission26_easy>
+  <missionheader0.tsmmission31_easy>猎杀完成</missionheader0.tsmmission31_easy>
+  <missionheader0.tsmmission32_easy>等这场战争结束</missionheader0.tsmmission32_easy>
+  <missionheader0.tsmmission33_easy>再添马下魂</missionheader0.tsmmission33_easy>
+  <missionheader0.tsmmission34_easy>无法回头</missionheader0.tsmmission34_easy>
+  <missionheader0.tsmmission35_easy>大清洗完成</missionheader0.tsmmission35_easy>
+  <missionheader0.tsmmission37_easy>永恒的墓碑</missionheader0.tsmmission37_easy>
+  <missionheader0.tsmmission38_easy>破晓白光</missionheader0.tsmmission38_easy>
+  <missionheader0.tsmmission39_easy>来自人类的挣扎</missionheader0.tsmmission39_easy>
+  <missionheader0.tsmmission40_easy>恶疫的蔓延</missionheader0.tsmmission40_easy>
+  <missionheader0.tsmmission41_easy>审判</missionheader0.tsmmission41_easy>
+  <missionheader0.tsmmission43_easy>逝去！无畏！</missionheader0.tsmmission43_easy>
+  <missionheader0.tsmmission45_easy>这其实是个悲哀的故事</missionheader0.tsmmission45_easy>
+  <missionheader0.tsmmission46_easy>青冢末路</missionheader0.tsmmission46_easy>
+  <missionheader0.tsmmission47_easy>血腥屠杀</missionheader0.tsmmission47_easy>
+  <missionheader0.tsmmission60_easy>不要温和的走入那个良夜</missionheader0.tsmmission60_easy>
+  <missionmessage0.tsmmission11_easy>我们的土地，容不得任何生物践踏。</missionmessage0.tsmmission11_easy>
+  <missionmessage0.tsmmission14_easy>目标已清除</missionmessage0.tsmmission14_easy>
+  <missionmessage0.tsmmission16_easy>船长，做的好，你又一次保卫了这个地区。</missionmessage0.tsmmission16_easy>
+  <missionmessage0.tsmmission21_easy>嘘！请噤音！</missionmessage0.tsmmission21_easy>
+  <missionmessage0.tsmmission23_easy>丧钟已经敲响了，但那是另外一个世界之门洞开的礼赞</missionmessage0.tsmmission23_easy>
+  <missionmessage0.tsmmission24_easy>深渊内，大地悲鸣，著我战时戎，星火而已。</missionmessage0.tsmmission24_easy>
+  <missionmessage0.tsmmission25_easy>冰层中，荒疫席卷，持我手中枪，不过尔尔。</missionmessage0.tsmmission25_easy>
+  <missionmessage0.tsmmission26_easy>木卫二，电闪雷鸣，巨械在咆哮，防线仍在。</missionmessage0.tsmmission26_easy>
+  <missionmessage0.tsmmission31_easy>实验体已处理完毕，感谢你们的实战数据。</missionmessage0.tsmmission31_easy>
+  <missionmessage0.tsmmission32_easy>如果有机会能够像这些机器的制造者一样离开木卫二的话，我想去看看夕阳，去感受四季，我想她的愿望也是这样吧。</missionmessage0.tsmmission32_easy>
+  <missionmessage0.tsmmission33_easy>这个航道总算能安宁一阵子了</missionmessage0.tsmmission33_easy>
+  <missionmessage0.tsmmission34_easy>如果真有一天得偿夙愿，斩断一切因果的锁链。</missionmessage0.tsmmission34_easy>
+  <missionmessage0.tsmmission35_easy>已确认全部歼灭，请返航！</missionmessage0.tsmmission35_easy>
+  <missionmessage0.tsmmission37_easy>根据薇拉的上交的任务报告来看，在奇迹之海被联盟冲破并用大义的名义处死了伯伦希尔的导师索格拉迪斯。伯伦希尔在这之后就失去了踪迹，她被降临派哄骗成为了融合魔女的钥匙，那个巨大的变异蠕虫就是降临派的魔女的载体。我还记着以前在学院里一起学习的时候，她是那么喜欢唱歌，我还是蛮喜欢她拉着我们一起讲她导师的想法多么多么伟大，只可惜，以后再也没有机会听到了。</missionmessage0.tsmmission37_easy>
+  <missionmessage0.tsmmission38_easy>一场'雨'过后，血液海水互换了身份，抬头是满天划过的流星，足下尸山血海</missionmessage0.tsmmission38_easy>
+  <missionmessage0.tsmmission40_easy>观测数据显示，恶疫的宿主范围已突破种属限制。受感染生物呈现异常突变特征，其攻击性呈指数级增长。最新行为分析表明，这些变异体正在构建区域性侵蚀矩阵，目标疑似为海域生态系统的定向重组</missionmessage0.tsmmission40_easy>
+  <missionmessage0.tsmmission41_easy>我把岁月交给深渊，任它在我的坐骑下起起伏伏，我在双眼里挖掘我的坟墓。</missionmessage0.tsmmission41_easy>
+  <missionmessage0.tsmmission43_easy>真正的无畏舰队应该沉没在巨舰坟场。</missionmessage0.tsmmission43_easy>
+  <missionmessage0.tsmmission45_easy>文明与历史使它变得沉重</missionmessage0.tsmmission45_easy>
+  <missionmessage0.tsmmission46_easy>胜者不一定是尊重生命的人，真正的和谐共存也不可能存在。当最后一次的雷霆般的猛击落下，洞穴深处的守护者也化为了这片大海的养料，最终什么都不会留下。</missionmessage0.tsmmission46_easy>
+  <missionmessage0.tsmmission47_easy>船员拍了一张图，这张图记录了人类最卑劣的一面，这记载着犯罪者对一个种族的谋杀....</missionmessage0.tsmmission47_easy>
+  <missionmessage0.tsmmission60_easy>“我所见过的事物，你们人类绝对无法置信。我目睹了战舰再猎户座的段沿起火燃烧，我看着C射线闪耀在唐怀瑟之门的黑暗中。而所有的时刻终会消逝，随着时间...就像眼泪，消失在海中”</missionmessage0.tsmmission60_easy>
+  <missionname.tsmmission11_easy>边界案例</missionname.tsmmission11_easy>
+  <missionname.tsmmission14_easy>赛博狂欢</missionname.tsmmission14_easy>
+  <missionname.tsmmission16_easy>捕钩兽来袭！</missionname.tsmmission16_easy>
+  <missionname.tsmmission21_easy>魔法生物科技公司实验体</missionname.tsmmission21_easy>
+  <missionname.tsmmission23_easy>EMBI试炼场(1)</missionname.tsmmission23_easy>
+  <missionname.tsmmission24_easy>深渊的炼狱</missionname.tsmmission24_easy>
+  <missionname.tsmmission25_easy>枯朽为灯</missionname.tsmmission25_easy>
+  <missionname.tsmmission26_easy>记忆的爪牙</missionname.tsmmission26_easy>
+  <missionname.tsmmission31_easy>猎杀实验体003</missionname.tsmmission31_easy>
+  <missionname.tsmmission32_easy>长存不灭的过去</missionname.tsmmission32_easy>
+  <missionname.tsmmission33_easy>波涛汹涌，巨浪滔天</missionname.tsmmission33_easy>
+  <missionname.tsmmission34_easy>微观战争</missionname.tsmmission34_easy>
+  <missionname.tsmmission35_easy>摩螺克狂潮</missionname.tsmmission35_easy>
+  <missionname.tsmmission37_easy>魔女狩猎</missionname.tsmmission37_easy>
+  <missionname.tsmmission38_easy>白化造物（一）</missionname.tsmmission38_easy>
+  <missionname.tsmmission39_easy>那段漫漫136万里的归途</missionname.tsmmission39_easy>
+  <missionname.tsmmission40_easy>无尽掠夺</missionname.tsmmission40_easy>
+  <missionname.tsmmission41_easy>地震</missionname.tsmmission41_easy>
+  <missionname.tsmmission43_easy>无畏舰队</missionname.tsmmission43_easy>
+  <missionname.tsmmission45_easy>异相双生</missionname.tsmmission45_easy>
+  <missionname.tsmmission46_easy>黄道掠影</missionname.tsmmission46_easy>
+  <missionname.tsmmission47_easy>穿云者</missionname.tsmmission47_easy>
+  <missionname.tsmmission60_easy>人人秉持正义之名</missionname.tsmmission60_easy>
+  <missionsonarlabel.tsmmission11_easy>盘星</missionsonarlabel.tsmmission11_easy>
+  <missionsonarlabel.tsmmission14_easy>请尽快返航</missionsonarlabel.tsmmission14_easy>
+  <missionsonarlabel.tsmmission16_easy>捕钩兽</missionsonarlabel.tsmmission16_easy>
+  <missionsonarlabel.tsmmission21_easy>实验体1号</missionsonarlabel.tsmmission21_easy>
+  <missionsonarlabel.tsmmission23_easy>新三王</missionsonarlabel.tsmmission23_easy>
+  <missionsonarlabel.tsmmission24_easy>T044Y</missionsonarlabel.tsmmission24_easy>
+  <missionsonarlabel.tsmmission25_easy>实验体009</missionsonarlabel.tsmmission25_easy>
+  <missionsonarlabel.tsmmission26_easy>T037α</missionsonarlabel.tsmmission26_easy>
+  <missionsonarlabel.tsmmission31_easy>实验体003</missionsonarlabel.tsmmission31_easy>
+  <missionsonarlabel.tsmmission32_easy>分型清理者</missionsonarlabel.tsmmission32_easy>
+  <missionsonarlabel.tsmmission33_easy>剑头鲨群</missionsonarlabel.tsmmission33_easy>
+  <missionsonarlabel.tsmmission34_easy>微型捕勾兽</missionsonarlabel.tsmmission34_easy>
+  <missionsonarlabel.tsmmission35_easy>摩螺克群</missionsonarlabel.tsmmission35_easy>
+  <missionsonarlabel.tsmmission37_easy>魔女</missionsonarlabel.tsmmission37_easy>
+  <missionsonarlabel.tsmmission38_easy>白化棘刺</missionsonarlabel.tsmmission38_easy>
+  <missionsonarlabel.tsmmission39_easy>日令</missionsonarlabel.tsmmission39_easy>
+  <missionsonarlabel.tsmmission40_easy>未知</missionsonarlabel.tsmmission40_easy>
+  <missionsonarlabel.tsmmission41_easy>震中</missionsonarlabel.tsmmission41_easy>
+  <missionsonarlabel.tsmmission43_easy>无畏舰队</missionsonarlabel.tsmmission43_easy>
+  <missionsonarlabel.tsmmission45_easy>双子</missionsonarlabel.tsmmission45_easy>
+  <missionsonarlabel.tsmmission46_easy>掠影</missionsonarlabel.tsmmission46_easy>
+  <missionsonarlabel.tsmmission47_easy>穿云鲸</missionsonarlabel.tsmmission47_easy>
+  <missionsonarlabel.tsmmission60_easy>HTC24—红松石</missionsonarlabel.tsmmission60_easy>
+  <missionsuccess.tsmmission11_easy>列星陨坠</missionsuccess.tsmmission11_easy>
+  <missionsuccess.tsmmission14_easy>将众神击落</missionsuccess.tsmmission14_easy>
+  <missionsuccess.tsmmission16_easy>折断捕勾。</missionsuccess.tsmmission16_easy>
+  <missionsuccess.tsmmission21_easy>这次任务务必保密</missionsuccess.tsmmission21_easy>
+  <missionsuccess.tsmmission23_easy>“神明在哀悼！让我听听...是谁在悲鸣——”</missionsuccess.tsmmission23_easy>
+  <missionsuccess.tsmmission24_easy>“大地的哭声回荡在深渊内，祂愤怒的咆哮着，口器不断摩擦出尖锐的啸声充斥着附近的海域，口中喷出的焰火在不断的燃烧着，不断的燃烧着......”</missionsuccess.tsmmission24_easy>
+  <missionsuccess.tsmmission25_easy>“实验体009的毒牙已被拔下，枯朽的炬火在深渊中徘徊，冰层之中尽是尸骸，但切莫害怕，因为我们钢铁巨兽在保佑着我们。”</missionsuccess.tsmmission25_easy>
+  <missionsuccess.tsmmission26_easy>“我会向你们展示我那超越神明的造物”</missionsuccess.tsmmission26_easy>
+  <missionsuccess.tsmmission31_easy>数据已上传</missionsuccess.tsmmission31_easy>
+  <missionsuccess.tsmmission32_easy>这是一个被遗弃者毁灭另一个被遗弃者的故事。</missionsuccess.tsmmission32_easy>
+  <missionsuccess.tsmmission33_easy>戟尖血未冷</missionsuccess.tsmmission33_easy>
+  <missionsuccess.tsmmission34_easy>有趣的实验</missionsuccess.tsmmission34_easy>
+  <missionsuccess.tsmmission35_easy>摩螺克群已被清除。</missionsuccess.tsmmission35_easy>
+  <missionsuccess.tsmmission37_easy>魔女的下颚</missionsuccess.tsmmission37_easy>
+  <missionsuccess.tsmmission38_easy>白化家族首次现身</missionsuccess.tsmmission38_easy>
+  <missionsuccess.tsmmission39_easy>太阳的来客</missionsuccess.tsmmission39_easy>
+  <missionsuccess.tsmmission40_easy>无名诅咒</missionsuccess.tsmmission40_easy>
+  <missionsuccess.tsmmission41_easy>关于翻天覆地的变动已经临头了。</missionsuccess.tsmmission41_easy>
+  <missionsuccess.tsmmission43_easy>超机动作战</missionsuccess.tsmmission43_easy>
+  <missionsuccess.tsmmission45_easy>操作者 暴乱者 始作俑者</missionsuccess.tsmmission45_easy>
+  <missionsuccess.tsmmission46_easy>铁马金戈</missionsuccess.tsmmission46_easy>
+  <missionsuccess.tsmmission47_easy>金钱是你的谎言</missionsuccess.tsmmission47_easy>
+  <missionsuccess.tsmmission60_easy>生命的消散，就如同水消失在水中。</missionsuccess.tsmmission60_easy>
+  <missionmessage0.tsmmission39_easy>“你知道吗，木卫二的地下海洋蕴藏着无尽的未知，而它的冰层足足有几十公里厚，像是为深海秘密加上的最后一道锁。”
     “最初，人类耗费数十年的时间，打造了一系列深潜殖民站，并通过名为‘欧罗巴开拓号’的先驱探测器，完成了冰层钻探和殖民地基建的初步计划,殖民站不仅自给自足，还建立了供资源运输的深海隧道网络，连接起一座座漂浮在无尽海洋上的钢铁孤岛。”
     “然而，人类对木卫二的改造并不顺利。就在殖民地逐渐扩展时，意想不到的问题开始出现。殖民站逐渐遭遇了所谓的‘生态异常’——大量原住民、生物实验中诞生的未知物种、又或者是潜藏在深渊中的秘密，它们突然开始在深海中繁殖，它们似乎是某种复杂的进化产物，兼具寄生和掠夺性。更糟糕的是，探测器和采矿设备排放的化学物质污染了地下海洋，而这一污染被证明唤醒了某些古老的、不可名状的生命体。”
     “后来地球的失联，人们的自相残杀，深海的怪物的侵袭，曾经充满希望的开拓计划，逐渐沦为了恐惧的代名词。殖民地中的居民不得不面对越来越频繁的‘深海危机’，海底设备被未知生物摧毁，潜航器在探测任务中无故失联...”

@@ -36,28 +36,28 @@
     <Reputation identifier="tsm" amount="4" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,0,234,234" color="255,255,255" />
     <message header="死亡丧钟" text="丧钟已经敲响了，但那是另外一个世界之门洞开的礼赞" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <MonsterMission name="残星孤火" identifier="tsmmission24_easy" tags="tsm_mission_easy,tsm_mission_2" type="Monster" commonness="100" reward="16500" sonarlabel="T044Y" maxsonarmarkerdistance="10000" spawntype="Abyss" difficulty="7">
     <monster character="T044Y_easy" min="1" max="1" />
     <Reputation identifier="tsm" amount="4" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="790,1,234,234" color="255,255,255" />
     <message header="死者的烙印" text="深渊内，大地悲鸣，著我战时戎，星火而已。" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <MonsterMission name="残木成炬" identifier="tsmmission25_easy" tags="tsm_mission_easy,tsm_mission_2" type="Monster" commonness="100" reward="13500" sonarlabel="实验体009" maxsonarmarkerdistance="10000" spawntype="Abyss" difficulty="7">
     <monster character="Experiment009_easy" min="1" max="1" />
     <Reputation identifier="tsm" amount="3" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="252,0,236,234" color="255,255,255" />
     <message header="不会生锈的觉悟" text="冰层中，荒疫席卷，持我手中枪，不过尔尔。" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <MonsterMission name="记忆爪牙" identifier="tsmmission26_easy" tags="tsm_mission_easy,tsm_mission_2" type="Monster" commonness="100" reward="18500" sonarlabel="T037α" maxsonarmarkerdistance="10000" spawntype="Abyss" difficulty="7">
     <monster character="T037α_easy" min="1" max="1" />
     <Reputation identifier="tsm" amount="4" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="490,1,269,235" color="255,255,255" />
     <message header="渊面的黑暗" text="以我们的骨血诞生出新的世界" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <NestMission name="猎杀实验体003" identifier="tsmmission31_easy" tags="tsm_mission_easy,tsm_mission_2" type="Nest" spawntype="cave" reward="12000" itemspawnradius="800" approachitemsradius="800" monsterspawnradius="4000" nestobjectradius="1500" nestobjectamount="20" difficulty="3" commonness="100">
     <Items>
@@ -110,7 +110,7 @@
     <Reputation identifier="tsm" amount="4" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,0,234,234" color="255,255,255" />
     <message header="永恒的墓碑" text="" />
-    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add"/>
+    <Metadata identifier="tsm_npc_lin_mission" value="1" Operation="Add" />
   </MonsterMission>
   <MonsterMission name="白化造物（一）" identifier="tsmmission38_easy" type="Monster" tags="tsm_mission_easy,tsm_mission_1_easy" commonness="100" reward="14000" sonarlabel="白化棘刺" maxsonarmarkerdistance="30000" successmessage="白化家族首次现身" difficulty="5">
     <monster character="AlbinismSpineling_giant" min="2" max="3" />
@@ -122,7 +122,7 @@
     <message header="破晓白光" text="一场'雨'过后，血液海水互换了身份，抬头是满天划过的流星，足下尸山血海" />
   </MonsterMission>
   <MonsterMission name="那段漫漫136万里的归途" identifier="tsmmission39_easy" type="Monster" tags="tsm_mission_easy,tsm_mission_1_easy" commonness="100" reward="11000" sonarlabel="" maxsonarmarkerdistance="30000" difficulty="5">
-    <monster character="CorruptionMachinery_easy" min="1" max="1"/>
+    <monster character="CorruptionMachinery_easy" min="1" max="1" />
     <monster character="CorruptionMachinery_easy" min="2" max="2" multiplayeronly="true" />
     <Reputation identifier="location" amount="2" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,0,234,234" color="255,255,255" />
@@ -130,7 +130,7 @@
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_mission_fire_water" campaignonly="true" />
   </MonsterMission>
   <MonsterMission name="血肉运输" identifier="tsmmission40_easy" type="Monster" tags="tsm_mission_easy,tsm_mission_1_easy" commonness="100" reward="12000" sonarlabel="" maxsonarmarkerdistance="30000" difficulty="5">
-    <monster character="AlbinismMoloch_easy" min="1" max="1"/>
+    <monster character="AlbinismMoloch_easy" min="1" max="1" />
     <monster character="AlbinismMoloch_easy" min="1" max="2" multiplayeronly="true" />
     <Reputation identifier="tsm" amount="2" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,0,234,234" color="255,255,255" />
@@ -188,7 +188,7 @@
   <!--奇迹之海-->
   <MonsterMission name="人人秉持正义之名" identifier="tsmmission60_easy" type="Monster" tags="tsm9" commonness="100" reward="15000" sonarlabel="HTC24—红松石" maxsonarmarkerdistance="30000" successmessage="生命的消散，就如同水消失在水中。" difficulty="5">
     <monster character="Ship1" min="1" max="1" />
-    <monster character="Ship2" min="1" max="1" multiplayeronly="true"/>
+    <monster character="Ship2" min="1" max="1" multiplayeronly="true" />
     <Reputation identifier="location" amount="3" />
     <Reputation identifier="tsm" amount="-5" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="0,512,234,234" color="255,255,255" />

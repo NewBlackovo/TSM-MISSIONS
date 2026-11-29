@@ -157,7 +157,7 @@
       <ParticleEmitter particle="FlareBubbles" emitacrossrayinterval="50" />
       <Attack structuredamage="10" targetforce="100" itemdamage="25" severlimbsprobability="1.0" penetration="0.5">
         <Affliction identifier="explosiondamage" strength="65" />
-        <Affliction identifier="tsm_armorbreak_jz" strength="25"  multiplyafflictionsbymaxvitality="true"/>
+        <Affliction identifier="tsm_armorbreak_jz" strength="25" multiplyafflictionsbymaxvitality="true" />
         <Affliction identifier="explosiondamage" strength="25" probability="0.3" />
         <Affliction identifier="stun" strength="0.5" />
       </Attack>
@@ -308,7 +308,7 @@
         <Affliction identifier="lacerations" strength="11" />
         <Affliction identifier="bleeding" strength="1" />
         <Affliction identifier="explosiondamage" strength="2" />
-        <Affliction identifier="stun" strength="0.03"/>
+        <Affliction identifier="stun" strength="0.03" />
         <Affliction identifier="stun" strength="0.025" probability="0.5" />
       </Attack>
       <StatusEffect type="OnActive" target="This">
@@ -326,15 +326,15 @@
         </Explosion>
       </StatusEffect>
       <StatusEffect type="OnImpact" target="UseTarget">
-        <Conditional entitytype="eq Structure"/>
-        <Conditional hastag="eq door"/>
+        <Conditional entitytype="eq Structure" />
+        <Conditional hastag="eq door" />
         <ParticleEmitter particle="spark" copyentityangle="true" anglemin="-10" anglemax="10" particleamount="5" velocitymin="-10" velocitymax="-200" scalemin="0.5" scalemax="1" />
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="" identifier="tsm_chaingunammobox_bg" scale="0.2" tags="chaingunequipment,chaingunammo,ammobox" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy" >
+  <Item name="" identifier="tsm_chaingunammobox_bg" scale="0.2" tags="chaingunequipment,chaingunammo,ammobox" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy">
     <Price baseprice="520" minavailable="1" displaynonempty="true">
-      <Price storeidentifier="merchantcity" minamount="1" maxamount="2" sold="false"/>
+      <Price storeidentifier="merchantcity" minamount="1" maxamount="2" sold="false" />
       <Price storeidentifier="merchantmilitary" minamount="2" maxamount="4" />
       <Price storeidentifier="merchantarmory" minamount="1" maxamount="3" />
     </Price>
@@ -354,7 +354,7 @@
       </StatusEffect>
       <StatusEffect type="OnUse" target="This" disabledeltatime="true">
         <SpawnItem identifiers="tsm_chaingunbolt_bg" spawnposition="ThisInventory" />
-        <Conditional condition="gt 0"/>
+        <Conditional condition="gt 0" />
       </StatusEffect>
       <Containable items="tsm_chaingunbolt_bg" />
     </ItemContainer>
@@ -362,7 +362,7 @@
   <Item name="" identifier="tsm_coilgunbolt_bg" category="Weapon" scale="0.5" sonarsize="4" hideinmenus="true">
     <Sprite texture="%ModDir%/items/weapons/bullet.png" sourcerect="117,69,48,14" depth="0.55" />
     <Body width="48" height="14" density="20" />
-    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" maxtargetstohit="2"/>
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" maxtargetstohit="2" />
     <Projectile characterusable="false" launchimpulse="20" damagedoors="true">
       <Attack structuredamage="10" itemdamage="10" severlimbsprobability="0.25" penetration="0.125">
         <Affliction identifier="lacerations" strength="8" />
@@ -395,14 +395,14 @@
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="" identifier="tsm_coilgunammobox_bg" scale="0.2" tags="coilgunequipment,coilgunammo,ammobox" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy" >
+  <Item name="" identifier="tsm_coilgunammobox_bg" scale="0.2" tags="coilgunequipment,coilgunammo,ammobox" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy">
     <Price baseprice="520" displaynonempty="true">
-      <Price storeidentifier="merchantcity" minamount="1" maxamount="2" sold="false"/>
+      <Price storeidentifier="merchantcity" minamount="1" maxamount="2" sold="false" />
       <Price storeidentifier="merchantmilitary" minamount="2" maxamount="3" />
       <Price storeidentifier="merchantarmory" minamount="1" maxamount="3" />
     </Price>
     <Deconstruct time="10">
-      <Item identifier="aluminium"/>
+      <Item identifier="aluminium" />
       <Item identifier="depletedfuel" mincondition="0.95" />
     </Deconstruct>
     <Sprite texture="%ModDir%/items/turrets/ammo.png" depth="0.54" sourcerect="58,728,301,296" origin="0.5,0.5" />
@@ -417,7 +417,7 @@
       </StatusEffect>
       <StatusEffect type="OnUse" target="This" disabledeltatime="true">
         <SpawnItem identifiers="tsm_coilgunbolt_bg" spawnposition="ThisInventory" />
-        <Conditional condition="gt 0"/>
+        <Conditional condition="gt 0" />
       </StatusEffect>
       <Containable items="tsm_coilgunbolt_bg" />
     </ItemContainer>

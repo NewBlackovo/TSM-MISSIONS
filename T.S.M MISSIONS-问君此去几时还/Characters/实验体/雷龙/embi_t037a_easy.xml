@@ -43,6 +43,6 @@
   </ai>
   <!-- Requires a separate status effect, because there can only be one sound channel per status effect -->
   <StatusEffect type="OnActive" target="this">
-    <Sound file="%ModDir%/Characters/实验体/雷龙/卡隆1.ogg" loop="true" range="20000" dontmuffle="true" Volume="2" stream="true"/>
+    <Sound file="%ModDir%/Characters/实验体/雷龙/卡隆1.ogg" loop="true" range="20000" dontmuffle="true" Volume="2" stream="true" />
   </StatusEffect>
 </Character>
