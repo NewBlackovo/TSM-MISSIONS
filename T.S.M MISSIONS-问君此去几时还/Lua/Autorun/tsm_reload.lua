@@ -71,9 +71,9 @@ local function owner(item)
         return o
     end
 end
--- 枪还在手上（不管是否眩晕）。受击眩晕不算中断，只暂停换弹进度。
+-- 枪还在手上。拿在手上的换弹只有死亡会打断：眩晕、昏迷都照常装完。
 local function holds(item, char)
-    if not char or char.Removed or char.IsDead or char.IsUnconscious then
+    if not char or char.Removed or char.IsDead then
         return false
     end
     for held in char.HeldItems do
@@ -86,9 +86,9 @@ end
 local function stunned(char)
     return char ~= nil and char.Stun > 0
 end
--- 能主动操作这把枪：拿在手上且没有眩晕（用于开始换弹、处理客户端请求）
+-- 能主动操作这把枪：拿在手上、清醒且没有眩晕（用于开始换弹、处理客户端请求）
 local function isHeld(item, char)
-    return holds(item, char) and not stunned(char)
+    return holds(item, char) and not char.IsUnconscious and not stunned(char)
 end
 -- Initialize optional pose APIs on first use. A missing static descriptor
 -- must not prevent the inventory hooks or the firing gate from registering.
@@ -424,7 +424,7 @@ function backend.status(s)
             -- 枪还在本人身上（收枪/切武器）只暂停；离开本人才取消这一发
             return owner(s.item) == s.shell.actor and 'paused' or 'removed'
         end
-        return stunned(s.shell.actor) and 'stunned' or 'held'
+        return 'held'
     end
     if s.ammo and s.ammo.ParentInventory ~= s.item.OwnInventory then
         return 'removed'
@@ -439,7 +439,7 @@ function backend.status(s)
     if not holds(s.item, o) then
         return 'paused'
     end
-    return stunned(o) and 'stunned' or 'held'
+    return 'held'
 end
 function backend.pause(s)
     s.pausedBy = s.shell and s.shell.actor or owner(s.item)
@@ -795,8 +795,8 @@ local function serviceShellQueues()
             -- The active stage already checks weapon ownership and interruption.
         elseif item.Removed or queue.first > queue.last or (not holds(item, actor) and owner(item) ~= actor) then
             endShellQueue(key)
-        elseif stunned(actor) or not holds(item, actor) then
-            -- 受击眩晕或收枪（枪仍在本人身上）：队列保留，恢复后继续装下一发
+        elseif not holds(item, actor) then
+            -- 收枪（枪仍在本人身上）：队列保留，拿回来后继续装下一发
         elseif engine.count < engine.maxActive then
             local cfg = config(item)
             while queue.first <= queue.last do
