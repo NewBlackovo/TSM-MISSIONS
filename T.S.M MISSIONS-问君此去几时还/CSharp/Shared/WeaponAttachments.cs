@@ -292,10 +292,39 @@ namespace TSM.WeaponAttachments
             state.Evaluate(weapon, user);
             return state;
         }
+        // ItemContainer.FindContainableItem 在原版里是 private。直接调用依赖 LuaCs 以
+        // InternalsAwareAssembly 方式编译；换了编译方式/LuaCs 版本时会在运行期抛
+        // MethodAccessException（配件系统一插拔就崩）。改为反射取方法、生成委托缓存：
+        // 反射访问私有成员不受这个访问检查限制。只在插拔时调用，热路径不受影响。
+        private static Func<ItemContainer, Item, RelatedItem> findContainableItem;
+        private static bool findContainableItemResolved;
         internal static bool IsActiveAttachment(ItemContainer container, Item child)
         {
-            // 缓存构建时调用原版私有查找，一次插拔一次；热路径没有反射/全世界扫描。
-            return container.FindContainableItem(child)?.SetActive == true;
+            if (!findContainableItemResolved)
+            {
+                findContainableItemResolved = true;
+                try
+                {
+                    var method = typeof(ItemContainer).GetMethod("FindContainableItem",
+                        System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.NonPublic,
+                        null, new[] { typeof(Item) }, null);
+                    if (method != null && method.ReturnType == typeof(RelatedItem))
+                    {
+                        findContainableItem = (Func<ItemContainer, Item, RelatedItem>)Delegate.CreateDelegate(typeof(Func<ItemContainer, Item, RelatedItem>), method);
+                    }
+                }
+                catch (Exception e)
+                {
+                    DebugConsole.AddWarning("[TSM配件] 无法获取 ItemContainer.FindContainableItem，改用近似判断：" + e.Message);
+                }
+            }
+            if (findContainableItem != null)
+            {
+                return findContainableItem(container, child)?.SetActive == true;
+            }
+            // 兜底：原版方法不存在时，任一可激活的可容纳规则匹配即算激活（不区分槽位）。
+            return (container.ContainableItems?.Exists(ci => ci.SetActive && ci.MatchesItem(child)) ?? false) ||
+                   (container.AllSubContainableItems?.Exists(ci => ci.SetActive && ci.MatchesItem(child)) ?? false);
         }
         public static AttachmentRule[] Rules(ItemPrefab prefab)
         {
