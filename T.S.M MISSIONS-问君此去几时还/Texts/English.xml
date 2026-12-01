@@ -1412,4 +1412,7 @@
   <!-- 2026-11-20 tsm_rap_overlay -->
   <afflictionname.tsm_rap_overlay>Riot Advancer Tactical Projection</afflictionname.tsm_rap_overlay>
   <afflictiondescription.tsm_rap_overlay>A tactical projection interface built into the Riot Advancer armor, displayed on your visor while worn.</afflictiondescription.tsm_rap_overlay>
+  <!--节日（自 English_weapons.xml 移入）-->
+  <tsm.hd.mc>Merry Christmas</tsm.hd.mc>
+  <tsm.hd.mc1>This gift is for all the captains still fighting.</tsm.hd.mc1>
 </infotexts>
