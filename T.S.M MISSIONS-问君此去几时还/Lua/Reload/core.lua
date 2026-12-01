@@ -222,6 +222,8 @@ function M.new(backend)
             local status = self.backend.status(s)
             if status == 'removed' then
                 self:stop(key, 'removed')
+            elseif status == 'stunned' then
+                -- 受击眩晕：进度冻结，不重置、不中断，眩晕结束后接着走
             elseif status ~= 'held' then
                 if not s.paused then
                     s.paused = true;

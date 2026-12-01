@@ -71,8 +71,9 @@ local function owner(item)
         return o
     end
 end
-local function isHeld(item, char)
-    if not char or char.Removed or char.IsDead or char.IsUnconscious or char.Stun > 0 then
+-- 枪还在手上（不管是否眩晕）。受击眩晕不算中断，只暂停换弹进度。
+local function holds(item, char)
+    if not char or char.Removed or char.IsDead or char.IsUnconscious then
         return false
     end
     for held in char.HeldItems do
@@ -81,6 +82,13 @@ local function isHeld(item, char)
         end
     end
     return false
+end
+local function stunned(char)
+    return char ~= nil and char.Stun > 0
+end
+-- 能主动操作这把枪：拿在手上且没有眩晕（用于开始换弹、处理客户端请求）
+local function isHeld(item, char)
+    return holds(item, char) and not stunned(char)
 end
 -- Initialize optional pose APIs on first use. A missing static descriptor
 -- must not prevent the inventory hooks or the firing gate from registering.
@@ -412,7 +420,11 @@ function backend.status(s)
         return 'removed'
     end
     if s.shell then
-        return isHeld(s.item, s.shell.actor) and 'held' or 'removed'
+        if not holds(s.item, s.shell.actor) then
+            -- 枪还在本人身上（收枪/切武器）只暂停；离开本人才取消这一发
+            return owner(s.item) == s.shell.actor and 'paused' or 'removed'
+        end
+        return stunned(s.shell.actor) and 'stunned' or 'held'
     end
     if s.ammo and s.ammo.ParentInventory ~= s.item.OwnInventory then
         return 'removed'
@@ -423,9 +435,14 @@ function backend.status(s)
     if s.paused then
         s.nextResumeCheck = tickClock + .1
     end
-    return isHeld(s.item, owner(s.item)) and 'held' or 'paused'
+    local o = owner(s.item)
+    if not holds(s.item, o) then
+        return 'paused'
+    end
+    return stunned(o) and 'stunned' or 'held'
 end
 function backend.pause(s)
+    s.pausedBy = s.shell and s.shell.actor or owner(s.item)
     endTrial(s)
     stopAudio(s);
     restore(s);
@@ -433,15 +450,6 @@ function backend.pause(s)
     if heldShellPoses[s.key] then
         heldShellPoses[s.key].raised = false
     end
-end
-function backend.resume(s)
-    -- Replay no mechanical sound after an interruption; restart the interrupted load.
-    s.elapsed = 0;
-    s.next = 1;
-    s.pose = {};
-    stopAudio(s);
-    restore(s)
-    beginTrial(s)
 end
 local function preparePose(s)
     if s.transition or s.trial or heldShellPoses[s.key] then
@@ -467,6 +475,23 @@ local function poseStep(s, fn, ...)
         restore(s)
         warn('pose ' .. id(s.item), err)
     end
+end
+function backend.resume(s)
+    stopAudio(s);
+    restore(s)
+    if owner(s.item) ~= s.pausedBy then
+        -- 枪换了主人：从头换弹
+        s.elapsed = 0;
+        s.next = 1;
+        s.pose = {};
+        beginTrial(s)
+        return
+    end
+    -- 收枪/切武器后拿回来：保留进度，接着装填；重新举起换弹姿势
+    s.pose = {};
+    s.transition = nil
+    poseStep(s, preparePose)
+    beginTrial(s)
 end
 local function playReadySound(s, asset, sound, file)
     local ok, channel = pcall(function()
@@ -651,7 +676,7 @@ Hook.Patch('tsm_reload_fire_gate', 'Barotrauma.Items.Components.RangedWeapon', '
     end
     local item = instance.Item
     local queue = shellQueues[item.ID]
-    if blocked[item.ID] == item or (queue and queue.item == item and queue.first <= queue.last and isHeld(item, queue.actor)) then
+    if blocked[item.ID] == item or (queue and queue.item == item and queue.first <= queue.last and holds(item, queue.actor)) then
         p.PreventExecution = true
         return false
     end
@@ -768,8 +793,10 @@ local function serviceShellQueues()
         local item, actor = queue.item, queue.actor
         if engine.states[key] then
             -- The active stage already checks weapon ownership and interruption.
-        elseif item.Removed or queue.first > queue.last or not isHeld(item, actor) then
+        elseif item.Removed or queue.first > queue.last or (not holds(item, actor) and owner(item) ~= actor) then
             endShellQueue(key)
+        elseif stunned(actor) or not holds(item, actor) then
+            -- 受击眩晕或收枪（枪仍在本人身上）：队列保留，恢复后继续装下一发
         elseif engine.count < engine.maxActive then
             local cfg = config(item)
             while queue.first <= queue.last do
@@ -821,7 +848,7 @@ shellFinish = function(state, reason)
         queue.carry = state.overrun
     end
     local item, actor, ammo = state.item, entry.actor, entry.ammo
-    if item.Removed or not isHeld(item, actor) or ammo.ParentInventory ~= entry.source or
+    if item.Removed or not holds(item, actor) or ammo.ParentInventory ~= entry.source or
     not canLoadShell(item, config(item), ammo, actor) then
         return
     end
