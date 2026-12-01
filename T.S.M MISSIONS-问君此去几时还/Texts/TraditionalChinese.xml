@@ -2241,6 +2241,10 @@
   <entitydescription.tsm_sticky_grenade>制式延時引信手榴彈，重量較大、無法溫雷</entitydescription.tsm_sticky_grenade>
   <entityname.tsm_extinguishergrenade>滅火手雷</entityname.tsm_extinguishergrenade>
   <entitydescription.tsm_extinguishergrenade>常用於熄滅火焰，扔到火裡等待即可</entitydescription.tsm_extinguishergrenade>
+  <entityname.tsm_fraggrenade>進攻手雷</entityname.tsm_fraggrenade>
+  <entitydescription.tsm_fraggrenade>3.5 秒短引信。主要依靠衝擊波造成傷害，殺傷半徑較小，近距離交戰更安全；外殼通常採用更輕薄的塑膠或鋁合金，較輕的重量使其能夠扔得更遠。</entitydescription.tsm_fraggrenade>
+  <entityname.tsm_fraggrenade_if>碰炸型進攻手雷</entityname.tsm_fraggrenade_if>
+  <entitydescription.tsm_fraggrenade_if>採用碰炸加延時雙保險引信。投擲解除保險後，撞擊目標即起爆；若未能碰炸，也會在 5 秒延時後自爆。</entitydescription.tsm_fraggrenade_if>
   <!--武器-->
   <!--節慶-->
   <entityname.tsm_jz_newyear>‖color:200,0,0,255‖九州作戰甲胄（紅）‖color:end‖</entityname.tsm_jz_newyear>

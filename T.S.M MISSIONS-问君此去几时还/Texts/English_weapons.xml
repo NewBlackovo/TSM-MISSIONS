@@ -787,6 +787,10 @@
   <entitydescription.tsm_sticky_grenade>Common defensive grenade used in outpost security. Short lethal radius; cannot be cooked.</entitydescription.tsm_sticky_grenade>
   <entityname.tsm_extinguishergrenade>Fire Extinguisher Grenade</entityname.tsm_extinguishergrenade>
   <entitydescription.tsm_extinguishergrenade>Commonly used to extinguish fires. Simply throw it into the fire and wait.</entitydescription.tsm_extinguishergrenade>
+  <entityname.tsm_fraggrenade>Offensive Grenade</entityname.tsm_fraggrenade>
+  <entitydescription.tsm_fraggrenade>Short 3.5-second fuze. Deals damage mainly through its blast wave, with a smaller lethal radius that makes it safer in close-quarters fighting. The casing is typically made of thinner, lighter plastic or aluminum alloy, so its lower weight lets it be thrown farther.</entitydescription.tsm_fraggrenade>
+  <entityname.tsm_fraggrenade_if>Impact-Fuzed Offensive Grenade</entityname.tsm_fraggrenade_if>
+  <entitydescription.tsm_fraggrenade_if>Uses a dual-safety fuze combining impact detonation with a time delay. Once thrown and armed, it detonates on impact with the target; if the impact fuze fails to trigger, it still self-destructs after a 5-second delay.</entitydescription.tsm_fraggrenade_if>
   <!--武器-->
   <!--节日-->
   <entityname.tsm_holiday_g11>G11 Caseless Assault Rifle · 2024 Christmas Limited Edition</entityname.tsm_holiday_g11>

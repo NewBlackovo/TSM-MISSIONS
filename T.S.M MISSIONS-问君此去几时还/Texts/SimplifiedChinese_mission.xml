@@ -359,19 +359,19 @@
   <missionfailure.tsmmission_origin22>爆炸就是艺术</missionfailure.tsmmission_origin22>
   <!--废弃站点任务-->
   <missionname.tsm_combat_qrf>拨云见日</missionname.tsm_combat_qrf>
-  <missiondescription.tsm_combat_qrf>联盟的快速反应部队正在这个废弃站点进行部署，他们准备突袭附近的敌对站点。但是附近的站点不会坐以待毙，此刻你立功的时机到了。清理掉所有快反部队并炸掉反应堆！</missiondescription.tsm_combat_qrf>
+  <missiondescription.tsm_combat_qrf>联盟的快速反应部队正在这个废弃站点进行部署，他们准备突袭附近的敌对站点。但是附近的站点不会坐以待毙，此刻你立功的时机到了。清理掉所有快反部队并炸掉反应堆！(注意！敌方可能携带高爆弹匣，下挂榴弹)</missiondescription.tsm_combat_qrf>
   <missionsuccess.tsm_combat_qrf>水下之雾</missionsuccess.tsm_combat_qrf>
   <missionfailure.tsm_combat_qrf>这个结局如你所愿吗？</missionfailure.tsm_combat_qrf>
   <missionheader0.tsm_combat_qrf>黑夜奔袭</missionheader0.tsm_combat_qrf>
   <missionmessage0.tsm_combat_qrf>？？？：\n干得不错，这次行动狠狠的打击了联盟的士气。钱已发到你的账户，记住是没有人给你们下指令，是你们自己的行为。</missionmessage0.tsm_combat_qrf>
   <missionname.tsm_combat_beowulf>贝奥武夫的蛮人</missionname.tsm_combat_beowulf>
-  <missiondescription.tsm_combat_beowulf>172惨案后，队长克里斯被免职，贝奥武夫被勒令重新编制，他们当中的老兵不满这样的任人宰割，从而让这支队伍支离破碎。现在，他们试图前往联盟首都对高层发动武装抗议执行清君侧，更不可思议的是路途站点无一人阻拦...但殊不知他们的动向早早暴露，有人出卖了他们。现在贝奥武夫已经逼近欧罗巴海脊，联盟高层在等一个恰到好处的机会，对贝奥武夫彻底"重新编制”，或许你就是最佳人选...</missiondescription.tsm_combat_beowulf>
+  <missiondescription.tsm_combat_beowulf>172惨案后，队长克里斯被免职，贝奥武夫被勒令重新编制，他们当中的老兵不满这样的任人宰割，从而让这支队伍支离破碎。现在，他们试图前往联盟首都对高层发动武装抗议执行清君侧，更不可思议的是路途站点无一人阻拦...但殊不知他们的动向早早暴露，有人出卖了他们。现在贝奥武夫已经逼近欧罗巴海脊，联盟高层在等一个恰到好处的机会，对贝奥武夫彻底"重新编制”，或许你就是最佳人选...(注意！敌方可能携带高爆弹匣，榴弹发射器以及RPG)</missiondescription.tsm_combat_beowulf>
   <missionsuccess.tsm_combat_beowulf>坟丘</missionsuccess.tsm_combat_beowulf>
   <missionfailure.tsm_combat_beowulf>这个结局如你所愿吗？</missionfailure.tsm_combat_beowulf>
   <missionheader0.tsm_combat_beowulf>岬角</missionheader0.tsm_combat_beowulf>
   <missionmessage0.tsm_combat_beowulf>无数的挑战者们，将利刃深深刺入巨龙的腹部杀死了巨龙。巨龙在弥留之际终于想起了自己的名字-贝奥武夫</missionmessage0.tsm_combat_beowulf>
   <missionname.tsm_combat_occupation>支配的王锡</missionname.tsm_combat_occupation>
-  <missiondescription.tsm_combat_occupation>联盟占领军作为联盟核心作战力量，以重型装甲与火力优势著称，当前已对该区域实施全面军事封锁。接反抗军指挥部最新指令：要求我部彻底肃清该区域敌方武装并炸掉反应堆，为后续主力部队开辟安全通道。请各舰船指挥官注意：接敌前务必完成战斗整备。</missiondescription.tsm_combat_occupation>
+  <missiondescription.tsm_combat_occupation>联盟占领军作为联盟核心作战力量，以重型装甲与火力优势著称，当前已对该区域实施全面军事封锁。接反抗军指挥部最新指令：要求我部彻底肃清该区域敌方武装并炸掉反应堆，为后续主力部队开辟安全通道。请各舰船指挥官注意：接敌前务必完成战斗整备。(注意！敌方可能携带高爆弹匣，榴弹发射器，RPG可能装载温压弹)</missiondescription.tsm_combat_occupation>
   <missionsuccess.tsm_combat_occupation>深不可测的要塞</missionsuccess.tsm_combat_occupation>
   <missionfailure.tsm_combat_occupation>这个结局如你所愿吗？</missionfailure.tsm_combat_occupation>
   <missionheader0.tsm_combat_occupation>深不可测的要塞</missionheader0.tsm_combat_occupation>
@@ -389,20 +389,20 @@
   <missionheader0.tsm_combat_separatists>镇压开始</missionheader0.tsm_combat_separatists>
   <missionmessage0.tsm_combat_separatists>联盟联络员：\n船长，在这之后不能松懈，我们还有更多仗要打。</missionmessage0.tsm_combat_separatists>
   <missionname.tsm_combat_Anonymous>突袭者-征服虚弱的灵魂</missionname.tsm_combat_Anonymous>
-  <missiondescription.tsm_combat_Anonymous>接战区司令部紧急通报：多地武装暴动已引发联盟高层关注，现确认反抗军精锐"尖锐突袭者"于[location1]建立了阵地，意图突袭周边设施，这次目标是清剿所有的突袭者并炸掉反应堆</missiondescription.tsm_combat_Anonymous>
+  <missiondescription.tsm_combat_Anonymous>接战区司令部紧急通报：多地武装暴动已引发联盟高层关注，现确认反抗军精锐"尖锐突袭者"于[location1]建立了阵地，意图突袭周边设施，这次目标是清剿所有的突袭者并炸掉反应堆(注意！敌方可能携带各种手雷)</missiondescription.tsm_combat_Anonymous>
   <missionsuccess.tsm_combat_Anonymous>突袭者之墓</missionsuccess.tsm_combat_Anonymous>
   <missionfailure.tsm_combat_Anonymous>这个结局如你所愿吗？</missionfailure.tsm_combat_Anonymous>
   <missionheader0.tsm_combat_Anonymous>碰撞</missionheader0.tsm_combat_Anonymous>
   <missionmessage0.tsm_combat_Anonymous>联盟联络员：\n船长，上将收到了咱们胜利的消息，并对我们表示嘉奖。同时，我们也审问出了这次反抗军‘起义’的幕后主使-维多利亚培德兰将军，该拟定下次作战计划了。</missionmessage0.tsm_combat_Anonymous>
   <missionname.tsm_combat_yehuo>野火-绽放的最后红花</missionname.tsm_combat_yehuo>
-  <missiondescription.tsm_combat_yehuo>为削弱联盟在该海域的统治地位，野火反抗军率先突袭并歼灭了[location1]的联盟驻军。现据侦察情报显示，该部队在成功夺取该区域大部分据点后，正集结兵力准备发起总攻。这次任务目标：清理所有反抗军并炸毁反应堆。</missiondescription.tsm_combat_yehuo>
+  <missiondescription.tsm_combat_yehuo>为削弱联盟在该海域的统治地位，野火反抗军率先突袭并歼灭了[location1]的联盟驻军。现据侦察情报显示，该部队在成功夺取该区域大部分据点后，正集结兵力准备发起总攻。这次任务目标：清理所有反抗军并炸毁反应堆。(注意！敌方可能携带巴祖卡发射器)</missiondescription.tsm_combat_yehuo>
   <missionsuccess.tsm_combat_yehuo>熄灭</missionsuccess.tsm_combat_yehuo>
   <missionfailure.tsm_combat_yehuo>这个结局如你所愿吗？</missionfailure.tsm_combat_yehuo>
   <missionheader0.tsm_combat_yehuo>真将军姿态</missionheader0.tsm_combat_yehuo>
   <missionmessage0.tsm_combat_yehuo>最后一个反抗军成员倒下了，倒下之前还大叫着：“我们会像野火一般不停的燃烧！终有一天！会将联盟燃烧殆尽！”\n人们究竟是为了什么寻求什么？彼此斗争，难道血流成河是为了使花儿绽放吗？</missionmessage0.tsm_combat_yehuo>
   <tsm_haulagecombat_1.c1>这里有个紧急的委托，我们与对方的合作要以此为依靠，有一群自信的蛀虫自认为能啃下一块烫手的山芋，如果你愿意做，报酬肯定不会少了你的</tsm_haulagecombat_1.c1>
   <missionname.tsm_haulagecombat_1>觊觎天机</missionname.tsm_haulagecombat_1>
-  <missiondescription.tsm_haulagecombat_1>一群不开眼的海盗抢走了一批装有个人隐私的数据模块，我不希望它们被明码标价，要么他们死，要么他们带着东西一起消失（注意，船外壳为无敌，无法打破，所以请船员们尽情跳帮吧，但是注意船上的慢速舰炮。）</missiondescription.tsm_haulagecombat_1>
+  <missiondescription.tsm_haulagecombat_1>一群不开眼的海盗抢走了一批装有个人隐私的数据模块，我不希望它们被明码标价，要么他们死，要么他们带着东西一起消失（注意，船外壳为无敌，无法打破，所以请船员们尽情跳帮吧，但是注意船上的慢速舰炮。</missiondescription.tsm_haulagecombat_1>
   <missionsuccess.tsm_haulagecombat_1>记住，此事不要声张</missionsuccess.tsm_haulagecombat_1>
   <missionfailure.tsm_haulagecombat_1>令人失望，但我想黑市会有比你们更合适的合作对象</missionfailure.tsm_haulagecombat_1>
   <missionsonarlabel.tsm_haulagecombat_1>失窃盗船</missionsonarlabel.tsm_haulagecombat_1>
@@ -423,13 +423,13 @@
   <missionheader0.tsm_combat_escort>把尸体抛出去</missionheader0.tsm_combat_escort>
   <missionmessage0.tsm_combat_escort>你们这些联盟狗，滚出我的船！</missionmessage0.tsm_combat_escort>
   <missionname.tsm_combat_aria>制裁行动</missionname.tsm_combat_aria>
-  <missiondescription.tsm_combat_aria>联盟对于奇迹之海保持中立并且违反联合公约向反抗军兜售物资的行为非常不满意，正好情报显示奇迹之海的一支部队在这片区域进行制裁行动，上边希望你们全歼这支小队，以此来敲打奇迹之海</missiondescription.tsm_combat_aria>
+  <missiondescription.tsm_combat_aria>联盟对于奇迹之海保持中立并且违反联合公约向反抗军兜售物资的行为非常不满意，正好情报显示奇迹之海的一支部队在这片区域进行制裁行动，上边希望你们全歼这支小队，以此来敲打奇迹之海(注意！敌方可能携带变革弹匣以及醒狮)</missiondescription.tsm_combat_aria>
   <missionsuccess.tsm_combat_aria>欲望令温良变成恶习，让暴行称作正义</missionsuccess.tsm_combat_aria>
   <missionfailure.tsm_combat_aria>战火燃烧，不过吞没几位不自量力的可怜儿</missionfailure.tsm_combat_aria>
   <missionheader0.tsm_combat_aria>残喙</missionheader0.tsm_combat_aria>
   <missionmessage0.tsm_combat_aria>“得利者狞笑，执行者满足，一个站点的残杀只是战火平添一份燃薪”</missionmessage0.tsm_combat_aria>
   <missionname.tsm_combat_advisers>"猫科动物"顾问</missionname.tsm_combat_advisers>
-  <missiondescription.tsm_combat_advisers>我方部队近期在与反抗军交战中注意到异常情况：敌方战术呈现显著针对性特征，其战略模式与联盟军过往在奇迹之海战役遭遇的战术体系高度吻合。经战术分析研判，确认有来自奇迹之海的军事顾问参与指导反抗军行动。根据最新情报显示，目标建筑内不仅聚集有奇迹之海猫科军事顾问，同时驻守大量反抗军精锐作战单位。本次作战任务为彻底清除敌方指挥中枢，首要歼灭所有猫科顾问。</missiondescription.tsm_combat_advisers>
+  <missiondescription.tsm_combat_advisers>我方部队近期在与反抗军交战中注意到异常情况：敌方战术呈现显著针对性特征，其战略模式与联盟军过往在奇迹之海战役遭遇的战术体系高度吻合。经战术分析研判，确认有来自奇迹之海的军事顾问参与指导反抗军行动。根据最新情报显示，目标建筑内不仅聚集有奇迹之海猫科军事顾问，同时驻守大量反抗军精锐作战单位。本次作战任务为彻底清除敌方指挥中枢，首要歼灭所有猫科顾问。(注意！敌方可能携带变革弹匣，醒狮可能携带火箭弹)</missiondescription.tsm_combat_advisers>
   <missionsuccess.tsm_combat_advisers>斩首行动</missionsuccess.tsm_combat_advisers>
   <missionfailure.tsm_combat_advisers>今夜的星星都将溺死在水里</missionfailure.tsm_combat_advisers>
   <missionheader0.tsm_combat_advisers>斩首</missionheader0.tsm_combat_advisers>

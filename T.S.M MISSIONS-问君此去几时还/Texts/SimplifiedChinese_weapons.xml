@@ -593,6 +593,10 @@
   <entitydescription.tsm_sticky_grenade>站点防守常见的手雷，杀伤范围较近，无法温雷</entitydescription.tsm_sticky_grenade>
   <entityname.tsm_extinguishergrenade>灭火手雷</entityname.tsm_extinguishergrenade>
   <entitydescription.tsm_extinguishergrenade>常用于熄灭火焰，扔到火里等待即可</entitydescription.tsm_extinguishergrenade>
+  <entityname.tsm_fraggrenade>进攻手雷</entityname.tsm_fraggrenade>
+  <entitydescription.tsm_fraggrenade>制式手榴弹，3.5秒短引信。主要依靠冲击波造成伤害，杀伤半径更小，近距离交战更安全，外壳通常使用更轻薄的塑料或铝合金，因此较低的重量能够扔得更远</entitydescription.tsm_fraggrenade>
+  <entityname.tsm_fraggrenade_if>碰炸型进攻手雷</entityname.tsm_fraggrenade_if>
+  <entitydescription.tsm_fraggrenade_if>进攻型手榴弹 ，采用碰炸加延时双保险引信。投掷解除保险后，撞击到目标会起爆；若未碰炸，也会5秒延时自爆。</entitydescription.tsm_fraggrenade_if>
   <!--武器-->
   <!--节日-->
   <entityname.tsm_holiday_g11>‖color:253,250,5,255‖G11无壳突击步枪·2024圣诞限定‖color:end‖</entityname.tsm_holiday_g11>

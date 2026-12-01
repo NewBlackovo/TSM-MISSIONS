@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--自杀式袭击-->
   <Item name="自杀式背心" identifier="tsm_suecide_vest" subcategory="war preparation" Health="100" category="Weapon" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="tsm_metalcrate" HideConditionBar="true" impactsoundtag="impact_soft">
@@ -484,6 +484,170 @@
     <ItemContainer canbeselected="false" drawinventory="false" allowaccess="false" capacity="1" maxstacksize="1" hideitems="true" showcontainedstateindicator="false" removecontaineditemsondeconstruct="true" spawnwithid="tsm_extinguisher">
       <Containable identifier="tsm_extinguisher" />
     </ItemContainer>
+  </Item>
+  <Item name="进攻型手雷" identifier="tsm_fraggrenade" category="Weapon" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert,handgrenade" scale="0.2" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.1" notcampaign="true" notpvp="true" />
+    <PreferredContainer secondary="wreckarmcab,abandonedarmcab,piratearmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
+    <PreferredContainer primary="outpostsecarmcab" secondary="armcab,outpostarmcab" />
+    <Upgrade gameversion="0.9.3.0" scale="0.5" />
+    <Price baseprice="150">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.35" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" sold="false" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" />
+    </Price>
+    <Deconstruct time="3">
+      <Item identifier="sodium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="8">
+      <RequiredSkill identifier="weapons" level="36" />
+      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="8">
+      <RequiredSkill identifier="weapons" level="36" />
+      <RequiredItem identifier="aluminium" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="1330,28,83,103" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="1330,28,83,103" depth="0.55" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/items/weapons/战备/grenade.png" name="fraggrenade" sourcerect="1224,30,74,101" depth="0.55" origin="0.5,0.5" maxcondition="99.9" />
+    <Body radius="20" density="10" friction="1.0" angulardamping="20.0" />
+    <Throwable characterusable="false" slots="Any,RightHand,LeftHand" throwforce="5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="%ModDir%/items/weapons/战备/进攻雷爆炸.ogg" range="10000" />
+        <Explosion range="300.0" ballastfloradamage="100" structuredamage="20" levelwalldamage="140" itemdamage="500" force="8" severlimbsprobability="0.5" decal="explosion" decalsize="0.5">
+          <Affliction identifier="explosiondamage" strength="100" />
+          <Affliction identifier="bleeding" strength="50" />
+          <Affliction identifier="bleeding" strength="50" probability="0.4" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="3" />
+        </Explosion>
+        <Explosion range="700.0" ballastfloradamage="100" structuredamage="20" levelwalldamage="140" itemdamage="500" force="5" severlimbsprobability="0.5" decal="explosion" decalsize="0.5">
+          <Affliction identifier="explosiondamage" strength="60" />
+          <Affliction identifier="bleeding" strength="50" />
+          <Affliction identifier="bleeding" strength="50" probability="0.1" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="3" />
+        </Explosion>
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnUse" targettype="This" Condition="0" setvalue="true" comparison="OR">
+        <Conditional HasTag="detonator" targetcontainer="true" />
+        <Conditional HasTag="railgunammo" targetcontainer="true" />
+        <Conditional HasTag="depthchargeammo" targetcontainer="true" />
+      </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="This" disabledeltatime="true" checkconditionalalways="true">
+        <Conditional IsActive="false" targetitemcomponent="ItemComponent" />
+        <Use />
+      </StatusEffect>
+    </Throwable>
+    <ItemComponent IsActive="false" CharacterUsable="true">
+      <StatusEffect type="OnUse" targettype="This" IsActive="true" DontCleanUp="true" IsDangerous="true" comparison="AND" condition="-1">
+        <Conditional HasTag="neq detonator" targetcontainer="true" />
+        <Conditional HasTag="neq railgunammo" targetcontainer="true" />
+        <Conditional HasTag="neq depthchargeammo" targetcontainer="true" />
+        <Conditional IsActive="false" targetitemcomponent="ItemComponent" />
+        <ParticleEmitter particle="grenadepin" emitinterval="10" particleamount="1" anglemin="70" anglemax="100" velocitymin="100" velocitymax="200" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
+        <ParticleEmitter particle="grenadelever" emitinterval="10" particleamount="1" anglemin="120" anglemax="210" velocitymin="100" velocitymax="200" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
+        <Sound file="%ModDir%/items/weapons/战备/进攻雷拉环.ogg" range="720" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" targettype="This" Condition="-36">
+        <ParticleEmitter particle="flamethrowersmoke" particlespersecond="25" anglemin="0" anglemax="0" velocitymin="75" velocitymax="125" copyentityangle="true" scalemin="0.1" scalemax="0.15" colormultiplier="255,255,255,150" />
+      </StatusEffect>
+    </ItemComponent>
+    <Quality>
+      <QualityStat stattype="ExplosionRadius" value="0.1" />
+      <QualityStat stattype="ExplosionDamage" value="0.1" />
+    </Quality>
+  </Item>
+  <Item name="碰炸型进攻手雷" identifier="tsm_fraggrenade_if" category="Weapon" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert,handgrenade" scale="0.2" impacttolerance="6" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.1" notcampaign="true" notpvp="true" />
+    <PreferredContainer secondary="wreckarmcab,abandonedarmcab,piratearmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
+    <PreferredContainer primary="outpostsecarmcab" secondary="armcab,outpostarmcab" />
+    <Upgrade gameversion="0.9.3.0" scale="0.5" />
+    <Price baseprice="150">
+      <Price storeidentifier="merchantoutpost" sold="false" multiplier="1.35" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="2" sold="false" />
+      <Price storeidentifier="merchantresearch" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantmine" sold="false" multiplier="1.25" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="3" />
+    </Price>
+    <Deconstruct time="3">
+      <Item identifier="sodium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="8">
+      <RequiredSkill identifier="weapons" level="36" />
+      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="8">
+      <RequiredSkill identifier="weapons" level="36" />
+      <RequiredItem identifier="aluminium" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="1446,26,67,107" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="1446,26,67,107" depth="0.55" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/items/weapons/战备/grenade.png" name="fraggrenade" sourcerect="1582,26,64,107" depth="0.55" origin="0.5,0.5" maxcondition="99.9" />
+    <Body radius="40" density="10" friction="1.0" angulardamping="20.0" />
+        <Throwable characterusable="false" slots="Any,RightHand,LeftHand" throwforce="5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="%ModDir%/items/weapons/战备/进攻雷爆炸.ogg" range="10000" />
+        <Explosion range="300.0" ballastfloradamage="100" structuredamage="20" levelwalldamage="140" itemdamage="500" force="5" severlimbsprobability="0.5" decal="explosion" decalsize="0.5">
+          <Affliction identifier="explosiondamage" strength="80" />
+          <Affliction identifier="bleeding" strength="50" />
+          <Affliction identifier="bleeding" strength="50" probability="0.4" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="3" />
+        </Explosion>
+        <Explosion range="700.0" ballastfloradamage="100" structuredamage="20" levelwalldamage="140" itemdamage="500" force="5" severlimbsprobability="0.5" decal="explosion" decalsize="0.5">
+          <Affliction identifier="explosiondamage" strength="50" />
+          <Affliction identifier="bleeding" strength="50" />
+          <Affliction identifier="bleeding" strength="50" probability="0.1" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="3" />
+        </Explosion>
+        <Remove />
+      </StatusEffect>
+
+      <StatusEffect type="OnImpact" target="This" Condition="0.0" setvalue="true" disabledeltatime="true">
+        <Conditional IsActive="true" targetitemcomponent="ItemComponent" />
+        <Conditional hasstatustag="! throw5" />
+      </StatusEffect>
+
+      <!-- 直接投掷：打上 throw5 标签，再走一次原版 Use 拉环；手动拉环后投掷不会重复触发 -->
+      <StatusEffect type="OnSecondaryUse" target="This" tags="throw5" duration="10" stackable="false" disabledeltatime="true">
+        <Conditional IsActive="false" targetitemcomponent="ItemComponent" />
+      </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="This" disabledeltatime="true" checkconditionalalways="true">
+        <Conditional IsActive="false" targetitemcomponent="ItemComponent" />
+        <Use />
+      </StatusEffect>
+
+      <StatusEffect type="OnUse" targettype="This" Condition="0" setvalue="true" comparison="OR">
+        <Conditional HasTag="detonator" targetcontainer="true" />
+        <Conditional HasTag="railgunammo" targetcontainer="true" />
+        <Conditional HasTag="depthchargeammo" targetcontainer="true" />
+      </StatusEffect>
+    </Throwable>
+    <ItemComponent IsActive="false" CharacterUsable="true">
+      <StatusEffect type="OnUse" targettype="This" IsActive="true" DontCleanUp="true" IsDangerous="true" comparison="AND" Condition="-1">
+        <ParticleEmitter particle="grenadepin" emitinterval="10" particleamount="1" anglemin="70" anglemax="100" velocitymin="100" velocitymax="200" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
+        <ParticleEmitter particle="grenadelever" emitinterval="10" particleamount="1" anglemin="120" anglemax="210" velocitymin="100" velocitymax="200" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
+        <Sound file="%ModDir%/items/weapons/战备/进攻雷拉环.ogg" range="720" />
+      </StatusEffect>
+
+      <!-- 3.5 秒引信：没有 throw5 标签 -->
+      <StatusEffect type="OnActive" targettype="This" Condition="-28.286">
+        <Conditional hasstatustag="! throw5" />
+      </StatusEffect>
+      <!-- 5 秒引信：有 throw5 标签 -->
+      <StatusEffect type="OnActive" targettype="This" Condition="-19.8">
+        <Conditional hasstatustag="throw5" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" targettype="This">
+        <ParticleEmitter particle="flamethrowersmoke" particlespersecond="25" anglemin="0" anglemax="0" velocitymin="75" velocitymax="125" copyentityangle="true" scalemin="0.1" scalemax="0.15" colormultiplier="255,255,255,150" />
+      </StatusEffect>
+    </ItemComponent>
   </Item>
   <!--C4-->
   <Item identifier="tsm_jz_c4" category="Weapon" subcategory="war preparation" tags="smallitem,weapon,remotedetonatable,explosive,provocativetohumanai" maxstacksize="8" maxstacksizecharacterinventory="4" scale="0.6" cargocontaineridentifier="explosivecrate">
