@@ -310,7 +310,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="square_riotshields" texture="%ModDir%/items/weapons/其他/近战.png" canbehiddenbyotherwearables="false" rotation="180" sourcerect="756,116,115,329" inheritlimbdepth="false" depth="0.58" limb="Torso" scale="0.25" origin="-0.2,0.5" />
     </Wearable>
-    <Body width="115" height="329" density="10" />
+    <Body width="115" height="329" density="30" />
     <Holdable slots="Any,LeftHand,RightHand" canBeCombined="true" removeOnCombined="true" aimpos="45,-20" holdpos="45,-20" handle1="-30,5" handle2="-30,5" controlpose="true" blocksplayers="true" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnDamaged" target="This" forceplaysounds="true">
         <particleemitter particle="shrapnel" drawontop="true" particleamount="2" velocitymin="50" velocitymax="400" anglemin="0" anglemax="360" distancemin="0" distancemax="20" scalemin="0.5" scalemax="1" highqualitycollisiondetection="False" />
@@ -361,7 +361,7 @@
       <sprite name="square_riotshields" texture="%ModDir%/items/weapons/其他/近战.png" canbehiddenbyotherwearables="false" rotation="180" sourcerect="892,16,98,602" inheritlimbdepth="false" depth="0.58" limb="Torso" scale="0.25" origin="-0.2,0.5" />
       <!--damagemodifier afflictiontypes="damage" armorsector="180.0,360.0" damagemultiplier="0" deflectprojectiles="false"/-->
     </Wearable>
-    <Body width="65" height="600" density="15" />
+    <Body width="65" height="600" density="35" />
     <Holdable slots="Any,LeftHand+RightHand" canBeCombined="true" removeOnCombined="true" aimpos="65,-30" holdpos="65,-30" handle1="-40,0" handle2="-40,0" controlpose="true" blocksplayers="true" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.75" setvalue="true" />
       <StatusEffect type="OnDamaged" target="This" forceplaysounds="true">

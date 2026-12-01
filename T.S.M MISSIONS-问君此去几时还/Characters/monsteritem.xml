@@ -2019,7 +2019,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="square_riotshields" texture="%ModDir%/items/weapons/其他/近战.png" canbehiddenbyotherwearables="false" rotation="180" sourcerect="0,1098,125,428" inheritlimbdepth="false" depth="0.58" limb="Torso" scale="0.25" origin="-0.2,0.5" />
     </Wearable>
-    <Body width="125" height="428" density="15" />
+    <Body width="125" height="428" density="35" />
     <Holdable slots="Any,LeftHand,RightHand" canBeCombined="true" removeOnCombined="true" aimpos="30,-11" holdpos="30,-11" handle1="-50,-50" handle2="-50,-50" controlpose="true" blocksplayers="true" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.85" setvalue="true" />
       <StatusEffect type="OnActive" targettype="Contained" Condition="-0.1">
