@@ -252,7 +252,7 @@
     <Body width="150" height="150" density="15" />
     <ItemContainer capacity="12" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
-      <SlotIcon slotindex="12" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="12" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="weapon,gun,gunsmith,mountableweapon" />
       </SubContainer>
@@ -278,11 +278,11 @@
     <Body width="150" height="150" density="15" />
     <ItemContainer capacity="16" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
-      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="weapon,gun,gunsmith,mountableweapon" />
       </SubContainer>
-      <SlotIcon slotindex="17" texture="%ModDir%/items/containers/containers.png" sourcerect="1843,1180,65,104" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="40,822,98,70" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="vest,tsm_ballisticplate_vest" />
       </SubContainer>
@@ -315,8 +315,8 @@
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="deepdiving,diving" excludeditems="deepdivinglarge" />
       </SubContainer>
-      <SlotIcon slotindex="26" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
-      <SlotIcon slotindex="27" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SlotIcon slotindex="26" texture="%ModDir%/items/weapons/ui.png" sourcerect="20,950,134,140" origin="0.5,0.5" />
+      <SlotIcon slotindex="27" texture="%ModDir%/items/weapons/ui.png" sourcerect="20,950,134,140" origin="0.5,0.5" />
       <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="tsm_toolbox" />
       </SubContainer>
@@ -431,7 +431,7 @@
       <SubContainer capacity="1" containedspritedepth="0.5">
         <Containable items="artifactcontainer" />
       </SubContainer>
-      <SlotIcon slotindex="17" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="20,950,134,140" origin="0.5,0.5" />
       <SubContainer capacity="1" containedspritedepth="0.5">
         <Containable items="tsm_toolbox" />
       </SubContainer>
@@ -461,16 +461,16 @@
     <Body width="341" height="367" density="15" />
     <ItemContainer capacity="16" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
-      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
-      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
       <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="weapon,gun,gunsmith,mountableweapon,biggun" />
       </SubContainer>
-      <SlotIcon slotindex="18" texture="%ModDir%/items/containers/containers.png" sourcerect="1843,1180,65,104" origin="0.5,0.5" />
+      <SlotIcon slotindex="18" texture="%ModDir%/items/weapons/ui.png" sourcerect="40,822,98,70" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="vest,tsm_ballisticplate_vest" />
       </SubContainer>
-      <SlotIcon slotindex="19" texture="%ModDir%/items/containers/containers.png" sourcerect="1765,1012,221,118" origin="0.5,0.5" />
+      <SlotIcon slotindex="19" texture="%ModDir%/items/weapons/ui.png" sourcerect="19,717,138,80" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox" />
       </SubContainer>
@@ -492,16 +492,16 @@
     <Body width="327" height="377" density="15" />
     <ItemContainer capacity="16" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
-      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
-      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
       <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="weapon,gun,gunsmith,mountableweapon,biggun" />
       </SubContainer>
-      <SlotIcon slotindex="18" texture="%ModDir%/items/containers/containers.png" sourcerect="1843,1180,65,104" origin="0.5,0.5" />
+      <SlotIcon slotindex="18" texture="%ModDir%/items/weapons/ui.png" sourcerect="40,822,98,70" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="vest,tsm_ballisticplate_vest" />
       </SubContainer>
-      <SlotIcon slotindex="19" texture="%ModDir%/items/containers/containers.png" sourcerect="1765,1012,221,118" origin="0.5,0.5" />
+      <SlotIcon slotindex="19" texture="%ModDir%/items/weapons/ui.png" sourcerect="19,717,138,80" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox" />
       </SubContainer>
@@ -509,7 +509,7 @@
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="deepdiving,diving,deepdivinglarge" />
       </SubContainer>
-      <SlotIcon slotindex="21" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SlotIcon slotindex="21" texture="%ModDir%/items/weapons/ui.png" sourcerect="20,950,134,140" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="tsm_toolbox" />
       </SubContainer>
@@ -733,10 +733,10 @@
       </StatusEffect>
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.5,0.5" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.5,0.5" anchor="Center" style="Itemui.png" />
     </ItemContainer>
     <CustomInterface canbeselected="true" drawhudwhenequipped="true">
-      <GuiFrame relativesize="0.15,0.1" anchor="CenterLeft" absoluteoffset="20,20" style="ItemUI" />
+      <GuiFrame relativesize="0.15,0.1" anchor="CenterLeft" absoluteoffset="20,20" style="Itemui.png" />
       <Button text="滚出去">
         <StatusEffect type="OnUse" targettype="Contained" disabledeltatime="true">
           <Sound file="%ModDir%/items/containers/trashcan.ogg" type="OnUse" range="500" />
@@ -771,7 +771,7 @@
       <StatValue stattype="MovementSpeed" value="-0.2" />
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="false" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.25,0.45" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.25,0.45" anchor="Center" style="Itemui.png" />
       <Containable items="smallitem,mediumitem" excludedidentifiers="mobilecontainer" />
       <SubContainer capacity="3" maxstacksize="1">
         <SlotIcon texture="Content/UI/CommandUIAtlas.png" sourcerect="639,926,128,80" origin="0.5,0.5" />
@@ -819,7 +819,7 @@
       <StatValue stattype="MovementSpeed" value="-0.05" />
     </Holdable>
     <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui.png" />
       <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
     </ItemContainer>
   </Item>
@@ -863,7 +863,7 @@
       <StatValue stattype="MovementSpeed" value="-0.05" />
     </Holdable>
     <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui.png" />
       <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
     </ItemContainer>
   </Item>
@@ -907,7 +907,7 @@
       <StatValue stattype="MovementSpeed" value="-0.05" />
     </Holdable>
     <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui.png" />
       <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
     </ItemContainer>
   </Item>
@@ -951,7 +951,7 @@
       <StatValue stattype="MovementSpeed" value="-0.03" />
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.25,0.35" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.25,0.35" anchor="Center" style="Itemui.png" />
       <Containable items="smallitem" />
     </ItemContainer>
   </Item>
@@ -992,7 +992,7 @@
       <StatValue stattype="MovementSpeed" value="-0.1" />
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui.png" />
       <Containable items="gun,gunsmith,mountableweapon" excludedidentifiers="tsm_qc_weapon_box" />
     </ItemContainer>
   </Item>
@@ -1036,7 +1036,7 @@
       <StatValue stattype="MovementSpeed" value="-0.1" />
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui.png" />
       <Containable items="clothing,vest,helmet,tsm_clothing" />
     </ItemContainer>
   </Item>

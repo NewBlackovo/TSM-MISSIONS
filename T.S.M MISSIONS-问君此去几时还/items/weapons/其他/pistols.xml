@@ -110,10 +110,10 @@
       <RequiredSkill identifier="weapons" level="30" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
       <Containable items="tsm_9_mag" hide="false" rotation="5" itempos="-14,-6.2" depth="0.56" setactive="true"></Containable>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1002,210,101,72" origin="0.45,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1002,205,101,79" origin="0.45,0.5" />
         <Containable items="stock_pistols" hide="false" itempos="-28,-12" depth="0.56" setactive="true" />
       </SubContainer>
     </ItemContainer>
@@ -240,13 +240,13 @@
       <RequiredSkill identifier="weapons" level="45" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
       <Containable items="tsm_9_mag_18" hide="false" itempos="-15,-11.5" depth="0.56" setactive="true"></Containable>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="1002,210,101,72" origin="0.45,0.5" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="1002,205,101,79" origin="0.45,0.5" />
         <Containable items="stock_pistols" hide="false" itempos="-8,6" depth="0.56" setactive="true" />
       </SubContainer>
-      <SlotIcon slotindex="2" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="15,3" setactive="true" />
       </SubContainer>
@@ -255,7 +255,7 @@
         <Containable items="sighting_pistols" hide="false" itempos="-5,16" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="509,148,100,27" origin="0.45,0.5" />
+        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="507,148,105,37" origin="0.45,0.5" />
         <Containable items="tsm_pistols_silencers" hide="false" itempos="24.5,10" containedspritedepth="0.51" setactive="true">
           <StatusEffect type="OnContaining" target="This" barrelpos="140,40" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="70,40" setvalue="true" disabledeltatime="true" />
@@ -266,7 +266,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_glock18_skins" hide="false" setactive="true" itempos="2,1.5" />
         <Containable items="tsm_glock18_skins" hide="false" setactive="true" />
       </SubContainer>
@@ -337,7 +337,7 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_127_mag" itempos="-12,-3" setvalue="true"></Containable>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_de_skins_bqb" hide="false" setactive="true" itempos="14,0" />
         <Containable items="tsm_de_skins" hide="false" setactive="true" />
       </SubContainer>
@@ -626,7 +626,7 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_9_mag" hide="false" itempos="-1,-7" depth="0.56" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="1000" fadeouttime="6" />
     <Quality>
@@ -736,13 +736,13 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_9_mag_18" hide="true" itempos="-1,-6" depth="0.56" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="1002,210,101,72" origin="0.45,0.5" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="1002,205,101,79" origin="0.45,0.5" />
         <Containable items="stock_pistols" hide="false" itempos="-10,1" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="517,220,82,22" origin="0.45,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
         <Containable items="tsm_pistols_silencers" hide="false" itempos="21,6" containedspritedepth="0.51" Scale="0.20" setactive="true" />
         <Containable items="tsm_gun_silencers_zz" hide="false" itempos="26,6" containedspritedepth="0.51" Scale="0.20" setactive="true" />
       </SubContainer>
@@ -835,7 +835,7 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_9_smgmag_drum" itempos="14.5,-9.5" setactive="true"></Containable>
       <Containable items="tsm_9_smgmag" itempos="15.5,-12" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
     </ItemContainer>
     <aitarget sightrange="1500" soundrange="600" fadeouttime="5" />
     <Quality>
@@ -1009,7 +1009,7 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0" containedspritedepth="0.56">
       <Containable items="tsm_45_smgmag_durm" itempos="7,-6" rotation="-15" setactive="true"></Containable>
       <Containable items="tsm_45_smgmag" itempos="7,-7" rotation="-15" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="800" fadeouttime="5" />
     <Quality>
@@ -1101,13 +1101,13 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_9_smgmag" hide="false" itempos="11,-9.5" depth="0.56" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="22,6" setactive="true" />
-        <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="517,220,82,22" origin="0.45,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
         <Containable items="tsm_pistols_silencers" hide="false" itempos="40.5,6" containedspritedepth="0.51" Scale="0.20" setactive="true">
           <StatusEffect type="OnInserted" target="This" barrelpos="180,22" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="145,22" setvalue="true" disabledeltatime="true" />
@@ -1258,13 +1258,13 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_9_smgmag" hide="false" itempos="15,-11" depth="0.56" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="24,5" setactive="true" />
-        <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="517,220,82,22" origin="0.45,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
         <Containable items="tsm_pistols_silencers" hide="false" itempos="47.5,5" containedspritedepth="0.51" Scale="0.20" setactive="true">
           <StatusEffect type="OnInserted" target="This" barrelpos="200,20" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="170,20" setvalue="true" disabledeltatime="true" />
@@ -1275,7 +1275,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="1363,852,97,99" origin="0.5,0.5" />
+        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
         <Containable items="tsm_sight_reddot,tsm_sight_holographic" hide="false" itempos="3,16" setactive="true" />
         <Containable items="tsm_sight_double" hide="false" itempos="3,16" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="350" setvalue="true" interval="1" />
@@ -1307,7 +1307,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="638,214,18,36" origin="0.45,0.5" />
+        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="618,214,56,40" origin="0.45,0.5" />
         <Containable items="tsm_grip_rk1" hide="false" itempos="21,-3" setactive="true" />
         <Containable items="tsm_grip_thumb" hide="false" itempos="23,-2" rotation="2" setactive="true" />
         <Containable items="grip" hide="false" itempos="28,-5" depth="0.56" setactive="true" />
@@ -1317,7 +1317,7 @@
         <Containable items="reload_speed" hide="false" itempos="11,-4" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_evo3_skins" hide="false" setactive="true" />
       </SubContainer>
     </ItemContainer>
@@ -1436,13 +1436,13 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_9_smgmag" itempos="13.5,-10" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="25,5" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1363,852,97,99" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
         <Containable items="tsm_sight_reddot,tsm_sight_holographic" hide="false" itempos="0,15.5" setactive="true" />
         <Containable items="tsm_sight_double" hide="false" itempos="0,15" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="350" setvalue="true" interval="1" />
@@ -1474,13 +1474,13 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="638,214,18,36" origin="0.45,0.5" />
+        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="618,214,56,40" origin="0.45,0.5" />
         <Containable items="tsm_grip_rk1" hide="false" itempos="19,-2" setactive="true" />
         <Containable items="tsm_grip_thumb" hide="false" itempos="20,-1" rotation="2" setactive="true" />
         <Containable items="grip" hide="false" itempos="26,-4.5" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="517,220,82,22" origin="0.45,0.5" />
+        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
         <Containable items="tsm_pistols_silencers" hide="false" itempos="45,5.3" containedspritedepth="0.51" Scale="0.20" setactive="true">
           <StatusEffect type="OnInserted" target="This" barrelpos="270,25" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="220,25" setvalue="true" disabledeltatime="true" />
@@ -1597,13 +1597,13 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_9_smgmag" itempos="-21,-9.5" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="12,-2" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_js9_skins" hide="false" />
       </SubContainer>
     </ItemContainer>
@@ -1748,13 +1748,13 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_57_smgmag" setactive="true" hide="false" itempos="4.5,4"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="20,10" setactive="true" containedspritedepth="0.54" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1363,852,97,99" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
         <Containable items="tsm_sight_reddot,tsm_sight_holographic" hide="false" itempos="18,18" setactive="true" />
         <Containable items="tsm_sight_double" hide="false" itempos="18,18" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="350" setvalue="true" interval="1" />
@@ -1786,7 +1786,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="517,220,82,22" origin="0.45,0.5" />
+        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
         <Containable items="tsm_pistols_silencers" hide="false" itempos="41,1" containedspritedepth="0.51" Scale="0.20" setactive="true">
           <StatusEffect type="OnInserted" target="This" barrelpos="190,5" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="160,5" setvalue="true" disabledeltatime="true" />
@@ -1797,7 +1797,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_p90_skins_dune" hide="false" setactive="true" itempos="3,-0.5">
           <StatusEffect type="OnInserted" target="This" setvalue="true" condition="50" />
           <StatusEffect type="OnRemoved" target="This" setvalue="true" condition="100" />
@@ -1949,13 +1949,13 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_46_smgmag" itempos="-7,-2" setactive="true" hide="false" containedspritedepth="0.56" depth="0.56"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="12,5" setactive="true" containedspritedepth="0.54" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1363,852,97,99" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
         <Containable items="tsm_sight_reddot,tsm_sight_holographic" hide="false" itempos="-8,15" setactive="true" />
         <Containable items="tsm_sight_double" hide="false" itempos="-8,15" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="350" setvalue="true" interval="1" />
@@ -1987,7 +1987,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="517,220,82,22" origin="0.45,0.5" />
+        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
         <Containable items="tsm_pistols_silencers" hide="false" itempos="32,4" containedspritedepth="0.51" Scale="0.20" setactive="true">
           <StatusEffect type="OnInserted" target="This" barrelpos="155,15" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="110,15" setvalue="true" disabledeltatime="true" />
@@ -1998,7 +1998,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_mp7_skins" hide="false" setactive="true" />
       </SubContainer>
     </ItemContainer>
@@ -2145,13 +2145,13 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_45_smgmag" itempos="16.5,-8.5" setactive="true" hide="false" containedspritedepth="0.56" depth="0.56"></Containable>
       <Containable items="tsm_45_smgmag_durm" itempos="18,-11" setactive="true" hide="false" containedspritedepth="0.56" depth="0.56"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="22,5" setactive="true" containedspritedepth="0.54" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1363,852,97,99" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
         <Containable items="tsm_sight_reddot,tsm_sight_holographic" hide="false" itempos="8,14.5" setactive="true" />
         <Containable items="tsm_sight_double" hide="false" itempos="8,14.5" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="350" setvalue="true" interval="1" />
@@ -2183,7 +2183,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="517,220,82,22" origin="0.45,0.5" />
+        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
         <Containable items="tsm_pistols_silencers" hide="false" itempos="46,4" containedspritedepth="0.51" Scale="0.20" setactive="true">
           <StatusEffect type="OnInserted" target="This" barrelpos="195,15" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="140,15" setvalue="true" disabledeltatime="true" />
@@ -2198,7 +2198,7 @@
         <Containable items="reload_speed" hide="false" itempos="14,-3.5" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_ump45_skins_tl" hide="false" setactive="true" itempos="2,-2.5">
           <StatusEffect type="OnInserted" target="This" setvalue="true" condition="50" />
           <StatusEffect type="OnRemoved" target="This" setvalue="true" condition="100" />
@@ -2349,13 +2349,13 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_9_smgmag" itempos="0,-9" setactive="true" hide="false"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="15,6" setactive="true" containedspritedepth="0.54" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1363,852,97,99" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
         <Containable items="tsm_sight_reddot,tsm_sight_holographic" hide="false" itempos="-7,16" setactive="true" />
         <Containable items="tsm_sight_double" hide="false" itempos="-7,16" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="350" setvalue="true" interval="1" />
@@ -2387,7 +2387,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="638,214,18,36" origin="0.45,0.5" />
+        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="618,214,56,40" origin="0.45,0.5" />
         <Containable items="tsm_grip_rk1" hide="false" itempos="7,-2" setactive="true" />
         <Containable items="tsm_grip_thumb" hide="false" itempos="8,-1" rotation="2" setactive="true" />
         <Containable items="grip" hide="false" itempos="13,-4.5" depth="0.56" setactive="true" />
@@ -2397,7 +2397,7 @@
         <Containable items="reload_speed" hide="false" itempos="-4.5,-2" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_mp5sd_skins" hide="false" setactive="true" />
       </SubContainer>
     </ItemContainer>
@@ -2510,8 +2510,8 @@
     <ItemContainer capacity="1" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" hideitems="false" maxstacksize="1">
       <Containable itempos="14,-13" items="tsm_45_smgmag," rotation="-35" setactive="true" />
       <Containable itempos="12.5,-17" items="tsm_45_smgmag_durm" rotation="-30" setactive="true" />
-      <SlotIcon origin="0.45,0.5" slotindex="0" sourcerect="418,202,71,50" texture="%ModDir%/items/weapons/ui.png" />
-      <SlotIcon origin="0.45,0.5" slotindex="1" sourcerect="896,536,128,64" texture="Content/UI/CampaignUIAtlas2.png" />
+      <SlotIcon origin="0.45,0.5" slotindex="0" sourcerect="411,202,78,57" texture="%ModDir%/items/weapons/ui.png" />
+      <SlotIcon origin="0.45,0.5" slotindex="1" sourcerect="270,56,91,58" texture="%ModDir%/items/weapons/ui.png" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable hide="false" itempos="33,-3" items="flashlight" setactive="true" />
       </SubContainer>
@@ -2520,7 +2520,7 @@
         <Containable depth="0.56" hide="false" itempos="10,13" items="sighting_pistols" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon origin="0.45,0.5" slotindex="3" sourcerect="517,220,82,22" texture="%ModDir%/items/weapons/ui.png" />
+        <SlotIcon origin="0.45,0.5" slotindex="3" sourcerect="499,216,101,43" texture="%ModDir%/items/weapons/ui.png" />
         <Containable Scale="0.20" containedspritedepth="0.51" hide="false" itempos="45,2" items="tsm_pistols_silencers" setactive="true">
           <StatusEffect barrelpos="160,7" disabledeltatime="true" setvalue="true" target="This" type="OnInserted" />
           <StatusEffect barrelpos="125,7" disabledeltatime="true" setvalue="true" target="This" type="OnRemoved" />
@@ -2531,7 +2531,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon origin="0.5,0.5" slotindex="4" sourcerect="2247,19,82,82" texture="%ModDir%/items/weapons/皮肤/skins.png" />
+        <SlotIcon origin="0.5,0.5" slotindex="4" sourcerect="240,547,84,83" texture="%ModDir%/items/weapons/ui.png" />
         <Containable hide="false" itempos="3,7" items="tsm_vk_skins_2" setactive="true" />
         <Containable hide="false" items="tsm_vk_skins" setactive="true" />
       </SubContainer>
@@ -2684,13 +2684,13 @@
       <Containable items="tsm_9_smgmag" itempos="18,-9" rotation="-5" setactive="true" hide="false"></Containable>
       <Containable items="tsm_9_mag" itempos="14,-3" rotation="15" setactive="true" hide="false"></Containable>
       <Containable items="tsm_9_drum" itempos="15,-9" rotation="15" setactive="true" hide="false"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="23,10" setactive="true" containedspritedepth="0.54" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1363,852,97,99" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
         <Containable items="tsm_sight_reddot,tsm_sight_holographic" hide="false" itempos="2,19" setactive="true" />
         <Containable items="tsm_sight_double" hide="false" itempos="4,19" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="350" setvalue="true" interval="1" />
@@ -2722,7 +2722,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="638,214,18,36" origin="0.45,0.5" />
+        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="618,214,56,40" origin="0.45,0.5" />
         <Containable items="tsm_grip_rk1" hide="false" itempos="24,2" setactive="true" />
         <Containable items="tsm_grip_thumb" hide="false" itempos="26,3" rotation="2" setactive="true" />
         <Containable items="grip" hide="false" itempos="32,0" depth="0.56" setactive="true" />
@@ -2732,7 +2732,7 @@
         <Containable items="reload_speed" hide="false" itempos="14,-3" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="517,220,82,22" origin="0.45,0.5" />
+        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
         <Containable items="tsm_pistols_silencers" hide="false" itempos="52,10" containedspritedepth="0.51" setactive="true">
           <StatusEffect type="OnInserted" target="This" barrelpos="265,40" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="200,40" setvalue="true" disabledeltatime="true" />
@@ -2743,7 +2743,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_apc9_skins" hide="false" setactive="true" />
       </SubContainer>
     </ItemContainer>
@@ -2890,13 +2890,13 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_57_smgmag" hide="false" itempos="13,9.5" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="20,7" setactive="true" containedspritedepth="0.54" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1363,852,97,99" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
         <Containable items="tsm_sight_holographic" hide="false" itempos="-14,16" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="320" setvalue="true" interval="1" />
           <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
@@ -2935,7 +2935,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="517,220,82,22" origin="0.45,0.5" />
+        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
         <Containable items="tsm_flame_arrester" hide="false" itempos="55,7" containedspritedepth="0.51" setactive="true">
           <StatusEffect type="OnContaining" target="This" barrelpos="310,35" penetration="0.08" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="280,35" penetration="0.0" setvalue="true" disabledeltatime="true" />
@@ -2954,7 +2954,7 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="638,214,18,36" origin="0.45,0.5" />
+        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="618,214,56,40" origin="0.45,0.5" />
         <Containable items="tsm_grip_rk1" hide="false" itempos="13,0" setactive="true" />
         <Containable items="tsm_grip_thumb" hide="false" itempos="15,1" rotation="2" setactive="true" />
         <Containable items="grip" hide="false" itempos="20,-2" depth="0.56" setactive="true" />

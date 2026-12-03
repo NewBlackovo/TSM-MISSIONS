@@ -97,7 +97,7 @@
       <RequiredSkill identifier="weapons" level="70" />
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
       <Containable items="tsm_1036_77_mag" hide="false" itempos="-23,-4" depth="0.56">
         <!--换弹由 Lua 换弹系统（Lua/Reload/crewprofiles.lua）负责；旧 XML 换弹已移除，避免两套换弹声音叠加、锁枪互相干扰-->
       </Containable>
@@ -224,8 +224,8 @@
     </RangedWeapon>
     <!--里容器-->
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="1">
-      <SlotIcon slotindex="2" texture="Content/UI/CampaignUIAtlas2.png" sourcerect="896,536,128,64" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
       <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="448,448,64,64" origin="0.5,0.5" />
       <Containable items="grenade" hide="true">
         <StatusEffect type="OnContaining" target="This" tags="grenade_reload" duration="0.05" stackable="false">
