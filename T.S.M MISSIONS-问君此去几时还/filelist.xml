@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="T.S.M MISSIONS-问君此去几时还" modversion="1.1.331" corepackage="False" steamworkshopid="2852411866" gameversion="1.15.33.2" AccentColor="{R:255 G:255 B:255 A:255}">
+<contentpackage name="T.S.M MISSIONS-问君此去几时还" modversion="1.1.332" corepackage="False" steamworkshopid="2852411866" gameversion="1.15.34.1" expectedhash="FD9993F2DEDE3EB0007FE91906CCCCEA" AccentColor="{R:255 G:255 B:255 A:255}">
   <Dependency identifier="luacs" names="LuaCsForBarotrauma" ids="2559634234" SteamAppIds="" isoptional="False" order="Below" />
   <Character file="%ModDir%/Characters/实验体/T044Y/T044Y.xml" />
   <Character file="%ModDir%/Characters/实验体/T044Y/T044Y_easy.xml" />

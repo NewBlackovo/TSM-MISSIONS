@@ -205,7 +205,7 @@
       <StatValue stattype="movementspeed" value="-0.02" />
     </Wearable>
     <!--ItemContainer capacity="1" hideitems="false" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
-      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,113,70" />
+      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,119,74" />
       <Containable items="tsm_ballistic_faceshield_big">
         <StatusEffect type="OnWearing" target="Contained" Interval="1" disabledeltatime="true" condition="-2">
           <Conditional tsm_ondamaged_head="gt 0" TargetContainer="true" TargetGrandparent="true" />
@@ -248,7 +248,7 @@
       <StatValue stattype="movementspeed" value="-0.03" />
     </Wearable>
     <!--ItemContainer capacity="1" hideitems="false" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
-      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,113,70" />
+      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,119,74" />
       <Containable items="tsm_ballistic_faceshield_big">
         <StatusEffect type="OnWearing" target="Contained" Interval="1" disabledeltatime="true" condition="-2">
           <Conditional tsm_ondamaged_head="gt 0" TargetContainer="true" TargetGrandparent="true" />
@@ -549,7 +549,7 @@
       </StatusEffect-->
     </Wearable>
     <!--ItemContainer capacity="1" hideitems="false" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
-      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,113,70" />
+      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,119,74" />
       <Containable items="tsm_ballistic_faceshield_big">
         <StatusEffect type="OnWearing" target="Contained" Interval="1" disabledeltatime="true" condition="-2">
           <Conditional tsm_ondamaged_head="gt 0" TargetContainer="true" TargetGrandparent="true" />
@@ -661,7 +661,7 @@
       </StatusEffect-->
     </Wearable>
     <!--ItemContainer capacity="1" hideitems="false" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
-      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,113,70" />
+      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,119,74" />
       <Containable items="tsm_ballistic_faceshield_big">
         <StatusEffect type="OnWearing" target="Contained" Interval="1" disabledeltatime="true" condition="-2">
           <Conditional tsm_ondamaged_head="gt 0" TargetContainer="true" TargetGrandparent="true" />
@@ -724,7 +724,7 @@
       </StatusEffect-->
     </Wearable>
     <!--ItemContainer capacity="1" hideitems="false" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
-      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,113,70" />
+      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1166,571,119,74" />
       <Containable items="tsm_ballistic_faceshield_big">
         <StatusEffect type="OnWearing" target="Contained" Interval="1" disabledeltatime="true" condition="-2">
           <Conditional tsm_ondamaged_head="gt 0" TargetContainer="true" TargetGrandparent="true" />
@@ -989,7 +989,7 @@
       </StatusEffect-->
     </Wearable>
     <!--ItemContainer capacity="1" hideitems="false" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
-      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1187,706,71,88" />
+      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1177,706,91,91" />
       <Containable items="tsm_ballistic_faceshield_small">
         <StatusEffect type="OnWearing" target="Contained" Interval="1" disabledeltatime="true" condition="-2">
           <Conditional tsm_ondamaged_head="gt 0" TargetContainer="true" TargetGrandparent="true" />
@@ -1025,7 +1025,7 @@
       <StatValue stattype="movementspeed" value="-0.02" />
     </Wearable>
     <!--ItemContainer capacity="1" hideitems="false" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
-      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1187,706,71,88" />
+      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1177,706,91,91" />
       <Containable items="tsm_ballistic_faceshield_small">
         <StatusEffect type="OnWearing" target="Contained" Interval="1" disabledeltatime="true" condition="-2">
           <Conditional tsm_ondamaged_head="gt 0" TargetContainer="true" TargetGrandparent="true" />
@@ -1066,7 +1066,7 @@
       </StatusEffect-->
     </Wearable>
     <!--ItemContainer capacity="1" hideitems="false" keepopenwhenequipped="false" movableframe="false" showcontainedstateindicator="false">
-      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1187,706,71,88" />
+      <SlotIcon texture="%ModDir%/png/ui.png" sourcerect="1177,706,91,91" />
       <Containable items="tsm_ballistic_faceshield_small">
         <StatusEffect type="OnWearing" target="Contained" Interval="1" disabledeltatime="true" condition="-2">
           <Conditional tsm_ondamaged_head="gt 0" TargetContainer="true" TargetGrandparent="true" />

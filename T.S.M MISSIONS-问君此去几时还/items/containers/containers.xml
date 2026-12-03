@@ -252,7 +252,7 @@
     <Body width="150" height="150" density="15" />
     <ItemContainer capacity="12" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
-      <SlotIcon slotindex="12" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="12" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="weapon,gun,gunsmith,mountableweapon" />
       </SubContainer>
@@ -278,11 +278,11 @@
     <Body width="150" height="150" density="15" />
     <ItemContainer capacity="16" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
-      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="weapon,gun,gunsmith,mountableweapon" />
       </SubContainer>
-      <SlotIcon slotindex="17" texture="%ModDir%/items/containers/containers.png" sourcerect="1843,1180,65,104" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="40,822,98,70" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="vest,tsm_ballisticplate_vest" />
       </SubContainer>
@@ -315,8 +315,8 @@
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="deepdiving,diving" excludeditems="deepdivinglarge" />
       </SubContainer>
-      <SlotIcon slotindex="26" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
-      <SlotIcon slotindex="27" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SlotIcon slotindex="26" texture="%ModDir%/items/weapons/ui.png" sourcerect="20,950,134,140" origin="0.5,0.5" />
+      <SlotIcon slotindex="27" texture="%ModDir%/items/weapons/ui.png" sourcerect="20,950,134,140" origin="0.5,0.5" />
       <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="tsm_toolbox" />
       </SubContainer>
@@ -431,7 +431,7 @@
       <SubContainer capacity="1" containedspritedepth="0.5">
         <Containable items="artifactcontainer" />
       </SubContainer>
-      <SlotIcon slotindex="17" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="20,950,134,140" origin="0.5,0.5" />
       <SubContainer capacity="1" containedspritedepth="0.5">
         <Containable items="tsm_toolbox" />
       </SubContainer>
@@ -461,16 +461,16 @@
     <Body width="341" height="367" density="15" />
     <ItemContainer capacity="16" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
-      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
-      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
       <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="weapon,gun,gunsmith,mountableweapon,biggun" />
       </SubContainer>
-      <SlotIcon slotindex="18" texture="%ModDir%/items/containers/containers.png" sourcerect="1843,1180,65,104" origin="0.5,0.5" />
+      <SlotIcon slotindex="18" texture="%ModDir%/items/weapons/ui.png" sourcerect="40,822,98,70" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="vest,tsm_ballisticplate_vest" />
       </SubContainer>
-      <SlotIcon slotindex="19" texture="%ModDir%/items/containers/containers.png" sourcerect="1765,1012,221,118" origin="0.5,0.5" />
+      <SlotIcon slotindex="19" texture="%ModDir%/items/weapons/ui.png" sourcerect="19,717,138,80" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox" />
       </SubContainer>
@@ -492,16 +492,16 @@
     <Body width="327" height="377" density="15" />
     <ItemContainer capacity="16" keepopenwhenequipped="false" movableframe="true">
       <Containable items="smallitem,ammo,explosive" excludeditems="tsm_bag,toolbelt,bandolier,toolbelt,toolbox,mobilecontainer,rucksack,backpack,vest" />
-      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
-      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,86" origin="0.5,0.5" />
+      <SlotIcon slotindex="16" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
+      <SlotIcon slotindex="17" texture="%ModDir%/items/weapons/ui.png" sourcerect="42,558,77,92" origin="0.5,0.5" />
       <SubContainer capacity="2" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="weapon,gun,gunsmith,mountableweapon,biggun" />
       </SubContainer>
-      <SlotIcon slotindex="18" texture="%ModDir%/items/containers/containers.png" sourcerect="1843,1180,65,104" origin="0.5,0.5" />
+      <SlotIcon slotindex="18" texture="%ModDir%/items/weapons/ui.png" sourcerect="40,822,98,70" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="vest,tsm_ballisticplate_vest" />
       </SubContainer>
-      <SlotIcon slotindex="19" texture="%ModDir%/items/containers/containers.png" sourcerect="1765,1012,221,118" origin="0.5,0.5" />
+      <SlotIcon slotindex="19" texture="%ModDir%/items/weapons/ui.png" sourcerect="19,717,138,80" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="fkj_ammobox,tsm_ammobox,lm_ammobox" />
       </SubContainer>
@@ -509,7 +509,7 @@
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="deepdiving,diving,deepdivinglarge" />
       </SubContainer>
-      <SlotIcon slotindex="21" texture="%ModDir%/items/containers/containers.png" sourcerect="1770,1384,210,216" origin="0.5,0.5" />
+      <SlotIcon slotindex="21" texture="%ModDir%/items/weapons/ui.png" sourcerect="20,950,134,140" origin="0.5,0.5" />
       <SubContainer capacity="1" maxstacksize="1" containedspritedepth="0.5">
         <Containable items="tsm_toolbox" />
       </SubContainer>

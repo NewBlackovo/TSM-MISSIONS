@@ -275,14 +275,14 @@
       <RequiredItems items="mg42mag" type="Contained" />
     </Propulsion>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="418,202,71,50" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
       <Containable items="mg42mag" hide="false" itempos="-13,-3" depth="0.54"></Containable>
-      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="1350,579,130,140" origin="0.45,0.5" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="1350,579,132,140" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="tsm_grip_mounts" hide="false" itempos="45,-6" Scale="0.5" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/皮肤/skins.png" sourcerect="2247,19,82,82" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_mg42_skins_old" hide="false" setactive="true" itempos="0,-2">
           <StatusEffect type="OnInserted" target="This" setvalue="true" condition="50" />
           <StatusEffect type="OnRemoved" target="This" setvalue="true" condition="100" />

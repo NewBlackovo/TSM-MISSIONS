@@ -16,6 +16,11 @@
   <Outfit identifiers="tsm_jz_vest" textureSuffix="/items/Jobgear/jz_vest.png">
     <Patch name="jiuzhouSkirt" material="skirt" limb="Torso" source="65,27,158,335" region="0,155,158,178" columns="12" rows="12" rigidColumns="2" rigidRows="2" restDrop="0" restDropSide="both" collisionPolygon="50,155;153,155;140,320;10,320" />
   </Outfit>
+  <!-- 九州作战部甲胄（红/新年款 tsm_jz_newyear）：同一张 jz_vest.png 的红色重绘，Torso 裁切 361,414,155,339。
+       下方鳞甲裙参与布料模拟；区域/多边形按红款像素版式（比常规款整体低约 3px）。 -->
+  <Outfit identifiers="tsm_jz_newyear" textureSuffix="/items/Jobgear/jz_vest.png">
+    <Patch name="jiuzhouSkirtRed" material="skirt" limb="Torso" source="361,414,155,339" region="0,158,155,180" columns="12" rows="12" rigidColumns="2" rigidRows="2" restDrop="0" restDropSide="both" collisionPolygon="50,158;151,158;137,332;17,332" />
+  </Outfit>
   <!-- 九州常服 tsm_common_uniform：Torso 已写死原版女体裁切 (160,0,112,192)。
        注意：region 和 collisionPolygon 都用 source 相对坐标；material 必须是 skirt/sleeve/hair/train 之一。 -->
   <Outfit identifiers="tsm_common_uniform" textureSuffix="/items/Jobgear/regularclothing_female.png">
