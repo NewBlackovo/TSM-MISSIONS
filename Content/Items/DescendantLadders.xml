@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="dlcladder" tags="ladder" resizevertical="true" scale="0.5" allowrotatingineditor="false" size="28,256">
+    <Sprite texture="%ModDir%/Content/Structures/DescendantsStairsLadders.png" depth="0.51" sourcerect="480,1,28,510"/>
+    <Ladder canbeselected="true" msg="ItemMsgClimbSelect">
+      <BackgroundSprite texture="%ModDir%/Content/Structures/DescendantsStairsLadders.png" depth="0.05" sourcerect="444,1,36,510" origin="1.0,0.0"/>
+    </Ladder>
+    <trigger x="-40" y="20" width="90"/>
+  </Item>
+</Items>

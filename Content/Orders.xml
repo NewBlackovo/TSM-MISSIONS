@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Orders>
+  <Order name="Operate Workstation" identifier="operateworkstation" hidden="true">
+    <Sprite name="Command_Operate_Workstation" texture="Content/UI/CommandUIAtlas.png" sourcerect="512,0,128,128"/>
+  </Order>
+</Orders>

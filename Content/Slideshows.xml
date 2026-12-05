@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<Slideshows>
+  <Slideshow identifier="descendants_ending_slideshow">
+    <Slide text="descendants_ending1" fadeindelay="3" fadeinduration="5" textfadeindelay="7">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame1.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="descendants_ending2">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame_Descendants.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="descendants_ending3">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+  </Slideshow>
+
+  <Slideshow identifier="coalition_ending_slideshow">
+    <Slide text="coalition_ending1" fadeindelay="3" fadeinduration="5" textfadeindelay="7">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame1.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="coalition_ending2">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame_Coalitions.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="coalition_ending3">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+  </Slideshow>
+
+  <Slideshow identifier="separatist_ending_slideshow">
+    <Slide text="separatist_ending1" fadeindelay="3" fadeinduration="5" textfadeindelay="7">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame1.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="separatist_ending2">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame_Separatists.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="separatist_ending3">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+  </Slideshow>
+
+  <Slideshow identifier="clown_ending_slideshow">
+    <Slide text="clown_ending1" fadeindelay="3" fadeinduration="5" textfadeindelay="7">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame1.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="clown_ending2" FadeOutDuration="0">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame_Clowns.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="clown_ending3" FadeInDelay="0" FadeInDuration="0">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame_Clowns.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+  </Slideshow>
+
+  <Slideshow identifier="cultist_ending_slideshow">
+    <Slide text="cultist_ending1" fadeindelay="3" fadeinduration="5" textfadeindelay="7">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame1.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="cultist_ending2">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame_ChurchOfHusk.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+    <Slide text="cultist_ending3">
+      <Portrait texture="%ModDir%/Content/Events/DLC_Endgame2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
+    </Slide>
+  </Slideshow>
+</Slideshows>

@@ -1,0 +1,102 @@
+﻿<Character ForceSlowClimbing="False" Husk="False" SpeciesName="Cyborg_butcher" Group="cyborghuman" Humanoid="True" CanInteract="True" UseHumanAI="True" HumanAIIdleBehavior="Patrol" ForceOffensiveCombatBehavior="True" Noise="300" Visibility="300" BloodDecal="blackblood" BleedParticleAir="blackblooddrop" BleedParticleWater="blackwaterblood" SoundInterval="8">
+  <ragdolls folder="default" />
+  <animations folder="default" />
+  <damageemitter drawontop="True" Particle="blackgib" AngleMax="360" ScaleMin="0.1" ScaleMax="0.3" VelocityMin="50" VelocityMax="300" ParticleAmount="5" />
+  <bloodemitter Particle="blackblood" ParticleAmount="5" />
+  <bloodemitter Particle="blackwaterblood" ParticleAmount="1" />
+  <gibemitter Particle="blackgib" AngleMax="360" ScaleMin="0.3" ScaleMax="0.6" VelocityMin="200" VelocityMax="500" ParticleAmount="10" />
+  <health minvitality="0" Vitality="160" UseHealthWindow="True" BleedingReduction="10" BurnReduction="1" PoisonVulnerability="0" AllowSeveringLegs="False" empvulnerability="0.75">
+    <MedUISilhouette texture="Content/UI/Health/MedUI_Silhouette.png" columns="8" rows="2" sourcerect="0,0,1008,748" />
+    <MedUIExtra texture="Content/UI/Health/MedUIExtra.png" columns="4" rows="4" sourcerect="0,0,1024,1024" />
+    <Limb name="Head">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="1,0,126,374" highlightarea="41,0,45,54" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="1,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="2.0" />
+      <VitalityMultiplier type="burn" multiplier="0.1" />
+    </Limb>
+    <Limb name="Torso">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="631,0,126,374" highlightarea="29,56,70,134" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="631,515,126,374" />
+      <VitalityMultiplier type="bleeding" multiplier="2.0" />
+      <VitalityMultiplier type="burn" multiplier="0.1" />
+    </Limb>
+    <Limb name="LeftArm">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="379,0,126,374" highlightarea="1,69,27,140" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="379,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="0.5" />
+      <VitalityMultiplier type="burn" multiplier="0.1" />
+    </Limb>
+    <Limb name="RightArm">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="127,0,126,374" highlightarea="100,69,27,140" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="127,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="0.5" />
+      <VitalityMultiplier type="burn" multiplier="0.1" />
+    </Limb>
+    <Limb name="LeftLeg">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="505,0,126,374" highlightarea="3,180,57,194" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="505,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="0.5" />
+      <VitalityMultiplier type="burn" multiplier="0.1" />
+    </Limb>
+    <Limb name="RightLeg">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="253,0,126,374" highlightarea="68,180,57,194" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="253,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="0.5" />
+      <VitalityMultiplier type="burn" multiplier="0.1" />
+    </Limb>
+  </health>
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_attack.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_attack_1.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_attack_2.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_attack_3.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_attack_4.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_attack_5.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_attack_6.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_attack_7.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_takeDamage.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_takeDamage_1.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_takeDamage_2.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_takeDamage_3.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_takeDamage_4.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_1.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_2.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_3.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_4.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_5.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_death.ogg" state="Die" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_death_1.ogg" state="Die" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_death_2.ogg" state="Die" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_death_3.ogg" state="Die" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_death_4.ogg" state="Die" range="3000" volume="1" />
+  <ai CombatStrength="90" Sight="0.5" AggressionHurt="150" AggressionGreed="5" AttackWhenProvoked="True" AggressiveBoarding="True" TargetOuterWalls="False" CanOpenDoors="True" UsePathFindingToGetInside="True">
+    <target Tag="dead" State="Eat" Priority="100" />
+    <target Tag="weaker" State="Attack" Priority="80" />
+    <target Tag="human" State="Attack" Priority="80" />
+    <target Tag="stronger" State="Avoid" Priority="50" ReactDistance="2000" />
+    <target Tag="room" State="Attack" Priority="30" />
+    <target Tag="wall" State="Attack" Priority="15" />
+    <target Tag="door" State="Attack" Priority="5" />
+    <target Tag="sonar" State="Attack" Priority="5" IgnoreInside="True" />
+    <target Tag="turret" State="Attack" Priority="1" IgnoreInside="True" />
+    <target Tag="searchlight" State="Attack" Priority="1" IgnoreInside="True" />
+  </ai>
+  <inventory AccessibleByOwner="true" Slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface, RightHandProsthetic, LeftHandProsthetic, RightLegProsthetic, LeftLegProsthetic">
+    <Item equip="true" slot="RightHandProsthetic" Identifier="armbladeprosthetic_crude" />
+    <Item equip="true" slot="LeftHandProsthetic" Identifier="prostheticharpoongun_crude" />
+    <Item equip="true" slot="Card" Identifier="idcard" />
+  </inventory>
+  <StatusEffect type="OnActive" target="This">
+    <sound file="Content/Items/Weapons/WEAPONS_chargeUp.ogg" range="500.0" volumeproperty="CurrentMovementSpeed" volume="0.05" loop="true" frequencymultiplier="0.4" />
+  </StatusEffect>
+  <StatusEffect type="OnActive" target="This" interval="120" RandomizeInitialInterval="true">
+    <Conditional IsIncapacitated="false" />
+    <ForceSay message="dialogcyborgenemy" EvenIfCantSpeak="true" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle.ogg" range="2000" volume="1" selectionmode="random" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_1.ogg" range="2000" volume="1" selectionmode="random" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_2.ogg" range="2000" volume="1" selectionmode="random" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_3.ogg" range="2000" volume="1" selectionmode="random" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_4.ogg" range="2000" volume="1" selectionmode="random" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_butcher/CYBORGBUTCHER_idle_5.ogg" range="2000" volume="1" selectionmode="random" />
+  </StatusEffect>
+</Character>

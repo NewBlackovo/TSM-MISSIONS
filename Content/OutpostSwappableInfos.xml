@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<OutpostSwappableInfos>
+  <OutpostSwappableInfo SwappableItem="deconstructor" RequiredTechnology="mining" />
+  <OutpostSwappableInfo SwappableItem="fabricator" RequiredTechnology="materialprocessing" />
+  <OutpostSwappableInfo SwappableItem="medicalfabricator" RequiredTechnology="materialprocessing" />
+  <OutpostSwappableInfo SwappableItem="oxygenerator" RequiredTechnology="engineering" />
+  <OutpostSwappableInfo SwappableItem="reactor1" RequiredTechnology="advancedengineering" />
+  <OutpostSwappableInfo SwappableItem="descendantoxygengenerator" RequiredTechnology="alienmaterialprocessing" />
+  <OutpostSwappableInfo SwappableItem="descendantfabricator" RequiredTechnology="alienmaterialprocessing" />
+  <OutpostSwappableInfo SwappableItem="descendantdeconstructor" RequiredTechnology="alienmaterialprocessing" />
+  <OutpostSwappableInfo SwappableItem="descendantmedicalfabricator" RequiredTechnology="cyberneticenhancement" />
+  <OutpostSwappableInfo SwappableItem="descendantresearchstation" RequiredTechnology="alienresearch" />
+  <OutpostSwappableInfo SwappableItem="swarmlauncher" RequiredTechnology="descendantturrets" />
+  <OutpostSwappableInfo SwappableItem="cuttinglaserturret" RequiredTechnology="descendantturrets" />
+  <OutpostSwappableInfo SwappableItem="thalescannon" RequiredTechnology="descendantturrets" />
+</OutpostSwappableInfos>

@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Conversations identifier="dlcconversations" Language="Turkish" nowhitespace="False">
+
+
+
+<Conversation line="Sence Dünya bizi hâlâ hatırlıyor mudur?" speaker="0" maxintensity="0.2">
+	<Conversation line="Muhtemelen tozlu bir tarih kitabının dipnotunda yer alıyoruzdur." speaker="1">
+		<Conversation line="Elli yıl boyunca hiçbir iletişim olmadı. Tek bir mesaj bile yok. İnsan, Bizden umudu kesmiş olabilirler mi? diye düşünüyor." speaker="0">
+			<Conversation line="Belki… isteseler de tek kelime bile gönderemiyorlardır." speaker="1"/>
+		</Conversation>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Sence Dünya'ya geri dönmek için bir roket yapıp onlardan neden haber alamadığımızı çözebilir miyiz?" speaker="0" maxintensity="0.2">
+	<Conversation line="Bir yerde iletişim kesintisinden kısa bir süre sonra bunu denediklerini okumuştum." speaker="1">
+		<Conversation line="Bunu yapabilmek epey zormuş. Yaptıkları iki -veya üç- roket, fırlatma rampasından zar zor havalanabilmiş ve hemen patlamış. Sonra nasıl üretildiğini bilmedikleri parçalar tükenince pes etmişler." speaker="0">
+			<Conversation line="Ah... Sanırım artık bunu bir kez daha deneyebilecek bir roket bilimcimiz yok." speaker="1">
+				<Conversation line="Bence o şans çoktan kaçtı. Duyduğum kadarıyla Yeni İapetus'taki müzede sergilenen uzay teknolojilerinin yarısı artık bize sanki uzaylı teknolojisi gibi geliyormuş. Hatta artık gerçek uzaylı teknolojisini çözmek bizim için daha kolay olabilir." speaker="0"/>
+			</Conversation>
+		</Conversation>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Geçen gün ucu ucuna kaçırdığım charybi görmeliydin! En az 300 kilo falan olmalıydı." speaker="0" maxintensity="0.2">
+	<Conversation line="Tabii, kesin. Onlar o kadar büyümeden yavru charybdislere dönüşmek için abise doğru göç eder." speaker="1">
+		<Conversation line="Vay canına, şuna bak! Aramızda bir zenobiyolog mu varmış? Sen kitaplarda okuduğun her şeye inanmaya devam et. Ben ne gördüğümü biliyorum." speaker="0"/>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Günlerdir bir şey yemedim, koca bir atı bile yiyebilirim." speaker="0" flags="OutpostStatus:Starvation">
+	<Conversation line="At ne ya?" speaker="1">
+		<Conversation line="Bilmiyorum ama yiyebilirim." speaker="0"/>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Daha ne kadar dayanabileceğimizi bilmiyorum. En kısa zamanda yiyecek bulmanın bir yolunu bulmamız gerek." speaker="0" flags="OutpostStatus:Starvation"/>
+
+<Conversation line="Ben aç. Ne yemek?" speaker="0" flags="OutpostStatus:Starvation" speakertags="brokenenglish"/>
+
+<Conversation line="O bacak epey etli görünüyor." speaker="0" flags="OutpostStatus:Starvation" speakertags="crazy">
+	<Conversation line="Ah... neden bana öyle bakıyorsun?" speaker="1"/>
+	<Conversation line="Hey, dur bakalım... bana daha fazla yaklaşma. Kendimi... Kendimi savunmayı bilirim..." speaker="1" speakertags="fearful"/>
+</Conversation>
+
+<Conversation line="Sence şu anda karnım bir mudraptörden daha gürültülü gurulduyor mudur?" speaker="0" flags="OutpostStatus:Starvation" speakertags="joker"/>
+
+<Conversation line="Silah durumumuz konusunda içim pek rahat değil. Patron yokken bir grup haydut ya da harmancı kapımızı çalarsa bunu kendi başımıza savuşturamayabiliriz." speaker="0" flags="OutpostStatus:LowSecurity"/>
+
+<Conversation line="Saldırıya uğrarsak arkamda dur. Kimse beni geçemez." speaker="0" flags="OutpostStatus:LowSecurity" speakertags="tough"/>
+
+<Conversation line="Burası biraz karanlık, sence de öyle değil mi? Biraz daha lamba taktırmak için kiminle konuşmamız gerekiyor?" speaker="0" flags="OutpostStatus:InsufficientLighting"/>
+
+<Conversation line="Karanlıktan korkulur mu? Ben hiç korkmam, hah." speaker="0" flags="OutpostStatus:InsufficientLighting" speakertags="tough"/>
+
+<Conversation line="Karanlık. Beni çağırıyor..." speaker="0" flags="OutpostStatus:InsufficientLighting" speakertags="fearful,crazy">
+	<Conversation line="" speaker="0"/>
+	<Conversation line="Saçma sapan şeyler söylemek yerine aydınlatma meselesine odaklanalım." speaker="1" speakertags="professional"/>
+	<Conversation line="Şu karanlık köşede birkaç yaşlı palyaço saklanıyor, bak!" speaker="1" speakertags="joker"/>
+</Conversation>
+
+<Conversation line="Hhhgghhhh. Nefes... alamıyorum..." speaker="0" flags="OutpostStatus:OutOfOxygen"/>
+
+<Conversation line="Nefesim yetmiyor..." speaker="0" flags="OutpostStatus:OutOfOxygen"/>
+
+<Conversation line="Bir olup grev yapmalıyız, sesimizi duyurabilmemizin tek yolu bu." speaker="0" flags="OutpostStatus:OnStrike">
+	<Conversation line="Yaşam koşulları düzelene kadar hiçbir iş yapılmayacak!" speaker="1"/>
+	<Conversation line="Grevi bırakan olursa benimle hesaplaşmak zorunda kalır." speaker="1" speakertags="tough"/>
+</Conversation>
+
+<Conversation line="Çalışmayacağım. Önce şartlar düzelecek, işte o zaman işi tekrar konuşuruz." speaker="0" flags="OutpostStatus:OnStrike" speakertags="brokenenglish">
+	<Conversation line="Evet, çalışabilmek için önce düzgün yaşam koşullarına ihtiyacımız var!" speaker="1"/>
+</Conversation>
+
+<Conversation line="Hadsizin biri benden bu koşullarda çalışmamı bekliyorsa onu susturmayı bilirim." speaker="0" flags="OutpostStatus:OnStrike" speakertags="rude"/>
+
+<Conversation line="İşler zorlaşsa bile görevimi yerine getiririm ama bu durum sınırımı aşıyor." speaker="0" flags="OutpostStatus:OnStrike" speakertags="professional"/>
+
+<Conversation line="Balıkçılar neden grev yapıyor? Çalışma koşulları yeterince makara değilmiş!" speaker="0" flags="OutpostStatus:OnStrike" speakertags="joker"/>
+
+<Conversation line="Hayat bir gün daha iyi hâle gelir mi?" speaker="0" flags="OutpostStatus:Miserable"/>
+
+<Conversation line="Bundan sonra işler daha kötüye gidemez." speaker="0" flags="OutpostStatus:Miserable" speakertags="tough,joker,professional"/>
+
+<Conversation line="Burada gerçekten acınası hâldeyiz." speaker="0" flags="OutpostStatus:Miserable" speakertags="rude"/>
+
+<Conversation line="Burada hiç iyi vakit geçirmiyorum, of be..." speaker="0" flags="OutpostStatus:Miserable" speakertags="laid-back"/>
+
+<Conversation line="Bu eziyet asla sona ermeyecek, değil mi? Arafta mıyız?.." speaker="0" flags="OutpostStatus:Miserable" speakertags="fearful"/>
+
+<Conversation line="Burası şimdiye kadar yaşadığım en iyi üs. Sahibine tebrikler, harika bir iş çıkarıyor." speaker="0" flags="OutpostStatus:VeryHappy"/>
+
+<Conversation line="Europa’da böyle bir üs olabileceğini hiç hayal etmemiştim. Artık yaşamaktan keyif alabiliyorum!" speaker="0" flags="OutpostStatus:VeryHappy"/>
+
+<Conversation line="Bu üs harika, neredeyse gerçek olamayacak kadar iyi! Kendime sürekli olarak daha kötü günlerin geleceğini hatırlatmak zorunda kalıyorum." speaker="0" flags="OutpostStatus:VeryHappy" speakertags="fearful">
+	<Conversation line="Sakin ol dostum, geleceğimiz parlak." speaker="1" speakertags="laid-back"/>
+	<Conversation line="Rahat üsler kırılgan sakinler yaratır. Tabii ben hariç." speaker="1" speakertags="tough"/>
+</Conversation>
+
+<Conversation line="Selam! Seni sağ gördüğüme sevindim." speaker="0" flags="OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Hoş geldin patron!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Selam! Umarım deniz çok haşin davranmamıştır." speaker="0" flags="OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Görevimin başındayım efendim!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="securityofficer,dweller_securityofficer"/>
+
+<Conversation line="Dikkat! Patron geldi!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="securityofficer,dweller_securityofficer"/>
+
+<Conversation line="Selamlar, tüm üs raporları güncel durumda!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="dweller_outpostmanager"/>
+
+<Conversation line="Dükkânım açık, sana özel yeni ürünlerim ve harika fiyatlarım var patron!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="dweller_storekeeper"/>
+
+<Conversation line="Hoş geldin! Dikkat edilmesi gereken herhangi bir sağlık sorunun varsa bana haber ver!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="dweller_medicaldoctor"/>
+
+<Conversation line="Nihayet bize biraz yemek getirdin mi?" speaker="0" flags="OutpostStatus:Starvation,OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Hiç yiyeceğimiz kalmadı, bir şeyler getirdin mi?" speaker="0" flags="OutpostStatus:Starvation,OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Patrona buralarda halledilmesi gereken bazı meseleler olduğunu kim söyleyecek?" speaker="0" flags="OutpostStatus:Miserable,OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Bak kim geri dönmüş. Bu saçmalıkla ilgili bir şeyler yapacak mısın?" speaker="0" flags="OutpostStatus:Miserable,OutpostNPC,EnterPlayerOutpost" speakertags="rude"/>
+
+<Conversation line="Bizim üssü ele geçirmeye mi geldin? Sanki senin değilmiş gibi. Heh." speaker="0" flags="OutpostNPC,EnterPlayerOutpost" speakertags="joker">
+	<Conversation line="Kes lan sesini." speaker="1" speakertags="rude"/>
+	<Conversation line="Lütfen patronun dikkatini dağıtma." speaker="1" speakertags="professional"/>
+</Conversation>
+
+<Conversation line="Böyle yerlere üs denmesi sence de tuhaf değil mi? Basbayağı buzların altındayız, haha." speaker="0" flags="OutpostNPC,EnterPlayerOutpost" speakertags="joker"/>
+
+<Conversation line="Oof ya, bu üs sallanıyor. Bunun bir denizaltı olmadığına emin misin?" speaker="0" speakertags="DrunkMedium">
+	<Conversation line="İçkiyi bırakmalısın." speaker="1">
+		<Conversation line="" speaker="0"/>
+		<Conversation line="İçki mi? Tanımıyorum, hehe." speaker="0" speakertags="joker"/>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Metin olun, yuvamızı savunmalıyız!" speaker="0" minintensity="0.3">
+	<Conversation line="Benden hiç metin olmaz ki." speaker="1" speakertags="joker"/>
+</Conversation>
+
+<Conversation line="Tetikte olun millet, önümüzde bir savaş var!" speaker="0" minintensity="0.3"/>
+
+<Conversation line="Tamam, savunmaya geçiyoruz!" speaker="0" speakertags="brokenenglish" minintensity="0.3"/>
+
+<Conversation line="Sonunda biraz aksiyon!" speaker="0" speakertags="tough" minintensity="0.5"/>
+
+<Conversation line="Beni buradan çıkarın!" speaker="0" speakertags="fearful" minintensity="0.5"/>
+
+<Conversation line="Belki burada bir yerlere saklanabilirim." speaker="0" speakertags="fearful" minintensity="0.5"/>
+
+<Conversation line="Burayı nasıl bir yer yapacağımızı görmek için sabırsızlanıyorum." speaker="0" flags="OutpostStatus:HopefulStart">
+	<Conversation line="Çalışmaya devam edip iyi bir başlangıç yapalım." speaker="1" speakertags="professional"/>
+	<Conversation line="Sanırım artık biraz dinlenmeyi hak ettik." speaker="1" speakertags="laid-back"/>
+	<Conversation line="Yaparım." speaker="1" speakertags="rude"/>
+	<Conversation line="Bunu başarıya ulaştırmak için sırtımda ter ve ellerimde nasır oluşana kadar bütün gün çalışacağım." speaker="1" speakertags="tough"/>
+	<Conversation line="İyi bir yer, yani umarım." speaker="1" speakertags="brokenenglish"/>
+	<Conversation line="Temiz hava ve bolca bira olan bir ütopya, şüphesiz." speaker="1" speakertags="joker"/>
+	<Conversation line="Yılmış ruhlardan bir kalıntı. Tanrılara başkaldıran insanlığın bir işareti. Maceramız burada başlıyor." speaker="1" speakertags="crazy">
+		<Conversation line="Eh, peki o zaman." speaker="0"/>
+	</Conversation>
+	<Conversation line="Metal bir tabuta benziyor." speaker="1" speakertags="fearful"/>
+</Conversation>
+
+<Conversation line="Şimdilik sıkıntı yok. Tabii henüz başlangıç aşamasındayız." speaker="0" flags="OutpostStatus:HopefulStart">
+	<Conversation line="Herkes odağını korusun. Özellikle şu anda." speaker="1" speakertags="professional"/>
+	<Conversation line="Bu basit düzen gayet güzel." speaker="1" speakertags="laid-back"/>
+	<Conversation line="Göstermelik bir iyimserlik sergilemeyelim, olur mu?" speaker="1" speakertags="rude"/>
+	<Conversation line="Şans aleyhimize işliyor. Tam istediğim gibi." speaker="1" speakertags="tough"/>
+	<Conversation line="Kaliteli bir içki patlatalım. Şaka yapıyorum, etanol bu." speaker="1" speakertags="joker"/>
+	<Conversation line="Uzak ve iyi mi? Yakınsa daha iyidir." speaker="1" speakertags="brokenenglish"/>
+	<Conversation line="Derinliklerde bir liman, günahlarımızın arındırıldığı yer." speaker="1" speakertags="crazy"/>
+	<Conversation line="Üs sakinlerinin %90'ının korkunç bir şekilde öldüğünü biliyor muydun? Bunu Europan'da okumuştum." speaker="1" speakertags="fearful"/>
+</Conversation>
+
+</Conversations>

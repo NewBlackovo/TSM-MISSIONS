@@ -1,0 +1,18 @@
+﻿<Character SpeciesName="Cyborg_butcher_hmg" inherit="Cyborg_butcher" speciestranslationoverride="Cyborg_butcher">
+  <ragdoll />
+  <animations />
+  <health Vitality="120" />
+  <ai />
+  <inventory AccessibleByOwner="true" 
+           Slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface, RightHandProsthetic, LeftHandProsthetic, RightLegProsthetic, LeftLegProsthetic">
+    <Item equip="true" slot="RightHandProsthetic" Identifier="prosthetichmgarm_crude" />
+    <Item equip="true" slot="LeftHandProsthetic" Identifier="armbladeprosthetic_crude" />
+    <Item equip="true" slot="Card" Identifier="idcard" />
+  </inventory>
+  <StatusEffect type="OnActive" target="This">
+    <sound file="Content/Items/Weapons/WEAPONS_chargeUp.ogg" range="500.0" volumeproperty="CurrentMovementSpeed" volume="0.15" loop="true" frequencymultiplier="0.4" />
+  </StatusEffect>
+  <StatusEffect type="OnActive" target="This" interval="120" RandomizeInitialInterval="true">
+    <ForceSay message="dialogcyborgenemy" EvenIfCantSpeak="true" />
+  </StatusEffect>
+</Character>

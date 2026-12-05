@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="descendantpump" variantof="pump" descriptionidentifier="pump">
+    <Sprite texture="%ModDir%/Content/Items/Pumps.png" depth="0.8" sourcerect="0,0,368,208" origin="0.5,0.5"/>
+    <InfectedSprite texture="Content/Items/Pump/Pumps.png" sourcerect="601,409,417,224" origin="0.5,0.5"/>
+    <DamagedInfectedSprite texture="Content/Items/Pump/Pumps.png" sourcerect="175,409,417,224" origin="0.5,0.5"/>
+    <BrokenSprite texture="%ModDir%/Content/Items/Pumps.png" sourcerect="384,0,368,208" depth="0.8" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Content/Items/Pumps.png" sourcerect="0,224,368,208" depth="0.8" maxcondition="0" />
+    <Pump maxflow="600" PowerConsumption="350.0">
+      <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_pumpLoopLarge.ogg" type="OnActive" range="800.0" volumeproperty="CurrFlow" volume="0.01" loop="true" />
+      <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_pumpLoopBroken.ogg" type="Always" range="800.0" volumeproperty="CurrentBrokenVolume" volume="0.008" loop="true" />
+      <PumpInEmitter particle="watersplash" position="360,-116" anglemin="0" anglemax="0" />
+      <PumpInEmitter position="360,-116" anglemin="0" anglemax="0" />
+      <PumpOutEmitter position="157,-150" />
+      <PumpOutEmitter position="260,-150" />
+    </Pump>
+  </Item>
+  <Item name="" identifier="descendantsmallpump" variantof="smallpump" descriptionidentifier="smallpump" scale="0.35">
+    <UpgradePreviewSprite texture="Content/UI/WeaponUI.png" sourcerect="448,960,64,64" origin="0.5,0.45" />
+    <Sprite texture="%ModDir%/Content/Items/Pumps.png" depth="0.8" sourcerect="768,0,192,128" origin="0.5,0.5" />
+    <InfectedSprite texture="Content/Items/Pump/Pumps.png" sourcerect="815,0,208,143" origin="0.5,0.5"/>
+    <DamagedInfectedSprite texture="Content/Items/Pump/Pumps.png" sourcerect="815,143,208,143" origin="0.5,0.5"/>
+    <BrokenSprite texture="%ModDir%/Content/Items/Pumps.png" sourcerect="768,144,192,128" depth="0.8" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Content/Items/Pumps.png" sourcerect="768,288,192,128" depth="0.8" maxcondition="0" />
+    <Pump maxflow="120" PowerConsumption="100.0">
+      <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_pumpLoopSmall.ogg" type="OnActive" range="500.0" volumeproperty="CurrFlow" volume="0.005" loop="true" />
+      <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_pumpLoopBroken.ogg" type="Always" range="500.0" volumeproperty="CurrentBrokenVolume" volume="0.004" loop="true" />
+      <PumpInEmitter position="7,-31" />
+      <PumpInEmitter particle="watersplash" position="7,-31" />
+      <PumpOutEmitter position="7,-31"  />
+    </Pump>
+  </Item>
+</Items>

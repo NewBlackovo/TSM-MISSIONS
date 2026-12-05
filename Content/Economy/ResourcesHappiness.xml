@@ -1,0 +1,252 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources>
+  <VariableResource identifier="happiness" amounttexts="0:happinessamount.verylow,20:happinessamount.low,40:happinessamount.average,60:happinessamount.high,80:happinessamount.veryhigh" hidden="true"
+                    DecreaseOnNPCDeath="3" DecreaseDurationOnNPCDeath="5" MinAmount="0" MaxAmount="100" 
+                    ShowInResourcesUI="true" MenuOrder="1"
+                    ConsistsOfSubResources="false">
+    <!-- hidden everywhere except player outposts -->
+    <Override locationtype="playeroutpost" hidden="false" />
+    <!-- force the value to stay at 50 in every non-player outpost (happiness essentially disabled) -->
+    <Override excludedlocationtype="playeroutpost" StaticAmount="50" />
+    <icon texture="%ModDir%/Content/UI/DLCIconAtlas.png" sourcerect="0,448,64,64" tile="false" maintainaspectratio="true"/>
+    
+    <ResourceStatusIndicator identifier="onstrike">
+      <Conditional resource="happiness" condition="lt 5"/>
+      <icon texture="Content/UI/CommandUIAtlas.png" sourcerect="640,512,128,128" origin="0,0"/>
+    </ResourceStatusIndicator>
+    <ResourceStatusIndicator identifier="miserable">
+      <Conditional resource="happiness" condition="lt 20"/>
+      <icon texture="%ModDir%/Content/UI/DLCIconAtlas.png" sourcerect="384,256,128,128" color="243,162,50,255" origin="0,0"/>
+    </ResourceStatusIndicator>
+    <ResourceStatusIndicator identifier="veryhappy">
+      <Conditional resource="happiness" condition="gte 80"/>
+
+      <icon texture="%ModDir%/Content/UI/DLCIconAtlas.png" sourcerect="384,128,128,128" color="10,193,114,255" origin="0,0"/>
+    </ResourceStatusIndicator>
+
+    <!-- event triggers ************************************************* -->
+    <EventTrigger eventtag="outpostunhappyevent" locationtypes="playeroutpost" probability="0.5">
+      <Conditional resource="happiness" condition="lt 20"/>
+    </EventTrigger>
+    <EventTrigger eventtag="outposthappyevent" locationtypes="playeroutpost" probability="0.5">
+      <Conditional resource="happiness" condition="gte 80"/>
+    </EventTrigger>
+    <EventTrigger eventtag="outpoststarvationevent" locationtypes="playeroutpost" probability="0.5">
+      <Conditional HasResourceStatusIndicator="starvation" />
+    </EventTrigger>
+    
+    <!-- happiness calculations ************************************************* -->
+    <Setter>
+      <!-- "baseline happiness" -->
+      <Set constant="50"/>
+    </Setter>
+    
+    <!-- Population-based increased expectations -->
+    <Setter LogTextTag="economylog.happiness.populationmilestone1">
+      <Conditional resource="currentpopulation" condition="gte 6"/>
+      <Conditional resource="currentpopulation" condition="lt 9"/>
+      <Subtract constant="5"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.populationmilestone2">
+      <Conditional resource="currentpopulation" condition="gte 9"/>
+      <Conditional resource="currentpopulation" condition="lt 12"/>
+      <Subtract constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.populationmilestone3">
+      <Conditional resource="currentpopulation" condition="gte 12"/>
+      <Conditional resource="currentpopulation" condition="lt 15"/>
+      <Subtract constant="15"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.populationmilestone4">
+      <Conditional resource="currentpopulation" condition="gte 15"/>
+      <Conditional resource="currentpopulation" condition="lt 20"/>
+      <Subtract constant="20"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.populationmilestone5">
+      <Conditional resource="currentpopulation" condition="gte 20"/>
+      <Subtract constant="25"/>
+    </Setter>
+
+    <!-- Wealth-based happiness modifiers, unlocked from population 9+ -->
+    <Setter LogTextTag="economylog.happiness.lowwealth">
+      <!-- decrease happiness if wealth is very low and there's at least 9 population (doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 9"/>
+      <Conditional resource="wealth" condition="lt 10"/>
+      <Subtract constant="5"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.highwealth">
+      <!-- increase happiness if wealth is high and there's some amount of population (doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 6"/>
+      <Conditional resource="wealth" condition="gte 75"/>
+      <Conditional resource="wealth" condition="lt 100"/>
+      <Add constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.veryhighwealth">
+      <!-- increase happiness if wealth is very high and there's some amount of population (doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 6"/>
+      <Conditional resource="wealth" condition="gte 100"/>
+      <Conditional resource="wealth" condition="lt 150"/>
+      <Add constant="15"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.excessivewealth">
+      <!-- increase happiness if wealth is way over the 'soft cap' of 100 and there's some amount of population (doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 6"/>
+      <Conditional resource="wealth" condition="gte 150"/>
+      <Add constant="20"/>
+    </Setter>
+    
+    <Setter LogTextTag="economylog.happiness.lackofbeds">
+      <!-- reduce happiness if there's not enough beds for the population, by -10 per bed lacking -->
+      <Conditional HasResourceStatusIndicator="overcrowded" />
+      <Subtract resource="overcrowdedpenalty"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.insufficientlightamount">
+      <!-- reduce happiness if there's not enough lighting and some amount of population (lighting doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 9"/>
+      <Conditional resource="lightamount" condition="lt 30"/>
+      <Subtract constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.sufficientlightamount">
+      <!-- increase happiness if there's good lighting and some amount of population (lighting doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 9"/>
+      <Conditional resource="lightamount" condition="gte 60"/>
+      <Add constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.insufficientleisurehulls">
+      <!-- reduce happiness if there's not enough leisure hulls and some amount of population (doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 12"/>
+      <Conditional resource="leisurehullcount" condition="lt 1"/>
+      <Subtract constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.sufficientleisurehulls">
+      <!-- increase happiness if there's multiple (2 or more) leisure hulls and some amount of population (doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 12"/>
+      <Conditional resource="leisurehullcount" condition="gte 2"/>
+      <Add constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.insufficientqualityleisurehulls">
+      <!-- reduce happiness if there's not enough good leisure hulls and some amount of population (doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 15"/>
+      <Conditional resource="qualityleisurehullcount" condition="lt 1"/>
+      <Subtract constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.sufficientqualityleisurehulls">
+      <!-- increase happiness if there's multiple (2 or more) quality leisure hulls and some amount of population (doesn't matter at low population) -->
+      <Conditional resource="currentpopulation" condition="gte 15"/>
+      <Conditional resource="qualityleisurehullcount" condition="gte 2"/>
+      <Add constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.dormitoryhulls">
+      <!-- reduce happiness (flat, regardless of how many) if there's at least one hull with 3+ bunklarge beds, dwellers want some privacy. Only applies from population 6 and up -->
+      <Conditional resource="currentpopulation" condition="gte 6"/>
+      <Conditional resource="dormitoryhullcount" condition="gte 1"/>
+      <Subtract constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.privatebedrooms">
+      <Conditional resource="currentpopulation" condition="gte 9"/>
+      <!-- increase happiness if the amount of private bedrooms is higher than a 3rd of the population. Abuses consumptionquantity for the threshold check. Only becomes relevant above 9 population, otherwise it is too easy to achieve -->
+      <Conditional resource="privatebedroomcount" condition="gte consumptionquantity"/>
+      <Conditional resource="privatebedroomcount" condition="lt currentpopulation"/>
+      <Add constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.fullprivatebedrooms">
+      <!-- increase happiness if everyone could have their own bedroom (hull with exactly one bed). -->
+      <Conditional resource="currentpopulation" condition="gt 0"/>
+      <Conditional resource="privatebedroomcount" condition="gte currentpopulation"/>
+      <Add constant="20"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.nightclubhulls">
+      <Conditional resource="nightclubhullcount" condition="gte 1"/>
+      <Add constant="20"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.bathhousehulls">
+      <Conditional resource="bathhousehullcount" condition="gte 1"/>
+      <Add constant="20"/>
+    </Setter>
+    
+    <!-- Food-based happiness modifiers -->
+    <Setter LogTextTag="economylog.happiness.starvation">
+      <!-- starvation drops happiness by 25, and at least to "low" regardless of the initial happiness -->
+      <Conditional HasResourceStatusIndicator="starvation" />
+      <Subtract constant="25"/>
+      <Min constant="20" />
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.onlyrawfood">
+      <Conditional HasResourceStatusIndicator="! starvation" />
+      <Conditional resource="currentpopulation" condition="gt 0"/>
+      <Conditional resource="basicfood" condition="lte 0"/>
+      <Conditional resource="luxuryfood" condition="lte 0"/>
+      <Subtract constant="10"/>
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.luxuryfood">
+      <Conditional HasResourceStatusIndicator="! starvation" />
+      <Conditional resource="currentpopulation" condition="gt 0"/>
+      <Conditional resource="luxuryfood" condition="gte currentpopulation"/>
+      <Add constant="10"/>
+    </Setter>
+    
+    <Setter LogTextTag="economylog.happiness.outofoxygen">
+      <!-- lack of oxygen drops happiness by 30, and at least to "very low" regardless of the initial happiness -->
+      <Conditional HasResourceStatusIndicator="outofoxygen" />
+      <Subtract constant="30"/>
+      <Min constant="15" />
+    </Setter>
+    <Setter LogTextTag="economylog.happiness.outofpower">
+      <!-- being our of power drops happiness by 10, and at least to "low" regardless of the initial happiness -->
+      <Conditional HasResourceStatusIndicator="outofpower" />
+      <Subtract constant="10"/>
+      <Min constant="30" />
+    </Setter>
+
+    <Setter LogTextTag="economylog.happiness.hopefulstart">
+      <!-- initial boost for newly founded outposts -->
+      <Conditional HasResourceStatusIndicator="hopefulstart" />
+      <Add constant="20"/>
+    </Setter>
+  </VariableResource>
+
+  <LightingResource identifier="lightamount" hidden="true" simulatedvalue="50" sufficientLightingThreshold="0.1">
+    <ResourceStatusIndicator identifier="insufficientlighting" locationtypes="playeroutpost" ConditionalComparison="Or">
+      <Conditional resource="lightamount" condition="lt 30"/>
+      <Conditional resource="totalpowergeneration" condition="lte 0"/>
+      <icon texture="Content/UI/CommandUIAtlas.png" sourcerect="256,0,128,128" color="63,72,204,255" origin="0,0"/>
+    </ResourceStatusIndicator>
+  </LightingResource>
+
+  <FurnishedHullResource identifier="leisurehullcount" hidden="true" requireditems="chair,chair,table">
+  </FurnishedHullResource>
+
+  <FurnishedHullResource identifier="qualityleisurehullcount" hidden="true" requireditems="chair,chair,table,decoration,decoration,decoration,decoration,decoration">
+  </FurnishedHullResource>
+
+  <FurnishedHullResource identifier="dormitoryhullcount" hidden="true" requireditems="bunklarge,bunklarge,bunklarge">
+  </FurnishedHullResource>
+
+  <!-- Private bedroom: hull with exactly one bed item -->
+  <FurnishedHullResource identifier="privatebedroomcount" hidden="true" countitems="bunksingle,bunklarge" excludeditems="workstation,reactor,largeswappabledevice" mincount="1" maxcount="1">
+  </FurnishedHullResource>
+
+  <FurnishedHullResource identifier="nightclubhullcount" hidden="true" requireditems="musicgenerator,nightclubitem,nightclubitem,nightclubitem">
+  </FurnishedHullResource>
+
+  <FurnishedHullResource identifier="bathhousehullcount" hidden="true" requireditems="sauna,bathhouseitem,bathhouseitem">
+  </FurnishedHullResource>
+
+  <!-- Simple formula of beds minus currentpopulation, using a helper variable -->
+  <VariableResource identifier="overcrowdedness_helper" hidden="true">
+    <Setter>
+      <!-- starting at 100 because resources don't go minus -->
+      <Set constant="100"/>
+      <Add resource="bunks"/>
+      <Subtract resource="currentpopulation"/>
+      <!-- If value is 100 or above: enough bunks, if below: not enough bunks -->
+    </Setter>
+  </VariableResource>
+  <VariableResource identifier="overcrowdedpenalty" hidden="true">
+    <Setter>
+      <Set constant="100"/>
+      <Subtract resource="overcrowdedness_helper"/>
+      <Multiply constant="10" /> <!-- 10 happiness lost for each dweller without bed -->
+    </Setter>
+  </VariableResource>
+</Resources>

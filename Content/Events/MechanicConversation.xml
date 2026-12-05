@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Randomevents>
+  <EventPrefabs>
+    <!-- Services offered by the mechanic assigned to the mechanic's workstation, see ConversationEventIdentifier in Workstations.xml -->
+    <ScriptedEvent Identifier="mechanicconversation">
+      <!-- Brief wait so other events get to trigger before this-->
+      <WaitAction Time="5" />
+
+      <Label Name="beginning"/>
+      <ClearTagAction Tag="triggerer_player" />
+      <ConversationAction SpeakerTag="outpostmechanic"
+                          WaitForInteraction="true"
+                          InvokerTag="triggerer_player"
+                          Text="mechanicmenu.greeting"
+                          EventSprite="mechanic"
+                          Priority="0"
+                          EndEventIfInterrupted="false">
+
+        <Option Text="mechanicmenu.removeemptycrates" EndConversation="true">
+          <CleanupSubmarineItemsAction SpeakerTag="outpostmechanic" TargetTag="triggerer_player"
+                                       ItemIdentifiers="metalcrate;mediccrate;chemicalcrate;explosivecrate" RequireEmpty="true"
+                                       Text="outpostservice.willremovecrates" />
+        </Option>
+
+        <Option Text="mechanicmenu.removeduffelbags" EndConversation="true">
+          <CleanupSubmarineItemsAction SpeakerTag="outpostmechanic" TargetTag="triggerer_player"
+                                       ItemIdentifiers="duffelbag" RequireEmpty="true"
+                                       Text="outpostservice.willremoveduffelbags" />
+        </Option>
+
+        <Option Text="mechanicmenu.removedisposablesuits" EndConversation="true">
+          <CleanupSubmarineItemsAction SpeakerTag="outpostmechanic" TargetTag="triggerer_player"
+                                       ItemIdentifiers="respawndivingsuit"
+                                       Text="outpostservice.willremovedisposablesuits" />
+        </Option>
+
+        <Option Text="mechanicmenu.removeuseddisposablesuits" EndConversation="true">
+          <CleanupSubmarineItemsAction SpeakerTag="outpostmechanic" TargetTag="triggerer_player"
+                                       ItemIdentifiers="respawndivingsuit" RemoveBelowCondition="50"
+                                       Text="outpostservice.willremoveuseddisposablesuits" />
+        </Option>
+
+        <Option Text="mechanicmenu.goodbye" EndConversation="true" />
+
+      </ConversationAction>
+      <GoTo Name="beginning" />
+    </ScriptedEvent>
+  </EventPrefabs>
+</Randomevents>

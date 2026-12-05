@@ -1,0 +1,527 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+
+  <Item identifier="thalescannon" description="" Tags="turret,slowturret,largeturret" category="Machine,Weapon" subcategory="subweapons" interactthroughwalls="true" Scale="0.5" interactdistance="10" focusonselected="true" offsetonselected="800" linkable="true" allowedlinks="thalescannonammosource,turretcover">
+    <Sprite name="thalescannon_root" texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.01" sourcerect="6,5,440,371" canflipy="false" origin="0.5,0.5"/>
+    <MinimapIcon name="Command_Weapons_Thalescannon" texture="Content/UI/CommandUIAtlas.png" sourcerect="640,0,128,128" />
+    <SwappableItem price="7500" replacementonuninstall="largeturrethardpoint" origin="224,371" swapidentifier="largeturret" requiredfactions="descendants,none">
+      <SchematicSprite texture="%ModDir%/Content/UI/DescendantsWeaponUI.png" sourcerect="0,0,256,389" />
+      <SwapConnectedItem tag="periscope" swapto="periscope" />
+      <SwapConnectedItem tag="turretammosource" swapto="thalescannonloader" />
+    </SwappableItem>
+    <HideLinkedEntity tag="turretcover"/>
+    <UpgradePreviewSprite scale="3.5" texture="Content/UI/WeaponUI.png" sourcerect="140,805,102,70" origin="0.5,0.5" />
+    <StaticBody width="80" radius="80" />
+    <Turret reload="1.5" singlechargedshot="true" maxchargetime="1.5" launchimpulse="150.0" canbeselected="false" characterusable="false" usefiringoffsetformuzzleflash="true" linkable="true" barrelpos="220, 150" firingoffset="0,-320" rotationlimits="180,360" powerconsumption="25000.0" showchargeindicator="true" showprojectileindicator="true" recoildistance="0" springstiffnesslowskill="2" springstiffnesshighskill="50" springdampinglowskill="0.5" springdampinghighskill="10" rotationspeedlowskill="1" rotationspeedhighskill="8" MaxAngleOffset="5" AICurrentTargetPriorityMultiplier="1" ChargeSoundWindupPitchSlide="0.5,3.0" LaunchWithoutProjectile="False" RailSpriteSpin="50">
+      <WeaponIndicator texture="Content/UI/WeaponUI.png" sourcerect="343,913,66,36" origin="0.227, 0.5" />
+      <RailSprite name="Thales cannon rail" texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.009" sourcerect="867,5,152,152" origin="0.5, 0.5" />
+      <BarrelSprite name="Thales cannon barrel" texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.012" sourcerect="611,5,91,422" origin="0.5, 0.8" chargeoffset="0,-100"/>
+      <ChargeSprite name="Thales cannon charge left" chargeoffset="-25, 0" chargerotation="-20" texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.011"  sourcerect="452,5,153,422" origin="1.25,0.75" />
+      <ChargeSprite name="Thales cannon charge right" chargeoffset="25, 0" chargerotation="20" texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.011"  sourcerect="708,5,153,422" origin="-0.25,0.75" />
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,0,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,0,256,256" />
+      <sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPON_arcCannonFire1.ogg" type="OnUse" range="20000" selectionmode="random"/>
+      <sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPON_arcCannonFire2.ogg" type="OnUse" range="20000" />
+      <sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPON_arcCannonFire3.ogg" type="OnUse" range="20000" />
+      <ChargeSound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPON_arcCannonChargeUp.ogg" range="10000"/>
+      <MoveSound file="Content/Items/Weapons/RailgunLoop.ogg" />
+      <StartMoveSound file="Content/Items/Weapons/RailgunStart.ogg" />
+      <EndMoveSound file="Content/Items/Weapons/RailgunStop.ogg" />
+      <RequiredSkill identifier="weapons" level="50" />
+      <LightComponent LightColor="1.0,0.8,0.8,1.0" Flicker="0.0" range="2048" directional="true" IsOn="true" drawbehindsubs="true" ignorecontinuoustoggle="true" InheritParentIsActive="false">
+        <LightTexture texture="Content/Lights/lightcone.png" origin="0.0, 0.5" size="1.0,1.0" />
+      </LightComponent>
+      <ParticleEmitter particle="GlowDot" scalemin="8.0" scalemax="8.0" particleamount="30" anglemin="0" anglemax="360" velocitymin="0" velocitymax="0" colormultiplier="50,50,255,255" />
+      <ParticleEmitterCharge particle="chargethalescannon" particlespersecond="60" scalemin="1.5" scalemax="1.5" anglemax="360" colormultiplier="255,150,200,255"/>
+      <ParticleEmitterCharge particle="ElectricShock" DistanceMin="0" DistanceMax="0" anglemax="360" particlespersecond="30" ScaleMin="0.2" ScaleMax="0.4" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="5000.0" structuredamage="0" force="0.0" camerashake="15.0" flames="false" smoke="false" sparks="false" underwaterbubble="false" flashcolor="180,150,255,255" />
+        <Use itemcomponent="ElectricalDischarger" dependeditemcomponent="Turret"/>
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This">
+        <Conditional IsReloading="eq true" targetitemcomponent="Turret" />
+        <ParticleEmitter particle="steamspray" particlespersecond="30" anglemin="60" anglemax="120" distancemin="0" distancemax="25" scalemin="2" scalemax="3" velocitymin="100" velocitymax="200" />
+        <ParticleEmitter particle="risingbubbles" anglemin="60" anglemax="120" particlespersecond="3" distancemin="50" distancemax="50" velocitymin="50" velocitymax="100" scalemin="0.5" scalemax="1" />
+      </StatusEffect>
+    </Turret>
+    <!-- must be after the turret, so the turret fires and then triggers the discharger using the status effect -->
+    <ElectricalDischarger reload="0" ignoreuser="true" characterusable="false" raycastrange="3000" range="800" MainArcVariance="0.12" ChildArcVariance="0.2" dischargeduration="0.25" rangemultiplierinwalls="1" outdoorsonly="true" powerconsumption="0" autoactivateonuse="false" SparkParticleSize="0.2,0.2" SparkParticleColorMultiplier="255,230,200,255" SparkParticleLifetime="0.5" SmokeParticle="thalescannonbubbles">
+      <Attack targetimpulse="600" penetration="1.0">
+        <Affliction identifier="stun" strength="5"/>
+        <Affliction identifier="burn" strength="50"/>
+        <Affliction identifier="electricshock" strength="100"/>
+        <!-- some particles and a "decorative" explosion on hit-->
+        <StatusEffect type="OnSuccess" target="Limb">
+          <ParticleEmitter particle="ThalesCannonElectricShock" distancemin="100" distancemax="120" particleamount="15" scalemin="0.5" scalemax="0.75" />
+          <Explosion range="1000.0" camerashake="15" stun="0" force="5" flashrange="500" flames="false" smoke="false" sparks="false" underwaterbubble="false" />
+        </StatusEffect>
+      </Attack>
+      <StatusEffect target="This" type="OnUse" forceplaysounds="true">
+        <Explosion range="5000.0" camerashake="15" stun="0" force="0.02" flames="false" smoke="false" sparks="false" underwaterbubble="false" />
+      </StatusEffect>
+    </ElectricalDischarger>
+    <aitarget maxsightrange="3000" maxsoundrange="10000" fadeouttime="5" />
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="position_in" displayname="connection.turretaimingin" />
+      <input name="trigger_in" displayname="connection.turrettriggerin" />
+      <input name="toggle_light" displayname="connection.togglelight" />
+      <input name="set_light" displayname="connection.setlight" />
+      <input name="set_auto_operate" displayname="connection.setautooperate" />
+      <input name="toggle_auto_operate" displayname="connection.toggleautooperate" />
+    </ConnectionPanel>
+    <SkillRequirementHint identifier="weapons" level="50" />
+  </Item>
+  <Item identifier="thalescannonloader" tags="thalescannonequipment,thalescannonammosource,turretammosource,thalescannonammoloader" category="Machine,Weapon" subcategory="subweapons" linkable="true" allowedlinks="thalescannon" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2">
+    <SwappableItem canbebought="false" origin="110,353" spawnwithid="thalescannonammobox" />
+    <Sprite name="Thales Power System Front" texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.78" sourcerect="1,395,186,355" origin="0.5,0.5" />
+    <BrokenSprite name="Thales Power System Broken" texture="Content/Items/Weapons/Loaders.png"  sourcerect="163,563,153,351" origin="0.5,0.5" offset="5,6" depth="0.77" fadein="true" maxcondition="99"/>
+    <UpgradePreviewSprite texture="Content/UI/WeaponUI.png" sourcerect="208,968,32,46" origin="0.5,0.5" />
+    <DecorativeSprite name="Thales Power System Frame Back" texture="Content/Items/Weapons/Loaders.png" depth="0.8" sourcerect="31,569,117,200" origin="0.5,0.5" offset="0,-68" />
+    <ItemContainer hideitems="false" drawinventory="true" capacity="1" maxstacksize="1" slotsperrow="6" itempos="93,-200" iteminterval="0,0" itemrotation="90" canbeselected="true" msg="ItemMsgInteractSelect" containedspritedepth="0.79">
+      <GuiFrame relativesize="0.18,0.23" anchor="Center" minsize="140,170" maxsize="280,280" style="ItemUI" />
+      <Containable items="thalescannonammo" />
+      <StatusEffect type="OnUse" target="Contained">
+        <RequiredItem items="thalescannonammo" type="Contained" />
+        <Use />
+      </StatusEffect>
+      <!-- trigger the flashing light component -->
+      <StatusEffect type="OnUse" target="This,Contained" IsOn="True">
+        <Conditional condition="gt 0.0" TargetContainedItem="true" />
+      </StatusEffect>
+    </ItemContainer>
+    <Repairable selectkey="Action" header="mechanicalrepairsheader" deteriorationspeed="20" mindeteriorationdelay="5" maxdeteriorationdelay="15" MinDeteriorationCondition="0" RepairThreshold="50" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairWrench" hudpriority="10">
+      <StatusEffect type="InWater" target="This" condition="-0.25" />
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="-0.1,0.27" style="ItemUI" />
+      <RequiredSkill identifier="mechanical" level="55" />
+      <RequiredItem items="wrench" type="Equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="smoke" particlespersecond="2" scalemin="1" scalemax="2.5" anglemax="360" velocitymin="-50" velocitymax="50" mincondition="15.0" maxcondition="50.0" />
+      <ParticleEmitter particle="heavysmoke" particlespersecond="2" scalemin="1.0" scalemax="2.5" anglemax="360" distancemax="60" mincondition="0.0" maxcondition="15.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Items/MechanicalRepairFail.ogg" range="1000" />
+        <Affliction identifier="lacerations" strength="5" />
+        <Affliction identifier="stun" strength="4" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <output name="condition_out" displayname="connection.conditionout" />
+      <output name="contained_items" displayname="connection.ammunitionout" />
+    </ConnectionPanel>
+    <LightComponent lightcolor="219,0,36,150" castshadows="false" range="0.0" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="1.685,-4.50" alpha="1.0" />
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 0"/>
+    </LightComponent>
+    <LightComponent lightcolor="255,170,1,150" castshadows="false" range="0.0" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="1.135,-4.50" alpha="1.0" />
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 20"/>
+    </LightComponent>
+    <LightComponent lightcolor="246,210,2,150" castshadows="false" range="0.0" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="0.585,-4.50" alpha="1.0" />
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 40"/>
+    </LightComponent>
+    <LightComponent lightcolor="252,230,150" castshadows="false" range="0.0" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="0.035,-4.50" alpha="1.0" />
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 60"/>
+    </LightComponent>
+    <LightComponent lightcolor="185,214,0,150" castshadows="false" range="0.0" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="-0.515,-4.50" alpha="1.0" />
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 80"/>
+    </LightComponent>
+    <LightComponent lightcolor="79,184,0,150" castshadows="false" range="0.0" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="-1.065,-4.50" alpha="1.0" />
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gte 100"/>
+    </LightComponent>
+    <LightComponent lightcolor="255,255,255,150" castshadows="false" range="60" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" sourcerect="0,756,184,352" origin="0.5,0.5" alpha="0.5" />
+      <IsActiveConditional targetcontaineditem="true" HasTag="thalesammowhitelights" conditionpercentage="gt 0" />
+    </LightComponent>
+    <LightComponent lightcolor="222,148,235,150" castshadows="false" range="60" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" sourcerect="0,756,184,352" origin="0.5,0.5" alpha="0.5" />
+      <IsActiveConditional targetcontaineditem="true" HasTag="thalesammopurplelights" conditionpercentage="gt 0" />
+    </LightComponent>
+    <LightComponent lightcolor="255,115,105,150" castshadows="false" range="60" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" sourcerect="0,756,184,352" origin="0.5,0.5" alpha="0.5" />
+      <IsActiveConditional targetcontaineditem="true" HasTag="thalesammoredlights" conditionpercentage="gt 0" />
+    </LightComponent>
+    <LightComponent lightcolor="220,225,100,150" castshadows="false" range="60" IsOn="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <sprite texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" sourcerect="0,756,184,352" origin="0.5,0.5" alpha="0.5" />
+      <IsActiveConditional targetcontaineditem="true" HasTag="thalesammogreenlights" conditionpercentage="gt 0" />
+    </LightComponent>
+  </Item>
+  <Item identifier="thalescannonammobox" scale="0.5" tags="thalescannonequipment,thalescannonammo,largeshellammo,thalesammowhitelights" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="" spritecolor="255,255,255,255">
+    <PreferredContainer primary="thalescannonammosource" amount="1" mincondition="1"/>
+    <PreferredContainer primary="thalesammocontainer" amount="4" mincondition="1" />
+    <PreferredContainer secondary="railgunammocontainer" mincondition="1" />
+    <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.25" minleveldifficulty="50"/>
+    <Price baseprice="180" minavailable="2" displaynonempty="true" requiredfaction="descendants">
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" minavailable="4" />
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="lithium" mincondition="0.95"/>
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20">
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredItem identifier="lithium" />
+      <RequiredItem identifier="organicfiber" />
+      <RequiredItem identifier="aluminium" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15">
+      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredItem identifier="lithium" />
+      <RequiredItem identifier="organicfiber" />
+      <RequiredItem tag="thalescannonammo" mincondition="0.0" maxcondition="0.1" usecondition="false" description="fabricationdescription.thalesammorecycle" header="fabricationheader.thalesammorecycle" defaultitem="thalescannonammobox" />
+    </Fabricate>
+    <!--<InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="320,128,64,64" />-->
+    <Sprite texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.54" sourcerect="225,473,215,36" origin="0.5,0.5" />
+    <Body width="215" height="30" density="30" />
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2" />
+    </Holdable>
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <StatusEffect type="OnUse" target="This" condition="-10" disabledeltatime="true">
+        <RequiredItem items="thalescannonbolt" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="thalescannonbolt" spawnposition="ThisInventory" />
+        <Conditional condition="gt 0"/>
+      </StatusEffect>
+      <Containable items="thalescannonbolt" />
+    </ItemContainer>
+  </Item>
+
+  <!-- Basic bolt -->
+  <Item name="" identifier="thalescannonbolt" tags="thalescannonbolt" category="Weapon" scale="0.5" sonarsize="2" hideinmenus="true">
+    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="143,414,113,9" depth="0.55" />
+    <Body width="170" height="10" density="20" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true" damagedoors="false" penetration="1.0" HitScanMaxRange="3000">
+      <Attack structuredamage="0" itemdamage="0" severlimbsprobability="0" penetration="1.0" targetforce="300">
+        <Affliction identifier="electricshock" strength="100" />
+        <Affliction identifier="burn" strength="50" />
+        <Affliction identifier="stun" strength="5" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="This" allowwhenbroken="true">
+        <Conditional Condition="gte 99"/>
+        <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionMedium2.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionMedium3.ogg" selectionmode="Random" range="50000" />
+        <Explosion range="300.0" ballastfloradamage="300" structuredamage="0" itemdamage="0" force="1000.0" flames="false" smoke="false" shockwave="true" sparks="true" underwaterbubble="false">
+          <Affliction identifier="electricshock" strength="100" />
+          <Affliction identifier="explosiondamage" strength="60" />
+          <Affliction identifier="organdamage" strength="50"/>
+          <Affliction identifier="burn" strength="60" />
+        </Explosion>
+      </StatusEffect>
+      <!-- Ensure that the item will get removed -->
+      <StatusEffect type="OnNotContained" target="This" condition="-50.0"/>
+      <StatusEffect type="OnBroken" target="this">
+        <Remove />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+  <Item identifier="thalescannonammoboxchaining" scale="0.5" tags="thalescannonequipment,thalescannonammo,largeshellammo,thalesammopurplelights" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="" spritecolor="255,255,255,255">
+    <PreferredContainer primary="thalescannonammosource" mincondition="1"/>
+    <PreferredContainer primary="thalesammocontainer" mincondition="1" />
+    <PreferredContainer secondary="railgunammocontainer" mincondition="1" />
+    <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.1" minleveldifficulty="50"/>
+
+    <Price baseprice="320" minavailable="1" displaynonempty="true" requiredfaction="descendants">
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" />
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="fulgurium" mincondition="0.95"/>
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredItem identifier="fulgurium" />
+      <RequiredItem identifier="organicfiber" amount="2" />
+      <RequiredItem identifier="aluminium" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredItem identifier="fulgurium" />
+      <RequiredItem identifier="organicfiber" amount="2" />
+      <RequiredItem tag="thalescannonammo" mincondition="0.0" maxcondition="0.1" usecondition="false" description="fabricationdescription.thalesammorecycle" header="fabricationheader.thalesammorecycle" defaultitem="thalescannonammoboxchaining" />
+    </Fabricate>
+    <!--<InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="320,128,64,64" />-->
+    <Sprite texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.54" sourcerect="224,554,215,38" origin="0.5,0.5" />
+    <Body width="215" height="30" density="30" />
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2" />
+    </Holdable>
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <StatusEffect type="OnUse" target="This" condition="-10" disabledeltatime="true">
+        <RequiredItem items="thalescannonboltchaining" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="thalescannonboltchaining" spawnposition="ThisInventory" />
+        <Conditional condition="gt 0"/>
+      </StatusEffect>
+      <Containable items="thalescannonboltchaining" />
+    </ItemContainer>
+    <!-- Modifies the Turret's ElectricalDischarger: shorter main arc, wider branching (stock: raycast range 2500, range 1750) -->
+    <TurretAmmo DischargeRaycastRangeMultiplier="0.8333" DischargeRangeMultiplier="2.1875">
+      <Discharge mainarcvariance="0.2"/>
+    </TurretAmmo>
+  </Item>
+
+  <!-- Chaining bolt -->
+  <Item name="" identifier="thalescannonboltchaining" tags="thalescannonbolt" category="Weapon" scale="0.5" sonarsize="2" hideinmenus="true">
+    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="143,414,113,9" depth="0.55" />
+    <Body width="170" height="10" density="20" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true" damagedoors="false" penetration="1.0" HitScanMaxRange="2500">
+      <Attack structuredamage="0" itemdamage="0" severlimbsprobability="0" penetration="1.0" targetforce="300">
+        <Affliction identifier="electricshock" strength="100" />
+        <Affliction identifier="burn" strength="50" />
+        <Affliction identifier="stun" strength="5" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="This">
+        <!-- Trigger the electric dischargers -->
+        <Use/>
+      </StatusEffect>
+      <!-- Ensure that the item will get removed -->
+      <StatusEffect type="OnNotContained" target="This" condition="-50.0"/>
+      <StatusEffect type="OnBroken" target="this">
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This" allowwhenbroken="true">
+        <Conditional Condition="gte 99"/>
+        <sound file="Content/Items/Weapons/ExplosionSmall1.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionSmall2.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionSmall3.ogg" selectionmode="Random" range="50000" />
+        <Explosion range="300.0" ballastfloradamage="100" structuredamage="0" itemdamage="0" force="300.0" flames="false" smoke="false" shockwave="true" sparks="true" underwaterbubble="false">
+          <Affliction identifier="electricshock" strength="100" />
+          <Affliction identifier="burn" strength="50" />
+        </Explosion>
+      </StatusEffect>
+    </Projectile>
+    <ElectricalDischarger dischargeduration="0.5" reload="1000.0" ignoreuser="true" characterusable="false" raycastrange="0" range="1000" rangemultiplierinwalls="1.0" outdoorsonly="true" powerconsumption="0" SparkParticleSize="0.2,0.2" SparkParticleLifetime="0.5" SparkParticleColorMultiplier="255,230,200,255" SmokeParticleSize="2,2" SparkParticleInterval="10.0">
+      <Attack targetimpulse="300" penetration="1.0">
+        <Affliction identifier="stun" strength="3"/>
+        <Affliction identifier="electricshock" strength="100"/>
+        <Affliction identifier="burn" strength="20"/>
+      </Attack>
+      <StatusEffect type="OnUse" target="This">
+        <sound file="Content/Items/Weapons/WEAPONS_electricalDischarge1.ogg" range="10000" selectionmode="random"/>
+        <sound file="Content/Items/Weapons/WEAPONS_electricalDischarge2.ogg" range="10000" />
+        <Explosion range="5000.0" camerashake="5" stun="0" force="0.0" flames="false" smoke="false" shockwave="false" sparks="false" underwaterbubble="false" />
+      </StatusEffect>
+    </ElectricalDischarger>
+    <ElectricalDischarger dischargeduration="0.5" reload="1000.0" ignoreuser="true" characterusable="false" raycastrange="0" range="1000" rangemultiplierinwalls="1.0" outdoorsonly="true" powerconsumption="0" SparkParticleSize="0.2,0.2" SparkParticleLifetime="0.5" SparkParticleColorMultiplier="255,230,200,255" SmokeParticleSize="2,2" SparkParticleInterval="10.0">
+      <Attack targetimpulse="300" penetration="1.0">
+        <Affliction identifier="stun" strength="3"/>
+        <Affliction identifier="electricshock" strength="100"/>
+        <Affliction identifier="burn" strength="20"/>
+      </Attack>
+      <StatusEffect type="OnUse" target="This">
+        <sound file="Content/Items/Weapons/WEAPONS_electricalDischarge1.ogg" range="10000" selectionmode="random"/>
+        <sound file="Content/Items/Weapons/WEAPONS_electricalDischarge2.ogg" range="10000" />
+        <Explosion range="5000.0" camerashake="5" stun="0" force="0.0" flames="false" smoke="false" shockwave="false" sparks="false" underwaterbubble="false" />
+      </StatusEffect>
+    </ElectricalDischarger>
+    <ElectricalDischarger dischargeduration="0.5" reload="1000.0" ignoreuser="true" characterusable="false" raycastrange="0" range="1000" rangemultiplierinwalls="1.0" outdoorsonly="true" powerconsumption="0" SparkParticleSize="0.2,0.2" SparkParticleLifetime="0.5"  SparkParticleColorMultiplier="255,230,200,255" SmokeParticleSize="2,2" SparkParticleInterval="10.0">
+      <Attack targetimpulse="300" penetration="1.0">
+        <Affliction identifier="stun" strength="3"/>
+        <Affliction identifier="electricshock" strength="100"/>
+        <Affliction identifier="burn" strength="20"/>
+      </Attack>
+      <StatusEffect type="OnUse" target="This">
+        <sound file="Content/Items/Weapons/WEAPONS_electricalDischarge1.ogg" range="10000" selectionmode="random"/>
+        <sound file="Content/Items/Weapons/WEAPONS_electricalDischarge2.ogg" range="10000" />
+        <Explosion range="5000.0" camerashake="5" stun="0" force="0.0" flames="false" smoke="false" shockwave="false" sparks="false" underwaterbubble="false" />
+      </StatusEffect>
+    </ElectricalDischarger>
+  </Item>
+
+  <Item identifier="thalescannonammoboxpowerful" scale="0.5" tags="thalescannonequipment,thalescannonammo,largeshellammo,thalesammoredlights" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="" spritecolor="255,255,255,255">
+    <PreferredContainer primary="thalescannonammosource" mincondition="1"/>
+    <PreferredContainer primary="thalesammocontainer" mincondition="1" />
+    <PreferredContainer secondary="railgunammocontainer" mincondition="1" />
+    <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.1" minleveldifficulty="50"/>
+
+    <Price baseprice="490" minavailable="1" requiredfaction="descendants" displaynonempty="true" >
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" />
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="lithium" mincondition="0.95"/>
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredItem identifier="lithium" />
+      <RequiredItem identifier="ballisticfiber" amount="2" />
+      <RequiredItem identifier="aluminium" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredItem identifier="lithium" />
+      <RequiredItem identifier="ballisticfiber" amount="2" />
+      <RequiredItem tag="thalescannonammo" mincondition="0.0" maxcondition="0.1" usecondition="false" description="fabricationdescription.thalesammorecycle" header="fabricationheader.thalesammorecycle" defaultitem="thalescannonammoboxpowerful" />
+    </Fabricate>
+    <!--<InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="320,128,64,64" />-->
+    <Sprite texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.54" sourcerect="225,516,214,37" origin="0.5,0.5" />
+    <Body width="215" height="30" density="30" />
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2" />
+    </Holdable>
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <StatusEffect type="OnUse" target="This" condition="-10" disabledeltatime="true">
+        <RequiredItem items="thalescannonboltpowerful" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="thalescannonboltpowerful" spawnposition="ThisInventory" />
+        <Conditional condition="gt 0"/>
+      </StatusEffect>
+      <Containable items="thalescannonboltpowerful" />
+    </ItemContainer>
+    <!-- Modifies the Turret's ElectricalDischarger: long, straight and thick main arc with no branching (stock: raycast range 4000, range 0, duration 0.5) -->
+    <TurretAmmo DischargeRaycastRangeMultiplier="1.3333" DischargeRangeMultiplier="0" DischargeDurationMultiplier="2">
+      <Discharge color1="216,173,230,255" sparkcolor="255,255,100,255" electricityscale="1.75,1.75" mainarcvariance="0" childarcvariance="0.01"/>
+    </TurretAmmo>
+    <!-- Overrides the attack of the Turret's ElectricalDischarger while contained. Resets automatically (when not contained). -->
+    <AttackOverride targetimpulse="1500" penetration="1.0" >
+      <Affliction identifier="electricshock" strength="100" />
+      <Affliction identifier="burn" strength="100" />
+      <Affliction identifier="organdamage" strength="150"/>
+      <Affliction identifier="stun" strength="15" />
+    </AttackOverride>
+  </Item>
+
+  <!-- Powerful bolt -->
+  <Item name="" identifier="thalescannonboltpowerful" tags="thalescannonbolt" category="Weapon" scale="0.5" sonarsize="2" hideinmenus="true">
+    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="143,414,113,9" depth="0.55" />
+    <Body width="170" height="10" density="20" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true" damagedoors="false" penetration="1.0" HitScanMaxRange="4000">
+      <Attack structuredamage="0" itemdamage="0" severlimbsprobability="0.5" penetration="1.0" targetforce="300">
+        <Affliction identifier="electricshock" strength="100" />
+        <Affliction identifier="burn" strength="100" />
+        <Affliction identifier="organdamage" strength="150"/>
+        <Affliction identifier="stun" strength="15" />
+      </Attack>
+      <!-- Ensure that the item will get removed -->
+      <StatusEffect type="OnNotContained" target="This" condition="-50.0"/>
+      <StatusEffect type="OnBroken" target="this">
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This" allowwhenbroken="true">
+        <ParticleEmitter particle="ThalesCannonElectricShock" distancemin="100" distancemax="120" particleamount="15" />
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This" allowwhenbroken="true">
+        <Conditional Condition="gte 99"/>
+        <sound file="Content/Items/Weapons/ExplosionMedium1.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionMedium2.ogg" selectionmode="Random" range="50000" />
+        <sound file="Content/Items/Weapons/ExplosionMedium3.ogg" selectionmode="Random" range="50000" />
+        <Explosion range="300.0" ballastfloradamage="300" structuredamage="250" itemdamage="0" force="1000.0" FlashRange="2000" flames="false" smoke="false" shockwave="true" sparks="true" underwaterbubble="false">
+          <Affliction identifier="electricshock" strength="100" />
+          <Affliction identifier="explosiondamage" strength="300" />
+          <Affliction identifier="organdamage" strength="80"/>
+          <Affliction identifier="burn" strength="50" />
+        </Explosion>
+      </StatusEffect>
+    </Projectile>
+  </Item>
+
+  <Item identifier="thalescannonammoboxionization" scale="0.5" tags="thalescannonequipment,thalescannonammo,largeshellammo,thalesammogreenlights" category="Weapon" linkable="true" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="" spritecolor="255,255,255,255">
+    <PreferredContainer primary="thalescannonammosource" mincondition="1"/>
+    <PreferredContainer primary="thalesammocontainer" mincondition="1" />
+    <PreferredContainer secondary="railgunammocontainer" mincondition="1" />
+    <PreferredContainer secondary="wreckrailgunammocontainer" amount="1" spawnprobability="0.1" minleveldifficulty="50"/>
+
+    <Price baseprice="310" minavailable="1" requiredfaction="descendants" displaynonempty="true" >
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" />
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="lithium" mincondition="0.95"/>
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="50" />
+      <RequiredItem identifier="lithium" />
+      <RequiredItem identifier="ballisticfiber" />
+      <RequiredItem identifier="aluminium" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="45" />
+      <RequiredItem identifier="lithium" />
+      <RequiredItem identifier="ballisticfiber" />
+      <RequiredItem tag="thalescannonammo" mincondition="0.0" maxcondition="0.1" usecondition="false" description="fabricationdescription.thalesammorecycle" header="fabricationheader.thalesammorecycle" defaultitem="thalescannonammoboxionization" />
+    </Fabricate>
+    <!--<InventoryIcon texture="Content/Items/InventoryIconAtlas.png" sourcerect="320,128,64,64" />-->
+    <Sprite texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.54" sourcerect="224,602,215,33" origin="0.5,0.5" />
+    <Body width="215" height="30" density="30" />
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2" />
+    </Holdable>
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" ShowConditionInContainedStateIndicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet">
+      <StatusEffect type="OnUse" target="This" condition="-10" disabledeltatime="true">
+        <RequiredItem items="thalescannonboltionization" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="thalescannonboltionization" spawnposition="ThisInventory" />
+        <Conditional condition="gt 0"/>
+      </StatusEffect>
+      <Containable items="thalescannonboltionization" />
+    </ItemContainer>
+    <!-- Modifies the Turret's ElectricalDischarger: very long, straight main arc that lingers, little branching (stock: raycast range 5000, range 100, duration 2.0, range in walls 2) -->
+    <TurretAmmo DischargeRaycastRangeMultiplier="1.6667" DischargeRangeMultiplier="0.125" DischargeDurationMultiplier="8" DischargeWallRangeMultiplier="2">
+      <Discharge color1="255,160,180,255" color2="255,160,180,255" sparkcolor="255,255,100,255" electricityscale="1.05,1.05" mainarcvariance="0.01" childarcvariance="0.01"/>
+    </TurretAmmo>
+    <!-- Overrides the attack of the Turret's ElectricalDischarger while contained. Resets automatically (when not contained). -->
+    <AttackOverride targetimpulse="300" penetration="1.0" >
+      <Affliction identifier="electricshock" strength="200" />
+      <Affliction identifier="burn" strength="20" />
+      <Affliction identifier="organdamage" strength="20"/>
+      <Affliction identifier="stun" strength="15" />
+    </AttackOverride>
+  </Item>
+  
+  <Item name="" identifier="thalescannonboltionization" tags="thalescannonbolt" category="Weapon" scale="0.5" sonarsize="2" hideinmenus="true">
+    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="143,414,113,9" depth="0.55" />
+    <Body width="170" height="10" density="20" />
+    <Projectile characterusable="false" hitscan="true" removeonhit="true" damagedoors="false" penetration="1.0" HitScanMaxRange="5000">
+      <Attack structuredamage="0" itemdamage="0" severlimbsprobability="0" penetration="1.0" targetforce="300">
+        <Affliction identifier="electricshock" strength="200" />
+        <Affliction identifier="burn" strength="20" />
+        <Affliction identifier="organdamage" strength="20"/>
+        <Affliction identifier="stun" strength="15" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="This">
+        <!-- Trigger the electric dischargers -->
+        <Use/>
+        <Explosion range="750" force="5" empstrength="5" showeffects="false" ignorecover="true">
+          <Affliction identifier="stun" strength="5" />
+          <Affliction identifier="emp" strength="100" multiplybymaxvitality="true" />
+        </Explosion>
+      </StatusEffect>
+      <!-- Ensure that the item will get removed -->
+      <StatusEffect type="OnNotContained" target="This" condition="-50.0"/>
+      <StatusEffect type="OnBroken" target="this">
+        <Remove />
+      </StatusEffect>
+    </Projectile>
+    <!-- Uses EMP effect -->
+    <ElectricalDischarger dischargeduration="1.0" reload="1000.0" ignoreuser="true" characterusable="false" raycastrange="0" range="100" rangemultiplierinwalls="25" outdoorsonly="false" powerconsumption="0" SparkParticleSize="0.2,0.2" SparkParticleLifetime="0.5" SparkParticleColorMultiplier="255,200,230,255" SmokeParticleSize="2,2">
+      <Attack targetimpulse="300" penetration="1.0">
+        <Affliction identifier="electricshock" strength="200" />
+        <Affliction identifier="burn" strength="20" />
+        <Affliction identifier="organdamage" strength="20"/>
+        <Affliction identifier="stun" strength="8" />
+      </Attack>
+      <StatusEffect type="OnUse" target="This">
+        <sound file="Content/Items/Weapons/WEAPONS_electricalDischarge1.ogg" range="10000" selectionmode="random"/>
+        <sound file="Content/Items/Weapons/WEAPONS_electricalDischarge2.ogg" range="10000" />
+        <Explosion range="3000.0" camerashake="5" stun="0" force="0.0" flames="false" smoke="false" shockwave="false" sparks="false" underwaterbubble="false" />
+      </StatusEffect>
+    </ElectricalDischarger>
+  </Item>
+</Items>

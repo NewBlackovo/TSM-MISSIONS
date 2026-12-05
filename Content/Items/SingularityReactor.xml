@@ -1,0 +1,382 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="singularityreactor" tags="reactor" allowedlinks="singularityreactorstabilizer" type="Reactor" spritecolor="255,255,255,255" scale="0.5" linkable="true" category="Machine" damagedbyexplosions="true" explosiondamagemultiplier="0.2">
+    <trigger />
+    <Sprite texture="%ModDir%/Content/Items/SingularityReactor.png" sourcerect="0,0,528,336" origin="0.5,0.5" depth="0.8" />
+    <UpgradePreviewSprite scale="3.0" texture="Content/UI/WeaponUI.png" sourcerect="0,960,64,64" origin="0.5,0.5" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/SingularityReactor.png" sourcerect="0,352,528,336" depth="0.78">
+      <IsActiveConditional Condition="gt 0" />
+    </DecorativeSprite>      
+    <BrokenSprite texture="%ModDir%/Content/Items/SingularityReactor.png" sourcerect="720,0,528,336" depth="0.795" origin="0.5,0.5" maxcondition="40" />
+    <BrokenSprite texture="%ModDir%/Content/Items/SingularityReactor.png" sourcerect="1264,0,528,336" depth="0.79" origin="0.5,0.5" maxcondition="0" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/SingularityReactor.png" sourcerect="544,352,528,336" depth="0.779">
+      <IsActiveConditional targetitemcomponent="SingularityReactor" InCriticalCondition="eq true" />
+      <IsActiveConditional Condition="gt 0" />
+    </DecorativeSprite>
+    <DecorativeSprite texture="%ModDir%/Content/Items/SingularityReactor.png" sourcerect="0,688,528,336" depth="0.778">
+      <IsActiveConditional Condition="lte 0" />
+    </DecorativeSprite>
+    <aitarget sightrange="500" soundrange="4000" />
+    <SingularityReactor canbeselected="true" 
+                        EscapeContainmentDelay="10" SingularityEscapeMinInstability="75" SingularityStrengthDamageThreshold="75" 
+                        maxpoweroutput="10000" fuelconsumptionrate="0.2" 
+                        vulnerabletoemp="false" msg="ItemMsgInteractSelect"
+                        SoundSelectionMode="All"
+                        SingularityOffset="2,7">
+      <StatusEffect type="InWater" target="This" condition="-0.5">
+        <Conditional condition="gt 10" />
+      </StatusEffect>
+      <!-- triggers when the singularity escapes-->
+      <StatusEffect type="OnFailure" target="This">
+        <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorBlackHoleEscaped.ogg" volume="2" range="25000" />
+        <ParticleEmitter particle="gravityshellfx" particleamount="100" anglemin="0" anglemax="360" distancemin="0" distancemax="0" scalemin="0.1" scalemax="1" />
+        <Explosion range="1000.0" structuredamage="10" force="10.0" camerashake="50.0" flames="false" smoke="true" sparks="true" underwaterbubble="true" />
+      </StatusEffect>
+      <TemperatureBoostSoundUp file="Content/Items/Reactor/ReactorTemperatureBoostUp.ogg" range="500.0" />
+      <TemperatureBoostSoundDown file="Content/Items/Reactor/ReactorTemperatureBoostDown.ogg" range="500.0" />
+      <GuiFrame relativesize="0.55,0.50" minsize="700,350" maxsize="2688,1166" anchor="Center" relativeoffset="0.1,0" style="ItemUI" />
+      <GraphLine texture="Content/Items/Reactor/graphLine.png">
+        <Sprite name="ReactorGraphLine" texture="Content/Items/Reactor/graphLine.png" sourcerect="0,0,32,32" />
+      </GraphLine>
+      <MeterBar>
+        <Sprite name="MeterBar" texture="Content/UI/UIAtlasDevices.png" sourcerect="284,414,78,47" origin="0,0.5" />
+      </MeterBar>
+      <MeterPointer>
+        <Sprite name="MeterPointer" texture="Content/UI/UIAtlasDevices.png" sourcerect="938,846,31,167 " origin="0.5,0.9" />
+      </MeterPointer>
+      <SectorSprite>
+        <Sprite name="SectorSprite" texture="Content/UI/UIAtlasDevices.png" sourcerect="769,326,238,455" origin="0.95,0.5" />
+      </SectorSprite>
+      <TempMeterFrame>
+        <Sprite name="TempMeterFrame" texture="Content/UI/UIAtlasDevices.png" sourcerect="92,517,59,265" origin="0,0" size="0.5,1" />
+      </TempMeterFrame>
+      <TempMeterBar>
+        <Sprite name="TempMeterBar" texture="Content/UI/UIAtlasDevices.png" sourcerect="270,414,106,47" origin="0.5,0" />
+      </TempMeterBar>
+      <TempRangeIndicator>
+        <Sprite name="TempRangeIndicator" texture="Content/UI/UIAtlasDevices.png" sourcerect="31,614,52,25" origin="0.5,0.5" size="0.6,0.6" />
+      </TempRangeIndicator>
+      <RequiredSkill identifier="electrical" level="50" />
+      <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorLoop.ogg" type="OnActive" range="800.0" volumeproperty="SingularityStrength" volume="0.025" loop="true" />
+      <!-- special sounds handled by the SingularityReactor class -->
+      <FeedingRateSound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorFeedingLoop.ogg" range="800.0"/>
+      <ContainmentRateSound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorContainmentLoop.ogg" range="800.0"/>
+      <StatusEffect type="OnActive" target="This">
+        <Conditional targetitemcomponent="SingularityReactor" IsSingularityEscaping="eq true" />
+        <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorBlackHoleEscapingLoop.ogg" range="1500.0" loop="true" />
+        <ParticleEmitter particle="gravityshellfx" particlespersecond="3" scalemin="0.1" scalemax="0.3" anglemin="0" anglemax="360" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" FeedingRate="0.0" ContainmentRate="0.0" disabledeltatime="true">
+        <Conditional strength="gt 0" targetitemcomponent="SingularityComponent" />
+        <SteamTimeLineEvent title="Reactor Collapse" description="The singularity reactor of [sub] has collapsed!" icon="steam_explosion"/>
+        <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorBlackHoleEvaporated.ogg" range="50000" />
+        <ParticleEmitter particle="underwaterexplosion" anglemin="0" anglemax="360" particleamount="3" velocitymin="0" velocitymax="0" scalemin="15" scalemax="15" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <sound file="Content/Items/Weapons/ExplosionDebris4.ogg" range="5000" />
+        <sound file="Content/Items/Weapons/ExplosionDebris5.ogg" range="5000" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="Contained" Condition="0.0" setvalue="true" />
+      <SkillRequirementHint identifier="electrical" level="50" />
+      <!-- light that communicates the feeding rate (child component of the SingularityComponent, automatically controlled by it) -->
+      <LightComponent range="10.0" lightcolor="255,255,255,255" powerconsumption="0" pulsefrequency="10" pulseamount="0.3" IsOn="false" castshadows="false" alphablend="true" allowingameediting="false">
+        <IsActive targetitemcomponent="SingularityReactor" FeedingRate="gt 2" />
+        <sprite texture="%ModDir%/Content/Items/SingularityReactor.png" depth="0.025" sourcerect="544,688,528,336" origin="0.5,0.5" alpha="1.0" /> 
+      </LightComponent>
+      <!-- light that communicates the containment rate (child component of the SingularityComponent, automatically controlled by it) -->
+      <LightComponent range="50.0" lightcolor="255,255,255,80" powerconsumption="0" IsOn="false" pulsefrequency="1.0" pulseamount="0.2" castshadows="false" alphablend="true" allowingameediting="false">
+        <IsActive targetitemcomponent="SingularityReactor" FeedingRate="gt 2" />
+        <sprite texture="%ModDir%/Content/Items/SingularityReactor.png" depth="0.025" sourcerect="1104,352,528,336" origin="0.5,0.5" alpha="1.0" />
+      </LightComponent>
+    </SingularityReactor>
+    <!-- general light that communicates the reactor is on -->
+    <LightComponent range="10.0" lightcolor="255,255,255,0" powerconsumption="0" IsOn="false" castshadows="false" alphablend="true" allowingameediting="false">
+      <IsActive targetitemcomponent="SingularityReactor" SingularityStrength="gt 0" />
+      <sprite texture="%ModDir%/Content/Items/SingularityReactor.png" depth="0.025" sourcerect="1104,688,528,336" origin="0.5,0.5" alpha="1.0" />
+    </LightComponent>
+    <LightComponent range="10.0" lightcolor="255,255,255,0" powerconsumption="0" IsOn="false" castshadows="false" alphablend="true" allowingameediting="false" blinkfrequency="1">
+      <IsActive targetitemcomponent="SingularityReactor" InCriticalCondition="eq true" />
+      <sprite texture="%ModDir%/Content/Items/SingularityReactor.png" depth="0.025" sourcerect="1104,352,528,336" origin="0.5,0.5" alpha="1.0" />
+      <StatusEffect type="OnActive" target="This">
+        <ParticleEmitter particle="smoke" particlespersecond="2" scalemin="1" scalemax="2.5" anglemax="360" velocitymin="-50" velocitymax="50" mincondition="15.0" maxcondition="40.0" />
+        <ParticleEmitter particle="DarkSmoke" particlespersecond="20" scalemin="2.5" scalemax="3.5" anglemin="50" anglemax="130" velocitymin="10" velocitymax="50" mincondition="0.0" maxcondition="60.0" />
+        <ParticleEmitter particle="DarkSmoke" particlespersecond="40" scalemin="2.5" scalemax="3.5" distancemin="-15" distancemax="15" anglemin="50" anglemax="130" velocitymin="10" velocitymax="100" mincondition="0.0" maxcondition="20.0" />
+        <ParticleEmitter particle="swirlysmoke" particlespersecond="3" scalemin="1" scalemax="2" anglemin="0" anglemax="360" velocitymin="0" velocitymax="10" />
+        <sound file="Content/Items/Reactor/ReactorOverheatAlarm.ogg" range="10000.0" loop="true" volume="1.0" />
+      </StatusEffect>
+    </LightComponent>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.3,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredSkill identifier="electrical" level="55" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" probability="0.5" />
+        <Affliction identifier="electricshock" strength="60"/>
+        <Affliction identifier="burn" strength="5" />
+        <ParticleEmitter particle="ElectricShock" DistanceMin="10" DistanceMax="25" ParticleAmount="5" ScaleMin="0.1" ScaleMax="0.12" />
+      </StatusEffect>
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <output name="power_out" displayname="connection.powerout" maxwires="1" />
+      <input name="shutdown" displayname="connection.shutdown" />
+      
+      <output name="escape_warning" displayname="connection.escapewarning"/>
+      <output name="collapse_warning" displayname="connection.collapsewarning"/>
+      <input name="set_feedingrate" displayname="connection.setfeedingrate" />
+      <input name="set_containmentrate" displayname="connection.containmentrate" />
+      
+      <output name="power_value_out" displayname="connection.powervalueout" />
+      <output name="load_value_out" displayname="connection.loadvalueout" />
+      <output name="fuel_out" displayname="connection.availablefuelout" />
+      <output name="condition_out" displayname="connection.conditionout" />
+      <output name="fuel_percentage_left" displayname="connection.fuelpercentageout" />
+    </ConnectionPanel>
+    <ItemContainer capacity="4" maxstacksize="1" canbeselected="true" hudpos="0.5,0.15" slotsperrow="1" uilabel="FuelRods">
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="192,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="192,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="2" texture="Content/UI/StatusMonitorUI.png" sourcerect="192,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="3" texture="Content/UI/StatusMonitorUI.png" sourcerect="192,448,64,64" origin="0.5,0.5" />
+      <Containable items="fuelrod">
+        <StatusEffect type="OnContaining" target="This" AvailableFuel="80.0" disabledeltatime="true" />
+      </Containable>
+      <Containable items="fulguriumfuelrod">
+        <StatusEffect type="OnContaining" target="This" AvailableFuel="150.0" disabledeltatime="true" />
+      </Containable>
+      <Containable items="thoriumfuelrod">
+        <StatusEffect type="OnContaining" target="This" AvailableFuel="100.0" disabledeltatime="true" />
+      </Containable>
+      <Containable items="fulguriumfuelrodvolatile">
+        <StatusEffect type="OnContaining" target="This" AvailableFuel="150.0" disabledeltatime="true" />
+      </Containable>
+      <Containable items="huskfigurine">
+        <StatusEffect type="OnContaining" target="This" AvailableFuel="0" disabledeltatime="true" />
+      </Containable>
+    </ItemContainer>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.125" mindeteriorationdelay="120" maxdeteriorationdelay="720" MinDeteriorationCondition="10" minsabotagecondition="10" RepairThreshold="50" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="55" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="DarkSmoke" particlespersecond="8" scalemin="1.8" scalemax="2.5" anglemax="360" distancemax="60" velocitymin="-50" velocitymax="50" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="heavysmoke" particlespersecond="2" scalemin="1.0" scalemax="2.5" anglemax="360" distancemax="60" mincondition="0.0" maxcondition="15.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" probability="0.5" />
+        <Affliction identifier="electricshock" strength="60"/>
+        <Affliction identifier="burn" strength="5" />
+        <ParticleEmitter particle="ElectricShock" DistanceMin="10" DistanceMax="25" ParticleAmount="5" ScaleMin="0.1" ScaleMax="0.12" />
+      </StatusEffect>
+    </Repairable>
+  </Item>
+
+  <Item name="" identifier="singularityreactorstabilizer1" tags="singularityreactorstabilizer" allowedlinks="singularityreactor" linkable="true" category="Machine" subcategory="devices" scale="0.5" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbyrepairtools="true" damagedbymeleeweapons="true" health="100">
+    <Sprite texture="%ModDir%/Content/Items/SingularityReactor.png" depth="0.75" sourcerect="544,0,160,176" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/Content/Items/SingularityReactor.png" sourcerect="1808,0,160,176" depth="0.749" origin="0.5,0.5" scale="true" />
+        
+    <LightComponent range="10.0" lightcolor="255,50,50,10" pulsefrequency="1.0" pulseamount="0.2" powerconsumption="0" IsOn="false" castshadows="false" alphablend="true" allowingameediting="false">
+      <IsActiveConditional targetitemcomponent="Pump" currflow="gt 0"/>
+      <sprite texture="%ModDir%/Content/Items/SingularityReactor.png" depth="0.025" sourcerect="1664,368,160,176" origin="0.5,0.5" alpha="0.6" />
+    </LightComponent>
+    
+    <LightComponent range="10.0" lightcolor="255,220,220,10" pulsefrequency="1.0" pulseamount="0.2" powerconsumption="0" IsOn="false" castshadows="false" alphablend="true" allowingameediting="false">
+      <IsActiveConditional InWater="false"/>
+      <IsActiveConditional targetitemcomponent="Pump" currflow="gt 0"/>
+      <sprite texture="%ModDir%/Content/Items/SingularityReactor.png" depth="0.024" sourcerect="1664,368,160,176" origin="0.5,0.5" alpha="1.0" />
+      <StatusEffect type="OnActive" target="This">
+        <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" distancemin="0" distancemax="50" velocitymin="-10" velocitymax="10"/>
+        <ParticleEmitter particle="ElectricShock" AngleMin="0" AngleMax="360" DistanceMin="10" DistanceMax="30" ParticlesPerSecond="2" ScaleMin="0.1" ScaleMax="0.12" ColorMultiplier="1,0,0,1" />
+        <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" anglemax="360" distancemin="0" distancemax="50" />
+      </StatusEffect>
+    </LightComponent>
+
+    <Pump canbeselected="false" maxflow="50" PowerConsumption="300.0" MinVoltage="0.3" IsOn="true" msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.25,0.2" minsize="420,220" anchor="Center" style="ItemUI" />
+      <PumpInEmitter particle="watersplash" particlespersecond="80" position="0,-26" anglemin="180" anglemax="180" velocitymin="400" velocitymax="500" />
+      <PumpInEmitter particle="bubbles" particlespersecond="10" position="0,-26" anglemin="180" anglemax="180" velocitymin="100" velocitymax="200" />
+      <PumpOutEmitter particle="bubbles" particlespersecond="5" position="157,-150" anglemin="0" anglemax="360" velocitymin="0" velocitymax="0" />
+      <PumpOutEmitter particle="bubbles" particlespersecond="5" position="260,-150" anglemin="0" anglemax="360" velocitymin="0" velocitymax="0" />
+      <StatusEffect type="OnActive" target="This">
+        <Conditional targetitemcomponent="Repairable" StressDeteriorationMultiplier="gt 5.0" />
+        <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" distancemin="0" distancemax="50" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+        <ParticleEmitter particle="heavysmoke" particlespersecond="2" scalemin="1.0" scalemax="1.5" distancemax="20" mincondition="0.0" maxcondition="15.0" />
+      </StatusEffect>
+      <StatusEffect type="NotInWater" target="This">
+        <Conditional targetitemcomponent="Pump" currflow="gt 0"/>
+        <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorStabilizerDamagedLoop.ogg" range="750.0" loop="true" />
+      </StatusEffect>
+    </Pump>
+    
+    <ConnectionPanel canbeselected="true" hudpriority="10" locked="True" allowingameediting="False">
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel"/>
+      <input name="power_in" displayname="connection.powerin" />
+      <StatusEffect type="OnDamaged" target="This">
+        <ParticleEmitter particle="plasmaspark" drawontop="true" particleamount="5" scalemin="0.3" scalemax="0.5" velocitymin="300" velocitymax="800" anglemin="0" anglemax="360" />
+        <ParticleEmitter particle="damagebubbles" drawontop="true" particleamount="5" scalemin="0.5" scalemax="1" anglemin="90" anglemax="90" velocitymin="50" velocitymax="100" />
+        <Sound file="Content/Sounds/Damage/HitMetal1.ogg" range="2000" />
+        <Sound file="Content/Sounds/Damage/HitMetal2.ogg" range="2000" />
+        <Sound file="Content/Sounds/Damage/HitMetal3.ogg" range="2000" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <ParticleEmitter particle="ElectricShock" drawontop="false" distancemin="10" distancemax="25" particleamount="5" anglemin="0" anglemax="360" scalemin="0.5" scalemax="1" />
+        <ParticleEmitter particle="plasmaspark" drawontop="true" particleamount="50" scalemin="0.5" scalemax="1" velocitymin="600" velocitymax="1000" anglemin="0" anglemax="360" />
+        <ParticleEmitter particle="risingbubbles" particleamount="1" anglemin="90" anglemax="90" velocitymin="50" velocitymax="100" scalemin="1" scalemax="2" startdelaymin="0.1" startdelaymax="0.3" />
+        <sound file="Content/Items/Weapons/ElectricalDischarger.ogg" range="50000" dontmuffle="true" />
+        <!-- small explosion when the stabilizer breaks - also ensures that a character can't continuously repair it while it's taking damage, and keep continuously triggering this effect -->
+        <Explosion range="200.0" ballastfloradamage="1" structuredamage="5" itemdamage="0" force="15" debris="true" flames="false" underwaterbubble="false">
+          <Affliction identifier="explosiondamage" strength="5" dividebylimbcount="true"/>
+          <Affliction identifier="stun" strength="3" />
+        </Explosion>
+      </StatusEffect>
+    </ConnectionPanel>
+
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.1" mindeteriorationdelay="120" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="55" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" probability="0.5" />
+        <Affliction identifier="electricshock" strength="60"/>
+        <Affliction identifier="burn" strength="5" />
+        <ParticleEmitter particle="ElectricShock" DistanceMin="10" DistanceMax="25" ParticleAmount="5" ScaleMin="0.1" ScaleMax="0.12" />
+      </StatusEffect>
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="MistSmoke" particlespersecond="60" anglemin="0" anglemax="360" distancemin="0" distancemax="30" velocitymin="0" velocitymax="20" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particleamount="5" emitinterval="2" particlespersecond="5" anglemax="360" distancemax="30" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+    </Repairable>
+  </Item>
+
+
+
+  <Item name="" identifier="singularity" tags="" category="" Scale="0.125" SpriteColor="255,255,255,255" description="" NonInteractable="true" hideinmenus="true">
+    <Sprite texture="%ModDir%/Content/Items/Singularity.png" sourcerect="512,0,512,512" depth="0.0" />
+    <Body radius="300" density="1" bodytype="Kinematic" ignorecollision="true" />
+    <SingularityComponent 
+        MinWanderSpeed="1" MaxWanderSpeed="200" 
+        WallAvoidanceDistance="30" MinScale="0.025" MaxScale="0.28" SpriteDepthWhenEscaped="0" SpriteDepthWhenContained="0.7"
+        ParticlePrefab="Singularity">
+      <StatusEffect type="OnActive" target="This" stackable="false" interval="1" comparison="And">
+        <Conditional strength="gt 10" targetitemcomponent="SingularityComponent" />
+        <Conditional iscontained="false" targetitemcomponent="SingularityComponent" />
+        <Explosion range="50.0" structuredamage="10" force="-5" camerashake="10.0" camerashakerange="150" itemdamage="20" showeffects="false">
+          <Affliction identifier="internaldamage" strength="2.5" />
+          <Affliction identifier="internaldamage" strength="5" MultiplyByMaxVitality="true" />
+          <Affliction identifier="stun" strength="0.5" />
+        </Explosion>
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" stackable="false" interval="1" comparison="And">
+        <Conditional strength="gt 40" targetitemcomponent="SingularityComponent" />
+        <Conditional iscontained="false" targetitemcomponent="SingularityComponent" />
+        <Explosion range="250.0" structuredamage="25" force="-5" camerashake="25.0" camerashakerange="300" itemdamage="40" severlimbsprobability="1.0" showeffects="false">
+          <Affliction identifier="internaldamage" strength="5" />
+          <Affliction identifier="internaldamage" strength="10" MultiplyByMaxVitality="true" />
+          <Affliction identifier="stun" strength="1.0" />
+        </Explosion>
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" stackable="false" interval="1" comparison="And">
+        <Conditional strength="gt 60" targetitemcomponent="SingularityComponent" />
+        <Conditional iscontained="false" targetitemcomponent="SingularityComponent" />        
+        <Explosion range="500.0" structuredamage="50" force="-5" camerashake="50.0" camerashakerange="600" itemdamage="60" severlimbsprobability="1.0" showeffects="false">
+          <Affliction identifier="internaldamage" strength="30" />
+          <Affliction identifier="internaldamage" strength="20" MultiplyByMaxVitality="true" /><!-- Max health scaling makes it a threat not just to humans, but also other creatures -->
+          <Affliction identifier="stun" strength="2.0" />
+        </Explosion>
+      </StatusEffect>
+      <!-- strength diminishes by 1 per second -->
+      <StatusEffect type="OnActive" target="This" stackable="false" strength="-1.2" />
+      <!-- disappears with a small explosion at strength 0-->
+      <StatusEffect type="OnActive" target="This" stackable="false" interval="1">
+        <Conditional strength="lte 0" targetitemcomponent="SingularityComponent"/>
+        <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorBlackHoleEvaporated.ogg" range="50000" />
+        <Explosion range="50.0" structuredamage="50" camerashake="5.0" camerashakerange="600" flashrange="2000" />
+        <RemoveItem />
+      </StatusEffect>
+      <!-- OnFailure effect triggers when the singularity escapes containment -->
+      <StatusEffect type="OnFailure" target="This" stackable="false" SoundSelectionMode="All">
+        <!-- explosion not intended to do a huge amount of damage, mainly just for visuals and knocking the character further from the reactor -->
+        <Explosion range="500.0" ballastfloradamage="100" structuredamage="5" itemdamage="5" force="25" severlimbsprobability="0.5" debris="true" decal="explosion" decalsize="0.5" penetration="0.5">
+          <Affliction identifier="explosiondamage" strength="10" dividebylimbcount="true"/>
+          <Affliction identifier="bleeding" strength="4" probability="0.05" dividebylimbcount="false"/>
+          <Affliction identifier="stun" strength="5" />
+        </Explosion>
+        <ParticleEmitter particle="singularityshockwave" particleamount="5" anglemin="0" anglemax="0" />
+        <sound file="Content/Items/Weapons/ExplosionLarge1.ogg" range="2000" />
+        <sound file="Content/Items/Weapons/ExplosionDebris1.ogg" range="2000" />
+      </StatusEffect>
+    </SingularityComponent>
+    
+    <PositionalDistortionComponent distortamount="-0.56" radius="270" />   
+    
+    <LightComponent range="2048.0" lightcolor="255,200,15,255" IsOn="true" castshadows="true" allowingameediting="false" flicker="1.0" flickerspeed="5">
+      <IsActiveConditional iscontained="false" targetitemcomponent="SingularityComponent" />
+      <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorBlackHoleEscapedLoop.ogg" type="OnActive" range="3000.0" volume="1" 
+             volumeproperty="NormalizedStrength" volumemultiplier="5" TargetItemComponent="SingularityComponent" loop="true" />
+      <LightTexture texture="Content/Lights/pointlight_rays.png" origin="0.5, 0.5" size="1.0,1.0" />      
+    </LightComponent>
+    
+    <TriggerComponent triggeredby="Human, Item" force="45" radius="600">
+      <IsActiveConditional iscontained="false" targetitemcomponent="SingularityComponent" />
+      <Attack onlyhumans="true" severlimbsprobability="0.2">
+        <Affliction identifier="radiationsickness" strength="1" />
+      </Attack>
+    </TriggerComponent>
+
+    <!--Heavily damage entities close to the center-->
+    <TriggerComponent triggeredby="Human, Item" force="150" radius="200">
+      <IsActiveConditional iscontained="false" targetitemcomponent="SingularityComponent" />
+      <sound file="Content/Items/Weapons/GRAVITYSHELLS_damageLoop.ogg" type="OnActive" range="1000.0" volumeproperty="NormalizedStrength" TargetItemComponent="SingularityComponent" loop="true" />
+      <Attack onlyhumans="true" severlimbsprobability="0.2">
+        <Affliction identifier="internaldamage" strength="30" />
+        <Affliction identifier="stun" strength="1" />
+      </Attack>
+      <StatusEffect targetidentifiers="human" target="UseTarget">
+        <Conditional IsDead="true" />
+        <RemoveCharacter />
+      </StatusEffect>
+    </TriggerComponent>
+    
+    <!-- heavier and longer-distance pull when the singularity is large enough -->
+    <TriggerComponent triggeredby="Human, Item" force="75" radius="1200" distancebasedforce="true">
+      <IsActiveConditional strength="gt 25" targetitemcomponent="SingularityComponent" />      
+      <IsActiveConditional iscontained="false" targetitemcomponent="SingularityComponent" />      
+    </TriggerComponent>
+  </Item>
+
+  <Item name="" identifier="singularity_torpedo" nameidentifier="singularity" variantof="singularity">
+    <SingularityComponent MinWanderSpeed="50" MaxWanderSpeed="200" >
+      <StatusEffect type="OnActive" target="This" stackable="false" interval="0.2" comparison="And">
+        <Conditional strength="gt 10" targetitemcomponent="SingularityComponent" />
+        <Conditional iscontained="false" targetitemcomponent="SingularityComponent" />
+        <Explosion range="200.0" structuredamage="5" force="-20" camerashake="10.0" camerashakerange="150" itemdamage="20" showeffects="false">
+          <Affliction identifier="internaldamage" strength="0.5" />
+          <Affliction identifier="internaldamage" strength="1" MultiplyByMaxVitality="true" />
+          <Affliction identifier="stun" strength="0.1" />
+        </Explosion>
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" stackable="false" interval="0.2" comparison="And">
+        <Conditional strength="gt 40" targetitemcomponent="SingularityComponent" />
+        <Conditional iscontained="false" targetitemcomponent="SingularityComponent" />
+        <Explosion range="400.0" structuredamage="10" force="-50" camerashake="25.0" camerashakerange="300" itemdamage="40" severlimbsprobability="1.0" showeffects="false">
+          <Affliction identifier="internaldamage" strength="1" />
+          <Affliction identifier="internaldamage" strength="2" MultiplyByMaxVitality="true" />
+          <Affliction identifier="stun" strength="0.2" />
+        </Explosion>
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This" stackable="false" interval="0.2" comparison="And">
+        <Conditional strength="gt 60" targetitemcomponent="SingularityComponent" />
+        <Conditional iscontained="false" targetitemcomponent="SingularityComponent" />
+        <Explosion range="800.0" structuredamage="20" force="-100" camerashake="50.0" camerashakerange="600" itemdamage="60" severlimbsprobability="1.0" showeffects="false">
+          <Affliction identifier="internaldamage" strength="6" />
+          <Affliction identifier="internaldamage" strength="4" MultiplyByMaxVitality="true" />
+          <!-- Max health scaling makes it a threat not just to humans, but also other creatures -->
+          <Affliction identifier="stun" strength="0.4" />
+        </Explosion>
+      </StatusEffect>
+    </SingularityComponent>
+  </Item>
+
+</Items>

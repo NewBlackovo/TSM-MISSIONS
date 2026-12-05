@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<npcsets>
+
+  <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+  <!--                     Combat Mission Descendant  NPCs                        -->
+  <!-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -->
+
+  <npcset identifier="combatmissiondescendantnpcs">
+    <npc identifier="descendantcaptain" job="captain" moduleflags="none" behavior="Patrol" aimspeed="0.8" aimaccuracy="0.3">
+      <ItemSet commonness="1">
+        <Item identifier="idcard" equip="true" showpreview="false" />
+        <Item identifier="descendantcaptainscap" equip="true"/>
+        <Item identifier="captainsuniform1descendant" equip="true"/>
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="glooplobber" equip="false">
+          <Item identifier="gloopcontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="captainspipe" equip="false" />
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantcaptainlord" job="captain" moduleflags="none" behavior="Patrol" healthmultiplier="1.2" aimspeed="0.8" aimaccuracy="0.7">
+      <ItemSet commonness="2">
+        <Item identifier="idcard" equip="true" showpreview="false" />
+        <Item identifier="descendantcaptainscap" equip="true"/>
+        <Item identifier="captainsuniform1descendant" equip="true"/>
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="gloopshotgun" equip="false">
+          <Item identifier="gloopcontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="captainspipe" equip="false" />
+      </ItemSet>
+      <ItemSet commonness="1">
+        <Item identifier="idcard" equip="true" showpreview="false" />
+        <Item identifier="descendantcaptainscap" equip="true"/>
+        <Item identifier="captainsuniform1descendant" equip="true"/>
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="kineticcarbine">
+          <Item identifier="kineticcarbineammocontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="kineticcarbineammocontainer" amount="2" />
+        <Item identifier="captainspipe" equip="false" />
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantsecurityrecruit" job="securityofficer" spawnpointtags="security" behavior="Patrol" aimspeed="0.8" aimaccuracy="0.4">
+      <ItemSet commonness="1">
+        <Item identifier="securityuniform1descendant" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="glooplobber" equip="false">
+          <Item identifier="gloopcontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="armbladeprosthetic" equip="true" />
+        <Item identifier="descendantsecurityhelmet" equip="true"/>
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+      </ItemSet>
+      <ItemSet commonness="0.5">
+        <Item identifier="securityuniform1descendant" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="glooplobber" equip="false">
+          <Item identifier="gloopcontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="suspensiongrenade" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantsecuritygunner" job="securityofficer" spawnpointtags="security" behavior="Patrol" aimspeed="0.8" aimaccuracy="0.6">
+      <ItemSet>
+        <Item identifier="securityuniform1descendant" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="glooplobber" equip="false">
+          <Item identifier="gloopcontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="armbladeprosthetic" equip="true" />
+        <Item identifier="suspensiongrenade" />
+        <Item identifier="descendantsecurityhelmet" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantsecuritybrute" job="securityofficer" spawnpointtags="security" behavior="Patrol" healthmultiplier="1.1" aimspeed="0.9" aimaccuracy="0.7">
+      <ItemSet commonness="1">
+        <Item identifier="securityuniform1descendant" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="gloopshotgun" equip="false">
+          <Item identifier="gloopcontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="armbladeprosthetic" equip="true" />
+        <Item identifier="suspensiongrenade" amount="2" />
+        <Item identifier="bodyarmordescendant" equip="true"/>
+        <Item identifier="descendantsecurityhelmet" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+      </ItemSet>
+      <ItemSet commonness="0.5">
+        <Item identifier="securityuniform2descendant" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="gloopshotgun" equip="false">
+          <Item identifier="gloopcontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="armbladeprosthetic" equip="true" />
+        <Item identifier="bodyarmordescendant" equip="true"/>
+        <Item identifier="descendantsecurityhelmet2" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantsecurityelite" job="securityofficer" spawnpointtags="security" behavior="Patrol" healthmultiplier="1.1" aimspeed="1.0" aimaccuracy="0.8">
+      <ItemSet commonness="1">
+        <Item identifier="securityuniform2descendant" equip="true" />
+        <Item identifier="descendantsecurityhelmet" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="kineticcarbine">
+          <Item identifier="kineticcarbineammocontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="kineticcarbineammocontainer" amount="4" />
+        <Item identifier="armbladeprosthetic" equip="true" />
+        <Item identifier="bodyarmordescendant" equip="true"/>
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+      </ItemSet>
+      <ItemSet commonness="0.3">
+        <Item identifier="securityuniform2descendant" equip="true" />
+        <Item identifier="descendantsecurityhelmet2" equip="true" />
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="chaosbazooka">
+          <Item identifier="chaosbazookacell" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="armbladeprosthetic" equip="true" />
+        <Item identifier="bodyarmordescendant" equip="true"/>
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantengineerrecruit" job="engineer" commonness="1" behavior="Patrol" aimspeed="0.5" aimaccuracy="0.3">
+      <ItemSet>
+        <Item identifier="engineerjumpsuit1descendant" equip="true" />
+        <Item identifier="descendantengineerhardhat" equip="true"/>
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="wrench" equip="true" />
+        <Item identifier="screwdriver" equip="true" />
+        <Item identifier="crowbar" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+        <Item identifier="weldingtool">
+          <Item identifier="weldingfueltank" infinite="true" />
+        </Item>
+        <Item identifier="fuelrod" infinite="true"/>
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantengineerveteran" job="engineer" behavior="Patrol" aimspeed="0.8" aimaccuracy="0.6">
+      <ItemSet>
+        <Item identifier="engineerjumpsuit1descendant" equip="true" />
+        <Item identifier="descendantengineerhardhat" equip="true"/>
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="utilityarmprosthetic" equip="true" />
+        <Item identifier="crowbar" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+        <Item identifier="weldingtool">
+          <Item identifier="weldingfueltank" infinite="true" />
+        </Item>
+        <Item identifier="fuelrod" infinite="true"/>
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantmechanicrecruit" job="mechanic" aimspeed="0.5" aimaccuracy="0.3">
+      <ItemSet>
+        <Item identifier="mechanicjumpsuit1descendant" equip="true" />
+        <Item identifier="descendantmechanicshelmet" equip="true"/>
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="wrench" equip="true" />
+        <Item identifier="screwdriver" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+        <Item identifier="weldingtool">
+          <Item identifier="weldingfueltank" infinite="true" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantmechanicveteran" job="mechanic" aimspeed="0.8" aimaccuracy="0.6">
+      <ItemSet>
+        <Item identifier="mechanicjumpsuit1descendant" equip="true" />
+        <Item identifier="descendantmechanicshelmet" equip="true"/>
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="utilityarmprosthetic" equip="true" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+        <Item identifier="weldingtool">
+          <Item identifier="weldingfueltank" infinite="true" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantmedicaldoctorrecruit" job="medicaldoctor" aimspeed="0.5" aimaccuracy="0.3">
+      <ItemSet>
+        <Item identifier="doctorsuniform1descendant" equip="true" />
+        <Item identifier="descendantmediccap" equip="true"/>
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="antibleeding1" amount="4" />
+        <Item identifier="antibloodloss1" amount="4" />
+        <Item identifier="antidama1" amount="4" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+      </ItemSet>
+    </npc>
+    <npc identifier="descendantmedicaldoctorveteran" job="medicaldoctor" aimspeed="0.8" aimaccuracy="0.6">
+      <ItemSet>
+        <Item identifier="doctorsuniform1descendant" equip="true" />
+        <Item identifier="descendantmediccap" equip="true"/>
+        <Item identifier="headset" equip="true" showpreview="false"/>
+        <Item identifier="idcard" equip="true" />
+        <Item identifier="glooplobber" equip="false">
+          <Item identifier="gloopcontainer" amount="1" infinite="true" />
+        </Item>
+        <Item identifier="antibleeding2" amount="4" />
+        <Item identifier="antibloodloss2" amount="4" />
+        <Item identifier="antidama2" amount="4" />
+        <Item identifier="divingmask">
+          <Item identifier="oxygentank" />
+        </Item>
+      </ItemSet>
+    </npc>
+  </npcset>
+  
+</npcsets>

@@ -1,0 +1,18 @@
+﻿<Cyborg_mincerWalk
+  FootAngles="8: 0,11: 0"
+  StepSize="0.1,0.3"
+  HeadPosition="3.4209619"
+  TorsoPosition="2.7861476"
+  StepLiftAmount="2"
+  StepLiftOffset="-0.2"
+  BackwardsMovementMultiplier="0.9"
+  ClimbSpeed="0.5"
+  ClimbFootMoveForce="11"
+  AnimationType="Walk"
+  MovementSpeed="0.7612973"
+  CycleSpeed="5.2078133"
+  HeadAngle="-47"
+  TorsoAngle="-9"
+  HeadTorque="30"
+  TorsoTorque="30"
+  FootTorque="5" />

@@ -1,0 +1,14 @@
+﻿<Ragdoll type="Ashacle" Texture="Content/BackgroundCreatures/BackgroundCreatures.png" SpritesheetOrientation="90" LimbScale="0.2" JointScale="0.2" ColliderHeightFromFloor="15" ImpactTolerance="20" CanWalk="False">
+  <collider Height="50" Width="50" Name="Main Collider" Radius="60" />
+  <limb Name="Head" ID="0" Type="Head" SpriteOrientation="270" Height="80" Width="50">
+    <deformablesprite subdivisions="3,3" SourceRect="589,162,70,139" Origin="0.38,0.5" Depth="0.01">
+      <spritedeformation multiplier="1.0" typename="bendjoint" Sync="-1" BlendMode="Add" Strength="1" MaxRotation="30" UseMovementSine="False" StopWhenHostIsDead="False" OnlyInWater="False" SineOffset="0" Resolution="3,3" />
+    </deformablesprite>
+  </limb>
+  <limb Type="Tail" Name="Tail" ID="1" SpriteOrientation="270" Height="120" Width="40">
+    <deformablesprite subdivisions="3,3" SourceRect="543,164,61,137" Origin="0.7150806,0.5" Depth="0.02">
+      <SpriteDeformation typename="inflate" type="inflate" amplitude="0.5" Frequency="2" Scale="0.5" Sync="-1" BlendMode="Add" Strength="0.5" MaxRotation="90" UseMovementSine="True" StopWhenHostIsDead="True" OnlyInWater="True" SineOffset="0.3" Resolution="3,3" />
+    </deformablesprite>
+  </limb>
+  <joint CanBeSevered="True" Name="Joint 0 - 1" Limb1="0" Limb2="1" Limb1Anchor="-22.7,-2.8" Limb2Anchor="15.1,-5.1" CanBeSeveredAlive="False" SeveranceProbabilityModifier="2" UpperLimit="10" LowerLimit="-10" />
+</Ragdoll>

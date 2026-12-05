@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <!-- UNIFORMS START -->
+  <Item name="" identifier="captainsuniform1descendant" aliases="captainsuniform" category="Equipment" subcategory="descendants" cargocontaineridentifier="metalcrate" tags="smallitem,clothing" scale="0.5" impactsoundtag="impact_soft">
+    <PreferredContainer primary="crewcab" />
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.1" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="150" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="1" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon name="Descendant Captain's Uniform 1 Icon" texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="64,0,64,64" origin="0.5,0.5" />
+    <Sprite name="Descendant Captain's Uniform 1" texture="%ModDir%/Content/Items/Jobgear/descendants_MiscJobGear.png" sheetelementsize="128,64" sheetindex="1,0" />
+    <Body width="100" height="50" density="15" friction="0.8" restitution="0.01" />
+    <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
+      <sprite name="Descendant Captain's Uniform 1 Torso" texture="CaptainDescendant1.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Right Hand" texture="CaptainDescendant1.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Left Hand" texture="CaptainDescendant1.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Right Lower Arm" texture="CaptainDescendant1.png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Left Lower Arm" texture="CaptainDescendant1.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Right Upper Arm" texture="CaptainDescendant1.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Left Upper Arm" texture="CaptainDescendant1.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Waist" texture="CaptainDescendant1.png" limb="Waist" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Right Thigh" texture="CaptainDescendant1.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Left Thigh" texture="CaptainDescendant1.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Right Leg" texture="CaptainDescendant1.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Left Leg" texture="CaptainDescendant1.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Left Shoe" texture="CaptainDescendant1.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Captain's Uniform 1 Right Shoe" texture="CaptainDescendant1.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations" damagemultiplier="0.95" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="bitewounds, blunttrauma" damagemultiplier="0.9" />
+    </Wearable>
+  </Item>
+  <!-- UNIFORMS END -->
+</Items>

@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <!-- Secondary Instance -->
+  <Item name="" identifier="alita" subcategory="descendants" scale="0.5" hideinmenus="true">
+    <Sprite name="alita_healthybody" texture="%ModDir%/Content/Items/Alita.png" depth="0.79" sourcerect="400,448,96,384" origin="0.5,0.5" />
+    <!-- Machine background -->
+    <DecorativeSprite name="alita_machinebackground" texture="%ModDir%/Content/Items/Alita.png" depth="0.81" sourcerect="0,0,448,416" origin="0.5,0.5" />
+    <!-- Lights -->
+    <LightComponent name="alita_machinebackgroundlight_healthy" range="120" lightcolor="0,70,255,120" pulsefrequency="0.5" pulseamount="0.4" powerconsumption="0" IsOn="true" alphablend="true" castshadows="false" allowingameediting="false" VulnerableToEMP="false">
+      <Sprite texture="%ModDir%/Content/Items/Alita.png" sourcerect="480,0,457,416" alpha="1.0" origin="0.5,0.5" />
+      <IsActiveConditional conditionpercentage="gt 0.0" />
+    </LightComponent>
+    <LightComponent name="alita_machinebackgroundlight_broken" UpdateWhenBroken="true" range="120" lightcolor="255,0,0,120" pulsefrequency="0.5" pulseamount="0.2" powerconsumption="0" IsOn="false" alphablend="true" castshadows="false" allowingameediting="false" VulnerableToEMP="false">
+      <Sprite texture="%ModDir%/Content/Items/Alita.png" sourcerect="480,0,457,416" alpha="1.0" origin="0.5,0.5" />
+      <IsActiveConditional conditionpercentage="lte 0.0" />
+    </LightComponent>
+    <!-- Rotating background -->
+    <DecorativeSprite name="alita_rotatingbackground" texture="%ModDir%/Content/Items/Alita.png" depth="0.82" sourcerect="0,448,384,384" origin="0.5,0.5" rotationspeed="100">
+      <AnimationConditional conditionpercentage="gt 0.0" /> 
+    </DecorativeSprite>
+    <!-- 1st Shields -->
+    <DecorativeSprite name="alita_shield1_left" texture="%ModDir%/Content/Items/Alita.png" sourcerect="720,448,64,128" depth="0.76" origin="1.35,1.1" offset="0,5" offsetanim="Sine" offsetanimspeed="0.5">
+      <IsActiveConditional conditionpercentage="gt 0.0" />
+    </DecorativeSprite>
+    <DecorativeSprite name="alita_shield1_right" texture="%ModDir%/Content/Items/Alita.png" sourcerect="720,448,64,128" depth="0.76" origin="-0.35,1.1"  offset="0,5" offsetanim="Sine" offsetanimspeed="0.5" FlipHorizontally="true">
+      <IsActiveConditional conditionpercentage="gt 0.0" />
+    </DecorativeSprite>
+    <!-- 2nd Shields -->
+    <DecorativeSprite name="alita_shield2_left" texture="%ModDir%/Content/Items/Alita.png" sourcerect="720,592,48,176" depth="0.75" origin="1.5,0.6" offset="0,12" offsetanim="Sine" offsetanimspeed="0.5">
+      <IsActiveConditional conditionpercentage="gt 0.0" />
+    </DecorativeSprite>
+    <DecorativeSprite name="alita_shield2_right" texture="%ModDir%/Content/Items/Alita.png" sourcerect="720,592,48,176" depth="0.75" origin="-0.5,0.6" offset="0,12" offsetanim="Sine" offsetanimspeed="0.5" FlipHorizontally="true">
+      <IsActiveConditional conditionpercentage="gt 0.0" />
+    </DecorativeSprite>
+    <!-- 3rd Shields -->
+    <DecorativeSprite name="alita_shield3_left" texture="%ModDir%/Content/Items/Alita.png" sourcerect="800,512,48,208" depth="0.74" origin="1.2,0.2" offset="0,13" offsetanim="Sine" offsetanimspeed="0.5">
+      <IsActiveConditional conditionpercentage="gt 0.0" />
+    </DecorativeSprite>
+    <DecorativeSprite name="alita_shield3_right" texture="%ModDir%/Content/Items/Alita.png" sourcerect="800,512,48,208" depth="0.74" origin="-0.2,0.2" offset="0,13" offsetanim="Sine" offsetanimspeed="0.5" FlipHorizontally="true">
+      <IsActiveConditional conditionpercentage="gt 0.0" />
+    </DecorativeSprite>
+    <!-- Repair shields -->
+    <DecorativeSprite name="alita_repairshield_left" texture="%ModDir%/Content/Items/Alita.png" sourcerect="624,448,80,192" depth="0.8" origin="1.18,0.56" offset="0,10" offsetanim="Sine" offsetanimspeed="0.5">
+      <IsActiveConditional conditionpercentage="lte 0.0" />
+    </DecorativeSprite>
+    <DecorativeSprite name="alita_repairshield_right" texture="%ModDir%/Content/Items/Alita.png" sourcerect="624,448,80,192" depth="0.8" origin="-0.15,0.56" offset="0,10" offsetanim="Sine" offsetanimspeed="0.5" FlipHorizontally="true">
+      <IsActiveConditional conditionpercentage="lte 0.0" />
+    </DecorativeSprite>
+  </Item>
+
+  <!-- Primary Instance -->
+  <Item name="" identifier="alita_primaryinstance" variantof="alita" nameidentifier="alita" descriptionidentifier="alita_primaryinstance" subcategory="descendants" scale="0.5" hideinmenus="true">
+    <Sprite name="alita_primaryinstancebody" texture="%ModDir%/Content/Items/Alita.png" depth="0.79" sourcerect="512,448,96,384" origin="0.5,0.5" />
+  </Item>
+</Items>

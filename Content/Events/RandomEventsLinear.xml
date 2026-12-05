@@ -1,0 +1,38 @@
+﻿<Randomevents>
+  <EventSet identifier="Difficulty level 5 - DLC" additive="true" selectalways="true" minleveldifficulty="40" maxleveldifficulty="50" chooserandom="true" allowatstart="true" campaign="false">
+    <!-- chance of a 1-2 of pentaliths in 40-50 difficulty-->
+    <EventSet identifier="pentaliths" mindistancetraveled="0.15" minmissiontime="120" minintensity="0.0" maxintensity="0.45" allowatstart="false">
+      <MonsterEvent characterfile="Pentalith" probability="0.2" minamount="3" maxamount="5" scatter="2000" spawntype="mainpath,sidepath" />
+    </EventSet>
+    <EventSet identifier="mudraptor_cyborg" mindistancetraveled="0.15" minmissiontime="120" minintensity="0.0" maxintensity="0.45" allowatstart="false">
+      <MonsterEvent characterfile="Mudraptor_cyborg" probability="0.2" minamount="3" maxamount="4" spawntype="mainpath,sidepath" />
+    </EventSet>
+  </EventSet>
+
+  <EventSet identifier="Difficulty level 6 - DLC" additive="true" selectalways="true" minleveldifficulty="50" maxleveldifficulty="65" chooserandom="false" allowatstart="true" campaign="false">
+    <!-- chance of a 2-5 of pentaliths, twice per level in the great sea difficulty range -->
+    <EventSet identifier="pentaliths" mindistancetraveled="0.15" minmissiontime="120" minintensity="0.0" maxintensity="0.7" allowatstart="false">
+      <MonsterEvent characterfile="Pentalith" probability="0.4" minamount="6" maxamount="9" scatter="6000" spawntype="mainpath,sidepath" />
+    </EventSet>
+    <EventSet identifier="pentaliths" mindistancetraveled="0.7" minmissiontime="360" minintensity="0.0" maxintensity="0.7" allowatstart="false">
+      <MonsterEvent characterfile="Pentalith" probability="0.4" minamount="6" maxamount="9" scatter="6000" spawntype="mainpath,sidepath" />
+    </EventSet>
+    <EventSet identifier="mudraptor_cyborg" mindistancetraveled="0.5" minmissiontime="200" minintensity="0.0" maxintensity="0.45" allowatstart="false">
+      <MonsterEvent characterfile="Mudraptor_cyborg" probability="0.2" minamount="4" maxamount="7" spawntype="mainpath,sidepath" />
+    </EventSet>
+  </EventSet>
+
+  <EventSet identifier="Difficulty level 7 - DLC" additive="true" selectalways="true" minleveldifficulty="65" chooserandom="false" allowatstart="true" campaign="false">
+    <!-- chance of a 1-2 of pentaliths in wastes difficulty range -->
+    <EventSet identifier="pentaliths" mindistancetraveled="0.15" minmissiontime="120" minintensity="0.0" maxintensity="0.8" allowatstart="false">
+      <MonsterEvent characterfile="Pentalith" probability="0.3" minamount="8" maxamount="12" scatter="8000" spawntype="mainpath,sidepath" />
+    </EventSet>
+    <!-- higher chances of mudraptor_cyborg -->
+    <EventSet identifier="mudraptor_cyborg" mindistancetraveled="0.15" minmissiontime="120" minintensity="0.0" maxintensity="0.45" allowatstart="false">
+      <MonsterEvent characterfile="Mudraptor_cyborg" probability="0.3" minamount="6" maxamount="8" spawntype="mainpath,sidepath" />
+    </EventSet>
+    <EventSet identifier="mudraptor_cyborg" mindistancetraveled="0.7" minmissiontime="360" minintensity="0.0" maxintensity="0.45" allowatstart="false">
+      <MonsterEvent characterfile="Mudraptor_cyborg" probability="0.3" minamount="6" maxamount="8" spawntype="mainpath,sidepath" />
+    </EventSet>
+  </EventSet>
+</Randomevents>

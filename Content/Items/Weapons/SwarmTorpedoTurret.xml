@@ -1,0 +1,419 @@
+﻿<Items>
+  <Item identifier="swarmlauncher" category="Machine,Weapon" subcategory="subweapons" tags="turret,smallturret" linkable="true" allowedlinks="swarmlauncherloader,turretcover" scale="0.5" focusonselected="true" offsetonselected="750">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" sourcerect="0,13,224,240" depth="0.01" canflipy="false"/>
+    <MinimapIcon texture="Content/UI/CommandUIAtlas.png" sourcerect="768,0,128,128"/>
+    <SwappableItem price="6000" replacementonuninstall="turrethardpoint" origin="112,240" swapidentifier="basicturret" requiredfactions="descendants,none">
+      <SchematicSprite texture="%ModDir%/Content/UI/DescendantsWeaponUI.png" sourcerect="512,0,256,389" />
+      <SwapConnectedItem tag="periscope" swapto="periscope"/>
+      <SwapConnectedItem tag="turretammosource" swapto="swarmlauncherloader"/>
+    </SwappableItem>
+    <HideLinkedEntity tag="turretcover"/>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="7,810,109,65"/>
+    <StaticBody width="80" radius="80"/>
+    <Turret launchimpulse="3.5" reload="0.3" canbeselected="false" characterusable="false" linkable="true" barrelpos="48,25" firingoffset="0,-77" rotationlimits="180,360" fixedfiringpos="177,40" powerconsumption="5000" showchargeindicator="true" showprojectileindicator="true" recoildistance="50" springstiffnesslowskill="5" springstiffnesshighskill="50" springdampinglowskill="5" springdampinghighskill="20" rotationspeedlowskill="8" rotationspeedhighskill="18" maxangleoffset="10"
+            MaxActiveProjectiles="10"
+            AIMaxActiveProjectiles="3"
+            AIMinAimDistance="300"
+            AICurrentTargetPriorityMultiplier="10.0"
+            AIKeepAimingWhenProjectilesActive="true">
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoShot1.ogg" range="10000" type="OnUse"/>
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoShot2.ogg" range="10000" type="OnUse"/>
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoShot3.ogg" range="10000" type="OnUse"/>
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoShot4.ogg" range="10000" type="OnUse"/>
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoShot5.ogg" range="10000" type="OnUse"/>
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoShot6.ogg" range="10000" type="OnUse"/>
+      <WeaponIndicator texture="Content/UI/WeaponUI.png" sourcerect="425,913,66,36" origin="0.24,0.472"/>
+      <RailSprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" depth="0.011" sourcerect="347,0,40,166" origin="0.52,0.5"/>
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,0,256,256"/>
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,0,256,256"/>
+      <MoveSound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmGunMotorLoop.ogg" volume="0.3"/>
+      <StartMoveSound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmGunMotorStart.ogg" volume="0.3"/>
+      <EndMoveSound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmGunMotorEnd.ogg" volume="0.3"/>
+      <RequiredSkill identifier="weapons" level="50"/>
+      <LineDrawer blockedbycharacters="true" range="5000" width="16" color="1,0,0,0.5" StopAtCursor="true" HideWhenNotUsed="true">
+        <LineSprite texture="%ModDir%/Content/Lights/laser.png" sourcerect="0,0,16,16"/>
+        <HitSprite texture="%ModDir%/Content/Lights/laserHit.png" sourcerect="0,0,100,100"/>
+        <NotTargetedSound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmLaserNotTargetedLoop.ogg" volume="0.1" />
+        <TargetedSound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmLaserTargetedLoop.ogg" volume="0.3" />
+      </LineDrawer>
+      <LightComponent LightColor="1.0,0.8,0.8,1.0" Flicker="0.0" range="2000" directional="true" IsOn="true" drawbehindsubs="true" ignorecontinuoustoggle="true" InheritParentIsActive="false">
+        <LightTexture texture="Content/Lights/lightcone.png" origin="0.0,0.5" size="0.1,0.8" />
+      </LightComponent>
+      <ParticleEmitter particle="muzzleflashcoilgun" particleamount="1" velocitymin="50" velocitymax="100"/>
+      <ParticleEmitter particle="swirlysmoke" particleamount="10" velocitymin="0" velocitymax="0" scalemin="2" scalemax="3" distancemin="-10" distancemax="10" />
+      <StatusEffect type="OnUse" target="This">
+        <Explosion range="1000" structuredamage="0" force="0.01" camerashake="5" flames="false" smoke="false" sparks="false" underwaterbubble="false"/>
+      </StatusEffect>
+    </Turret>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel"/>
+      <RequiredItem items="screwdriver" type="Equipped"/>
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="position_in" displayname="connection.turretaimingin" />
+      <input name="trigger_in" displayname="connection.turrettriggerin" />
+      <input name="toggle_light" displayname="connection.togglelight"/>
+      <input name="set_light" displayname="connection.setlight" />
+      <input name="set_auto_operate" displayname="connection.setautooperate" />
+      <input name="toggle_auto_operate" displayname="connection.toggleautooperate" />
+    </ConnectionPanel>
+    <SkillRequirementHint identifier="weapons" level="50"/>
+    <AITarget maxsightrange="3000" maxsoundrange="8000" fadeouttime="5"/>
+  </Item>
+  <Item identifier="swarmlauncherloader" category="Machine,Weapon" subcategory="subweapons" tags="turretammosource,swarmlauncherammosource" linkable="true" allowedlinks="swarmlauncher" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2">
+    <SwappableItem canbebought="false" origin="82,352" spawnwithid="swarmtorpedoammobox_explosive"/>
+    <UpgradePreviewSprite texture="Content/UI/WeaponUI.png" sourcerect="208,968,32,46"/>
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" depth="0.78" sourcerect="478,0,165,352"/>
+    <BrokenSprite texture="Content/Items/Weapons/Loaders.png"  sourcerect="163,563,153,351" offset="6,3" depth="0.77" fadein="true" maxcondition="99"/>
+    <DecorativeSprite texture="Content/Items/Weapons/Loaders.png" depth="0.8" sourcerect="31,569,117,200" offset="0,-68"/>
+    <Repairable selectkey="Action" header="mechanicalrepairsheader" deteriorationspeed="10" mindeteriorationdelay="60" maxdeteriorationdelay="300" mindeteriorationcondition="0" repairthreshold="50" fixdurationhighskill="5" fixdurationlowskill="25" msg="ItemMsgRepairWrench" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="-0.1,0.27" style="ItemUI"/>
+      <RequiredSkill identifier="mechanical" level="55"/>
+      <RequiredItem items="wrench" type="Equipped"/>
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0" maxcondition="50"/>
+      <ParticleEmitter particle="smoke" particlespersecond="2" scalemin="1" scalemax="2.5" anglemax="360" velocitymin="-50" velocitymax="50" mincondition="15" maxcondition="50"/>
+      <ParticleEmitter particle="heavysmoke" particlespersecond="2" scalemin="1.0" scalemax="2.5" anglemax="360" distancemax="60" mincondition="0" maxcondition="15"/>
+      <StatusEffect type="InWater" target="This" condition="-0.25"/>
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" allowwhenbroken="true">
+        <Sound file="Content/Items/MechanicalRepairFail.ogg" range="1000"/>
+        <Affliction identifier="lacerations" strength="5"/>
+        <Affliction identifier="stun" strength="4"/>
+      </StatusEffect>
+    </Repairable>
+    <ItemContainer hideitems="false" drawinventory="true" capacity="1" maxstacksize="1" slotsperrow="6" itempos="82,-270" iteminterval="0,0" itemrotation="0" canbeselected="true" msg="ItemMsgInteractSelect" containedspritedepth="0.79">
+      <GuiFrame relativesize="0.18,0.23" anchor="Center" minsize="140,170" maxsize="280,280" style="ItemUI"/>
+      <Containable items="swarmlauncherammo"/>
+      <StatusEffect type="OnUse" target="Contained">
+        <Use/>
+      </StatusEffect>
+    </ItemContainer>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel"/>
+      <RequiredItem items="screwdriver" type="Equipped"/>
+      <Output name="condition_out" displayname="connection.conditionout"/>
+      <Output name="contained_conditions" displayname="connection.ammunitionout"/>
+    </ConnectionPanel>
+    <LightComponent lightcolor="219,0,36,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="1.685,-4.79" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 0"/>
+    </LightComponent>
+    <LightComponent lightcolor="255,170,1,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="1.135,-4.79" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 20"/>
+    </LightComponent>
+    <LightComponent lightcolor="246,210,2,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="0.585,-4.79" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 40"/>
+    </LightComponent>
+    <LightComponent lightcolor="252,230,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="0.035,-4.79" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 60"/>
+    </LightComponent>
+    <LightComponent lightcolor="185,214,0,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="-0.515,-4.79" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 80"/>
+    </LightComponent>
+    <LightComponent lightcolor="79,184,0,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="-1.065,-4.79" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gte 100"/>
+    </LightComponent>
+  </Item>
+  <Item identifier="swarmtorpedoammobox_explosive" category="Weapon" tags="ammobox,swarmlauncherammo" scale="0.5" impactsoundtag="impact_metal_heavy" health="90">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" sourcerect="352,176,96,80" depth="0.54"/>
+    <Body width="96" height="80" density="30"/>
+    <PreferredContainer primary="swarmlauncherloader" amount="1" mincondition="1"/>
+    <PreferredContainer primary="ammoboxcontainer" mincondition="1"/>
+    <PreferredContainer secondary="wreckammoboxcontainer" amount="1" spawnprobability="0.05" minleveldifficulty="50"/>
+    <Price baseprice="200" displaynonempty="true" requiredfaction="descendants">
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" minavailable="15"/>
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="aluminium"/>
+      <Item identifier="uex" mincondition="0.95"/>
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20">
+      <RequiredSkill identifier="weapons" level="25"/>
+      <RequiredItem identifier="aluminium"/>
+      <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15">
+      <RequiredSkill identifier="weapons" level="20"/>
+      <RequiredItem tag="ammobox" mincondition="0" maxcondition="0.1" usecondition="false" description="fabricationdescription.ammoboxrecycle" header="fabricationheader.ammoboxrecycle" defaultitem="swarmtorpedoammobox_explosive"/>
+      <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" />
+      <RequiredItem identifier="uex" />
+    </Fabricate>
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2"/>
+    </Holdable>
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" showconditionincontainedstateindicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet" SpawnWithId="swarmtorpedo_explosive" SpawnWithIdOnce="true">
+      <Containable items="swarmtorpedo_explosive"/>
+      <StatusEffect type="OnUse" target="This" condition="-1" disabledeltatime="true">
+        <RequiredItem items="swarmtorpedo_explosive" type="Contained"/>
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="swarmtorpedo_explosive" spawnposition="ThisInventory"/>
+        <Conditional condition="gt 0"/>
+      </StatusEffect>
+    </ItemContainer>
+  </Item>
+  <Item identifier="swarmtorpedo_explosive" category="Weapon" scale="0.5" sonarsize="2" hideinmenus="true" damagedbyexplosions="false" damagedbyprojectiles="true" health="10">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" sourcerect="239,32,82,16" depth="0.55"/>
+    <Body width="70" height="10" density="10.5"/>
+    <PropelledProjectile characterusable="false" damagedoors="true" spread="20" oscillationfrequency="1.0" maxspeed="10" IgnoreProjectilesOfSameTypeWhileActive="true" DeactivationTime="12.5">
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoMovementLoop.ogg" range="1500" type="OnActive" loop="true" volume="1"/>
+      <Attack structuredamage="20" targetforce="1" severlimbsprobability="0.25" penetration="0.1">
+        <Affliction identifier="explosiondamage" strength="15"/>
+        <Affliction identifier="bleeding" strength="2" />
+        <Affliction identifier="stun" strength="0.4" />
+      </Attack>
+      <StatusEffect type="OnUse" target="This" setvalue="true" oscillation="5" acceleration="1"/>
+      <!-- Start tracking 0.5 second after being fired -->
+      <StatusEffect type="OnUse" target="This" delay="0.5" setvalue="true" trackingspeed="300" oscillation="20" acceleration="12"/>
+      <!-- Stop tracking 12.5 seconds after being fired (12 seconds of tracking) -->
+      <StatusEffect type="OnUse" target="This" delay="12.5" setvalue="true" trackingspeed="0" oscillation="0" acceleration="0" ProjectileActive="false" Indestructible="true"/>
+      <StatusEffect type="OnActive" target="This">
+        <Conditional ProjectileActive="true" TargetItemComponent="PropelledProjectile"/>
+        <ParticleEmitter particle="ammotrailwater" copyentityangle="true" anglemin="-5" anglemax="5" particlespersecond="50" velocitymin="-10" velocitymax="-100" scalemin="0.5" scalemax="1"/>
+        <ParticleEmitter particle="TorpedoTrail" copyentityangle="true" anglemin="-5" anglemax="5" particlespersecond="50" velocitymin="0" velocitymax="0" scalemin="1" scalemax="1"/>      
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This" setvalue="true" condition="0" />
+      <StatusEffect type="OnBroken" target="This">
+        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="0.25" scalemax="0.5"/>
+        <Sound file="Content/Items/Weapons/ExplosionSmall1.ogg" range="3000"/>
+        <Sound file="Content/Items/Weapons/ExplosionSmall2.ogg" range="3000"/>
+        <Sound file="Content/Items/Weapons/ExplosionSmall3.ogg" range="3000"/>
+        <Explosion range="200.0" ballastfloradamage="50" structuredamage="10" levelwalldamage="50" itemdamage="250" force="10.0" severlimbsprobability="0.25" decal="explosion" decalsize="0.3">
+          <Affliction identifier="explosiondamage" strength="15" />
+          <Affliction identifier="stun" strength="0.2"/>
+        </Explosion>
+        <Remove/>
+      </StatusEffect>
+    </PropelledProjectile>
+  </Item>
+  <Item identifier="swarmtorpedoammobox_antiarmor" category="Weapon" tags="ammobox,swarmlauncherammo" scale="0.5" impactsoundtag="impact_metal_heavy" health="90">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" sourcerect="240,96,96,80" depth="0.54"/>
+    <Body width="96" height="80" density="30"/>
+    <PreferredContainer primary="swarmlauncherloader" mincondition="1"/>
+    <PreferredContainer primary="ammoboxcontainer" mincondition="1"/>
+    <PreferredContainer secondary="wreckammoboxcontainer" amount="1" spawnprobability="0.025" minleveldifficulty="50"/>
+    <Price baseprice="250" displaynonempty="true" requiredfaction="descendants">
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" minavailable="15"/>
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="aluminium"/>
+      <Item identifier="c4block" mincondition="0.95"/>
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="25"/>
+      <RequiredItem identifier="aluminium"/>
+      <RequiredItem identifier="copper"/>
+      <RequiredItem identifier="c4block" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="20"/>
+      <RequiredItem tag="ammobox" mincondition="0" maxcondition="0.1" usecondition="false" description="fabricationdescription.ammoboxrecycle" header="fabricationheader.ammoboxrecycle" defaultitem="swarmtorpedoammobox_antiarmor"/>
+      <RequiredItem identifier="copper"/>
+      <RequiredItem identifier="c4block" />
+    </Fabricate>
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2"/>
+    </Holdable>
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" showconditionincontainedstateindicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet" SpawnWithId="swarmtorpedo_antiarmor" SpawnWithIdOnce="true">
+      <Containable items="swarmtorpedo_antiarmor"/>
+      <StatusEffect type="OnUse" target="This" condition="-1" disabledeltatime="true">
+        <RequiredItem items="swarmtorpedo_antiarmor" type="Contained"/>
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="swarmtorpedo_antiarmor" spawnposition="ThisInventory"/>
+        <Conditional condition="gt 0"/>
+      </StatusEffect>
+    </ItemContainer>
+  </Item>
+  <Item identifier="swarmtorpedo_antiarmor" category="Weapon" scale="0.5" sonarsize="2" hideinmenus="true" damagedbyexplosions="false" damagedbyprojectiles="true" health="10">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" sourcerect="239,0,82,16" depth="0.55"/>
+    <Body width="70" height="10" density="10.5"/>
+    <PropelledProjectile characterusable="false" damagedoors="true" spread="20" oscillationfrequency="1.0" maxspeed="10" IgnoreProjectilesOfSameTypeWhileActive="true" DeactivationTime="12.5">
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoMovementLoop.ogg" range="1500" type="OnActive" loop="true" volume="1"/>
+      <Attack structuredamage="20" targetforce="1" severlimbsprobability="0.4" penetration="0.6">
+        <Affliction identifier="explosiondamage" strength="25"/>
+        <Affliction identifier="stun" strength="0.5"/>
+      </Attack>
+      <StatusEffect type="OnUse" target="This" setvalue="true" oscillation="5" acceleration="1"/>
+      <!-- Start tracking 0.5 second after being fired -->
+      <StatusEffect type="OnUse" target="This" delay="0.5" setvalue="true" trackingspeed="300" oscillation="20" acceleration="12"/>
+      <!-- Stop tracking 12.5 seconds after being fired (12 seconds of tracking) -->
+      <StatusEffect type="OnUse" target="This" delay="12.5" setvalue="true" trackingspeed="0" oscillation="0" acceleration="0" ProjectileActive="false" Indestructible="true"/>
+      <StatusEffect type="OnActive" target="This">
+        <Conditional ProjectileActive="true" TargetItemComponent="PropelledProjectile"/>
+        <ParticleEmitter particle="ammotrailwater" copyentityangle="true" anglemin="-5" anglemax="5" particlespersecond="50" velocitymin="-10" velocitymax="-100" scalemin="0.5" scalemax="1"/>
+        <ParticleEmitter particle="TorpedoTrailBright" copyentityangle="true" anglemin="-5" anglemax="5" particlespersecond="50" velocitymin="0" velocitymax="0" scalemin="1" scalemax="1"/>
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This" setvalue="true" condition="0" />
+      <StatusEffect type="OnBroken" target="This">
+        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="0.25" scalemax="0.5"/>
+        <Sound file="Content/Items/Weapons/ExplosionMedium1.ogg" range="3000"/>
+        <Sound file="Content/Items/Weapons/ExplosionMedium2.ogg" range="3000"/>
+        <Sound file="Content/Items/Weapons/ExplosionMedium3.ogg" range="3000"/>
+        <Explosion range="100.0" ballastfloradamage="50" structuredamage="50" levelwalldamage="50" severlimbsprobability="0.2" itemdamage="200" force="15.0" decal="explosion" decalsize="0.2">
+          <Affliction identifier="explosiondamage" strength="10" />
+          <Affliction identifier="stun" strength="0.2"/>
+        </Explosion>
+        <Remove/>
+      </StatusEffect>
+    </PropelledProjectile>
+  </Item>
+  <Item identifier="swarmtorpedoammobox_incendiary" category="Weapon" tags="ammobox,swarmlauncherammo" scale="0.5" impactsoundtag="impact_metal_heavy" health="90">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" sourcerect="240,192,96,80" depth="0.54"/>
+    <Body width="96" height="80" density="30"/>
+    <PreferredContainer primary="swarmlauncherloader" mincondition="1"/>
+    <PreferredContainer primary="ammoboxcontainer" mincondition="1"/>
+    <PreferredContainer secondary="wreckammoboxcontainer" amount="1" spawnprobability="0.01" minleveldifficulty="50"/>
+    <Price baseprice="540" displaynonempty="true" requiredfaction="descendants">
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" minavailable="15"/>
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="aluminium"/>
+      <Item identifier="ic4block" mincondition="0.95"/>
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="25"/>
+      <RequiredItem identifier="aluminium"/>
+      <RequiredItem tag="advmunition_core" description="fabricationdescription.advmunition_core" />
+      <RequiredItem identifier="ic4block" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="20"/>
+      <RequiredItem tag="ammobox" mincondition="0" maxcondition="0.1" usecondition="false" description="fabricationdescription.ammoboxrecycle" header="fabricationheader.ammoboxrecycle" defaultitem="swarmtorpedoammobox_incendiary"/>
+      <RequiredItem tag="advmunition_core" description="fabricationdescription.advmunition_core" />
+      <RequiredItem identifier="ic4block" />
+    </Fabricate>
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2"/>
+    </Holdable>
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" showconditionincontainedstateindicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet" SpawnWithId="swarmtorpedo_incendiary" SpawnWithIdOnce="true">
+      <Containable items="swarmtorpedo_incendiary"/>
+      <StatusEffect type="OnUse" target="This" condition="-1" disabledeltatime="true">
+        <RequiredItem items="swarmtorpedo_incendiary" type="Contained"/>
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="swarmtorpedo_incendiary" spawnposition="ThisInventory"/>
+        <Conditional condition="gt 0"/>
+      </StatusEffect>
+    </ItemContainer>
+  </Item>
+  <Item identifier="swarmtorpedo_incendiary" category="Weapon" scale="0.5" sonarsize="2" hideinmenus="true" damagedbyexplosions="false" damagedbyprojectiles="true" health="10">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" sourcerect="239,64,82,16" depth="0.55"/>
+    <Body width="70" height="10" density="10.5"/>
+    <PropelledProjectile characterusable="false" damagedoors="true" spread="20" oscillationfrequency="1.0" maxspeed="10" IgnoreProjectilesOfSameTypeWhileActive="true" 
+                         DeactivationTime="12.5">
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoMovementLoop.ogg" range="1500" type="OnActive" loop="true" volume="1"/>
+      <Attack structuredamage="20" targetforce="1" penetration="0.5">
+        <Affliction identifier="burn" strength="15"/>
+        <Affliction identifier="explosiondamage" strength="10"/>
+        <Affliction identifier="stun" strength="1"/>
+      </Attack>
+      <StatusEffect type="OnUse" target="This" setvalue="true" oscillation="5" acceleration="1"/>
+      <!-- Start tracking 0.5 second after being fired -->
+      <StatusEffect type="OnUse" target="This" delay="0.5" setvalue="true" trackingspeed="300" oscillation="20" acceleration="12"/>
+      <!-- Stop tracking 12.5 seconds after being fired (12 seconds of tracking) -->
+      <StatusEffect type="OnUse" target="This" delay="12.5" setvalue="true" trackingspeed="0" oscillation="0" acceleration="0" ProjectileActive="false" Indestructible="true"/>
+      <StatusEffect type="OnActive" target="This">
+        <Conditional ProjectileActive="true" TargetItemComponent="PropelledProjectile"/>
+        <ParticleEmitter particle="ammotrailwater" copyentityangle="true" anglemin="-5" anglemax="5" particlespersecond="50" velocitymin="-10" velocitymax="-100" scalemin="0.5" scalemax="1"/>
+        <ParticleEmitter particle="TorpedoTrailRed" copyentityangle="true" anglemin="-5" anglemax="5" particlespersecond="50" velocitymin="0" velocitymax="0" scalemin="1" scalemax="1"/>
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This" setvalue="true" condition="0" />
+      <StatusEffect type="OnBroken" target="This">
+        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="0.25" scalemax="0.5"/>
+        <Sound file="Content/Items/Weapons/ExplosionSmall1.ogg" range="3000"/>
+        <Sound file="Content/Items/Weapons/ExplosionSmall2.ogg" range="3000"/>
+        <Sound file="Content/Items/Weapons/ExplosionSmall3.ogg" range="3000"/>
+        <Explosion range="300.0"  structuredamage="20" levelwalldamage="100" ballastfloradamage="300" itemdamage="150" force="2.0" severlimbsprobability="0.1" decal="explosion" decalsize="0.5">
+          <Affliction identifier="burning" strength="15" dividebylimbcount="false" />
+          <Affliction identifier="burn" strength="40" />
+          <Affliction identifier="burn" strength="20" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="explosiondamage" strength="30" />
+          <Affliction identifier="explosiondamage" strength="15" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="1"/>
+        </Explosion>
+        <Remove/>
+        <Fire size="400" />
+      </StatusEffect>
+    </PropelledProjectile>
+  </Item>
+  
+  <Item identifier="swarmtorpedoammobox_advanced" category="Weapon" tags="ammobox,swarmlauncherammo" scale="0.5" impactsoundtag="impact_metal_heavy" health="90">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" sourcerect="353,273,96,79" depth="0.54"/>
+    <Body width="96" height="80" density="30"/>
+    <PreferredContainer primary="swarmlauncherloader" />
+    <PreferredContainer primary="ammoboxcontainer" />
+    <PreferredContainer secondary="wreckammoboxcontainer" amount="1" spawnprobability="0.01" minleveldifficulty="50"/>
+    <Deconstruct time="10">
+      <Item identifier="aluminium"/>
+      <Item identifier="uex" mincondition="0.95"/>
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="30" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="25"/>
+      <RequiredItem identifier="physicorium" />
+      <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" />
+      <RequiredItem identifier="uex" amount="2" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="20"/>
+      <RequiredItem tag="ammobox" mincondition="0" maxcondition="0.1" usecondition="false" description="fabricationdescription.ammoboxrecycle" header="fabricationheader.ammoboxrecycle" defaultitem="swarmtorpedoammobox_advanced"/>
+      <RequiredItem tag="munition_core" description="fabricationdescription.munition_core" />
+      <RequiredItem identifier="uex" amount="1" />
+      <RequiredItem identifier="physicorium" />
+    </Fabricate>
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2"/>
+    </Holdable>
+    <ItemContainer hideitems="true" capacity="1" drawinventory="false" canbeselected="false" canbecombined="true" showconditionincontainedstateindicator="true" removecontaineditemsondeconstruct="true" containedstateindicatorstyle="bullet" SpawnWithId="swarmtorpedo_advanced" SpawnWithIdOnce="true">
+      <Containable items="swarmtorpedo_advanced"/>
+      <StatusEffect type="OnUse" target="This" condition="-1" disabledeltatime="true">
+        <RequiredItem items="swarmtorpedo_advanced" type="Contained"/>
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true">
+        <SpawnItem identifiers="swarmtorpedo_advanced" spawnposition="ThisInventory"/>
+        <Conditional condition="gt 0"/>
+      </StatusEffect>
+    </ItemContainer>
+  </Item>
+  <Item identifier="swarmtorpedo_advanced" category="Weapon" scale="0.5" sonarsize="2" hideinmenus="true" damagedbyexplosions="false" damagedbyprojectiles="true" health="10">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" sourcerect="239,32,82,16" depth="0.55"/>
+    <Body width="70" height="10" density="10.5"/>
+    <PropelledProjectile characterusable="false" damagedoors="true" spread="20" oscillationfrequency="0" maxspeed="10" IgnoreProjectilesOfSameTypeWhileActive="true" DeactivationTime="12.5">
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoMovementLoop.ogg" range="1500" type="OnActive" loop="true" volume="1"/>
+      <Attack structuredamage="20" targetforce="1" severlimbsprobability="0.25" penetration="0.1">
+        <Affliction identifier="explosiondamage" strength="15"/>
+        <Affliction identifier="bleeding" strength="2" />
+        <Affliction identifier="stun" strength="0.4" />
+      </Attack>
+      <StatusEffect type="OnUse" target="This" setvalue="true" acceleration="1"/>
+      <!-- Start tracking 0.5 second after being fired -->
+      <StatusEffect type="OnUse" target="This" delay="0.5" setvalue="true" trackingspeed="2000" acceleration="50"/>
+      <!-- Stop tracking 12.5 seconds after being fired (12 seconds of tracking) -->
+      <StatusEffect type="OnUse" target="This" delay="12.5" setvalue="true" trackingspeed="0" acceleration="0" ProjectileActive="false" Indestructible="true"/>
+      <StatusEffect type="OnActive" target="This">
+        <Conditional ProjectileActive="true" TargetItemComponent="PropelledProjectile"/>
+        <ParticleEmitter particle="ammotrailwater" copyentityangle="true" anglemin="-5" anglemax="5" particlespersecond="50" velocitymin="-10" velocitymax="-100" scalemin="0.5" scalemax="1"/>
+        <ParticleEmitter particle="TorpedoTrailBright" copyentityangle="true" anglemin="-5" anglemax="5" particlespersecond="50" velocitymin="0" velocitymax="0" scalemin="1.5" scalemax="1.5"/>
+      </StatusEffect>
+      <StatusEffect type="OnImpact" target="This" setvalue="true" condition="0" />
+      <StatusEffect type="OnBroken" target="This">
+        <ParticleEmitter particle="shrapnel" copyentityangle="true" anglemin="0" anglemax="360" particleamount="10" velocitymin="100" velocitymax="2000" scalemin="0.25" scalemax="0.5"/>
+        <Sound file="Content/Items/Weapons/ExplosionSmall1.ogg" range="3000"/>
+        <Sound file="Content/Items/Weapons/ExplosionSmall2.ogg" range="3000"/>
+        <Sound file="Content/Items/Weapons/ExplosionSmall3.ogg" range="3000"/>
+        <Explosion range="200.0" ballastfloradamage="50" structuredamage="50" levelwalldamage="50" itemdamage="250" force="10.0" severlimbsprobability="0.25" decal="explosion" decalsize="0.3">
+          <Affliction identifier="explosiondamage" strength="30" />
+          <Affliction identifier="stun" strength="0.2"/>
+        </Explosion>
+        <Remove/>
+      </StatusEffect>
+    </PropelledProjectile>
+  </Item>  
+</Items>

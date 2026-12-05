@@ -1,0 +1,88 @@
+﻿<Character ForceSlowClimbing="False" Husk="False" Immunities="burn" SpeciesName="Cyborg_cooker" Group="cyborghuman" Humanoid="True" CanInteract="True" UseHumanAI="True" HumanAIIdleBehavior="Patrol" ForceOffensiveCombatBehavior="True" UseBossHealthBar="True" Noise="300" Visibility="300" BloodDecal="blackblood" BleedParticleAir="blackblooddrop" BleedParticleWater="blackwaterblood" SoundInterval="10">
+  <ragdolls folder="default" />
+  <animations folder="default" />
+  <damageemitter drawontop="True" Particle="blackgib" AngleMax="360" ScaleMin="0.1" ScaleMax="0.3" VelocityMin="50" VelocityMax="300" ParticleAmount="5" />
+  <bloodemitter Particle="blackblood" ParticleAmount="5" />
+  <bloodemitter Particle="blackwaterblood" ParticleAmount="1" />
+  <gibemitter Particle="blackgib" AngleMax="360" ScaleMin="0.3" ScaleMax="0.6" VelocityMin="200" VelocityMax="500" ParticleAmount="10" />
+  <health minvitality="0" Vitality="400" UseHealthWindow="True" BleedingReduction="10" BurnReduction="1" ConstantHealthRegeneration="0.1" PoisonVulnerability="0" AllowSeveringLegs="False" empvulnerability="0.6">
+    <MedUISilhouette texture="Content/UI/Health/MedUI_Silhouette.png" columns="8" rows="2" sourcerect="0,0,1008,748" />
+    <MedUIExtra texture="Content/UI/Health/MedUIExtra.png" columns="4" rows="4" sourcerect="0,0,1024,1024" />
+    <Limb name="Head">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="1,0,126,374" highlightarea="41,0,45,54" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="1,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="2.0" />
+    </Limb>
+    <Limb name="Torso">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="631,0,126,374" highlightarea="29,56,70,134" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="631,515,126,374" />
+      <VitalityMultiplier type="bleeding" multiplier="2.0" />
+    </Limb>
+    <Limb name="LeftArm">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="379,0,126,374" highlightarea="1,69,27,140" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="379,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="0.5" />
+    </Limb>
+    <Limb name="RightArm">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="127,0,126,374" highlightarea="100,69,27,140" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="127,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="0.5" />
+    </Limb>
+    <Limb name="LeftLeg">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="505,0,126,374" highlightarea="3,180,57,194" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="505,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="0.5" />
+    </Limb>
+    <Limb name="RightLeg">
+      <Sprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="253,0,126,374" highlightarea="68,180,57,194" />
+      <Highlightsprite texture="Content/UI/Health/MedUIAtlas.png" sourcerect="253,515,126,374" />
+      <VitalityMultiplier type="damage" multiplier="0.5" />
+    </Limb>
+  </health>
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_attack.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_attack_1.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_attack_2.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_attack_3.ogg" state="Attack" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_takeDamage.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_takeDamage_1.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_takeDamage_2.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_takeDamage_3.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_takeDamage_4.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_takeDamage_5.ogg" state="Damage" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_idle.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_idle_1.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_idle_2.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_idle_3.ogg" state="Idle" range="1500" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_death.ogg" state="Die" range="3000" volume="1" />
+  <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_death_1.ogg" state="Die" range="3000" volume="1" />
+  <ai CombatStrength="600" AggressionHurt="150" AggressionGreed="5" AttackWhenProvoked="True" AggressiveBoarding="True" RandomAttack="True" CanOpenDoors="True" StayInAbyss="True">
+    <target Tag="decoy" State="Attack" Priority="100" IgnoreIfNotInSameSub="True" />
+    <target Tag="provocative" State="Attack" Priority="100" IgnoreIfNotInSameSub="True" />
+    <target Tag="weapon" State="Attack" Priority="100" IgnoreIfNotInSameSub="True" />
+    <target Tag="nasonov" State="Attack" Priority="100" IgnoreInside="True" />
+    <target Tag="crawler" State="Attack" Priority="100" IgnoreIncapacitated="True" />
+    <target Tag="human" State="Attack" Priority="100" IgnoreIncapacitated="True" />
+    <target Tag="door" State="Attack" Priority="30" />
+    <target Tag="room" State="Attack" Priority="10" IgnoreInside="True" />
+    <target Tag="sonar" State="Attack" Priority="10" IgnoreInside="True" />
+    <target Tag="wall" State="Attack" Priority="5" />
+    <target Tag="turret" State="Attack" Priority="1" IgnoreInside="True" />
+    <target Tag="searchlight" State="Attack" Priority="1" IgnoreInside="True" />
+  </ai>
+  <inventory AccessibleByOwner="true" Slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface, RightHandProsthetic, LeftHandProsthetic, RightLegProsthetic, LeftLegProsthetic">
+    <Item equip="true" slot="RightHandProsthetic" Identifier="flamerarmprosthetic_crude" />
+    <Item equip="true" slot="LeftHandProsthetic" Identifier="armbladeprosthetic_crude" />
+    <Item equip="true" slot="Card" Identifier="idcard" />
+  </inventory>
+  <StatusEffect type="OnActive" target="This">
+    <sound file="Content/Items/Weapons/WEAPONS_chargeUp.ogg" range="500.0" volumeproperty="CurrentMovementSpeed" volume="0.05" loop="true" frequencymultiplier="0.4" />
+  </StatusEffect>
+  <StatusEffect type="OnActive" target="This" interval="120" RandomizeInitialInterval="true">
+    <Conditional IsIncapacitated="false" />
+    <ForceSay message="dialogcyborgenemy" EvenIfCantSpeak="true" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_idle.ogg" range="2000" volume="1" selectionmode="random" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_idle_1.ogg" range="2000" volume="1" selectionmode="random" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_idle_2.ogg" range="2000" volume="1" selectionmode="random" />
+    <sound file="%ModDir%/Content/Characters/Cyborg_cooker/CYBORGCOOKER_idle_3.ogg" range="2000" volume="1" selectionmode="random" />
+  </StatusEffect>
+</Character>

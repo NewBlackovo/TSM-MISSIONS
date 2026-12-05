@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <!-- ELECTRICAL-->
+  <Item name="" identifier="descendantjunctionbox" variantof="junctionbox" scale="0.5" category="Electrical,Machine" subcategory="descendants">
+    <Sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems.png" sourcerect="176,336,112,160" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems.png" sourcerect="288,336,112,160" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems.png" sourcerect="400,336,112,160" />
+	<PowerTransfer ZapSoundTag="zap_buzz" />
+    <LightComponent range="10.0" lightcolor="255,255,255,255" IsOn="true" castshadows="false" AllowInGameEditing="false" ZapSoundTag="zap_buzz">
+      <sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems.png" sourcerect="512,336,112,160" />
+    </LightComponent>
+    <LightComponent range="10.0" lightcolor="255,0,0,255" IsOn="false" castshadows="false" AllowInGameEditing="false" blinkfrequency="1.5" ZapSoundTag="zap_buzz">
+      <sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems.png" sourcerect="624,336,112,160" />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendantsupercapacitor" variantof="supercapacitor" scale="0.5" category="Electrical,Machine" subcategory="descendants">
+    <Sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="272,624,128,160" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="848,512,128,160" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="848,688,128,160" />
+    <PowerContainer capacity="30.0" charge="30.0" rechargespeed="1500.0" maxrechargespeed="3000.0" maxoutput="20000000.0" efficiency="0.1" exponentialrechargespeed="true" rechargeadjustspeed="0.1" rechargewarningindicatorlow="0.5" rechargewarningindicatorhigh="0.75" canbeselected="true" indicatorposition="35,8" indicatorsize="60,8" ishorizontal="true" />
+    <LightComponent ZapSoundTag="zap_buzz" lightcolor="241,32,11,0" powerconsumption="1" AllowInGameEditing="false">
+      <sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="272,800,128,160" />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendantbattery" variantof="battery" scale="0.5" category="Electrical,Machine" subcategory="descendants">
+    <Sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="0,624,144,160" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="992,512,144,160" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="992,688,144,160" />
+    <PowerContainer capacity="3000.0" charge="3000.0" rechargespeed="300.0" maxrechargespeed="600.0" maxoutput="3000.0" canbeselected="true" indicatorposition="82,35" indicatorsize="32,44" ishorizontal="false" />
+    <LightComponent ZapSoundTag="zap_buzz" AllowInGameEditing="false">
+      <sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="0,800,144,160" />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendantshuttlebattery" variantof="shuttlebattery" scale="0.5" category="Electrical,Machine" subcategory="descendants">
+    <Sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="160,624,96,144" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="912,0,96,144" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="1024,0,96,144" />
+    <PowerContainer capacity="4000.0" charge="2000.0" maxrechargespeed="500.0" maxoutput="3000.0" canbeselected="true" indicatorposition="24,41" indicatorsize="48,33" ishorizontal="true" />
+    <LightComponent ZapSoundTag="zap_buzz" AllowInGameEditing="false">
+      <sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="160,800,96,144" />
+      <IsActive Condition="gt 0.0" />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendantchargingdock" variantof="chargingdock" tags="chargingdock,batterycellrecharger,gloopcontainerrecharger"  scale="0.5" category="Electrical,Machine" subcategory="descendants">
+    <Sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="416,640,128,32" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="592,976,128,32" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="736,976,128,32" />
+    <ItemContainer capacity="3" maxstacksize="1" canbeselected="true" hideitems="false" itempos="25,10" iteminterval="22,0" itemrotation="0" uilabel="ChargingDock" containedspritedepth="0.81">
+      <GuiFrame relativesize="0.2,0.2" anchor="Center" style="ItemUI" />
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="2" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <!-- Rotation is set per Containable, so the subcontainer's items keep the default 0 -->
+      <Containable items="loadable" rotation="-90" />
+      <SlotIcon slotindex="3" texture="%ModDir%/Content/UI/DLCIconAtlas.png" sourcerect="141,452,38,56" origin="0.5,0.5" />
+      <!-- Separate slot for charging gloop containers -->
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="rechargeablegloop" hide="false" itempos="52,0" />
+      </SubContainer>
+    </ItemContainer>
+  </Item>
+
+  <!-- Device that converts excess plants into ethanol, to support the pre-nuclear reactor power loop -->
+  <Item name="" identifier="biofuelprocessor" tags="biofuelfabricator" category="Electrical,Machine" Scale="0.5" SpriteColor="255,255,255,255" description="" damagedbyexplosions="true" GrabWhenSelected="true">
+    <UpgradePreviewSprite texture="Content/UI/WeaponUI.png" sourcerect="64,961,32,22" origin="0.5,0.45" />
+    <Sprite texture="%ModDir%/Content/Items/BiofuelProcessor.png" sourcerect="0,0,160,224" depth="0.6" />
+    <BrokenSprite texture="%ModDir%/Content/Items/BiofuelProcessor.png" sourcerect="176,0,160,224" depth="0.59" maxcondition="80" fadein="true" />
+    <BrokenSprite texture="%ModDir%/Content/Items/BiofuelProcessor.png" sourcerect="352,0,160,224" depth="0.59" maxcondition="0" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/BiofuelProcessor.png" sourcerect="0,0,160,224" depth="0.585" offset="5,5" offsetanim="Noise" offsetanimspeed="5.0">
+      <AnimationConditional Voltage="gt 0.5" targetitemcomponent="Fabricator" />
+      <AnimationConditional IsActive="True" targetitemcomponent="Fabricator" />
+      <IsActiveConditional Condition="gt 0.0" />
+    </DecorativeSprite>
+    <LightComponent range="50.0" lightcolor="255,255,255,50" alphablend="true" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false" IsActiveConditionalComparison="And">
+      <sprite texture="%ModDir%/Content/Items/BiofuelProcessor.png" sourcerect="0,240,160,224" depth="0.1" origin="0.5,0.5" alpha="1.0" />
+      <IsActiveConditional Voltage="gt 0.5" targetitemcomponent="Fabricator" />
+      <IsActiveConditional IsActive="True" targetitemcomponent="Fabricator" />
+      <IsActiveConditional Condition="gt 0.0" />
+    </LightComponent>
+    <Fabricator canbeselected="true" powerconsumption="300" msg="ItemMsgInteractSelect" createbuttontext="biofuelprocessor.create" ShowSortByDropdown="false" ShowAvailableOnlyTickBox="false" ShowCategoryButtons="false">
+      <GuiFrame relativesize="0.4,0.5" style="ItemUI" anchor="Center" />
+      <sound file="%ModDir%/Content/Items/MACHINERY_biofuelProcessorLoop.ogg" type="OnActive" range="300.0" volume="0.5" volumeproperty="RelativeVoltage" loop="true"/>
+    </Fabricator>
+
+    <ItemContainer capacity="5" maxstacksize="16" canbeselected="true" hideitems="true" slotsperrow="5" uilabel="" hudpos="0.5,0.6">
+      <Containable items="biofuelprocessable" />
+    </ItemContainer>
+    <ItemContainer capacity="1" canbeselected="true" hideitems="true" slotsperrow="1" uilabel="" allowuioverlap="true">
+      <Containable items="ethanol" />
+    </ItemContainer>
+
+    <ConditionalResourceGeneratorComponent ShowOnInterfaceIdentifier="EthanolFuel">
+      <ResourceGenerator>
+        <Requirement resource="powergeneration" condition="gt 0" />
+        <!-- Only produce ethanol while this outpost has raw plants (or other biofuelprocessableitems, excluding seeds), consume those items. Normal recipe is 4 biofuelprocessable items -> 1 ethanol, but made it cheaper to actually make biofuelprocessor worthwhile and enable some Ethanol Power Generator economy -->
+        <Requirement resource="biofuelprocessableitems" condition="gte 4" />
+        <Requirement resource="food" condition="gt currentpopulation" /> <!-- Avoid converting when close to starvation -->
+        <Requirement resource="ethanol" condition="lte 10" /><!-- Avoid overproducing-->
+        <ProducedResource identifier="ethanol" amount="2" />
+        <ProducedResource identifier="biofuelprocessableitems" amount="-4" />
+      </ResourceGenerator>
+    </ConditionalResourceGeneratorComponent>
+
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredSkill identifier="electrical" level="55" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" stun="0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" probability="0.5" />
+        <Affliction identifier="electricshock" strength="60"/>
+        <Affliction identifier="burn" strength="5" />
+        <ParticleEmitter particle="ElectricShock" DistanceMin="10" DistanceMax="25" ParticleAmount="5" ScaleMin="0.1" ScaleMax="0.12" />
+      </StatusEffect>
+      <requireditem items="Screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin"/>
+      <output name="condition_out" displayname="connection.conditionout" />
+    </ConnectionPanel>
+    
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.125" mindeteriorationdelay="120" maxdeteriorationdelay="240" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <StatusEffect type="InWater" target="This" condition="-0.5" />
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="55" />
+      <RequiredItem items="screwdriver" type="Equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="MistSmoke" particlespersecond="60" anglemin="0" anglemax="360" distancemin="0" distancemax="25" velocitymin="0" velocitymax="20" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" probability="0.5" />
+        <Affliction identifier="electricshock" strength="60"/>
+        <Affliction identifier="burn" strength="5" />
+        <ParticleEmitter particle="ElectricShock" DistanceMin="10" DistanceMax="25" ParticleAmount="5" ScaleMin="0.1" ScaleMax="0.12" />
+      </StatusEffect>
+    </Repairable>
+  </Item>
+
+</Items>

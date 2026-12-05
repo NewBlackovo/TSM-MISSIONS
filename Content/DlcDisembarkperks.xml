@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<DisembarkPerks>
+  <Override>
+    <!-- Turrets overrides (mutuallyexclusiveperks updates= -->
+    <DisembarkPerk identifier="slotcoilgunturret" cost="1" sortcategory="Turrets" mutuallyexclusiveperks="slotchaingunturret,slotpulselaser,slotswarmlauncher,slotcuttinglaserturret">
+      <SubItemSwapPerk targetitem="turrethardpoint" replacementitem="coilgun"/>
+      <SpawnItemPerk identifier="coilgunammobox" MinAmount="3" PriorityContainerTag="coilgunammosource" />
+      <SpawnItemPerk identifier="coilgunharpoonbox" MinAmount="2"/>
+    </DisembarkPerk>
+
+    <DisembarkPerk identifier="slotchaingunturret" cost="2" sortcategory="Turrets" mutuallyexclusiveperks="slotcoilgunturret,slotpulselaser,slotswarmlauncher,slotcuttinglaserturret">
+      <SubItemSwapPerk targetitem="turrethardpoint" replacementitem="chaingun" />
+      <SpawnItemPerk identifier="chaingunammobox" MinAmount="3" PriorityContainerTag="chaingunammosource"/>
+    </DisembarkPerk>
+
+    <DisembarkPerk identifier="slotpulselaser" cost="2" sortcategory="Turrets" mutuallyexclusiveperks="slotcoilgunturret,slotchaingunturret,slotswarmlauncher,slotcuttinglaserturret">
+      <SubItemSwapPerk targetitem="turrethardpoint" replacementitem="pulselaser" />
+      <SpawnItemPerk identifier="pulselaserammobox" MinAmount="3" PriorityContainerTag="pulselaserammosource"/>
+    </DisembarkPerk>
+
+    <DisembarkPerk identifier="largeslotflakcannon" cost="3" sortcategory="Turrets" mutuallyexclusiveperks="largeslotdoublecoilgun,largeslotrailgun,largeslotthalescannon">
+      <SubItemSwapPerk targetitem="largeturrethardpoint" replacementitem="flakcannon" />
+      <SpawnItemPerk identifier="flakcannonammobox" MinAmount="3" PriorityContainerTag="flakcannonammosource"/>
+    </DisembarkPerk>
+
+    <DisembarkPerk identifier="largeslotdoublecoilgun" cost="3" sortcategory="Turrets" mutuallyexclusiveperks="largeslotflakcannon,largeslotrailgun,largeslotthalescannon">
+      <SubItemSwapPerk targetitem="largeturrethardpoint" replacementitem="doublecoilgun" />
+      <SpawnItemPerk identifier="coilgunammobox" MinAmount="4" PriorityContainerTag="coilgunammosource"/>
+      <SpawnItemPerk identifier="coilgunharpoonbox" MinAmount="2"/>
+    </DisembarkPerk>
+
+    <DisembarkPerk identifier="largeslotrailgun" cost="3" sortcategory="Turrets" mutuallyexclusiveperks="largeslotflakcannon,largeslotdoublecoilgun,largeslotthalescannon">
+      <SubItemSwapPerk targetitem="largeturrethardpoint" replacementitem="railgun" />
+      <SpawnItemPerk identifier="railgunshell" MinAmount="12" PriorityContainerTag="railgunammosource"/>
+      <SpawnItemPerk identifier="railgunharpoon" MinAmount="2"/>
+    </DisembarkPerk>
+  </Override>
+  
+  <!-- Turrets -->
+  <DisembarkPerk identifier="slotswarmlauncher" cost="1" sortcategory="Turrets" mutuallyexclusiveperks="slotcoilgunturret,slotchaingunturret,slotpulselaser,slotcuttinglaserturret">
+    <SubItemSwapPerk targetitem="turrethardpoint" replacementitem="swarmlauncher"/>
+    <SpawnItemPerk identifier="swarmtorpedoammobox_explosive" MinAmount="3" PriorityContainerTag="swarmlauncherammosource" />
+  </DisembarkPerk>
+
+  <DisembarkPerk identifier="slotcuttinglaserturret" cost="2" sortcategory="Turrets" mutuallyexclusiveperks="slotcoilgunturret,slotchaingunturret,slotpulselaser,slotswarmlauncher">
+    <SubItemSwapPerk targetitem="turrethardpoint" replacementitem="cuttinglaserturret" />
+    <SpawnItemPerk identifier="cuttinglaserammo_basic" MinAmount="3" PriorityContainerTag="cuttinglaserammosource"/>
+  </DisembarkPerk>
+
+  <DisembarkPerk identifier="largeslotthalescannon" cost="3" sortcategory="Turrets" mutuallyexclusiveperks="largeslotflakcannon,largeslotdoublecoilgun,largeslotrailgun">
+    <SubItemSwapPerk targetitem="largeturrethardpoint" replacementitem="thalescannon" />
+    <SpawnItemPerk identifier="thalescannonammobox" MinAmount="3" PriorityContainerTag="thalescannonammosource"/>
+  </DisembarkPerk>
+</DisembarkPerks>

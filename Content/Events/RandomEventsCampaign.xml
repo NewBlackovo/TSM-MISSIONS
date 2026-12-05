@@ -1,0 +1,76 @@
+﻿<Randomevents>
+  <!-- chance of a 1-2 of pentaliths in plateau-->
+  <EventSet identifier="Plateau_pentaliths_or_cyberraptors" biome="theaphoticplateau" chooserandom="true" allowatstart="true" campaign="true" additive="true" selectalways="true">
+    <EventSet identifier="pentaliths" mindistancetraveled="0.15" minmissiontime="120" minintensity="0.0" maxintensity="0.5" allowatstart="false">
+      <MonsterEvent characterfile="Pentalith" probability="0.2" minamount="3" maxamount="5" scatter="2000" spawntype="mainpath,sidepath" />
+    </EventSet>
+    <EventSet identifier="mudraptor_cyborg" mindistancetraveled="0.15" minmissiontime="120" minintensity="0.0" maxintensity="0.45" allowatstart="false">
+      <MonsterEvent characterfile="Mudraptor_cyborg" probability="0.1" minamount="3" maxamount="4" spawntype="mainpath,sidepath" />
+    </EventSet>
+  </EventSet>
+
+  <!-- chance of a some cyberraptors or pentaliths in the great sea -->
+  <EventSet identifier="GreatSea_pentaliths_cyberraptors" biome="thegreatsea" chooserandom="true" allowatstart="true" campaign="true" additive="true" selectalways="true">
+    <EventSet identifier="pentaliths" mindistancetraveled="0.15" minmissiontime="120" minintensity="0.0" maxintensity="0.7" allowatstart="false">
+      <MonsterEvent characterfile="Pentalith" probability="0.5" minamount="6" maxamount="9" scatter="6000" spawntype="mainpath,sidepath" />
+    </EventSet>
+    <EventSet identifier="mudraptor_cyborg" mindistancetraveled="0.2" minmissiontime="120" minintensity="0.0" maxintensity="0.45" allowatstart="false">
+      <MonsterEvent characterfile="Mudraptor_cyborg" probability="0.4" minamount="5" maxamount="6" spawntype="mainpath,sidepath" />
+    </EventSet>
+  </EventSet>  
+  
+  <!-- chance of more pentaliths at a later point in the great sea -->  
+  <EventSet identifier="GreatSea_pentaliths_2" biome="thegreatsea" chooserandom="false" allowatstart="true" campaign="true" additive="true" selectalways="true">
+    <EventSet identifier="pentaliths" mindistancetraveled="0.7" minmissiontime="360" minintensity="0.0" maxintensity="0.7" allowatstart="false">
+      <MonsterEvent characterfile="Pentalith" probability="0.5" minamount="6" maxamount="9" scatter="6000" spawntype="mainpath,sidepath" />
+    </EventSet>
+  </EventSet>
+
+  <!-- chance of a some cyberraptors or pentaliths in the wastes -->
+  <EventSet identifier="Wastes_pentaliths_cyberraptors" biome="hydrothermalwastes" chooserandom="true" allowatstart="true" campaign="true" additive="true" selectalways="true">
+    <EventSet identifier="pentaliths" mindistancetraveled="0.15" minmissiontime="120" minintensity="0.0" maxintensity="0.8" allowatstart="false">
+      <MonsterEvent characterfile="Pentalith" probability="0.5" minamount="1" maxamount="2" scatter="1000" spawntype="mainpath,sidepath" />
+    </EventSet>
+    <EventSet identifier="mudraptor_cyborg" mindistancetraveled="0.2" minmissiontime="120" minintensity="0.0" maxintensity="0.45" allowatstart="false">
+      <MonsterEvent characterfile="Mudraptor_cyborg" probability="0.5" minamount="6" maxamount="7" spawntype="mainpath,sidepath" />
+    </EventSet>
+  </EventSet>
+
+  <!-- chance of more pentaliths at a later point in the wastes -->
+  <EventSet identifier="Wastes_pentaliths_2" biome="hydrothermalwastes" chooserandom="false" allowatstart="true" campaign="true" additive="true" selectalways="true">
+    <EventSet identifier="pentaliths" mindistancetraveled="0.7" minmissiontime="360" minintensity="0.0" maxintensity="0.45" allowatstart="false">
+      <MonsterEvent characterfile="Pentalith" probability="0.5" minamount="8" maxamount="12" scatter="8000" spawntype="mainpath,sidepath" />
+    </EventSet>
+  </EventSet>
+  
+  <EventSet identifier="Submarinepests" minleveldifficulty="7.5" locationtype="outpost,research,mine,military,playeroutpost" chooserandom="false" allowatstart="true" campaign="true" additive="true" selectalways="true">
+    <EventSet identifier="scurrywags" mindistancetraveled="0.0" minmissiontime="0" allowatstart="true">
+      <ScriptedEvent identifier="scurrywags_airlock" probability="0.02">
+        <TagAction criteria="hullname:airlock" tag="airlock" submarinetype="Player" />
+        <SpawnAction speciesname="scurrywag" spawnlocation="MainSub" SpawnPointTag="airlock" amount="1" AllowInPlayerView="false" offset="20" />
+      </ScriptedEvent>
+      <ScriptedEvent identifier="scurrywags_ballast" probability="0.02">
+        <TagAction criteria="hullname:ballast" tag="ballast" submarinetype="Player" />
+        <SpawnAction speciesname="scurrywag" spawnlocation="MainSub" SpawnPointTag="ballast" amount="1" AllowInPlayerView="false" offset="20" />
+      </ScriptedEvent>
+      <ScriptedEvent identifier="scurrywags_ballast" probability="0.02">
+        <TagAction criteria="hullname:ballast" tag="ballast" submarinetype="Player" />
+        <SpawnAction speciesname="scurrywag" spawnlocation="MainSub" SpawnPointTag="ballast" amount="1" AllowInPlayerView="false" offset="20" />
+      </ScriptedEvent>
+    </EventSet>
+  </EventSet>
+
+  <!-- Extra ballast scurrywag chance when departing an abandoned outpost or city -->
+  <EventSet identifier="Submarinepests_city" locationtype="abandoned,city,uusi-turcu,newiapetus" chooserandom="false" allowatstart="true" campaign="true" additive="true" selectalways="true">
+    <EventSet identifier="scurrywags_city" mindistancetraveled="0.0" minmissiontime="0" allowatstart="true">
+      <ScriptedEvent identifier="scurrywags_ballast_city" probability="0.2">
+        <TagAction criteria="hullname:ballast" tag="ballast" submarinetype="Player" />
+        <SpawnAction speciesname="scurrywag" spawnlocation="MainSub" SpawnPointTag="ballast" amount="1" AllowInPlayerView="false" offset="20" />
+      </ScriptedEvent>
+      <ScriptedEvent identifier="scurrywags_ballast_city" probability="0.2">
+        <TagAction criteria="hullname:ballast" tag="ballast" submarinetype="Player" />
+        <SpawnAction speciesname="scurrywag" spawnlocation="MainSub" SpawnPointTag="ballast" amount="1" AllowInPlayerView="false" offset="20" />
+      </ScriptedEvent>
+    </EventSet>
+  </EventSet>
+</Randomevents>

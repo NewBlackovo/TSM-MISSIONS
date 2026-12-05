@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="flashlighteyes_blueprint" category="Misc" Tags="smallitem" UnlockedRecipeInToolTip="flashlighteyes" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="100" minavailable="1" maxavailable="1" sold="false">
+      <Price storeidentifier="merchantresearchdescendants" sold="true">
+        <Reputation faction="descendants" min="0"/>
+      </Price>
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <PreferredContainer primary="engcab" secondary="locker"/>
+    <PreferredContainer secondary="abandonedengcab,pirateengcab,wreckengcab" amount="1" mindifficulty="35" spawnprobability="0.02"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,640,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="2,1826,92,92" depth="0.6" origin="0.5,0.5" />
+    <Body radius="44" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" aimable="false" aimpos="40,-20" handle1="5,0" aimangle="260" swingamount="0,3" swingspeed="0.5" swingwhenaiming="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnSecondaryUse" target="This" Condition="-10" />
+      <StatusEffect type="OnSecondaryUse" target="This,Character" unlockrecipe="flashlighteyes" disabledeltatime="true">
+        <Conditional Condition="lte 0" />
+        <RemoveItem />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+  
+  <!-- Ammo blueprints -->
+  <Item name="" identifier="advancedcuttinglaserturretammo_blueprint" category="Misc" Tags="smallitem" UnlockedRecipeInToolTip="cuttinglaserammo_antiarmor;cuttinglaserammo_antibio" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="800" minavailable="1" maxavailable="1" sold="false">
+      <Price storeidentifier="merchantresearchdescendants" sold="true">
+        <Reputation faction="descendants" min="20"/>
+      </Price>
+    </Price>
+    <PreferredContainer primary="engcab" secondary="locker"/>
+    <PreferredContainer secondary="abandonedengcab,pirateengcab,wreckengcab" amount="1" mindifficulty="50" spawnprobability="0.01"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,640,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="2,1826,92,92" depth="0.6" origin="0.5,0.5" />
+    <Body radius="44" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" aimable="false" aimpos="40,-20" handle1="5,0" aimangle="260" swingamount="0,3" swingspeed="0.5" swingwhenaiming="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnSecondaryUse" target="This" Condition="-10" />
+      <StatusEffect type="OnSecondaryUse" target="This,Character" unlockrecipe="cuttinglaserammo_antiarmor,cuttinglaserammo_antibio" disabledeltatime="true">
+        <Conditional Condition="lte 0" />
+        <RemoveItem />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+
+  <Item name="" identifier="advancedswarmtorpedoturretammo_blueprint" category="Misc" Tags="smallitem" UnlockedRecipeInToolTip="swarmtorpedoammobox_antiarmor;swarmtorpedoammobox_incendiary" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="800" minavailable="1" maxavailable="1" sold="false">
+      <Price storeidentifier="merchantresearchdescendants" sold="true">
+        <Reputation faction="descendants" min="20"/>
+      </Price>
+    </Price>
+    <PreferredContainer primary="engcab" secondary="locker"/>
+    <PreferredContainer secondary="abandonedengcab,pirateengcab,wreckengcab" amount="1" mindifficulty="50" spawnprobability="0.01"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,640,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="2,1826,92,92" depth="0.6" origin="0.5,0.5" />
+    <Body radius="44" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" aimable="false" aimpos="40,-20" handle1="5,0" aimangle="260" swingamount="0,3" swingspeed="0.5" swingwhenaiming="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnSecondaryUse" target="This" Condition="-10" />
+      <StatusEffect type="OnSecondaryUse" target="This,Character" unlockrecipe="swarmtorpedoammobox_antiarmor,swarmtorpedoammobox_incendiary" disabledeltatime="true">
+        <Conditional Condition="lte 0" />
+        <RemoveItem />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+
+  <Item name="" identifier="advancedthalescannonturretammo_blueprint" category="Misc" Tags="smallitem" UnlockedRecipeInToolTip="thalescannonammoboxchaining;thalescannonammoboxpowerful;thalescannonammoboxionization" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="800" minavailable="1" maxavailable="1" sold="false">
+      <Price storeidentifier="merchantresearchdescendants" sold="true">
+        <Reputation faction="descendants" min="20"/>
+      </Price>
+    </Price>
+    <PreferredContainer primary="engcab" secondary="locker"/>
+    <PreferredContainer secondary="abandonedengcab,pirateengcab,wreckengcab" amount="1" mindifficulty="50" spawnprobability="0.01"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,640,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="2,1826,92,92" depth="0.6" origin="0.5,0.5" />
+    <Body radius="44" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" aimable="false" aimpos="40,-20" handle1="5,0" aimangle="260" swingamount="0,3" swingspeed="0.5" swingwhenaiming="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnSecondaryUse" target="This" Condition="-10" />
+      <StatusEffect type="OnSecondaryUse" target="This,Character" unlockrecipe="thalescannonammoboxchaining,thalescannonammoboxpowerful,thalescannonammoboxionization" disabledeltatime="true">
+        <Conditional Condition="lte 0" />
+        <RemoveItem />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+
+  <Item name="" identifier="advancedlargetorpedoammo_blueprint" category="Misc" Tags="smallitem" UnlockedRecipeInToolTip="torpedo_singularity;torpedo_hullbuster;torpedo_nuclear" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="800" minavailable="1" maxavailable="1" sold="false">
+      <Price storeidentifier="merchantresearchdescendants" sold="true">
+        <Reputation faction="descendants" min="20"/>
+      </Price>
+    </Price>
+    <PreferredContainer primary="engcab" secondary="locker"/>
+    <PreferredContainer secondary="abandonedengcab,pirateengcab,wreckengcab" amount="1" mindifficulty="50" spawnprobability="0.01"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,640,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="2,1826,92,92" depth="0.6" origin="0.5,0.5" />
+    <Body radius="44" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" aimable="false" aimpos="40,-20" handle1="5,0" aimangle="260" swingamount="0,3" swingspeed="0.5" swingwhenaiming="true" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnSecondaryUse" target="This" Condition="-10" />
+      <StatusEffect type="OnSecondaryUse" target="This,Character" unlockrecipe="torpedo_singularity,torpedo_hullbuster,torpedo_nuclear" disabledeltatime="true">
+        <Conditional Condition="lte 0" />
+        <RemoveItem />
+      </StatusEffect>
+    </Holdable>
+  </Item>
+</Items>

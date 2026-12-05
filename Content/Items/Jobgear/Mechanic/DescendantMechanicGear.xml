@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <!-- UNIFORMS START-->
+  <Item name="" identifier="mechanicjumpsuit1descendant" category="Equipment" subcategory="descendants" tags="smallitem,clothing,mechanicoutfit" fireproof="true" cargocontaineridentifier="metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+    <PreferredContainer primary="crewcab" />
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.1" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="150" minavailable="1" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="1" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon name="Mechanic Uniform 1 Icon" texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="256,0,64,64" origin="0.5,0.5" />
+    <Sprite name="Mechanic Uniform 1" texture="%ModDir%/Content/Items/Jobgear/descendants_MiscJobGear.png" sheetelementsize="128,64" sheetindex="4,0" />
+    <Body width="100" height="50" density="15" friction="0.8" restitution="0.01" />
+    <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
+      <sprite name="Descendant Mechanic's Uniform 1 Torso" texture="MechanicDescendant1.png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Right Hand" texture="MechanicDescendant1.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Left Hand" texture="MechanicDescendant1.png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Right Lower Arm" texture="MechanicDescendant1.png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Left Lower Arm" texture="MechanicDescendant1.png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Right Upper Arm" texture="MechanicDescendant1.png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Left Upper Arm" texture="MechanicDescendant1.png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Waist" texture="MechanicDescendant1.png" limb="Waist" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Right Thigh" texture="MechanicDescendant1.png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Left Thigh" texture="MechanicDescendant1.png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Right Leg" texture="MechanicDescendant1.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Left Leg" texture="MechanicDescendant1.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Left Shoe" texture="MechanicDescendant1.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Descendant Mechanic's Uniform 1 Right Shoe" texture="MechanicDescendant1.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="bitewounds" damagemultiplier="0.9" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations" damagemultiplier="0.85" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="burn" damagemultiplier="0.8" />
+    </Wearable>
+  </Item>
+</Items>

@@ -1,0 +1,233 @@
+﻿<Ragdoll type="Mudraptor_cyborg" Texture="%ModDir%/Content/Characters/Mudraptor_cyborg/Mudraptor_cyborg.png" Color="255,255,255,255" SpritesheetOrientation="90" LimbScale="0.4" JointScale="0.4" ColliderHeightFromFloor="170" ImpactTolerance="30">
+  <collider Width="0" BodyType="Dynamic" Name="Main Collider" Radius="80" Height="300" />
+  <limb Name="Head" ID="0" Type="Head" SteerForce="20" Radius="30" Width="80" AttackPriority="2" PullPos="0,0" StepOffset="0,0" MouthPos="0.5,-0.5" MinSeveranceDamage="16" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="1">
+    <deformablesprite Texture="" SourceRect="184,389,184,112" Origin="0.44556922,0.47328246" Depth="0.1" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <damagemodifier DamageSound="LimbSlash" DamageParticle="" DamageMultiplier="1.5" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="False" AfflictionIdentifiers="" AfflictionTypes="damage,bleeding" />
+    <!-- Blue light when idle / in a non-aggressive state -->
+    <lightsource castshadows="true" Color="50,50,255,255" Range="175" Scale="1" Offset="0,0" Rotation="0" Flicker="0.3" FlickerSpeed="100" PulseFrequency="0.3" PulseAmount="0.6" BlinkFrequency="0" comparison="and">
+      <lighttexture Texture="Content/Lights/lightcone.png" Origin="-0.08,0.515" Size="1,1" />
+      <sprite Texture="%ModDir%/Content/Characters/Mudraptor_cyborg/Mudraptor_cyborg_light.png" Origin="-0.05,0.515" Size="0.35,0.35" />
+      <Conditional AIState="! Attack" />
+      <Conditional AIState="! Aggressive" />
+      <Conditional AIState="! PassiveAggressive" />
+      <Conditional AIState="! Protect" />
+      <Conditional AIState="! Follow" />
+    </lightsource>
+    <!-- Red light when aggressive / attacking -->
+    <lightsource castshadows="true" Color="255,50,50,255" Range="175" Scale="1" Offset="0,0" Rotation="0" Flicker="0.3" FlickerSpeed="100" PulseFrequency="1.0" PulseAmount="0.6" BlinkFrequency="0" comparison="or">
+      <lighttexture Texture="Content/Lights/lightcone.png" Origin="-0.08,0.515" Size="1,1" />
+      <sprite Texture="%ModDir%/Content/Characters/Mudraptor_cyborg/Mudraptor_cyborg_light.png" Origin="-0.05,0.515" Size="0.35,0.35" />
+      <Conditional AIState="Attack" />
+      <Conditional AIState="Aggressive" />
+      <Conditional AIState="PassiveAggressive" />
+      <Conditional AIState="Protect" />
+    </lightsource>
+    <!-- Green light when following (pet only) -->
+    <lightsource castshadows="true" Color="50,255,50,255" Range="175" Scale="1" Offset="0,0" Rotation="0" Flicker="0.3" FlickerSpeed="100" PulseFrequency="1.0" PulseAmount="0.6" BlinkFrequency="0" comparison="or">
+      <lighttexture Texture="Content/Lights/lightcone.png" Origin="-0.08,0.515" Size="1,1" />
+      <sprite Texture="%ModDir%/Content/Characters/Mudraptor_cyborg/Mudraptor_cyborg_light.png" Origin="-0.05,0.515" Size="0.35,0.35" />
+      <Conditional AIState="Follow" />
+      <Conditional AIState="Protect" />
+    </lightsource>
+  </limb>
+  <limb Name="Laser" ID="1" Hide="True" Radius="15" Width="100" Density="0.1" IgnoreCollisions="True" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="8" SeveredFadeOutTime="0" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="1">
+    <deformablesprite Texture="" SourceRect="401,353,159,60" Origin="0.45537472,0.5573791" Depth="0.07" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <attack StructureSoundType="StructureBlunt" Context="Any" TargetType="Any" TargetLimbType="None" HitDetectionType="Distance" AfterAttack="PursueIfCanAttack" AfterAttackDelay="0" AfterAttackSecondary="FallBack" AfterAttackSecondaryDelay="0" Reverse="False" SnapRopeOnNewAttack="True" Retreat="False" Range="1000" DamageRange="1000" MinRange="100" Duration="0.1" CoolDown="2.5" SecondaryCoolDown="1.0" CoolDownRandomFactor="0.25" FullSpeedAfterAttack="True" StructureDamage="0" CreateWallDamageProjectiles="False" EmitStructureDamageParticles="True" ItemDamage="0" Penetration="0" LevelWallDamage="0" Ranged="True" AvoidFriendlyFire="True" RequiredAngle="180" RequiredAngleToShoot="3" AimRotationTorque="50" AimWithLimbs="0, 4" SwayAmount="0" SwayFrequency="5" Stun="0" OnlyHumans="False" ApplyForceOnLimbs="" Force="0" RootForceWorldStart="0,0" RootForceWorldMiddle="0,0" RootForceWorldEnd="0,0" RootTransitionEasing="Linear" Torque="0" ApplyForcesOnlyOnce="False" TargetImpulse="0" TargetImpulseWorld="0,0" TargetForce="0" TargetForceWorld="0,0" SubmarineImpactMultiplier="1" SeverLimbsProbability="0" Priority="10" Blink="False" PriorityIgnoresDistance="True">
+      <StatusEffect target="This" type="OnFailure" forceplaysounds="true">
+        <Explosion range="250.0" force="10" shockwave="false" smoke="true" flames="false" sparks="false" underwaterbubble="false" camerashake="3.0" flashrange="1000" flashcolor="255,0,0,255" flashduration="0.2" />
+        <SpawnItem identifier="cyborgraptorlaserprojectile" spawnposition="This" count="1" aimspread="5" rotationtype="Limb" rotation="0" />
+        <ParticleEmitter particle="muzzleflashguardianlaser" anglemin="0" anglemax="360" particleamount="10" velocitymin="0" scalemultiplier="0.6,0.6" scalemin="0.25" scalemax="0.5" />
+        <sound file="%ModDir%/Content/Characters/Mudraptor_cyborg/CMUDRAPTOR_laserShot1.ogg" range="2500" volume="1" selectionmode="random" />
+        <sound file="%ModDir%/Content/Characters/Mudraptor_cyborg/CMUDRAPTOR_laserShot2.ogg" range="2500" volume="1" selectionmode="random" />
+        <sound file="%ModDir%/Content/Characters/Mudraptor_cyborg/CMUDRAPTOR_laserShot3.ogg" range="2500" volume="1" selectionmode="random" />
+        <sound file="%ModDir%/Content/Characters/Mudraptor_cyborg/CMUDRAPTOR_laserShot4.ogg" range="2500" volume="1" selectionmode="random" />
+        <sound file="%ModDir%/Content/Characters/Mudraptor_cyborg/CMUDRAPTOR_laserShot5.ogg" range="2500" volume="1" selectionmode="random" />
+      </StatusEffect>
+    </attack>
+  </limb>
+  <limb Name="HeadArmor" ID="2" Radius="30" Width="120" Density="0.1" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" SeveredFadeOutTime="0" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="1">
+    <deformablesprite Texture="" SourceRect="353,258,217,87" Origin="0.5174667,0.40762544" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="whitechunks" DamageMultiplier="0.1" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="damage" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="" DamageMultiplier="0" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="bleeding" />
+    <damagemodifier DamageSound="" DamageParticle="" DamageMultiplier="0.25" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="burn" />
+    <attack stickchance="0" StructureSoundType="StructureBlunt" Context="Ground" TargetType="Any" TargetLimbType="None" HitDetectionType="Distance" AfterAttack="ReverseUntilCanAttack" AfterAttackDelay="0" AfterAttackSecondary="FallBack" AfterAttackSecondaryDelay="0" Reverse="False" SnapRopeOnNewAttack="True" Retreat="False" Range="100" DamageRange="80" MinRange="0" Duration="0.3" CoolDown="6" SecondaryCoolDown="1.0" CoolDownRandomFactor="0.25" FullSpeedAfterAttack="False" StructureDamage="50" CreateWallDamageProjectiles="False" EmitStructureDamageParticles="True" ItemDamage="40" Penetration="0" LevelWallDamage="30" Ranged="False" AvoidFriendlyFire="False" RequiredAngle="20" RequiredAngleToShoot="0" AimRotationTorque="0" AimWithLimbs="-1" SwayAmount="0" SwayFrequency="5" Stun="0" OnlyHumans="False" ApplyForceOnLimbs="0, 2, 3, 4, 5" Force="20" RootForceWorldStart="0,0" RootForceWorldMiddle="0,0" RootForceWorldEnd="0,0" RootTransitionEasing="Linear" Torque="0" ApplyForcesOnlyOnce="True" TargetImpulse="40" TargetImpulseWorld="0,40" TargetForce="0" TargetForceWorld="0,0" SubmarineImpactMultiplier="1" SeverLimbsProbability="0" Priority="2" Blink="False">
+      <Affliction Strength="90" Identifier="blunttrauma" Probability="1" DivideByLimbCount="True" MultiplyByMaxVitality="False" />
+      <Affliction Strength="3" Identifier="stun" Probability="1" DivideByLimbCount="True" MultiplyByMaxVitality="False" />
+    </attack>
+    <StatusEffect type="OnSevered" target="This">
+      <particleemitter particle="whitechunks" drawontop="true" particleamount="30" velocitymin="100" velocitymax="500" anglemin="0" anglemax="360" scalemin="0.1" scalemax="0.35" />
+    </StatusEffect>
+  </limb>
+  <limb Name="WaterAttack" ID="16" Hide="True" Height="1" Width="1" Density="0.1" IgnoreCollisions="True" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="1">
+    <deformablesprite Texture="" SourceRect="353,258,217,87" Origin="0.5174667,0.40762544" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <attack stickchance="0" StructureSoundType="StructureBlunt" Context="Water" TargetType="Any" TargetLimbType="None" HitDetectionType="Distance" AfterAttack="FollowThrough" AfterAttackDelay="0" AfterAttackSecondary="FallBack" AfterAttackSecondaryDelay="0" Reverse="False" SnapRopeOnNewAttack="True" Retreat="False" Range="100" DamageRange="100" MinRange="0" Duration="0.3" CoolDown="3" SecondaryCoolDown="0" CoolDownRandomFactor="0.25" FullSpeedAfterAttack="False" StructureDamage="50" CreateWallDamageProjectiles="False" EmitStructureDamageParticles="True" ItemDamage="40" Penetration="0" LevelWallDamage="30" Ranged="False" AvoidFriendlyFire="False" RequiredAngle="20" RequiredAngleToShoot="0" AimRotationTorque="0" AimWithLimbs="-1" SwayAmount="0" SwayFrequency="5" Stun="0" OnlyHumans="False" ApplyForceOnLimbs="0, 2, 3, 4, 5" Force="20" RootForceWorldStart="0,0" RootForceWorldMiddle="0,0" RootForceWorldEnd="0,0" RootTransitionEasing="Linear" Torque="0" ApplyForcesOnlyOnce="True" TargetImpulse="40" TargetImpulseWorld="0,40" TargetForce="0" TargetForceWorld="0,0" SubmarineImpactMultiplier="1" SeverLimbsProbability="0" Priority="1" Blink="False">
+      <Affliction Strength="30" Identifier="lacerations" Probability="1" DivideByLimbCount="True" MultiplyByMaxVitality="False" />
+      <Affliction Strength="20" Identifier="bleeding" Probability="0.75" DivideByLimbCount="True" MultiplyByMaxVitality="False" />
+      <Affliction Strength="0.5" Identifier="stun" Probability="1" DivideByLimbCount="True" MultiplyByMaxVitality="False" />
+    </attack>
+  </limb>
+  <limb Name="Chest" ID="3" SteerForce="5" Radius="50" Width="100" AttackPriority="2" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" CanBeSeveredAlive="False" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5">
+    <deformablesprite Texture="" SourceRect="775,357,225,153" Origin="0.53361344,0.4935065" Depth="0.1" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="ChestArmor" ID="25" Radius="50" Height="100" Width="150" Density="0.1" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" SeveredFadeOutTime="0" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5">
+    <deformablesprite Texture="" SourceRect="673,172,324,155" Origin="0.5,0.5497076" Depth="0.05" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="whitechunks" DamageMultiplier="0.1" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="damage" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="" DamageMultiplier="0" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="bleeding" />
+    <damagemodifier DamageSound="" DamageParticle="" DamageMultiplier="0.25" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="burn" />
+    <StatusEffect type="OnSevered" target="This">
+      <particleemitter particle="whitechunks" drawontop="true" particleamount="40" velocitymin="100" velocitymax="500" anglemin="0" anglemax="360" scalemin="0.1" scalemax="0.4" />
+    </StatusEffect>
+  </limb>
+  <limb Name="Spine" ID="4" Type="Torso" SteerForce="1" Radius="60" AttackPriority="2" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5">
+    <deformablesprite Texture="" SourceRect="585,345,156,155" Origin="0.50306445,0.5528875" Depth="0.2" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="Pelvis" ID="5" Radius="55" IgnoreCollisions="True" AttackPriority="2" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5">
+    <deformablesprite Texture="" SourceRect="595,17,159,146" Origin="0.5345912,0.5205479" Depth="0.36" Color="255,255,255,255" DeadColor="255,255,255,255">
+      <spritedeformation type="bendjoint" typename="bendjoint" Sync="-1" BlendMode="Add" Strength="1" MaxRotation="30" UseMovementSine="False" StopWhenHostIsDead="False" OnlyInWater="False" SineOffset="0" Resolution="5,5" />
+    </deformablesprite>
+  </limb>
+  <!--Legs-->
+  <limb Name="RightThigh" ID="6" Type="RightThigh" SpriteOrientation="0" Radius="35" Height="55" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="3">
+    <deformablesprite Texture="" SourceRect="3,106,105,164" Origin="0.6054835,0.469332" Depth="0.15" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="RightLegUpper" ID="7" Type="RightLeg" SpriteOrientation="0" Radius="26.35" Height="41.65" PullPos="0,0" StepOffset="-50,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="3">
+    <deformablesprite Texture="" Depth="0.01" SourceRect="244,145,72,112" Origin="0.5773337,0.49556917" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="RightLegLower" ID="8" SpriteOrientation="0" Radius="15" Height="50" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="3">
+    <deformablesprite Texture="" SourceRect="146,143,66,112" Origin="0.5,0.5" Depth="0.1" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="RightFoot" ID="9" Type="RightFoot" SpriteOrientation="90" Radius="10" Width="40" AttackPriority="0.5" PullPos="-0.14543161,-6.254539" StepOffset="10,-10" RefJoint="3" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="3">
+    <deformablesprite Texture="" SourceRect="67,468,84,41" Origin="0.4,0.5" Depth="0.1" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <sound Tag="footstep_armor_heavy" volume="0.5" />
+    <attack stickchance="0" StructureSoundType="StructureSlash" Context="Ground" TargetType="Character,Item" TargetLimbType="None" HitDetectionType="Distance" AfterAttack="FallBackUntilCanAttack" AfterAttackDelay="0" AfterAttackSecondary="FallBack" AfterAttackSecondaryDelay="0" Reverse="False" SnapRopeOnNewAttack="True" Retreat="False" Range="100" DamageRange="75" MinRange="0" Duration="1" CoolDown="2" SecondaryCoolDown="0" CoolDownRandomFactor="0.1" FullSpeedAfterAttack="False" StructureDamage="0" CreateWallDamageProjectiles="False" EmitStructureDamageParticles="True" ItemDamage="40" Penetration="0" LevelWallDamage="0" Ranged="False" AvoidFriendlyFire="False" RequiredAngle="20" RequiredAngleToShoot="0" AimRotationTorque="0" AimWithLimbs="-1" SwayAmount="0" SwayFrequency="5" Stun="0" OnlyHumans="False" ApplyForceOnLimbs="6, 7, 8, 9" Force="10" RootForceWorldStart="0,0" RootForceWorldMiddle="0,0" RootForceWorldEnd="0,0" RootTransitionEasing="Linear" Torque="250" ApplyForcesOnlyOnce="True" TargetImpulse="20" TargetImpulseWorld="0,0" TargetForce="10" TargetForceWorld="0,0" SubmarineImpactMultiplier="1" SeverLimbsProbability="0" Priority="0.75" Blink="False">
+      <Affliction Strength="10" Identifier="lacerations" Probability="1" DivideByLimbCount="True" MultiplyByMaxVitality="False" />
+      <Affliction Strength="1" Identifier="stun" Probability="1" DivideByLimbCount="True" MultiplyByMaxVitality="False" />
+      <affliction Strength="10" Identifier="bleeding" Probability="0.75" DivideByLimbCount="True" MultiplyByMaxVitality="False" />
+    </attack>
+  </limb>
+  <limb Name="RightToe" ID="15" SpriteOrientation="270" Radius="8" Width="25" IgnoreCollisions="True" AttackPriority="0.5" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="3">
+    <deformablesprite Texture="" SourceRect="0,485,61,23" Origin="0.6,0.4" Depth="0.1" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="LeftThigh" ID="10" Type="LeftThigh" SpriteOrientation="180" Radius="35" Height="55" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="2">
+    <deformablesprite Texture="" SourceRect="3,109,106,161" Origin="0.6054835,0.47250772" Depth="0.51" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="LeftLegUpper" ID="11" Type="LeftLeg" SpriteOrientation="180" Radius="26.35" Height="41.65" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="2">
+    <deformablesprite Texture="" SourceRect="243,145,72,112" Origin="0.5773337,0.49556917" Depth="0.509" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="LeftLegLower" ID="12" SpriteOrientation="180" Radius="15" Height="50" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="2">
+    <deformablesprite Texture="" SourceRect="149,148,65,112" Origin="0.5,0.5" Depth="0.51" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="LeftFoot" ID="13" Type="LeftFoot" SpriteOrientation="90" Radius="10" Width="40" AttackPriority="0.5" PullPos="0.13147835,-5.683685" StepOffset="0,-10" RefJoint="3" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="2">
+    <deformablesprite Texture="" SourceRect="66,466,84,42" Origin="0.40118974,0.5" Depth="0.51" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <sound Tag="footstep_armor_heavy" volume="0.5" />
+  </limb>
+  <limb Name="LeftToe" ID="14" SpriteOrientation="270" Radius="8" Width="25" IgnoreCollisions="True" AttackPriority="0.5" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="2">
+    <deformablesprite Texture="" SourceRect="0,485,61,23" Origin="0.6,0.4" Depth="0.51" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <!--Tail-->
+  <limb Name="Tail1" ID="18" Type="Tail" SpriteOrientation="270" Radius="38" Width="80" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="3" ApplyTailAngle="True" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="4">
+    <deformablesprite Texture="" SourceRect="401,3,147,103" Origin="0.47476357,0.50433344" Depth="0.35" Color="255,255,255,255" DeadColor="255,255,255,255">
+      <spritedeformation type="bendjoint" typename="bendjoint" Sync="-1" BlendMode="Add" Strength="1.5" MaxRotation="30" UseMovementSine="False" StopWhenHostIsDead="False" OnlyInWater="False" SineOffset="0" Resolution="5,5" />
+    </deformablesprite>
+  </limb>
+  <limb Name="Tail2" ID="19" Type="Tail" SpriteOrientation="270" Height="50" Width="145" Density="5" AttackPriority="0.25" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" ApplyTailAngle="True" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="4">
+    <deformablesprite Texture="" SourceRect="252,7,150,85" Origin="0.50120324,0.5052353" Depth="0.3" Color="255,255,255,255" DeadColor="255,255,255,255">
+      <spritedeformation type="bendjoint" typename="bendjoint" Sync="-1" BlendMode="Add" Strength="2" MaxRotation="30" UseMovementSine="False" StopWhenHostIsDead="False" OnlyInWater="False" SineOffset="0" Resolution="5,5" />
+    </deformablesprite>
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="brownchunks" DamageMultiplier="0.1" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="damage" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="" DamageMultiplier="0" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="bleeding" />
+    <damagemodifier DamageSound="" DamageParticle="" DamageMultiplier="0.25" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="burn" />
+  </limb>
+  <limb Name="Tail3" ID="20" Type="Tail" SpriteOrientation="270" Height="32" Width="110" Density="5" AttackPriority="0.25" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" ConstantTorque="100" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="4">
+    <deformablesprite Texture="" SourceRect="141,19,111,63" Origin="0.50231457,0.41984123" Depth="0.35" Color="255,255,255,255" DeadColor="255,255,255,255">
+      <spritedeformation type="bendjoint" typename="bendjoint" Sync="-1" BlendMode="Add" Strength="2" MaxRotation="30" UseMovementSine="False" StopWhenHostIsDead="False" OnlyInWater="False" SineOffset="0" Resolution="5,5" />
+    </deformablesprite>
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="brownchunks" DamageMultiplier="0.1" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="damage" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="" DamageMultiplier="0" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="bleeding" />
+    <damagemodifier DamageSound="" DamageParticle="" DamageMultiplier="0.25" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="burn" />
+  </limb>
+  <limb Name="TailEnd" ID="17" SpriteOrientation="270" Radius="10" Width="80" Density="5" AttackPriority="0.25" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" ConstantTorque="100" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="4">
+    <deformablesprite Texture="" SourceRect="27,27,114,42" Origin="0.5956782,0.45725903" Color="255,255,255,255" DeadColor="255,255,255,255">
+      <spritedeformation type="bendjoint" typename="bendjoint" Sync="-1" BlendMode="Add" Strength="2" MaxRotation="30" UseMovementSine="False" StopWhenHostIsDead="False" OnlyInWater="False" SineOffset="0" Resolution="5,5" />
+    </deformablesprite>
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="brownchunks" DamageMultiplier="0.1" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="damage" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="" DamageMultiplier="0" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="bleeding" />
+    <damagemodifier DamageSound="" DamageParticle="" DamageMultiplier="0.25" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="burn" />
+  </limb>
+  <!--Claws-->
+  <limb Name="Claw1" ID="21" SpriteOrientation="180" Height="106.25" Width="35" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5">
+    <deformablesprite Texture="" SourceRect="942,0,58,125" Origin="0.5,0.5" Depth="0.5" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="Claw2" ID="22" SpriteOrientation="180" Height="106.25" Width="35" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5">
+    <deformablesprite Texture="" SourceRect="942,0,58,125" Origin="0.5,0.5" Depth="0.06" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="Claw3" ID="23" SpriteOrientation="180" Height="106.25" Width="35" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5">
+    <deformablesprite Texture="" SourceRect="942,0,58,125" Origin="0.5,0.5" Depth="0.5" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="Claw4" ID="24" SpriteOrientation="180" Height="106.25" Width="35" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5">
+    <deformablesprite Texture="" SourceRect="942,0,58,125" Origin="0.5,0.5" Depth="0.06" Color="255,255,255,255" DeadColor="255,255,255,255" />
+  </limb>
+  <limb Name="TailArmor" ID="26" SpriteOrientation="270" Radius="30" Width="100" Density="0.1" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" SeveredFadeOutTime="0" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5">
+    <deformablesprite Texture="" SourceRect="348,114,209,93" Origin="0.45421833,0.48860997" Depth="0.125" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="whitechunks" DamageMultiplier="0.1" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="damage" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="" DamageMultiplier="0" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="bleeding" />
+    <damagemodifier DamageSound="" DamageParticle="" DamageMultiplier="0.25" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="burn" />
+    <StatusEffect type="OnSevered" target="This">
+      <particleemitter particle="whitechunks" drawontop="true" particleamount="30" velocitymin="100" velocitymax="500" anglemin="0" anglemax="360" scalemin="0.1" scalemax="0.35" />
+    </StatusEffect>
+  </limb>
+  <limb Name="RightLegArmor" ID="27" SpriteOrientation="180" Radius="40" Height="50" Density="0.1" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" SeveredFadeOutTime="0" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="3">
+    <deformablesprite Texture="" SourceRect="8,276,111,170" Origin="0.6,0.5" Depth="0.06" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="whitechunks" DamageMultiplier="0.1" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="damage" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="" DamageMultiplier="0" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="bleeding" />
+    <damagemodifier DamageSound="" DamageParticle="" DamageMultiplier="0.25" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="burn" />
+    <StatusEffect type="OnSevered" target="This">
+      <particleemitter particle="whitechunks" drawontop="true" particleamount="20" velocitymin="100" velocitymax="500" anglemin="0" anglemax="360" scalemin="0.1" scalemax="0.3" />
+    </StatusEffect>
+  </limb>
+  <limb Name="LeftLegArmor" ID="28" SpriteOrientation="180" Radius="40" Height="50" Density="0.1" AttackPriority="0" PullPos="0,0" StepOffset="0,0" MouthPos="0,0" MinSeveranceDamage="0.8" SeveredFadeOutTime="0" BlinkTextureOffsetIn="0.5,0.5" BlinkTextureOffsetOut="0.5,0.5" HealthIndex="2">
+    <deformablesprite Texture="" SourceRect="8,276,112,170" Origin="0.6,0.5" Depth="0.5" Color="255,255,255,255" DeadColor="255,255,255,255" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="whitechunks" DamageMultiplier="0.1" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="damage" />
+    <damagemodifier DamageSound="LimbArmor" DamageParticle="" DamageMultiplier="0" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="bleeding" />
+    <damagemodifier DamageSound="" DamageParticle="" DamageMultiplier="0.25" ProbabilityMultiplier="1" ArmorSector="0,360" DeflectProjectiles="True" AfflictionIdentifiers="" AfflictionTypes="burn" />
+    <StatusEffect type="OnSevered" target="This">
+      <particleemitter particle="whitechunks" drawontop="true" particleamount="20" velocitymin="100" velocitymax="500" anglemin="0" anglemax="360" scalemin="0.1" scalemax="0.3" />
+    </StatusEffect>
+  </limb>
+  <!--Neck-->
+  <joint Name="Joint Neck" Limb1="0" Limb2="3" Limb1Anchor="-36.61771,-20.190218" Limb2Anchor="85.72379,-7.398668" SeveranceProbabilityModifier="0.1" UpperLimit="65" LowerLimit="16.000006" />
+  <joint WeldJoint="True" Name="Joint Chest - Spine" Limb1="3" Limb2="4" Limb1Anchor="-67.01544,8.146596" Limb2Anchor="34.773018,33.79789" Stiffness="100" />
+  <joint Name="Joint Spine - Pelvis" Limb1="4" Limb2="5" Limb1Anchor="-34.835575,-31.115025" Limb2Anchor="25.607433,20.515741" Stiffness="100" />
+  <!--Right Leg-->
+  <joint Name="Joint Pelvis - RightThigh" Limb1="5" Limb2="6" Limb1Anchor="11.2393465,26.446236" Limb2Anchor="-8.149298,44.517372" UpperLimit="90" LowerLimit="-60" Stiffness="0.5" />
+  <joint Name="Joint RightThigh - RightLegUpper" Limb1="6" Limb2="7" Limb1Anchor="7.0422,-75.23299" Limb2Anchor="6.8915606,36.005817" UpperLimit="-30" LowerLimit="-130" />
+  <joint Name="Joint RightLegUpper - RightLegLower" Limb1="7" Limb2="8" Limb1Anchor="0.034058496,-42.81604" Limb2Anchor="-2.485922,38.732044" UpperLimit="130" LowerLimit="45" />
+  <joint Name="Joint RightLegLower - RightFoot" Limb1="8" Limb2="9" Limb1Anchor="3.093261,-36.227676" Limb2Anchor="-30.35957,-2.6938004" UpperLimit="-45" LowerLimit="-180" />
+  <!--Left Leg-->
+  <joint Name="Joint Pelvis - LeftThigh" Limb1="5" Limb2="10" Limb1Anchor="20.583073,18.900684" Limb2Anchor="-7.497868,44.61879" UpperLimit="90" LowerLimit="-60" Stiffness="0.5" />
+  <joint Name="Joint LeftThigh - LeftLegUpper" Limb1="10" Limb2="11" Limb1Anchor="5.975943,-73.881004" Limb2Anchor="6.799583,35.615246" UpperLimit="-30" LowerLimit="-130" />
+  <joint Name="Joint LeftLegUpper - LeftLegLower" Limb1="11" Limb2="12" Limb1Anchor="0.33271357,-43.30134" Limb2Anchor="-1.2789035,38.69571" UpperLimit="130" LowerLimit="45" />
+  <joint Name="Joint LeftLegLower - LeftFoot" Limb1="12" Limb2="13" Limb1Anchor="2.884971,-36.93513" Limb2Anchor="-30.195889,-2.7115676" UpperLimit="-45" LowerLimit="-180" />
+  <!--Toes-->
+  <joint Name="Joint 12 - 14" Limb1="12" Limb2="14" Limb1Anchor="-6.5540814,-30.542336" Limb2Anchor="13.328941,0.8642119" SeveranceProbabilityModifier="1" UpperLimit="-50" LowerLimit="-50" />
+  <joint Name="Joint 8 - 15" Limb1="8" Limb2="15" Limb1Anchor="-7.0582604,-30.025366" Limb2Anchor="13.917873,1.1224496" SeveranceProbabilityModifier="1" UpperLimit="-50" LowerLimit="-50" />
+  <!--Tail-->
+  <joint WeldJoint="True" Name="Joint TailStart" Limb1="4" Limb2="18" Limb1Anchor="-68.2483,-3.571571" Limb2Anchor="58.8386,-6.063189" CanBeSevered="False" SeveranceProbabilityModifier="0.5" UpperLimit="30" LowerLimit="-30" Stiffness="1" />
+  <joint Name="Joint 18 - 19" Limb1="18" Limb2="19" Limb1Anchor="-67.27913,9.06518" Limb2Anchor="70.306274,3.0242867" CanBeSevered="False" SeveranceProbabilityModifier="1" UpperLimit="10" LowerLimit="-20" />
+  <joint Name="Joint 19 - 20" Limb1="19" Limb2="20" Limb1Anchor="-74.520805,1.9216422" Limb2Anchor="53.66532,-0.681018" CanBeSevered="False" SeveranceProbabilityModifier="1" UpperLimit="10" LowerLimit="-20" />
+  <joint Name="Joint TailEnd" Limb1="20" Limb2="17" Limb1Anchor="-53.80355,-3.3949559" Limb2Anchor="44.76989,-3.9432268" SeveranceProbabilityModifier="1" UpperLimit="10" LowerLimit="-20" />
+  <!--Claws-->
+  <joint Name="Joint 3 - 21" Limb1="3" Limb2="21" Limb1Anchor="57.60086,12.384466" Limb2Anchor="-5.1385694,49.921627" SeveranceProbabilityModifier="2" LowerLimit="-30" />
+  <joint Name="Joint 3 - 22" Limb1="3" Limb2="22" Limb1Anchor="44.229256,-9.775199" Limb2Anchor="-2.6791334,49.949387" SeveranceProbabilityModifier="2" LowerLimit="-30" />
+  <joint Name="Joint 3 - 23" Limb1="3" Limb2="23" Limb1Anchor="-6.569273,-5.742365" Limb2Anchor="-3.919285,48.794167" SeveranceProbabilityModifier="2" LowerLimit="-30" />
+  <joint Name="Joint 3 - 24" Limb1="3" Limb2="24" Limb1Anchor="-22.138891,-16.378584" Limb2Anchor="-2.651269,48.72429" SeveranceProbabilityModifier="2" LowerLimit="-30" />
+  <!--Armors-->
+  <joint WeldJoint="True" Name="Joint Head - Armor" Limb1="0" Limb2="2" Limb1Anchor="13.029764,23.73957" Limb2Anchor="8.7,0.7" CanBeSevered="True" SeveranceProbabilityModifier="1" BreakSound="armorbreak" />
+  <joint Name="Joint Chest - Armor" Limb1="3" Limb2="25" Limb1Anchor="-39.739643,2.008357" Limb2Anchor="24.798098,-23.344475" CanBeSevered="True" SeveranceProbabilityModifier="1" BreakSound="armorbreak" UpperLimit="10" LowerLimit="10" />
+  <joint WeldJoint="True" Name="Joint Tail - Armor" Limb1="18" Limb2="26" Limb1Anchor="45.39671,22.288168" Limb2Anchor="48.1,-19" CanBeSevered="True" SeveranceProbabilityModifier="1" BreakSound="armorbreak" />
+  <joint WeldJoint="True" Name="Joint RightLeg - Armor" Limb1="6" Limb2="27" Limb1Anchor="20,-5" Limb2Anchor="10,-9" CanBeSevered="True" SeveranceProbabilityModifier="1" BreakSound="armorbreak" />
+  <joint WeldJoint="True" Name="Joint LeftLeg - Armor" Limb1="10" Limb2="28" Limb1Anchor="20,-5" Limb2Anchor="9,-10" CanBeSevered="True" SeveranceProbabilityModifier="1" BreakSound="armorbreak" />
+  <!--Attack-->
+  <joint WeldJoint="True" Name="Joint Head - WaterAttack" Limb1="0" Limb2="16" Limb1Anchor="0,0" Limb2Anchor="0,0" CanBeSevered="False" BreakSound="armorbreak" />
+  <joint WeldJoint="True" Name="Joint Head - LaserAttack" Limb1="0" Limb2="1" Limb1Anchor="45,-30" Limb2Anchor="-72.5,-17.9" CanBeSevered="False" BreakSound="armorbreak" />
+</Ragdoll>

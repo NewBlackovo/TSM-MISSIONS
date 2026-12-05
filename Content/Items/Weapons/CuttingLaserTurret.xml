@@ -1,0 +1,298 @@
+﻿<Items>
+  <Item identifier="cuttinglaserturret" category="Machine,Weapon" subcategory="subweapons" tags="turret,smallturret" linkable="true" allowedlinks="cuttinglaserloader,turretcover" scale="0.5" focusonselected="true" offsetonselected="750">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" depth="0.01" sourcerect="128,0,288,272" canflipy="false" /> 
+    <MinimapIcon texture="Content/UI/CommandUIAtlas.png" sourcerect="768,0,128,128"/>
+    <SwappableItem price="6000" replacementonuninstall="turrethardpoint" origin="128,207" swapidentifier="basicturret" requiredfactions="descendants,none">
+      <SchematicSprite texture="%ModDir%/Content/UI/DescendantsWeaponUI.png" sourcerect="256,0,256,389" />
+      <SwapConnectedItem tag="periscope" swapto="periscope" />
+      <SwapConnectedItem tag="turretammosource" swapto="cuttinglaserloader" />
+    </SwappableItem>
+    <HideLinkedEntity tag="turretcover"/>
+    <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="7,810,109,65"/>
+    <StaticBody width="80" radius="80"/>
+    <Turret maxchargetime="2.3" ReloadWhenOutOfPower="2.0"
+            canbeselected="false" characterusable="false" linkable="true" barrelpos="144,145" firingoffset="0,-190" rotationlimits="180,360" powerconsumption="600" 
+            showchargeindicator="true" showprojectileindicator="true" 
+            recoildistance="0" reload="0.0" 
+            springstiffnesslowskill="2" springstiffnesshighskill="50" springdampinglowskill="0.5" springdampinghighskill="10" rotationspeedlowskill="2" rotationspeedhighskill="12" MaxAngleOffset="10"
+            AICurrentTargetPriorityMultiplier="1.1"
+            LaunchWithoutProjectile="true"
+            LaunchWithoutRequiredItemsInLoaders="false">
+      <WeaponIndicator texture="Content/UI/WeaponUI.png" sourcerect="425,913,66,36" origin="0.24, 0.472" />
+      <RailSprite texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" depth="0.011" sourcerect="0,0,128,320" origin="0.5, 0.8" />
+      <ChargeSprite name="Chargeup bar" chargeoffset="0,48" texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" depth="0.012"  sourcerect="448,0,7,48" origin="0.5,2.15" />
+      <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,0,256,256" />
+      <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,0,256,256" />
+      <MoveSound file="Content/Items/Weapons/RailgunLoop.ogg" />
+      <StartMoveSound file="Content/Items/Weapons/RailgunStart.ogg" />
+      <EndMoveSound file="Content/Items/Weapons/RailgunStop.ogg" />
+      <ChargeSound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPON_cuttingLaserChargeUp1.ogg" volume="0.7" range="10000" loop="false" />
+      <RequiredSkill identifier="weapons" level="50"/>
+      <ParticleEmitter id="muzzleflash" particle="CuttingLaser_Muzzleflash" particleamount="1" velocitymin="50" velocitymax="100" colormultiplier="255,255,255,255" />
+      <StatusEffect type="OnUse" target="This" targetitemcomponent="RepairTool">
+        <Use itemcomponent="RepairTool" dependeditemcomponent="Turret" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This" targetitemcomponent="LineDrawer" setvalue="true" IsOn="true">
+        <Explosion range="500" structuredamage="0" force="0.01" camerashake="2" CameraShakeRange="1000" showeffects="false"/>
+      </StatusEffect>
+      <LineDrawer IsActive="false" IsOn="false" blockedbycharacters="true" range="4100" width="40" color="255,255,255,200" InheritParentIsActive="false">
+        <LineSprite texture="%ModDir%/Content/Lights/LaserLarge.png" sourcerect="0,0,256,64"/>
+        <!--HitSprite texture="%ModDir%/Content/Lights/laserHit.png" sourcerect="0,0,100,100"/-->
+        <LightComponent identifier="laserlight" LightColor="255,0,0,255" Flicker="1.0" range="4000" IsOn="true" drawbehindsubs="true"/>
+        <StatusEffect type="OnActive" target="This" targetitemcomponent="LineDrawer" interval="0.25" IsOn="false" />
+      </LineDrawer>
+      <LightComponent LightColor="1.0,0.8,0.8,1.0" Flicker="0.0" range="2000" directional="true" IsOn="true" drawbehindsubs="true" ignorecontinuoustoggle="true" InheritParentIsActive="false">
+        <LightTexture texture="Content/Lights/lightcone.png" origin="0.0,0.5" size="0.1,0.8" />
+      </LightComponent>
+    </Turret>
+    <RepairTool structurefixamount="-2.0" range="4200" barrelpos="0,80" targetforce="3" repairmultiple="false" repairthroughwalls="false" RepairThroughHoles="true" maxoverlappingwalldist="0.0" levelwallfixamount="-20.0" disallowusingbycharacters="true">
+      <Fixable identifier="structure" />
+      <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPON_cuttingLaserFiringLoop1.ogg" frequencymultiplier="1.0" range="10000" type="OnUse" loop="true" />
+      <!--Damage doors-->
+      <StatusEffect type="OnUse" targettype="UseTarget" Condition="-24.0" />
+      <ParticleEmitterHitCharacter id="hit_character" particle="CuttingLaser_Targetflash" colormultiplier="255,255,255,255" particlespersecond="20" anglemin="0" anglemax="360" velocitymin="0" scalemin="0.3" scalemax="0.5" />
+      <ParticleEmitterHitCharacter particle="fleshsmoke" particlespersecond="60" anglemin="170" anglemax="190" velocitymin="10" velocitymax="200" scalemin="0.4" scalemax="0.6" colormultiplier="255,255,255,200" />
+      <ParticleEmitterHitCharacter particle="FlareBubbles" particlespersecond="20" anglemin="0" anglemax="360" velocitymin="0" velocitymax="150" />
+      <ParticleEmitterHitCharacter id="hit_character_burst" particle="laserdamageburst" colormultiplier="255,255,255,255" particlespersecond="20" anglemin="0" anglemax="0" velocitymin="0" velocitymax="0" />
+      <ParticleEmitterHitCharacter id="hit_character_burstglow" particle="laserdamageburstglowing" colormultiplier="255,255,255,255" particlespersecond="150" anglemin="0" anglemax="0" velocitymin="0" velocitymax="0" />
+      <ParticleEmitterHitStructure id="hit_structure" particle="shrapnel" colormultiplier="255,255,255,0" particlespersecond="10" anglemin="-15" anglemax="15" velocitymin="500" velocitymax="1000" scalemin="0.3" scalemax="0.5" />
+      <ParticleEmitterHitStructure particle="laserdamageburstglowing" colormultiplier="255,255,255,255" particlespersecond="10" anglemin="-5" anglemax="5" velocitymin="0" />
+      <ParticleEmitterHitStructure particle="FlareBubbles" particlespersecond="20" anglemin="0" anglemax="360" velocitymin="0" velocitymax="150" />
+      <ParticleEmitterHitItem identifiers="ore" particle="iceshards" particlespersecond="5" anglemin="-40" anglemax="40" velocitymin="10" velocitymax="300" scalemin="0.5" scalemax="1.0" />
+      <ParticleEmitterHitItem id="hit_door" identifiers="door,hatch,ductblock" particle="muzzleflashpulselaser" colormultiplier="255,255,255,255"  particlespersecond="20" anglemin="0" anglemax="360" velocitymin="0" scalemin="0.3" scalemax="0.5" />
+      <ParticleEmitterHitItem identifiers="door,hatch,ductblock" particle="FlareBubbles" particlespersecond="20" anglemin="0" anglemax="360" velocitymin="0" velocitymax="150" />
+      <ParticleEmitter id="laserbubbles" particle="CuttingLaserBubbles" EmitAcrossRayInterval="30" />
+      <!-- Damage to characters is defined in the ammo (HitStatusEffects in TurretAmmo) -->
+    </RepairTool>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel"/>
+      <RequiredItem items="screwdriver" type="Equipped"/>
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="position_in" displayname="connection.turretaimingin" />
+      <input name="trigger_in" displayname="connection.turrettriggerin" />
+      <input name="set_auto_operate" displayname="connection.setautooperate" />
+      <input name="toggle_auto_operate" displayname="connection.toggleautooperate" />
+    </ConnectionPanel>
+    <SkillRequirementHint identifier="weapons" level="50"/>
+    <AITarget maxsightrange="3000" maxsoundrange="8000" fadeouttime="5"/>
+  </Item>
+  
+  <Item identifier="cuttinglaserloader" category="Machine,Weapon" subcategory="subweapons" tags="turretammosource,cuttinglaserequipment,cuttinglaserammosource,cuttinglaserammoloader" linkable="true" allowedlinks="cuttinglaserturret" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2">
+    <SwappableItem canbebought="false" origin="82,352" spawnwithid="cuttinglaserammo_basic"/>
+    <UpgradePreviewSprite texture="Content/UI/WeaponUI.png" sourcerect="208,968,32,46"/>
+    <Sprite texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" depth="0.78" sourcerect="0,336,176,368"/>
+    <BrokenSprite texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png"  sourcerect="304,336,176,368" depth="0.77" fadein="true" maxcondition="99"/>
+    <DecorativeSprite texture="Content/Items/Weapons/Loaders.png" depth="0.8" sourcerect="31,569,117,200" offset="0,-68"/>
+    <Repairable selectkey="Action" header="mechanicalrepairsheader" deteriorationspeed="10" mindeteriorationdelay="60" maxdeteriorationdelay="300" mindeteriorationcondition="0" repairthreshold="50" fixdurationhighskill="5" fixdurationlowskill="25" msg="ItemMsgRepairWrench" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="-0.1,0.27" style="ItemUI"/>
+      <RequiredSkill identifier="mechanical" level="55"/>
+      <RequiredItem items="wrench" type="Equipped"/>
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0" maxcondition="50"/>
+      <ParticleEmitter particle="smoke" particlespersecond="2" scalemin="1" scalemax="2.5" anglemax="360" velocitymin="-50" velocitymax="50" mincondition="15" maxcondition="50"/>
+      <ParticleEmitter particle="heavysmoke" particlespersecond="2" scalemin="1.0" scalemax="2.5" anglemax="360" distancemax="60" mincondition="0" maxcondition="15"/>
+      <StatusEffect type="InWater" target="This" condition="-0.25"/>
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" allowwhenbroken="true">
+        <Sound file="Content/Items/MechanicalRepairFail.ogg" range="1000"/>
+        <Affliction identifier="lacerations" strength="5"/>
+        <Affliction identifier="stun" strength="4"/>
+      </StatusEffect>
+    </Repairable>
+    <ItemContainer hideitems="false" drawinventory="true" capacity="1" maxstacksize="1" slotsperrow="6" itempos="88,-285" iteminterval="0,0" itemrotation="0" canbeselected="true" msg="ItemMsgInteractSelect" containedspritedepth="0.79">
+      <RequiredItem items="cuttinglaserammo" type="Contained" />
+      <GuiFrame relativesize="0.18,0.23" anchor="Center" minsize="140,170" maxsize="280,280" style="ItemUI"/>
+      <Containable items="cuttinglaserammo"/>
+      <StatusEffect type="OnUse" target="Contained">
+        <RequiredItem items="cuttinglaserammo" type="Contained" />
+        <Use />
+      </StatusEffect>
+    </ItemContainer>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel"/>
+      <RequiredItem items="screwdriver" type="Equipped"/>
+      <Output name="condition_out" displayname="connection.conditionout"/>
+      <Output name="contained_conditions" displayname="connection.ammunitionout"/>
+    </ConnectionPanel>
+    <LightComponent lightcolor="219,0,36,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="1.685,2.5" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 0"/>
+    </LightComponent>
+    <LightComponent lightcolor="255,170,1,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="1.135,2.5" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 20"/>
+    </LightComponent>
+    <LightComponent lightcolor="246,210,2,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="0.585,2.5" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 40"/>
+    </LightComponent>
+    <LightComponent lightcolor="252,230,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="0.035,2.5" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 60"/>
+    </LightComponent>
+    <LightComponent lightcolor="185,214,0,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="-0.515,2.5" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gt 80"/>
+    </LightComponent>
+    <LightComponent lightcolor="79,184,0,150" castshadows="false" range="0" ison="true" powerconsumption="0" alphablend="true" allowingameediting="false">
+      <Sprite texture="Content/Items/Weapons/Loaders.png" sourcerect="348,921,25,27" origin="-1.065,2.5" alpha="1"/>
+      <IsActiveConditional targetcontaineditem="true" conditionpercentage="gte 100"/>
+    </LightComponent>
+    <Upgrade gameversion="1.15.8.0">
+      <ItemContainer>
+        <RequiredItem items="cuttinglaserammo" type="Contained" />        
+      </ItemContainer>
+    </Upgrade>
+  </Item>
+  
+  
+  <!-- Ammo types -->
+  <Item identifier="cuttinglaserammo_basic" category="Weapon" tags="ammobox,cuttinglaserammo" scale="0.5" impactsoundtag="impact_metal_heavy" health="100">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" sourcerect="192,336,96,80" depth="0.54"/>
+    <Body width="96" height="76" density="30"/>
+    <PreferredContainer primary="cuttinglaserloader" amount="1" mincondition="1"/>
+    <PreferredContainer primary="ammoboxcontainer" />
+    <PreferredContainer secondary="wreckammoboxcontainer" amount="1" spawnprobability="0.05" minleveldifficulty="50"/>
+    <Price baseprice="120" requiredfaction="descendants" displaynonempty="true">
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" minavailable="15"/>
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="copper"/>
+      <Item identifier="silicon" mincondition="0.95"/>
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20">
+      <RequiredSkill identifier="weapons" level="25"/>
+      <RequiredItem identifier="copper" amount="3" />
+      <RequiredItem identifier="silicon" amount="2"/>
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15">
+      <RequiredSkill identifier="weapons" level="25"/>
+      <RequiredItem tag="ammobox" mincondition="0" maxcondition="0.1" usecondition="false" description="fabricationdescription.ammoboxrecycle" header="fabricationheader.ammoboxrecycle" defaultitem="cuttinglaserammo_basic"/>
+      <RequiredItem identifier="copper" amount="2" />
+      <RequiredItem identifier="silicon" amount="2"/>
+    </Fabricate>
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2"/>
+    </Holdable>
+    <TurretAmmo>
+      <HitStatusEffect type="OnUse" target="Limb" severlimbsprobability="0.025">
+        <Sound file="Content\Items\Tools\FlareLoop.ogg" range="10000" volume="0.4" frequencymultiplier="1.3" loop="true" dontmuffle="true" />
+        <Affliction identifier="burn" amount="40" penetration="0.2" />
+        <Affliction identifier="lacerations" amount="30" penetration="0.2" />
+      </HitStatusEffect>
+    </TurretAmmo>
+    <ItemComponent>
+      <StatusEffect type="OnUse" target="This" condition="-1.0" /><!-- -1.0 / second means 100s of firing with 100 health -->
+    </ItemComponent>
+  </Item>
+
+  <!-- Anti-armor ammo, focused laser (less wide) with a brighter color. Better against armor. -->
+  <Item identifier="cuttinglaserammo_antiarmor" category="Weapon" tags="ammobox,cuttinglaserammo" scale="0.5" impactsoundtag="impact_metal_heavy" health="100">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" sourcerect="192,416,96,80" depth="0.54"/>
+    <Body width="96" height="76" density="30"/>
+    <PreferredContainer primary="cuttinglaserloader" />
+    <PreferredContainer primary="ammoboxcontainer" />
+    <PreferredContainer secondary="wreckammoboxcontainer" amount="1" spawnprobability="0.01" minleveldifficulty="50"/>
+    <Price baseprice="230" requiredfaction="descendants" displaynonempty="true">
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" minavailable="15"/>
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="copper"/>
+      <Item identifier="silicon" mincondition="0.95"/>
+      <Item identifier="lithium" mincondition="0.95"/>
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="35"/>
+      <RequiredItem identifier="copper" amount="3" />
+      <RequiredItem identifier="silicon" amount="2"/>
+      <RequiredItem identifier="lithium" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="35"/>
+      <RequiredItem tag="ammobox" mincondition="0" maxcondition="0.1" usecondition="false" description="fabricationdescription.ammoboxrecycle" header="fabricationheader.ammoboxrecycle" defaultitem="cuttinglaserammo_antiarmor"/>
+      <RequiredItem identifier="copper" amount="2" />
+      <RequiredItem identifier="silicon" amount="2"/>
+      <RequiredItem identifier="lithium" />
+    </Fabricate>
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2"/>
+    </Holdable>
+    <!-- Increase power consumption and damage to walls -->
+    <TurretAmmo PowerConsumptionMultiplier="1.333" StructureFixAmountMultiplier="5.0">
+      <ParticleEmitterColor id="muzzleflash" color="255,255,0,255"/>
+      <ParticleEmitterColor id="hit_character" color="255,255,0,255"/>
+      <ParticleEmitterColor id="hit_character_burst" color="255,255,0,255"/>
+      <ParticleEmitterColor id="hit_character_burstglow" color="255,255,0,255"/>
+      <ParticleEmitterColor id="hit_structure" color="255,255,0,255"/>
+      <ParticleEmitterColor id="hit_door" color="255,255,0,255"/>
+      <!-- Focused laser: narrower beam -->
+      <Line color="255,165,0,255" widthmultiplier="0.5"/>
+      <LightColor id="laserlight" color="255,165,0,255"/>
+      <HitStatusEffect type="OnUse" target="Limb" severlimbsprobability="0.04">
+        <Sound file="Content\Items\Tools\FlareLoop.ogg" range="10000" volume="0.4" frequencymultiplier="1.5" loop="true" dontmuffle="true" />
+        <ParticleEmitter particle="fleshsmoke" particlespersecond="10" anglemin="-5" anglemax="5" velocitymin="0" velocitymax="50" scalemin="1" scalemax="2"/>
+        <Affliction identifier="burn" amount="30" penetration="0.75" />
+        <Affliction identifier="lacerations" amount="30" penetration="0.75" />
+      </HitStatusEffect>
+    </TurretAmmo>
+    <ItemComponent>
+      <StatusEffect type="OnUse" target="This" condition="-1.0" />
+    </ItemComponent>
+  </Item>
+  
+  <!-- Anti-bio ammo, wider laser with a green-ish color. Radiation damage explosion on hit? -->
+  <Item identifier="cuttinglaserammo_antibio" category="Weapon" tags="ammobox,cuttinglaserammo" scale="0.5" impactsoundtag="impact_metal_heavy" health="60">
+    <Sprite texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" sourcerect="192,496,96,80" depth="0.54"/>
+    <Body width="96" height="76" density="30"/>
+    <PreferredContainer primary="cuttinglaserloader" />
+    <PreferredContainer primary="ammoboxcontainer" />
+    <PreferredContainer secondary="wreckammoboxcontainer" amount="1" spawnprobability="0.01" minleveldifficulty="50"/>
+    <Price baseprice="340" requiredfaction="descendants" displaynonempty="true">
+      <Price storeidentifier="merchantarmorydescendants" multiplier="0.9" minavailable="15"/>
+      <Price storeidentifier="merchantplayeroutpost" requiredfaction="descendants" sold="true" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="copper"/>
+      <Item identifier="thorium" mincondition="0.95"/>
+    </Deconstruct>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="35"/>
+      <RequiredItem identifier="copper" />
+      <RequiredItem identifier="lead" amount="2" />
+      <RequiredItem identifier="thorium" amount="2" />
+    </Fabricate>
+    <Fabricate suitablefabricators="descendantfabricator" displayname="recycleitem" requiredtime="15" requiresrecipe="true">
+      <RequiredSkill identifier="weapons" level="35"/>
+      <RequiredItem tag="ammobox" mincondition="0" maxcondition="0.1" usecondition="false" description="fabricationdescription.ammoboxrecycle" header="fabricationheader.ammoboxrecycle" defaultitem="cuttinglaserammo_antibio"/>
+      <RequiredItem identifier="lead" amount="2" />
+      <RequiredItem identifier="thorium" amount="2"  />
+    </Fabricate>
+    <Holdable canbecombined="true" removeoncombined="false" slots="RightHand,LeftHand" holdpos="0,-30" handle1="0,-30" aimable="false" msg="ItemMsgPickUpSelect">
+      <StatValue stattype="MovementSpeed" value="-0.2"/>
+    </Holdable>
+    <!-- No damage to walls -->
+    <TurretAmmo StructureFixAmountMultiplier="0.0">
+      <ParticleEmitterColor id="muzzleflash" color="0,255,100,255"/>
+      <ParticleEmitterColor id="hit_character" color="0,255,0,200"/>
+      <ParticleEmitterColor id="hit_character_burst" color="0,255,0,100"/>
+      <ParticleEmitterColor id="hit_character_burstglow" color="0,255,0,100"/>
+      <ParticleEmitterColor id="hit_structure" color="0,255,0,255"/>
+      <ParticleEmitterColor id="laserbubbles" color="0,255,0,255"/>
+      <ParticleEmitterColor id="hit_door" color="0,255,0,255"/>
+      <Line color="255,255,255,255" lineparticle="CuttingLaser_Green"/>
+      <LightColor id="laserlight" color="30,255,30,255"/>
+      <HitStatusEffect type="OnUse" target="Limb" interval="0.1" severlimbsprobability="0.02">
+        <Sound file="Content\Items\Weapons\GRAVITYSHELLS_loop.ogg" range="10000" volume="0.5" loop="true" dontmuffle="true" />
+        <Explosion ignorecover="true" range="200" force="0" empstrength="0.01" showeffects="false" structuredamage="0">
+          <Affliction identifier="organdamage" strength="4" dividebylimbcount="false" probability="0.2" />
+          <Affliction identifier="organdamage" strength="8" dividebylimbcount="true" />
+          <Affliction identifier="radiationsickness" strength="6" dividebylimbcount="false" probability="0.2" />
+          <Affliction identifier="radiationsickness" strength="12" dividebylimbcount="true" />
+        </Explosion>
+      </HitStatusEffect>
+    </TurretAmmo>
+    <ItemComponent>
+      <StatusEffect type="OnUse" target="This" condition="-1.0" />
+    </ItemComponent>
+  </Item>
+</Items>

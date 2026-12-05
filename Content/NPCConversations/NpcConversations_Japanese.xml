@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Conversations identifier="dlcconversations" Language="Japanese" nowhitespace="True">
+
+
+
+<Conversation line="地球がまだ私たちのことを覚えてるか、気になったことはある？" speaker="0" maxintensity="0.2">
+	<Conversation line="覚えてたとしても、埃をかぶった歴史書の脚注くらいだろうね。" speaker="1">
+		<Conversation line="50年間、連絡なし。たった一度の通信さえなかった。考えちゃうよね、もしかしたら私たちを見捨てたんじゃないかって。" speaker="0">
+			<Conversation line="それとも……連絡したくても、もうできないのかもしれない。" speaker="1"/>
+		</Conversation>
+	</Conversation>
+</Conversation>
+
+<Conversation line="地球に戻るロケットを作って、なぜ向こうから連絡がないのか確かめられないかなって、考えたことはない？" speaker="0" maxintensity="0.2">
+	<Conversation line="通信が途絶えて間もない頃に、地球で試みたことがあるって話をどこかで読んだよ。" speaker="1">
+		<Conversation line="どうやら、実現するのは難しすぎたみたい。作ったロケットは2基だったか、3基だったか、発射台から離陸した途端に爆発したんだって。その後、作り方が分からない部品がいくつか底をついて、諦めたらしい。" speaker="0">
+			<Conversation line="ああ。それに、今さらもう一度挑戦してくれるようなロケット科学者なんて、うちにはいないだろうな。" speaker="1">
+				<Conversation line="もう手遅れだと思うよ。聞いた話じゃ、ニュー・イアペトゥスの博物館にある宇宙技術の半分は、今や私たちにとってエイリアンのもの同然らしい。正直、本物のエイリアン技術のほうが、今の私たちには理解しやすいかもしれない。" speaker="0"/>
+			</Conversation>
+		</Conversation>
+	</Conversation>
+</Conversation>
+
+<Conversation line="この前、もう少しで捕まえそうになったカリュブを見せてやりたかったよ！ 少なくとも300キロはあったな。" speaker="0" maxintensity="0.2">
+	<Conversation line="はいはい。あいつらはそんな大きさになるずっと前に深淵へ移動して、脱皮して小さなカリュブディスになるんだよ。" speaker="1">
+		<Conversation line="おやおや！ ここに異星生物学者がいるとはな？ まあ、本に書いてあることを何でも信じてりゃいいさ。俺は自分の目で見たんだ。" speaker="0"/>
+	</Conversation>
+</Conversation>
+
+<Conversation line="何日も食べてない。馬一頭だって食べられそうだ。" speaker="0" flags="OutpostStatus:Starvation">
+	<Conversation line="馬って何？" speaker="1">
+		<Conversation line="知らないけど、食べられるはず。" speaker="0"/>
+	</Conversation>
+</Conversation>
+
+<Conversation line="あとどれくらい持ちこたえられるかわからない。早く食料を手に入れる方法を見つけないと。" speaker="0" flags="OutpostStatus:Starvation"/>
+
+<Conversation line="お腹が空いた。でも、何を食べよう？" speaker="0" flags="OutpostStatus:Starvation" speakertags="brokenenglish"/>
+
+<Conversation line="その脚、ずいぶん肉付きがいいな。" speaker="0" flags="OutpostStatus:Starvation" speakertags="crazy">
+	<Conversation line="えっと、なんでそんな目で俺を見るんだ？" speaker="1"/>
+	<Conversation line="おいおい……それ以上近づくな。どうなっても……えっと、しらないぞ……" speaker="1" speakertags="fearful"/>
+</Conversation>
+
+<Conversation line="今、僕の腹の音って、マッドラプターよりも大きいと思う？" speaker="0" flags="OutpostStatus:Starvation" speakertags="joker"/>
+
+<Conversation line="武器の状況が心配だ。ボスがいない間に盗賊やスレッシャーが攻めてきたら、自分たちだけで対処できる自信がない。" speaker="0" flags="OutpostStatus:LowSecurity"/>
+
+<Conversation line="襲撃されたら俺の後ろに隠れてろ。俺を通り抜けられる奴なんていない。" speaker="0" flags="OutpostStatus:LowSecurity" speakertags="tough"/>
+
+<Conversation line="ここ、ちょっと暗くないか？もっとランプを取り付けてもらうには、誰に話せばいいんだ？" speaker="0" flags="OutpostStatus:InsufficientLighting"/>
+
+<Conversation line="暗闇が怖いなんて、想像できる？ 私にはありえないね、はは。" speaker="0" flags="OutpostStatus:InsufficientLighting" speakertags="tough"/>
+
+<Conversation line="闇が……呼んでいる……" speaker="0" flags="OutpostStatus:InsufficientLighting" speakertags="fearful,crazy">
+	<Conversation line="" speaker="0"/>
+	<Conversation line="くだらないことを言うのはやめて、照明を改善することに集中しよう。" speaker="1" speakertags="professional"/>
+	<Conversation line="ほら、あそこの暗がりに年寄りのピエロが何人か隠れてるぞ！" speaker="1" speakertags="joker"/>
+</Conversation>
+
+<Conversation line="はぁっ、はぁっ……息が……できない……" speaker="0" flags="OutpostStatus:OutOfOxygen"/>
+
+<Conversation line="空気が薄く感じる……" speaker="0" flags="OutpostStatus:OutOfOxygen"/>
+
+<Conversation line="団結してストライキを起こそう。それが声を聞いてもらう唯一の方法だ。" speaker="0" flags="OutpostStatus:OnStrike">
+	<Conversation line="生活環境が改善されるまで、仕事は一切しない！" speaker="1"/>
+	<Conversation line="ストライキを破る奴がいたら、俺が相手になってやる。" speaker="1" speakertags="tough"/>
+</Conversation>
+
+<Conversation line="俺は働かない。まず状況を改善しろ。それから、仕事を再開するか話し合う。" speaker="0" flags="OutpostStatus:OnStrike" speakertags="brokenenglish">
+	<Conversation line="そうだ、仕事をする前に、まずまともな生活環境が必要だ！" speaker="1"/>
+</Conversation>
+
+<Conversation line="こんな環境で働けなんて言うクソ野郎がいたら、すぐに黙らせてやる。" speaker="0" flags="OutpostStatus:OnStrike" speakertags="rude"/>
+
+<Conversation line="状況が厳しくても自分の仕事はするつもりだ。でも、ここだけは譲れない。" speaker="0" flags="OutpostStatus:OnStrike" speakertags="professional"/>
+
+<Conversation line="漁師たちはなぜストライキをした？釣り合いの取れた労働環境が欲しかったからさ！" speaker="0" flags="OutpostStatus:OnStrike" speakertags="joker"/>
+
+<Conversation line="人生、いつか良くなるのかな？" speaker="0" flags="OutpostStatus:Miserable"/>
+
+<Conversation line="これからは、状況が良くなるはずさ。" speaker="0" flags="OutpostStatus:Miserable" speakertags="tough,joker,professional"/>
+
+<Conversation line="ここはマジで最悪だ。" speaker="0" flags="OutpostStatus:Miserable" speakertags="rude"/>
+
+<Conversation line="ほんと、全然楽しくないよ。まったくもう……" speaker="0" flags="OutpostStatus:Miserable" speakertags="laid-back"/>
+
+<Conversation line="この苦しみは永遠に終わらないのか？ ここは煉獄なのか？" speaker="0" flags="OutpostStatus:Miserable" speakertags="fearful"/>
+
+<Conversation line="今まで暮らした中で、ここが断トツで運営の行き届いた前哨基地だ。オーナーに敬意を表するよ。見事な仕事ぶりだ。" speaker="0" flags="OutpostStatus:VeryHappy"/>
+
+<Conversation line="エウロパにこんな前哨基地があるなんて、夢にも思わなかった。最近は、生活が本当に楽しいよ！" speaker="0" flags="OutpostStatus:VeryHappy"/>
+
+<Conversation line="この前哨基地は最高だ。あまりに良すぎて、まるで夢のようだ！これからもっと厳しい時期が来るだろうと、いつも自分に言い聞かせてる。" speaker="0" flags="OutpostStatus:VeryHappy" speakertags="fearful">
+	<Conversation line="落ち着けよ、未来は明るいんだ。" speaker="1" speakertags="laid-back"/>
+	<Conversation line="居心地の良い前哨基地は、住人を軟弱にする。もちろん俺は別だがな。" speaker="1" speakertags="tough"/>
+</Conversation>
+
+<Conversation line="おっ！無事に戻ってきてくれて嬉しいよ。" speaker="0" flags="OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="お帰りなさい、ボス！" speaker="0" flags="OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="どうも！ 海は荒れてなかった？" speaker="0" flags="OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="当直の士官、異常なし！" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="securityofficer,dweller_securityofficer"/>
+
+<Conversation line="気をつけろ！ ボスのお帰りだ！" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="securityofficer,dweller_securityofficer"/>
+
+<Conversation line="どうも、前哨基地レポートは全部最新の状態です。時間があれば目を通しておいてください！" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="dweller_outpostmanager"/>
+
+<Conversation line="ショップは開いてるよ――新商品とお買い得商品を用意してるぜ、ボス！" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="dweller_storekeeper"/>
+
+<Conversation line="お帰り！診てほしい病気や怪我があったら教えてくれ！" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="dweller_medicaldoctor"/>
+
+<Conversation line="やっと食べ物を持ってきてくれたの？" speaker="0" flags="OutpostStatus:Starvation,OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="食料が尽きたんだ。何か持ってきてくれたか？" speaker="0" flags="OutpostStatus:Starvation,OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="この辺でいろいろ改善すべき点があることを、誰がボスに伝えてくれるんだ？" speaker="0" flags="OutpostStatus:Miserable,OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="誰かと思えば。ここのクソみたいな状況をどうにかする気はあるのか？" speaker="0" flags="OutpostStatus:Miserable,OutpostNPC,EnterPlayerOutpost" speakertags="rude"/>
+
+<Conversation line="きっと俺たちの前哨基地を奪いに行ってたんだろ。前哨基地を襲う前哨基地の視察ってやつだ。へっ。" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" speakertags="joker">
+	<Conversation line="黙れクソ野郎。" speaker="1" speakertags="rude"/>
+	<Conversation line="ボスの邪魔をしないでください。" speaker="1" speakertags="professional"/>
+</Conversation>
+
+<Conversation line="「前哨基地」って言うのに「後哨基地」って言わないのは、なんだかおかしいよね。むしろ単に「基地」って呼ぶべきじゃないかな。" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" speakertags="joker"/>
+
+<Conversation line="うわあ、この前哨基地が回ってる。ここって潜水艦じゃないよな？" speaker="0" speakertags="DrunkMedium">
+	<Conversation line="酒は控えたほうがいい。" speaker="1">
+		<Conversation line="" speaker="0"/>
+		<Conversation line="酒？ 彼女のことはほとんど知らないけどな、へへ。" speaker="0" speakertags="joker"/>
+	</Conversation>
+</Conversation>
+
+<Conversation line="気を引き締めろ、みんな！ 我が家を守るんだ！" speaker="0" minintensity="0.3">
+	<Conversation line="でも、我が家は鉄でできてるけどね。" speaker="1" speakertags="joker"/>
+</Conversation>
+
+<Conversation line="みんな警戒しろ！ これから争いが起きるかもしれないぞ！" speaker="0" minintensity="0.3"/>
+
+<Conversation line="よし、守るぞ！" speaker="0" speakertags="brokenenglish" minintensity="0.3"/>
+
+<Conversation line="やっと面白くなってきた！" speaker="0" speakertags="tough" minintensity="0.5"/>
+
+<Conversation line="ここから出してくれ！" speaker="0" speakertags="fearful" minintensity="0.5"/>
+
+<Conversation line="どこかに隠れられるかも……" speaker="0" speakertags="fearful" minintensity="0.5"/>
+
+<Conversation line="この場所をどんな風に作り上げていけるのか、楽しみだ。" speaker="0" flags="OutpostStatus:HopefulStart">
+	<Conversation line="気を抜かず、いいスタートを切ろう。" speaker="1" speakertags="professional"/>
+	<Conversation line="そろそろ少し休んでもいい頃だと思うんだけど……" speaker="1" speakertags="laid-back"/>
+	<Conversation line="できる。" speaker="1" speakertags="rude"/>
+	<Conversation line="成功させるためなら、背中に汗を流し、手にたこができるまで、一日中働く。" speaker="1" speakertags="tough"/>
+	<Conversation line="いい場所だといいが……" speaker="1" speakertags="brokenenglish"/>
+	<Conversation line="新鮮な空気とビールがたっぷりあるユートピア、間違いない。" speaker="1" speakertags="joker"/>
+	<Conversation line="傷ついた魂の痕跡。神々に抗う人類の証。私たちの冒険はここから始まる。" speaker="1" speakertags="crazy">
+		<Conversation line="ええと、そうか。" speaker="0"/>
+	</Conversation>
+	<Conversation line="おそらく金属製の棺だろう。" speaker="1" speakertags="fearful"/>
+</Conversation>
+
+<Conversation line="今のところ順調だ。もちろん、まだ始まったばかりだけど。" speaker="0" flags="OutpostStatus:HopefulStart">
+	<Conversation line="みんな、集中を切らすな。特に今はな。" speaker="1" speakertags="professional"/>
+	<Conversation line="この素朴な雰囲気、けっこう気に入った。" speaker="1" speakertags="laid-back"/>
+	<Conversation line="無理に前向きなふりをするのはやめようか。" speaker="1" speakertags="rude"/>
+	<Conversation line="状況は不利だ。でも、それがいいんだ。" speaker="1" speakertags="tough"/>
+	<Conversation line="いい酒を1本開けてみようかな。冗談だよ、エタノールだからね。" speaker="1" speakertags="joker"/>
+	<Conversation line="遠くて良いものって何だ？良いものは近くにあるほうがいい。" speaker="1" speakertags="brokenenglish"/>
+	<Conversation line="深海の開拓地。私たちの罪が洗い流される場所だ。" speaker="1" speakertags="crazy"/>
+	<Conversation line="前哨基地住民の90％が悲惨な死を遂げるって知ってたか？『エウロパン』で読んだんだ。" speaker="1" speakertags="fearful"/>
+</Conversation>
+
+</Conversations>

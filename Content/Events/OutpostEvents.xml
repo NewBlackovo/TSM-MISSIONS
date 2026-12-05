@@ -1,0 +1,530 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Randomevents>
+  <EventSprites>
+    <Sprite identifier="dlcoutpostmanager" texture="%ModDir%/Content/Events/DLC_Event_pic.png" sourcerect="0,0,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcshoutingwoman" texture="%ModDir%/Content/Events/DLC_Event_pic.png" sourcerect="256,0,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcsalesman" texture="%ModDir%/Content/Events/DLC_Event_pic.png" sourcerect="0,256,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcdisappointeddweller" texture="%ModDir%/Content/Events/DLC_Event_pic.png" sourcerect="256,256,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcemptywallet" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="0,0,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlccousins" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="256,0,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcpackageclosed" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="512,0,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcpackageopen" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="768,0,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcmonitor" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="0,256,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcdescendantsecurity" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="256,256,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcspeakers" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="512,256,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcalitaprimaryinstance" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="0,512,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcalitasecondaryinstance" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="768,256,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcnetworkactivated" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="512,512,256,256" origin="0.5,0.5"/>
+    <Sprite identifier="dlcdescendantsigil" texture="%ModDir%/Content/Events/DLC_Event_pic2.png" sourcerect="256,512,256,256" origin="0.5,0.5"/>
+  </EventSprites>
+  <EventPrefabs>
+    <!-- mission events -->
+    <ScriptedEvent identifier="missionevent_clownpartyboat" commonness="10">
+      <ConversationAction text="EventText.missionevent_clownpartyboat" speakertag="outpostmanager" endeventifinterrupted="false" dialogtype="Small" />
+      <MissionAction expireafter="3" missionidentifier="clownpartyboat" />
+    </ScriptedEvent>
+    
+    <ScriptedEvent identifier="clownpartyboat">
+      <TagAction criteria="humanprefabidentifier:clown" tag="clowncrew" SubmarineType="AIControlled" />
+      <ConversationAction text="EventText.clownpartyboat.c1" eventsprite="officeinside">
+        <Option text="EventText.clownpartyboat.o1" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside">
+          <ConversationAction text="EventText.clownpartyboat.o1.c1" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside">
+            <Option text="EventText.clownpartyboat.o1.o1" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside">
+              <ConversationAction text="EventText.clownpartyboat.o1.o1.c1" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside">
+                <Option text="EventText.clownpartyboat.o1.o1.o1" dialogtype="Small" eventsprite="officeinside">
+                  <ConversationAction text="EventText.clownpartyboat.o1.o1.o1.c1" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside">
+                    <!-- attack -->
+                    <Option text="EventText.clownpartyboat.o1.o1.o1.o1" endconversation="true" dialogtype="Small" eventsprite="officeinside">
+                      <ReputationAction targettype="Faction" identifier="clowns" increase="-1" />
+                      <NPCChangeTeamAction npctag="clowncrew" teamid="Team2" />
+                    </Option>
+                    <Option text="EventText.clownpartyboat.o1.o1.o1.o3" endconversation="true" dialogtype="Small" eventsprite="officeinside"></Option>
+                  </ConversationAction>
+                </Option>
+                <Option text="EventText.clownpartyboat.o1.o1.o1.o2" endconversation="true" dialogtype="Small" eventsprite="officeinside"></Option>
+              </ConversationAction>
+            </Option>
+            <Option text="EventText.clownpartyboat.o1.o2" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside">
+              <ConversationAction text="EventText.clownpartyboat.o1.o2.c1" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside">
+                <Option text="EventText.clownpartyboat.o1.o2.o1" dialogtype="Small" eventsprite="officeinside">
+                  <ConversationAction text="EventText.clownpartyboat.o1.o2.o1.c1" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside">
+                    <Option text="EventText.clownpartyboat.o1.o2.o1.o1" dialogtype="Small" eventsprite="officeinside">
+                      <ConversationAction text="EventText.clownpartyboat.o1.o2.o1.o1.c1" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside" />
+                      <WaitAction time="3" />
+                      <!-- blessing of honkmother received-->
+                      <ConversationAction text="EventText.clownpartyboat.o1.o2.o1.o1.c2" endeventifinterrupted="false" dialogtype="Small" eventsprite="officeinside" />
+                      <TagAction criteria="itemtag:coilgunammoloader" tag="coilgunloader" submarinetype="Player" />
+                      <RemoveItemAction targettag="coilgunloader" RemoveContainedItems="true" />
+                      <SpawnAction itemidentifier="coilgunammobox_blanks" targetinventory="coilgunloader" />                      
+                    </Option>
+                    <!-- attack -->
+                    <Option text="EventText.clownpartyboat.o1.o1.o1.o1" endconversation="true" dialogtype="Small" eventsprite="officeinside">
+                      <NPCChangeTeamAction npctag="clowncrew" teamid="Team2" />
+                      <ReputationAction targettype="Faction" identifier="clowns" increase="-1" />
+                    </Option>
+                  </ConversationAction>
+                </Option>
+                <!-- attack -->
+                <Option text="EventText.clownpartyboat.o1.o1.o1.o1" endconversation="true" dialogtype="Small" eventsprite="officeinside">
+                  <NPCChangeTeamAction npctag="clowncrew" teamid="Team2" />
+                  <ReputationAction targettype="Faction" identifier="clowns" increase="-1" />
+                </Option>
+              </ConversationAction>
+            </Option>
+            <Option text="EventText.clownpartyboat.o1.o3" endconversation="true" dialogtype="Small" eventsprite="officeinside"></Option>
+          </ConversationAction>
+        </Option>
+        <Option text="EventText.clownpartyboat.o2" dialogtype="Small" eventsprite="officeinside" endconversation="true">
+          <ReputationAction targettype="Faction" identifier="clowns" increase="1" />
+        </Option>
+      </ConversationAction>
+      <MissionAction expireafter="3" missionidentifier="clownpartyboat" />
+    </ScriptedEvent>
+    
+    <ScriptedEvent identifier="missionevent_abandonedoutpostcyborgs" commonness="10">
+      <CheckLocationAction RequiredLocationType="DescendantOutpost">
+        <Success>
+          <ConversationAction text="EventText.missionevent_abandonedoutpostcyborgs.c1" speakertag="outpostmanager" invokertag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+            <Option text="EventText.missionevent_stationcyborgs.o1">
+              <ConversationAction text="EventText.missionevent_stationcyborgs.o1.c1" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                <Option text="eventtext.generic.continue">
+                  <ConversationAction text="EventText.missionevent_stationcyborgs.o1.o1.c1" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                    <Option text="eventtext.generic.continue">
+                      <ConversationAction text="EventText.missionevent_stationcyborgs.o1.o1.o1.c1" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                        <Option text="eventtext.generic.continue">
+                          <ConversationAction text="EventText.missionevent_stationcyborgs.o1.o1.o1.o1.c1" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                            <Option text="EventText.missionevent_stationcyborgs.acceptmission" endconversation="true">
+                              <MissionAction missiontag="abandonedoutpostcyborgs" locationtype="abandoned" MinLocationDistance="1" />
+                            </Option>
+                            <Option text="EventText.missionevent_stationcyborgs.declinemission" endconversation="true" />
+                          </ConversationAction>
+                        </Option>
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+              </ConversationAction>
+            </Option>
+            <Option text="EventText.missionevent_stationcyborgs.acceptmission" endconversation="true">
+              <MissionAction missiontag="abandonedoutpostcyborgs" locationtype="abandoned" MinLocationDistance="1" />
+            </Option>
+            <Option text="EventText.missionevent_stationcyborgs.declinemission" endconversation="true" />
+          </ConversationAction>
+        </Success>
+        <Failure>
+          <CheckTechnologyAction TechnologyIdentifier="rocketlaunchinfrastructure">
+            <Success>
+              <ConversationAction text="EventText.missionevent_abandonedoutpostcyborgs.playeroutpost.c1" speakertag="outpostmanager" invokertag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                <Option text="EventText.missionevent_stationcyborgs.o1">
+                  <ConversationAction text="EventText.missionevent_stationcyborgs.playeroutpost.c2" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                    <Option text="eventtext.generic.continue">
+                      <ConversationAction text="EventText.missionevent_stationcyborgs.playeroutpost.c3" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                        <Option text="EventText.missionevent_stationcyborgs.acceptmission" endconversation="true">
+                          <MissionAction missiontag="abandonedoutpostcyborgs" locationtype="abandoned" MinLocationDistance="1" />
+                        </Option>
+                        <Option text="EventText.missionevent_stationcyborgs.declinemission" endconversation="true" />
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+                <Option text="EventText.missionevent_stationcyborgs.acceptmission" endconversation="true">
+                  <MissionAction missiontag="abandonedoutpostcyborgs" locationtype="abandoned" MinLocationDistance="1" />
+                </Option>
+                <Option text="EventText.missionevent_stationcyborgs.declinemission" endconversation="true" />
+              </ConversationAction>
+            </Success>
+          </CheckTechnologyAction>
+        </Failure>
+      </CheckLocationAction>
+    </ScriptedEvent>
+
+    <ScriptedEvent identifier="missionevent_beaconstationcyborgs" commonness="10">
+      <CheckLocationAction RequiredLocationType="DescendantOutpost">
+        <Success>
+          <ConversationAction text="EventText.missionevent_stationcyborgs.c1" speakertag="outpostmanager" invokertag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+            <Option text="EventText.missionevent_stationcyborgs.o1">
+              <ConversationAction text="EventText.missionevent_stationcyborgs.o1.c1" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                <Option text="eventtext.generic.continue">
+                  <ConversationAction text="EventText.missionevent_stationcyborgs.o1.o1.c1" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                    <Option text="eventtext.generic.continue">
+                      <ConversationAction text="EventText.missionevent_stationcyborgs.o1.o1.o1.c1" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                        <Option text="eventtext.generic.continue">
+                          <ConversationAction text="EventText.missionevent_stationcyborgs.o1.o1.o1.o1.c1" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                            <Option text="EventText.missionevent_stationcyborgs.acceptmission" endconversation="true">
+                              <MissionAction expireafter="3" missiontag="beaconstationcyborgs" />
+                            </Option>
+                            <Option text="EventText.missionevent_stationcyborgs.declinemission" endconversation="true" />
+                          </ConversationAction>
+                        </Option>
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+              </ConversationAction>
+            </Option>
+            <Option text="EventText.missionevent_stationcyborgs.acceptmission" endconversation="true">
+              <MissionAction expireafter="3" missiontag="beaconstationcyborgs" />
+            </Option>
+            <Option text="EventText.missionevent_stationcyborgs.declinemission" endconversation="true" />
+          </ConversationAction>
+        </Success>
+        <Failure>
+          <CheckTechnologyAction TechnologyIdentifier="rocketlaunchinfrastructure">
+            <Success>
+              <ConversationAction text="EventText.missionevent_stationcyborgs.playeroutpost.c1" speakertag="outpostmanager" invokertag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                <Option text="EventText.missionevent_stationcyborgs.o1">
+                  <ConversationAction text="EventText.missionevent_stationcyborgs.playeroutpost.c2" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                    <Option text="eventtext.generic.continue">
+                      <ConversationAction text="EventText.missionevent_stationcyborgs.playeroutpost.c3" targettag="triggerer_player" endeventifinterrupted="false" eventsprite="JacovSubra3">
+                        <Option text="EventText.missionevent_stationcyborgs.acceptmission" endconversation="true">
+                          <MissionAction expireafter="3" missiontag="beaconstationcyborgs" />
+                        </Option>
+                        <Option text="EventText.missionevent_stationcyborgs.declinemission" endconversation="true" />
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+                <Option text="EventText.missionevent_stationcyborgs.acceptmission" endconversation="true">
+                  <MissionAction expireafter="3" missiontag="beaconstationcyborgs" />
+                </Option>
+                <Option text="EventText.missionevent_stationcyborgs.declinemission" endconversation="true" />
+              </ConversationAction>
+            </Success>
+          </CheckTechnologyAction>
+        </Failure>
+      </CheckLocationAction>
+    </ScriptedEvent>
+
+    <ScriptedEvent identifier="bolt3000race_checkalive" >
+      <TagAction criteria="humanprefabidentifier:boltrunner" Tag="bolt3000" />
+
+      <Label name="loop" />
+
+      <CheckConditionalAction targettag="bolt3000" IsDead="true">
+        <Success>
+          <SetDataAction identifier="bolt3000race_dead" value="true"/>
+        </Success>
+        <Failure>
+          <WaitAction time="1" />
+          <GoTo name="loop" />
+        </Failure>
+      </CheckConditionalAction>
+
+    </ScriptedEvent>
+
+    <ScriptedEvent identifier="bolt3000race" commonness="10" >
+      <CheckDataAction identifier="bolt3000race_dead" condition="eq true">
+        <Success>
+          <GoTo name="end" endconversation="false"/>
+        </Success>
+      </CheckDataAction>
+
+      <SpawnAction npcsetidentifier="dlccustomnpcs1" npcidentifier="boltrunner" targettag="bolt3000" spawnlocation="Outpost" spawnpointtype="Human" targetmoduletags="EngineeringModule,CrewModule" />
+      <!-- Fallback: Runner runs to engineering module if the race gets interrupted, so event doesn't restart right next to the player sub -->
+      <TagAction tag="bolt3000start" criteria="hull" RequiredModuleTag="EngineeringModule" ContinueIfNoTargetsFound="true" />
+      <TriggerEventAction Identifier="bolt3000race_checkalive" />
+      <Label name="beginning" />
+
+      <!-- Only offer the race while the player sub is docked to the outpost -->
+      <ClearTagAction tag="dockedentrancehull" />
+      <TagAction tag="dockedentrancehull" criteria="playersubmarineoutpostentrancehull" />
+      <CountTargetsAction TargetTag="dockedentrancehull" MinAmount="1">
+        <Failure>
+          <WaitAction time="5" />
+          <GoTo name="beginning" />
+        </Failure>
+      </CountTargetsAction>
+      <ClearTagAction tag="triggerer_player" />
+
+      <CheckDataAction identifier="bolt3000race_prepare" condition="eq true">
+        <Success>
+          <ConversationAction ForceSay="true" text="EventText.bolt3000race.back" speakertag="bolt3000" InvokerTag="triggerer_player" eventsprite="MysteryWoman" InterruptedGotoLabel="beginning">
+            <Option ForceSay="true" text="EventText.bolt3000race.back.o1">
+              <CheckMoneyAction amount="100" targettag="triggerer_player">
+                <Success>
+                  <MoneyAction amount="-100" targettag="triggerer_player" />
+                  <GoTo name="racestart" endconversation="false"/>
+                </Success>
+                <Failure>
+                  <ConversationAction ForceSay="true" text="EventText.bolt3000race.nomoney" speakertag="bolt3000" targettag="triggerer_player" WaitForInteraction="false" eventsprite="MysteryWoman" endconversation="true" EndEventIfInterrupted="false" />
+                  <GoTo name="beginning" endconversation="true"/>
+                </Failure>
+              </CheckMoneyAction>
+            </Option>
+          </ConversationAction>
+        </Success>
+        <Failure>
+          <ConversationAction ForceSay="true" forcesaytext="EventText.bolt3000race.c1.forcesay" text="EventText.bolt3000race.c1" speakertag="bolt3000" InvokerTag="triggerer_player" eventsprite="MysteryWoman" InterruptedGotoLabel="beginning">
+            <Option ForceSay="true" text="EventText.bolt3000race.c1.o1">
+              <ConversationAction ForceSay="true" text="EventText.bolt3000race.c1.o1.c1" IgnoreInterruptDistance="true" targettag="triggerer_player" eventsprite="MysteryWoman" InterruptedGotoLabel="beginning">
+                <Option ForceSay="true" text="EventText.bolt3000race.c1.o1.c1.o1">
+                  <CheckMoneyAction amount="100" targettag="triggerer_player">
+                    <Success>
+                      <MoneyAction amount="-100" targettag="triggerer_player" />
+                      <GoTo name="racestart" endconversation="false"/>
+                    </Success>
+                    <Failure>
+                      <ConversationAction ForceSay="true" text="EventText.bolt3000race.nomoney" speakertag="bolt3000" targettag="triggerer_player" WaitForInteraction="false" eventsprite="MysteryWoman" endconversation="true" EndEventIfInterrupted="false" />
+                      <GoTo name="beginning" endconversation="true"/>
+                    </Failure>
+                  </CheckMoneyAction>
+                </Option>
+
+                <Option ForceSay="true" text="EventText.bolt3000race.c1.o1.c1.o2">
+                  <ConversationAction ForceSay="true" text="EventText.bolt3000race.c1.o1.c1.o2.c1" targettag="triggerer_player" eventsprite="MysteryWoman" endconversation="true" EndEventIfInterrupted="false" />
+
+                  <SetDataAction identifier="bolt3000race_prepare" value="true"/>
+                  <GoTo name="beginning" endconversation="true"/>
+                </Option>
+
+                <Option ForceSay="true" text="EventText.bolt3000race.c1.o1.c1.o3">
+                  <ConversationAction ForceSay="true" text="EventText.bolt3000race.reject" targettag="triggerer_player" eventsprite="MysteryWoman" endconversation="true" EndEventIfInterrupted="false" />
+                  <GoTo name="beginning" endconversation="true"/>
+                </Option>
+              </ConversationAction>
+            </Option>
+
+            <Option ForceSay="true" text="EventText.bolt3000race.c1.o2">
+              <ConversationAction ForceSay="true" text="EventText.bolt3000race.reject" targettag="triggerer_player" eventsprite="MysteryWoman" endconversation="true" EndEventIfInterrupted="false" />
+              <GoTo name="beginning" endconversation="true"/>
+            </Option>
+          </ConversationAction>
+        </Failure>
+      </CheckDataAction>
+
+      <Label name="racestart" />
+
+      <NPCWaitAction NPCTag="boltrunner" Wait="true" />
+      <ConversationAction ForceSay="true" text="EventText.bolt3000race.countdown.c1" speakertag="bolt3000" TargetTag="triggerer_player" WaitForInteraction="false" DisableCloseButton="true" eventsprite="MysteryWoman" continueautomatically="true" InterruptedGotoLabel="stopracingandrefund" />
+      <WaitAction time="2" />
+      <ConversationAction ForceSay="true" text="EventText.bolt3000race.countdown.c1.c1" speakertag="bolt3000" targettag="triggerer_player" WaitForInteraction="false" eventsprite="MysteryWoman" continueautomatically="true" DisableCloseButton="true" InterruptedGotoLabel="stopracingandrefund" />
+      <WaitAction time="2" />
+      <ConversationAction ForceSay="true" text="EventText.bolt3000race.countdown.c1.c1.c1" speakertag="bolt3000" targettag="triggerer_player" WaitForInteraction="false" DisableCloseButton="true" eventsprite="MysteryWoman" InterruptedGotoLabel="stopracingandrefund">
+        <Option ForceSay="true" text="EventText.bolt3000race.countdown.c1.c1.c1.o1" endconversation="true" >
+          <!-- Check if the sub has been undocked during the dialogue or countdown -->
+          <ClearTagAction tag="dockedentrancehull" />
+          <TagAction tag="dockedentrancehull" criteria="playersubmarineoutpostentrancehull" />
+          <CountTargetsAction TargetTag="dockedentrancehull" MinAmount="1">
+            <Success>
+              <ForceSayAction TargetTag="boltrunner" Message="EventText.bolt3000race.countdown.c1.c1.c1.c1" />
+              <NPCWaitAction NPCTag="boltrunner" Wait="false" />
+              <ClearTagAction tag="targethull" />
+              <TagAction tag="targethull" criteria="playersubmarineoutpostentrancehull" />
+              <NPCFollowAction NPCTag="boltrunner" TargetTag="targethull" AbandonOnReset="false" Priority="100" />
+              <GoTo name="raceloop" />
+            </Success>
+            <Failure>
+              <ForceSayAction TargetTag="boltrunner" Message="EventText.bolt3000race.undocked" />
+              <WaitAction time="3" />
+              <GoTo name="stopracingandrefund" />
+            </Failure>
+          </CountTargetsAction>
+        </Option>
+      </ConversationAction>
+
+      <Label name="raceloop" />
+
+      <CheckConditionalAction targettag="bolt3000" IsInPlayerSub="true">
+        <Success>
+          <ConversationAction ForceSay="true" text="EventText.bolt3000race.win" speakertag="bolt3000" targettag="triggerer_player" eventsprite="MysteryWoman" endconversation="true" EndEventIfInterrupted="false" />
+        </Success>
+        <Failure>
+          <CheckConditionalAction targettag="triggerer_player" IsInPlayerSub="true">
+            <Success>
+              <ConversationAction ForceSay="true" text="EventText.bolt3000race.loose" speakertag="bolt3000" targettag="triggerer_player" eventsprite="MysteryWoman" endconversation="true" EndEventIfInterrupted="false" />
+              <MoneyAction amount="500" targettag="triggerer_player" />
+            </Success>
+            <Failure>
+              <!-- Cancel the race if the sub got undocked mid-race -->
+              <ClearTagAction tag="dockedentrancehull" />
+              <TagAction tag="dockedentrancehull" criteria="playersubmarineoutpostentrancehull" />
+              <CountTargetsAction TargetTag="dockedentrancehull" MinAmount="1">
+                <Success>
+                  <WaitAction time="0.25" />
+                  <GoTo name="raceloop" />
+                </Success>
+                <Failure>
+                  <ForceSayAction TargetTag="boltrunner" Message="EventText.bolt3000race.undocked" />
+                  <NPCWaitAction NPCTag="boltrunner" Wait="true" />
+                  <WaitAction time="3" />
+                  <GoTo name="stopracingandrefund" />
+                </Failure>
+              </CountTargetsAction>
+            </Failure>
+          </CheckConditionalAction>
+        </Failure>
+      </CheckConditionalAction>
+
+      <NPCFollowAction NPCTag="bolt3000" TargetTag="targethull" Follow="false" />
+      <GoTo name="end" />
+
+      <!-- Race was cancelled: refund, send the runner to engineering module and offer the race again -->
+      <Label name="stopracingandrefund" />
+      <MoneyAction amount="100" targettag="triggerer_player" />
+      <SetDataAction identifier="bolt3000race_prepare" value="true" />
+      <NPCFollowAction NPCTag="boltrunner" TargetTag="bolt3000start" AbandonOnReset="false" />
+      <GoTo name="beginning" />
+
+      <Label name="end" />
+
+      <!-- The "you're back" dialogue only makes sense within the same round, so start from the full introduction next time -->
+      <OnRoundEndAction>
+        <SetDataAction identifier="bolt3000race_prepare" value="false" />
+      </OnRoundEndAction>
+    </ScriptedEvent>
+
+    <ScriptedEvent identifier="shadycyberneticsdeal" commonness="10">
+      <SpawnAction npcsetidentifier="dlccustomnpcs1" npcidentifier="shadycyberneticsdealer" targettag="shadydealer" spawnlocation="Outpost" spawnpointtype="Human" targetmoduletags="crewmodule" />
+      <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.c1" speakertag="shadydealer" InvokerTag="triggerer_player" eventsprite="engineer">
+        <Option ForceSay="true" text="EventText.shadycyberneticsdeal.o1">
+          <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.o1.c1" eventsprite="engineer" targettag="triggerer_player">
+            <Option ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1">
+              <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1.c1" eventsprite="engineer" targettag="triggerer_player">
+                <Option ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1.o1">
+                  <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1.o1.c1" eventsprite="engineer" targettag="triggerer_player">
+                    <Option ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1.o1.o1">
+                      <!-- buy -->
+                      <CheckMoneyAction amount="200">
+                        <Success>
+                          <MoneyAction amount="-200"/>
+                          <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.buy" WaitForInteraction="false" speakertag="shadydealer" eventsprite="engineer" targettag="triggerer_player" endconversation="true" />
+                          <SpawnAction itemidentifier="utilityarmprosthetic_damaged" AllowedSlots="Any" targetinventory="triggerer_player" />
+                        </Success>
+                        <Failure>
+                          <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.nomoney" WaitForInteraction="false" speakertag="shadydealer" eventsprite="engineer" targettag="triggerer_player" endconversation="true" />
+                        </Failure>
+                      </CheckMoneyAction>
+                    </Option>
+                    <Option ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1.o1.o2">
+                      <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1.o1.o2.c1" eventsprite="engineer" targettag="triggerer_player">
+                        <Option ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1.o1.o2.o1">
+                          <!-- buy -->
+                          <CheckMoneyAction amount="200">
+                            <Success>
+                              <MoneyAction amount="-200"/>
+                              <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.buy" WaitForInteraction="false" speakertag="shadydealer" eventsprite="engineer" targettag="triggerer_player" endconversation="true" />
+                              <SpawnAction itemidentifier="utilityarmprosthetic_damaged" AllowedSlots="Any" targetinventory="triggerer_player" />
+                            </Success>
+                            <Failure>
+                              <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.nomoney" WaitForInteraction="false" speakertag="shadydealer" eventsprite="engineer" targettag="triggerer_player" endconversation="true" />
+                            </Failure>
+                          </CheckMoneyAction>
+                        </Option>
+
+                        <Option ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1.o1.o2.o2">
+                          <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.deny" eventsprite="engineer" targettag="triggerer_player" endconversation="true" />
+                        </Option>
+                      </ConversationAction>
+                    </Option>
+                  </ConversationAction>
+                </Option>
+
+                <Option ForceSay="true" text="EventText.shadycyberneticsdeal.o1.o1.o2">
+                  <ConversationAction ForceSay="true" text="EventText.shadycyberneticsdeal.deny" eventsprite="engineer" targettag="triggerer_player" endconversation="true" />
+                </Option>
+              </ConversationAction>
+            </Option>
+          </ConversationAction>
+        </Option>
+      </ConversationAction>
+    </ScriptedEvent>
+
+
+    <ScriptedEvent identifier="cyborgoutpost_defense">
+      <TagAction criteria="player" tag="player" />
+      <!-- One random butcher and one random HMG butcher go to defensive positions -->
+      <TagAction criteria="speciesname:cyborg_butcher" tag="defender1" chooserandom="true" />
+      <TagAction criteria="speciesname:cyborg_butcher_hmg" tag="defender2" chooserandom="true" />
+      <TagAction criteria="itemtag:defendable" tag="defendable1" chooserandom="true" AllowHiddenItems="true" ContinueIfNoTargetsFound="true" />
+      <TagAction criteria="itemtag:defendable" tag="defendable2" ChooseRandomExcludingTag="defendable1" chooserandom="true" AllowHiddenItems="true" ContinueIfNoTargetsFound="true" />
+      <!-- Make the NPC "operate" the defendable position (dummy item that marks the position the enemy should defend -->
+      <!-- Priority of 70 makes defending take priority over autonomous objectives, but emergency objectives like finding safety are still higher prio (90) -->
+      <CountTargetsAction targettag="defendable1" minamount="1">
+        <Success>
+          <NPCOperateItemAction npctag="defender1" targettag="defendable1" itemcomponentname="controller" operate="true" Priority="70" AbandonOnReset="false" />
+        </Success>
+      </CountTargetsAction>
+      <CountTargetsAction targettag="defendable2" minamount="1">
+        <Success>
+          <NPCOperateItemAction npctag="defender2" targettag="defendable2" itemcomponentname="controller" operate="true" Priority="70" AbandonOnReset="false" />
+        </Success>
+      </CountTargetsAction>
+      <Label name="TriggerAnotherTrap" />
+      <ClearTagAction tag="trap" />
+      
+      <TagAction criteria="itemtag:eventtriggeredtrap" tag="trap" chooserandom="true" AllowHiddenItems="true" />
+      <TriggerAction Target1Tag="player" Target2Tag="trap" Radius="200" WaitForInteraction="false" DisableInCombat="false" />
+      <StatusEffectAction TargetTag="trap">
+        <!-- Enable switch-based traps -->
+        <StatusEffect target="This" TargetItemComponent="Controller" State="true">
+          <sound file="Content/Items/WarningBeepSlow.ogg" range="750" frequencymultiplier="2.0" volume="0.75" />
+        </StatusEffect>
+        <!-- Enable basic timed detonator traps -->
+        <StatusEffect target="This" TargetItemComponent="LightComponent" IsOn="true" />
+        <StatusEffect target="This" NonPlayerTeamInteractable="False" setvalue="true"/>
+      </StatusEffectAction>
+      
+      <!-- after one minute, make another trap active. This may end up being the same, already triggered trap, but that probably doesn't matter much, 
+          just makes the traps more unpredictable - sometimes there may be a trap active somewhere, sometimes not -->
+      <WaitAction time="60"/>
+      <Goto name="TriggerAnotherTrap" />
+    </ScriptedEvent>
+
+    <ScriptedEvent identifier="missionevent_killpentaliths" commonness="100">
+      <CheckLocationAction RequiredLocationType="DescendantOutpost">
+        <Success>
+          <ConversationAction text="EventText.missionevent_killpentaliths.c1" speakertag="outpostmanager" endeventifinterrupted="false" dialogtype="Small" />
+          <MissionAction expireafter="3" missiontag="killpentaliths" />
+        </Success>
+        <Failure>
+          <CheckTechnologyAction TechnologyIdentifier="rocketlaunchinfrastructure">
+            <Success>
+              <ConversationAction text="EventText.missionevent_killpentaliths.c2" speakertag="outpostmanager" endeventifinterrupted="false" dialogtype="Small" />
+              <MissionAction expireafter="3" missiontag="killpentaliths" />
+            </Success>
+          </CheckTechnologyAction>
+        </Failure>
+      </CheckLocationAction>
+    </ScriptedEvent>
+    
+    <ScriptedEvent identifier="missionevent_killcyberraptors" commonness="100">
+      <!-- False Flag needs to be completed -->
+      <CheckDataAction identifier="falseflag_subencountered" condition="eq true">
+        <Success>
+          <CheckLocationAction RequiredLocationType="DescendantOutpost">
+            <Success>
+              <ConversationAction text="EventText.missionevent_killcyberraptors.c1" speakertag="outpostmanager" endeventifinterrupted="false" dialogtype="Small" />
+              <MissionAction expireafter="3" missiontag="killcyberraptors" />
+            </Success>
+            <Failure>
+              <CheckTechnologyAction TechnologyIdentifier="rocketlaunchinfrastructure">
+                <Success>
+                  <ConversationAction text="EventText.missionevent_killcyberraptors.c2" speakertag="outpostmanager" endeventifinterrupted="false" dialogtype="Small" />
+                  <MissionAction expireafter="3" missiontag="killcyberraptors" />
+                </Success>
+              </CheckTechnologyAction>
+            </Failure>
+          </CheckLocationAction>
+        </Success>
+      </CheckDataAction>
+    </ScriptedEvent>
+
+    <ScriptedEvent identifier="missionevent_cargodescendantcybernetics" commonness="100">
+      <CheckLocationAction RequiredLocationType="DescendantOutpost">
+        <Success>
+          <ConversationAction text="EventText.missionevent_cargodescendantcybernetics.c1" speakertag="outpostmanager" endeventifinterrupted="false" dialogtype="Small" />
+          <MissionAction expireafter="3" missiontag="cargodescendantcybernetics" />
+        </Success>
+        <Failure>
+          <CheckTechnologyAction TechnologyIdentifier="rocketlaunchinfrastructure">
+            <Success>
+              <ConversationAction text="EventText.missionevent_cargodescendantcybernetics.c2" speakertag="outpostmanager" endeventifinterrupted="false" dialogtype="Small" />
+              <MissionAction expireafter="3" missiontag="cargodescendantcybernetics" />
+            </Success>
+          </CheckTechnologyAction>
+        </Failure>
+      </CheckLocationAction>
+    </ScriptedEvent>
+    
+  </EventPrefabs>
+</Randomevents>

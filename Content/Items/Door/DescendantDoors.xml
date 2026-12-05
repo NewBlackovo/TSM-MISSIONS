@@ -1,0 +1,265 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="descendantdoor" variantof="door">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door frame (Descendant)" sourcerect="0,1,72,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door back (Descendant)" sourcerect="80,1,42,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door frame, front (Descendant)" sourcerect="0,1,72,416" depth="0.04" />
+    <Door canbeselected="true" canbepicked="true" pickkey="Action" msg="ItemMsgForceOpenCrowbar" PickingTime="7.5" shadowscale="0.7,1">
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="196,1,64,416" depth="0.05" origin="0.5,0.0" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="260,0,64,416" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="326,0,72,416" depth="0.509" origin="0.5,0.0" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicOpen.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicClose.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+    <LightComponent>
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendantwindoweddoor" variantof="windoweddoor">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door frame (Descendant)" sourcerect="0,1,72,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door back (Descendant)" sourcerect="80,1,42,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door frame, front (Descendant)" sourcerect="0,1,72,416" depth="0.04" />
+    <Door window="0,-76,50,153" shadowscale="0.7,1">
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Windowed door (Descendant)" sourcerect="130,1,64,416" depth="0.05" origin="0.5,0.0" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="260,0,64,416" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="400,0,112,416" depth="0.509" origin="0.5,0.0" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicOpen.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicClose.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+  </Item>
+  <Item name="" identifier="descendantdoorwbuttons" variantof="doorwbuttons">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door frame (Descendant)" sourcerect="0,1,72,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door back (Descendant)" sourcerect="80,1,42,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="2.0,0.76" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="-1.0,0.76" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door frame, front (Descendant)" sourcerect="0,1,72,416" depth="0.04" />
+    <Door>
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="196,1,64,416" depth="0.05" origin="0.5,0.0" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="260,0,64,416" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="326,0,72,416" depth="0.509" origin="0.5,0.0" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicOpen.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicClose.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+    <trigger x="-50" />
+    <LightComponent lightoffset="-52,13" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+    <LightComponent lightoffset="52,13" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendantwindoweddoorwbuttons" variantof="windoweddoorwbuttons">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door frame (Descendant)" sourcerect="0,1,72,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door back (Descendant)" sourcerect="80,1,42,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="1.9,0.76" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="-0.9,0.76" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door frame, front (Descendant)" sourcerect="0,1,72,416" depth="0.04" />
+    <Door window="0,-76,50,153" shadowscale="0.7,1">
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Windowed door (Descendant)" sourcerect="130,1,64,416" depth="0.05" origin="0.5,0.0" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="260,0,64,416" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="400,0,112,416" depth="0.509" origin="0.5,0.0" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicOpen.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicClose.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+    <trigger x="-50" />
+    <LightComponent lightoffset="-48,13" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+    <LightComponent lightoffset="48,13" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendantheavydoor" variantof="door" health="200">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy door frame (Descendant)" sourcerect="12,607,86,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy door back (Descendant)" sourcerect="110,607,75,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy door frame, front (Descendant)" sourcerect="12,607,86,416" depth="0.04" />
+    <Door openingspeed="1.5" closingspeed="1.5" canbeselected="true" canbepicked="true" pickkey="Action" msg="ItemMsgForceOpenCrowbar" PickingTime="7.5" shadowscale="0.7,1">
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="238,607,84,416" depth="0.05" origin="0.5,0.0" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="330,607,89,416" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="439,607,77,416" depth="0.509" origin="0.5,0.0" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_heavy1.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_heavy2.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+  </Item>
+  <Item name="" identifier="descendantheavydoorwbuttons" variantof="doorwbuttons" health="200">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy door frame (Descendant)" sourcerect="12,607,86,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy door back (Descendant)" sourcerect="110,607,75,416" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="2.35,0.76" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="-1.25,0.76" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy door frame, front (Descendant)" sourcerect="12,607,86,416" depth="0.04" />
+    <Door openingspeed="1.5" closingspeed="1.5">
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="238,607,84,416" depth="0.05" origin="0.5,0.0" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="330,607,89,416" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="439,607,77,416" depth="0.509" origin="0.5,0.0" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_heavy1.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_heavy2.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+    <trigger width="200" />
+    <LightComponent lightoffset="-63,14" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+    <LightComponent lightoffset="59,14" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendanthatch" variantof="hatch">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Hatch frame (Descendant)" sourcerect="512,0,256,98" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Hatch back (Descendant)" sourcerect="512,188,256,50"/>
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Hatch frame (Descendant)" sourcerect="512,0,256,98" />
+    <Door>
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Hatch door (Descendant)" sourcerect="512,239,256,41" depth="0.05" origin="0.0,0.5" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="512,104,256,76" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="512,280,256,94" depth="0.6" origin="0.0,0.5" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicOpen.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicClose.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+  </Item>
+  <Item name="" identifier="descendanthatchwbuttons" variantof="hatchwbuttons">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Hatch frame (Descendant)" sourcerect="512,0,256,98" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Hatch frame (Descendant)" sourcerect="512,0,256,98" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Hatch back (Descendant)" depth="0.69" sourcerect="512,188,256,50" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="-2.1,-0.9" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="-2.1,1.9" />
+    <Door>
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Hatch door (Descendant)" sourcerect="512,239,256,41" depth="0.05" origin="0.0,0.5" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="512,104,256,76" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="516,380,248,124" depth="0.6" origin="0.0,0.5" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicOpen.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_hydraulicClose.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+    <trigger x="175" y="61" width="70" height="210" />
+    <LightComponent lightoffset="89,71" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+    <LightComponent lightoffset="89,-72" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+  </Item>
+
+  <Item name="" identifier="descendantheavyhatch" variantof="hatch" health="200">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy hatch frame (Descendant)" sourcerect="768,0,256,146" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy hatch back (Descendant)" sourcerect="768,280,256,74" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="768,0,256,146" />
+    <Door openingspeed="1.5" closingspeed="1.5">
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy hatch door (Descendant)" sourcerect="768,354,256,64" depth="0.05" origin="0.0,0.5" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="768,152,256,120" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="768,422,256,138" depth="0.6" origin="0.0,0.5" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_heavy1.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_heavy2.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+  </Item>
+  <Item name="" identifier="descendantheavyhatchwbuttons" variantof="hatchwbuttons" health="200">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy hatch frame (Descendant)" sourcerect="768,0,256,146" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy hatch frame front (Descendant)" sourcerect="768,0,256,146" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy hatch back (Descendant)" depth="0.69" sourcerect="768,280,256,74" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="-2.1,-1.2" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,70,34,51" depth="0.75" origin="-2.1,2.2" />
+    <Door openingspeed="1.5" closingspeed="1.5">
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Heavy hatch door (Descendant)" sourcerect="768,354,256,64" depth="0.05" origin="0.0,0.5" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="768,152,256,120" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="768,422,256,138" depth="0.6" origin="0.0,0.5" scale="true" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_heavy1.ogg" type="OnOpen" range="500.0" />
+      <sound file="%ModDir%/Content/Items/Door/Sounds/DOOR_heavy2.ogg" type="OnClose" range="500.0" />
+      <sound />
+      <sound />
+    </Door>
+    <trigger x="175" y="51" width="70" height="240" />
+    <LightComponent lightoffset="88,88" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+    <LightComponent lightoffset="88,-86" lightcolor="200,200,200,0">
+      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade />
+      <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
+    </LightComponent>
+  </Item>
+
+  <Item name="" identifier="descendantdockingport" variantof="dockingport" tags="dock" category="misc" subcategory="doorsandhatches" linkable="true" indestructible="true" scale="0.5" requirecursorinsidetrigger="true" requirebodyinsidetrigger="false">
+    <Sprite texture="%ModDir%/Content/Structures/dockingport_thedescendants.png" sourcerect="0,0,226,418" depth="0.94" origin="0.5,0.5" />
+    <trigger x="0" y="0" width="226" height="60" />
+    <trigger x="0" y="-358" width="226" height="60" />
+    <DockingPort IsHorizontal="true" DistanceTolerance="200,64" DockedDistance="172">
+      <StatusEffect type="OnSecondaryUse" target="This">
+        <sound file="%ModDir%/Content/Items/Sounds/OTHER_undockingPort.ogg" range="15000.0" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This">
+        <sound file="%ModDir%/Content/Items/Sounds/OTHER_dockingPort.ogg" range="15000.0" />
+      </StatusEffect>
+    </DockingPort>
+    <LightComponent range="10.0" lightcolor="200,200,200,0" scale="2.0" alphablend="false" powerconsumption="0" IsOn="false" castshadows="false" allowingameediting="false">
+      <IsActive targetitemcomponent="DockingPort" docked="false" />
+      <Sprite texture="%ModDir%/Content/Structures/dockingportlights_thedescendants.png" sourcerect="0,0,113,209" depth="0.9" origin="0.5,0.5" alpha="1.0" />
+    </LightComponent>
+    <LightComponent range="10.0" lightcolor="200,200,200,0" scale="2.0" alphablend="false" powerconsumption="0" IsOn="false" castshadows="false" allowingameediting="false">
+      <IsActive targetitemcomponent="DockingPort" docked="true" />
+      <Sprite texture="%ModDir%/Content/Structures/dockingportlights_thedescendants.png" sourcerect="0,0,113,209" depth="0.9" origin="0.5,0.5" alpha="1.0" />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendantdockinghatch" variantof="dockinghatch">
+    <Sprite texture="%ModDir%/Content/Structures/dockingport_thedescendants.png" sourcerect="252,4,256,224" depth="0.94" origin="0.5,0.5" />
+    <trigger x="0" y="0" width="60" height="224" />
+    <trigger x="196" y="0" width="60" height="224" />
+    <DockingPort IsHorizontal="false" DistanceTolerance="64,200" DockedDistance="172">
+      <StatusEffect type="OnSecondaryUse" target="This">
+        <sound file="%ModDir%/Content/Items/Sounds/OTHER_undockingPort.ogg" range="15000.0" />
+      </StatusEffect>
+      <StatusEffect type="OnUse" target="This">
+        <sound file="%ModDir%/Content/Items/Sounds/OTHER_dockingPort.ogg" range="15000.0" />
+      </StatusEffect>
+    </DockingPort>
+    <LightComponent range="10.0" lightcolor="200,200,200,0" scale="2.0" alphablend="false" powerconsumption="0" IsOn="false" castshadows="false" allowingameediting="false">
+      <IsActive targetitemcomponent="DockingPort" docked="false" />
+      <Sprite texture="%ModDir%/Content/Structures/dockingportlights_thedescendants.png" sourcerect="126,2,128,112" depth="0.9" origin="0.5,0.5" alpha="1.0"  />
+    </LightComponent>
+    <LightComponent range="10.0" lightcolor="200,200,200,0" scale="2.0" alphablend="false" powerconsumption="0" IsOn="false" castshadows="false" allowingameediting="false">
+      <IsActive targetitemcomponent="DockingPort" docked="true" />
+      <Sprite texture="%ModDir%/Content/Structures/dockingportlights_thedescendants.png" sourcerect="126,2,128,112" depth="0.9" origin="0.5,0.5" alpha="1.0"  />
+    </LightComponent>
+  </Item>
+  <Item name="" identifier="descendantductblock" variantof="ductblock">
+    <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="33,447,64,64" depth="0.01" origin="0.5,0.5" />
+    <DecorativeSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="178,499,39,39" depth="0.06" origin="0.5,0.5"/>
+    <Door>
+      <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="165,445,64,38" depth="0.05" origin="0.0,0.5" />
+      <WeldedSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="99,447,64,64" depth="0.0" origin="0.5,0.5" />
+      <BrokenSprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" sourcerect="231,418,90,93" depth="0.0" origin="0.15,0.5" scale="false" />
+    </Door>
+  </Item>
+</Items>

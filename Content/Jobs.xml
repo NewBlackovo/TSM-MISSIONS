@@ -1,0 +1,156 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Jobs>
+  <!-- Generic "tabula rasa" job for all outpost dwellers (wander around, do basic emergency response) -->
+  <Job identifier="outpostdweller"
+       onlyjobspecificdialog="false"
+       minnumber="0" maxnumber="0" initialcount="0"
+       hiddenjob="true"
+       idlebehavior="Active"
+       uicolor="191,186,182">
+      <!-- Use the same color (SkyBlue) as FriendlyNPCs in base game) -->
+    <Skills>
+      <Skill identifier="weapons" level="5,15"/>
+      <Skill identifier="mechanical" level="5,15"/>
+      <Skill identifier="electrical" level="5,15"/>
+      <Skill identifier="medical" level="5,15"/>
+      <Skill identifier="helm" level="5,15"/>
+      <Skill identifier="farming" level="10,20"/>
+      <Skill identifier="hospitality" level="10,20"/>
+    </Skills>
+    <AutonomousObjectives>
+      <Order identifier="extinguishfires" prioritymodifier="0.99"/>
+      <Order identifier="rescue" prioritymodifier="0.66"/>
+      <Order identifier="fightintruders" prioritymodifier="0.33"/>
+      <Order identifier="fixleaks" prioritymodifier="0.1"/>
+      <Order identifier="cleanupitems" prioritymodifier="0.1"/>
+      <Order identifier="refuelitems" prioritymodifier="0.05" IgnoreAtNonOutpost="true"/>
+      <Order identifier="operatereactor" option="powerup" prioritymodifier="0.01"/>
+    </AutonomousObjectives>
+    <!-- used by ShipCommandManager to determine which orders are appriopriate for which NPC -->
+    <AppropriateOrders>
+      <Order identifier="operatereactor"/>
+      <Order identifier="repairelectrical"/>
+      <Order identifier="chargebatteries"/>
+      <Order identifier="fixleaks"/>
+      <Order identifier="pumpwater"/>
+      <Order identifier="repairmechanical"/>
+      <Order identifier="reportbrokendevices"/>
+      <Order identifier="repairsystems" priority="0.5"/>
+      <Order identifier="refuelitems" prioritymodifier="0.05" IgnoreAtNonOutpost="true"/>
+      <Order identifier="operateweapons" prioritymodifier="0.02" IgnoreAtNonOutpost="true"/>
+      <Order identifier="cleanupitems" prioritymodifier="0.3"/>
+    </AppropriateOrders>
+  </Job>
+
+  <Job identifier="dweller_storekeeper"
+       onlyjobspecificdialog="false"
+       minnumber="0" maxnumber="0" initialcount="0"
+       hiddenjob="true"
+       idlebehavior="StayInHull"
+       uicolor="206,162,138">
+    <!-- same color as in CampaignInteractionIcon.Store -->
+    <AutonomousObjectives>
+      <Order identifier="extinguishfires" prioritymodifier="0.99"/>
+      <Order identifier="rescue" prioritymodifier="0.66"/>
+      <Order identifier="fightintruders" prioritymodifier="0.33"/>
+    </AutonomousObjectives>
+  </Job>
+
+  <Job identifier="dweller_submarinemerchant"
+       onlyjobspecificdialog="false"
+       minnumber="0" maxnumber="0" initialcount="0"
+       hiddenjob="true"
+       idlebehavior="StayInHull"
+       uicolor="169,212,187,255">
+    <!-- same color as in CampaignInteractionIcon.PurchaseSub -->
+    <AutonomousObjectives>
+      <Order identifier="extinguishfires" prioritymodifier="0.99"/>
+      <Order identifier="rescue" prioritymodifier="0.66"/>
+      <Order identifier="fightintruders" prioritymodifier="0.33"/>
+    </AutonomousObjectives>
+  </Job>
+
+  <Job identifier="dweller_submarineupgrader"
+       onlyjobspecificdialog="false"
+       minnumber="0" maxnumber="0" initialcount="0"
+       hiddenjob="true"
+       idlebehavior="StayInHull"
+       uicolor="255,209,102,255">
+    <!-- same color as in CampaignInteractionIcon.Upgrade -->
+    <AutonomousObjectives>
+      <Order identifier="extinguishfires" prioritymodifier="0.99"/>
+      <Order identifier="rescue" prioritymodifier="0.66"/>
+      <Order identifier="fightintruders" prioritymodifier="0.33"/>
+    </AutonomousObjectives>
+  </Job>
+
+  <Job identifier="dweller_hrmanager"
+       onlyjobspecificdialog="false"
+       minnumber="0" maxnumber="0" initialcount="0"
+       hiddenjob="true"
+       idlebehavior="StayInHull"
+       uicolor="198,211,242">
+    <!-- same color as in CampaignInteractionIcon.Crew -->
+    <AutonomousObjectives>
+      <Order identifier="extinguishfires" prioritymodifier="0.99"/>
+      <Order identifier="rescue" prioritymodifier="0.66"/>
+      <Order identifier="fightintruders" prioritymodifier="0.33"/>
+    </AutonomousObjectives>
+  </Job>
+
+  <Job identifier="dweller_outpostmanager"
+       onlyjobspecificdialog="false"
+       minnumber="0" maxnumber="0" initialcount="0"
+       hiddenjob="true"
+       idlebehavior="StayInHull"
+       uicolor="255,255,255">
+    <AutonomousObjectives>
+      <Order identifier="extinguishfires" prioritymodifier="0.99"/>
+      <Order identifier="rescue" prioritymodifier="0.66"/>
+      <Order identifier="fightintruders" prioritymodifier="0.33"/>
+    </AutonomousObjectives>
+  </Job>
+
+  <Job identifier="dweller_medicaldoctor"
+       onlyjobspecificdialog="false"
+       minnumber="0" maxnumber="0" initialcount="0"
+       hiddenjob="true"
+       idlebehavior="StayInHull"
+       uicolor="245,105,105,255">
+    <!-- same color as in CampaignInteractionIcon.MedicalClinic -->
+    <AutonomousObjectives>
+      <Order identifier="extinguishfires" prioritymodifier="0.99"/>
+      <Order identifier="rescue" prioritymodifier="0.66"/>
+      <Order identifier="fightintruders" prioritymodifier="0.33"/>
+    </AutonomousObjectives>
+  </Job>
+
+  <Job identifier="dweller_securityofficer"
+       onlyjobspecificdialog="false"
+       minnumber="0" maxnumber="0" initialcount="0"
+       hiddenjob="true"
+       idlebehavior="StayInHull"
+       uicolor="145,122,109,255,255">
+    <!-- same color as in the security job's UIColor -->
+    <AutonomousObjectives>
+      <Order identifier="fightintruders" prioritymodifier="1"/>
+      <Order identifier="rescue" prioritymodifier="1"/>
+      <Order identifier="extinguishfires" prioritymodifier ="0.75"/>
+      <Order identifier="inspectnoises" prioritymodifier="0.5" />
+      <Order identifier="operatereactor" option="powerup" prioritymodifier="0.2"/>
+      <Order identifier="fixleaks" prioritymodifier="0.1"/>
+      <Order identifier="refuelitems" prioritymodifier="0.05" IgnoreAtNonOutpost="true"/>
+    </AutonomousObjectives>
+    <!-- used by ShipCommandManager to determine which orders are appriopriate for which NPC -->
+    <AppropriateOrders>
+      <Order identifier="fightintruders" prioritymodifier="1"/>
+      <Order identifier="operateweapons" prioritymodifier="0.8"/>
+      <Order identifier="rescue" prioritymodifier="1"/>
+      <Order identifier="extinguishfires" prioritymodifier ="0.75"/>
+      <Order identifier="inspectnoises" prioritymodifier="0.5" />
+      <Order identifier="operatereactor" option="powerup" prioritymodifier="0.2"/>
+      <Order identifier="fixleaks" prioritymodifier="0.1"/>
+      <Order identifier="refuelitems" prioritymodifier="0.05" IgnoreAtNonOutpost="true"/>
+    </AppropriateOrders>
+  </Job>
+</Jobs>

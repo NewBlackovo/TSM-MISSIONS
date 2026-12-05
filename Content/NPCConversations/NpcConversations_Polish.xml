@@ -1,0 +1,175 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Conversations identifier="dlcconversations" Language="Polish" nowhitespace="False">
+
+
+
+<Conversation line="Zastanawiasz się czasem, czy Ziemia w ogóle pamięta o naszym istnieniu?" speaker="0" maxintensity="0.2">
+	<Conversation line="Jeśli tak, to pewnie jesteśmy jakimś dopiskiem w zakurzonym podręczniku historii." speaker="1">
+		<Conversation line="Pięćdziesiąt lat bez kontaktu. Ani jednej transmisji. Nie sposób nie myśleć, że nas odrzucili." speaker="0">
+			<Conversation line="A może... nie mogą się z nami skontaktować, choćby i nawet chcieli." speaker="1"/>
+		</Conversation>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Nie myślisz czasem, że może dałoby się zbudować rakietę, wrócić na Ziemię i w końcu się dowiedzieć, czemu się nie odzywa?" speaker="0" maxintensity="0.2">
+	<Conversation line="Gdzieś, pamiętam, pisali, że niedługo po zerwaniu łączności ktoś nawet próbował." speaker="1">
+		<Conversation line="No i zdaje się, że nie było łatwo. Te dwie czy trzy rakiety, które zbudowali, eksplodowały chwilę po starcie. A potem skończyły im się jakieś części, których nie umieli wyprodukować, więc po prostu zrezygnowali." speaker="0">
+			<Conversation line="A, no i pewnie nie ma już żadnych naukowców, którzy znaliby się na rakietach i mogliby znowu spróbować." speaker="1">
+				<Conversation line="Moim zdaniem szansa przepadła. Z tego, co słyszę, połowa technologii kosmicznej w muzeum w Nowym Japecie mogłaby równie dobrze pochodzić od obcych. Ba, pewnie nawet łatwiej nam teraz zrozumieć technologię obcych właśnie." speaker="0"/>
+			</Conversation>
+		</Conversation>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Trzeba było widzieć tę ostatnią charybę, którą prawie udało mi się złapać! Musiała ważyć co najmniej z 300 kilo." speaker="0" maxintensity="0.2">
+	<Conversation line="Ta, jasne. Migrują w głębiny, żeby zmienić się w młode charybdy na długo przed tym, jak przybiorą takie rozmiary." speaker="1">
+		<Conversation line="No proszę. Ktoś tu się lubuje w ksenobiologii, co? Jasne, wierz sobie w to, co piszą w książkach. Ja tam ufam własnym oczom." speaker="0"/>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Nie jem już od kilku dni. Mam ochotę na konia z kopytami." speaker="0" flags="OutpostStatus:Starvation">
+	<Conversation line="Co to jest koń?" speaker="1">
+		<Conversation line="Nie wiem, ale jak się dowiem, to zjem." speaker="0"/>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Nie wiem, ile jeszcze zdołamy wytrzymać. Naprawdę musimy niedługo zdobyć jedzenie." speaker="0" flags="OutpostStatus:Starvation"/>
+
+<Conversation line="Chcę jeść. Ale co mam zjeść?" speaker="0" flags="OutpostStatus:Starvation" speakertags="brokenenglish"/>
+
+<Conversation line="Ta noga wygląda mięsiście." speaker="0" flags="OutpostStatus:Starvation" speakertags="crazy">
+	<Conversation line="Yyy, czemu tak na mnie patrzysz?" speaker="1"/>
+	<Conversation line="Ejże... nie podchodź bliżej. Będę... będę się bronić..." speaker="1" speakertags="fearful"/>
+</Conversation>
+
+<Conversation line="Myślisz, że mój brzuch hałasuje już bardziej niż błotozaur?" speaker="0" flags="OutpostStatus:Starvation" speakertags="joker"/>
+
+<Conversation line="Martwią mnie nasze niedobory broni. Jak jacyś bandyci albo młocarze wpadną tu pod nieobecność szefostwa, nie wiem, czy sobie poradzimy." speaker="0" flags="OutpostStatus:LowSecurity"/>
+
+<Conversation line="Jak nas zaatakują, stań za mną. Nikt się za mnie nie przedrze." speaker="0" flags="OutpostStatus:LowSecurity" speakertags="tough"/>
+
+<Conversation line="Trochę tu ciemno, nie sądzisz? Z kim trzeba pogadać, żeby zamontowano więcej lamp?" speaker="0" flags="OutpostStatus:InsufficientLighting"/>
+
+<Conversation line="Pomyśl, że niektórzy boją się ciemności. Ale nie ja, ha." speaker="0" flags="OutpostStatus:InsufficientLighting" speakertags="tough"/>
+
+<Conversation line="Ciemność. Wzywa..." speaker="0" flags="OutpostStatus:InsufficientLighting" speakertags="fearful,crazy">
+	<Conversation line="" speaker="0"/>
+	<Conversation line="Skupmy się na poprawie sytuacji ze światłem, zamiast gadać głupoty." speaker="1" speakertags="professional"/>
+	<Conversation line="Patrz, tam, w tym ciemnym kącie, chowa się kilka starych klaunów!" speaker="1" speakertags="joker"/>
+</Conversation>
+
+<Conversation line="Hhhggg... Nie mogę... oddychać..." speaker="0" flags="OutpostStatus:OutOfOxygen"/>
+
+<Conversation line="Powietrze jest jakieś rozrzedzone..." speaker="0" flags="OutpostStatus:OutOfOxygen"/>
+
+<Conversation line="Musimy się zjednoczyć i rozpocząć strajk. Inaczej nikt nas nie wysłucha." speaker="0" flags="OutpostStatus:OnStrike">
+	<Conversation line="Nie będziemy pracować, dopóki nie poprawią się warunki bytowe!" speaker="1"/>
+	<Conversation line="Wszelkie łamistrajki będą miały do czynienia ze mną." speaker="1" speakertags="tough"/>
+</Conversation>
+
+<Conversation line="Nie pracuję. Najpierw sytuacja się poprawi, potem może będzie znowu praca." speaker="0" flags="OutpostStatus:OnStrike" speakertags="brokenenglish">
+	<Conversation line="Taaak, zanim wykonamy jakąkolwiek pracę, musimy mieć odpowiednie warunki do życia!" speaker="1"/>
+</Conversation>
+
+<Conversation line="Jeśli ktokolwiek, kurwa, oczekuje, że będę pracować w takich warunkach, to szybko mu zamknę gębę." speaker="0" flags="OutpostStatus:OnStrike" speakertags="rude"/>
+
+<Conversation line="Mogę pracować nawet w ciężkich warunkach, ale to jest już przesadą." speaker="0" flags="OutpostStatus:OnStrike" speakertags="professional"/>
+
+<Conversation line="Czemu rybacy zaczęli strajkować? Bo zanęcają, żeby dostać lepsze warunki pracy!" speaker="0" flags="OutpostStatus:OnStrike" speakertags="joker"/>
+
+<Conversation line="Czy życie będzie kiedyś lepsze?" speaker="0" flags="OutpostStatus:Miserable"/>
+
+<Conversation line="Od teraz może być już tylko lepiej." speaker="0" flags="OutpostStatus:Miserable" speakertags="tough,joker,professional"/>
+
+<Conversation line="To, psiakrew, koszmarne miejsce." speaker="0" flags="OutpostStatus:Miserable" speakertags="rude"/>
+
+<Conversation line="No nie powiem, że się tu dobrze bawię. Rany..." speaker="0" flags="OutpostStatus:Miserable" speakertags="laid-back"/>
+
+<Conversation line="To cierpienie się nigdy nie skończy, co? Czy to jest czyściec?" speaker="0" flags="OutpostStatus:Miserable" speakertags="fearful"/>
+
+<Conversation line="Nie znam chyba lepiej zarządzanej placówki niż ta. Pogratulować właścicielom, robią naprawdę doskonałą robotę." speaker="0" flags="OutpostStatus:VeryHappy"/>
+
+<Conversation line="Nie przyszłoby mi do głowy, że na Europie jest taka placówka. Życie jest naprawdę przyjemne!" speaker="0" flags="OutpostStatus:VeryHappy"/>
+
+<Conversation line="Świetna jest ta placówka, aż trudno w to uwierzyć! Cały czas muszę sobie powtarzać, że przyjdą jeszcze gorsze czasy." speaker="0" flags="OutpostStatus:VeryHappy" speakertags="fearful">
+	<Conversation line="Luzik, przyszłość maluje się w jasnych barwach." speaker="1" speakertags="laid-back"/>
+	<Conversation line="Wygodne placówki rodzą słabych mieszkańców. Nie licząc mnie, rzecz jasna." speaker="1" speakertags="tough"/>
+</Conversation>
+
+<Conversation line="Hej! Super widzieć cię w jednym kawałku." speaker="0" flags="OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Witamy szefostwo z powrotem!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="O, hej! Mam nadzieję, że morze było spokojne." speaker="0" flags="OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Oficer na służbie!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="securityofficer,dweller_securityofficer"/>
+
+<Conversation line="Uwaga! Mamy tu szefostwo!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="securityofficer,dweller_securityofficer"/>
+
+<Conversation line="Hej! Wszystkie meldunki placówki są aktualne, jeśli chcesz je przejrzeć!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="dweller_outpostmanager"/>
+
+<Conversation line="Mój sklep jest otwarty. Nowy towar i świetne ceny specjalnie dla ciebie!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="dweller_storekeeper"/>
+
+<Conversation line="Witaj z powrotem! Jeśli masz jakieś problemy medyczne i ktoś powinien rzucić okiem, to daj znać!" speaker="0" flags="OutpostNPC,EnterPlayerOutpost" allowedjobs="dweller_medicaldoctor"/>
+
+<Conversation line="Przywozisz nam w końcu trochę jedzenia?" speaker="0" flags="OutpostStatus:Starvation,OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Skończyła nam się żywność. Przywozisz jakąś?" speaker="0" flags="OutpostStatus:Starvation,OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="Kto powie górze, że trzeba tu rozwiązać kilka problemów?" speaker="0" flags="OutpostStatus:Miserable,OutpostNPC,EnterPlayerOutpost"/>
+
+<Conversation line="No proszę, kto to wrócił. Zamierzasz zrobić coś z tym syfem tutaj?" speaker="0" flags="OutpostStatus:Miserable,OutpostNPC,EnterPlayerOutpost" speakertags="rude"/>
+
+<Conversation line="Pewnie leżysz plackiem na placówce. Na plackówce. He, he." speaker="0" flags="OutpostNPC,EnterPlayerOutpost" speakertags="joker">
+	<Conversation line="Zamknijże się." speaker="1" speakertags="rude"/>
+	<Conversation line="Nie zawracaj głowy szefostwu." speaker="1" speakertags="professional"/>
+</Conversation>
+
+<Conversation line="Zabawne, że nazywa się to placówką, a nie ma tu żadnych placów." speaker="0" flags="OutpostNPC,EnterPlayerOutpost" speakertags="joker"/>
+
+<Conversation line="Oooch, placówka się kręci. To na pewno nie okręt podwodny?" speaker="0" speakertags="DrunkMedium">
+	<Conversation line="Lepiej odstaw gorzałę." speaker="1">
+		<Conversation line="" speaker="0"/>
+		<Conversation line="Grzałę? Nic takiego nie mam. He, he." speaker="0" speakertags="joker"/>
+	</Conversation>
+</Conversation>
+
+<Conversation line="Bądźcie twardzi jak stal, musimy bronić domu!" speaker="0" minintensity="0.3">
+	<Conversation line="Ale nasz dom jest już ze stali." speaker="1" speakertags="joker"/>
+</Conversation>
+
+<Conversation line="Uważajcie, ludzie, szykuje się walka!" speaker="0" minintensity="0.3"/>
+
+<Conversation line="Dobra, bronimy!" speaker="0" speakertags="brokenenglish" minintensity="0.3"/>
+
+<Conversation line="No wreszcie coś się dzieje!" speaker="0" speakertags="tough" minintensity="0.5"/>
+
+<Conversation line="Zabierzcie mnie stąd!" speaker="0" speakertags="fearful" minintensity="0.5"/>
+
+<Conversation line="Może zdołam się gdzieś tutaj ukryć..." speaker="0" speakertags="fearful" minintensity="0.5"/>
+
+<Conversation line="Nie mogę się doczekać, aż zrobimy tu coś fajowego." speaker="0" flags="OutpostStatus:HopefulStart">
+	<Conversation line="Pracujmy pilnie i zadbajmy o dobry start." speaker="1" speakertags="professional"/>
+	<Conversation line="Chyba zasłużyliśmy sobie na odrobinę odpoczynku..." speaker="1" speakertags="laid-back"/>
+	<Conversation line="Mogę." speaker="1" speakertags="rude"/>
+	<Conversation line="Będę pracować cały dzień, w pocie czoła i z odciskami na dłoniach, byle tylko odnieść tutaj sukces." speaker="1" speakertags="tough"/>
+	<Conversation line="Miłe miejsce, mam nadzieję..." speaker="1" speakertags="brokenenglish"/>
+	<Conversation line="Utopia ze świeżym powietrzem i mnóstwem piwa. Jak nic." speaker="1" speakertags="joker"/>
+	<Conversation line="Schronienie dla złamanych dusz. Znak ludzkości w walce z bogami. Oto początek naszej przygody." speaker="1" speakertags="crazy">
+		<Conversation line="Yyy, dobra." speaker="0"/>
+	</Conversation>
+	<Conversation line="To najpewniej metalowa trumna." speaker="1" speakertags="fearful"/>
+</Conversation>
+
+<Conversation line="Jak dotąd nie jest źle. Choć to, rzecz jasna, wciąż początki." speaker="0" flags="OutpostStatus:HopefulStart">
+	<Conversation line="Skupcie się, ludzie. Zwłaszcza teraz." speaker="1" speakertags="professional"/>
+	<Conversation line="Podobają mi się te prymitywne warunki." speaker="1" speakertags="laid-back"/>
+	<Conversation line="Nie udawajmy optymizmu, dobrze?" speaker="1" speakertags="rude"/>
+	<Conversation line="Los nam nie sprzyja. Tak właśnie lubię." speaker="1" speakertags="tough"/>
+	<Conversation line="Otworzę butelkę dobrego trunku. Żartuję, to zwykły etanol." speaker="1" speakertags="joker"/>
+	<Conversation line="Jak dotąd? Lepiej, żeby lepiej było odtąd." speaker="1" speakertags="brokenenglish"/>
+	<Conversation line="Kolonia w głębinach, które zmyją nasze grzechy." speaker="1" speakertags="crazy"/>
+	<Conversation line="Wiesz, że 90% osadników z placówek ginie brutalną śmiercią? Tak pisali w Głosie Europy." speaker="1" speakertags="fearful"/>
+</Conversation>
+
+</Conversations>

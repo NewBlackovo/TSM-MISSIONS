@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="" identifier="descendantassistantscap" scale="0.35" category="Equipment" subcategory="descendants" tags="smallitem" description="Descendant Assistants Cap" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="crewcab,outpostcrewcabinet" secondary="divingcab,outpostdivingcab"/>
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.2" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="40" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="3" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="0,64,64,64" origin="0.5,0.5" />
+    <Sprite name="Descendant Assistants Cap" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" depth="0.6" sourcerect="0,0,96,81" origin="0.5,0.5" />
+    <Body radius="20" height="20" density="15" />
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+      <SkillModifier skillidentifier="electrical" skillvalue="1" />
+      <SkillModifier skillidentifier="helm" skillvalue="1" />
+      <SkillModifier skillidentifier="mechanical" skillvalue="1" />
+      <SkillModifier skillidentifier="medical" skillvalue="1" />
+      <SkillModifier skillidentifier="weapons" skillvalue="1" />
+      <damagemodifier afflictionidentifiers="lacerations,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.95" />
+      <sprite name="Descendant Assistants Cap" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" limb="Head" depth="0.1" hidewearablesoftype="Hair" hidelimb="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hideotherwearables="false" sourcerect="0,0,96,81" origin="0.55,0.66" />
+    </Wearable>
+  </Item>
+  
+  <Item name="" identifier="descendantcaptainscap" scale="0.35" category="Equipment" subcategory="descendants" tags="smallitem" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="crewcab,outpostcrewcabinet" secondary="divingcab,outpostdivingcab"/>
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.2" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="80" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="1" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="64,64,64,64" origin="0.5,0.5" />
+    <Sprite name="Descendant Captains Cap" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" depth="0.6" sourcerect="104,0,94,81" origin="0.5,0.5" />
+    <Body radius="20" height="20" density="15" />
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+      <SkillModifier skillidentifier="helm" skillvalue="11" />
+      <sprite name="Descendant Captains Cap" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" limb="Head" depth="0.1" hidewearablesoftype="Hair" hidelimb="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hideotherwearables="false" sourcerect="104,0,94,81" origin="0.50,0.70" />
+      <damagemodifier afflictionidentifiers="blunttrauma,lacerations,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.88" />
+    </Wearable>
+  </Item>
+  
+  <Item name="" identifier="descendantcommonershat" scale="0.35" category="Equipment" subcategory="descendants" tags="smallitem" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="crewcab,outpostcrewcabinet" secondary="divingcab,outpostdivingcab"/>
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.5" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="40" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="3" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="128,64,64,64" origin="0.5,0.5" />
+    <Sprite name="Descendant Commoner Hat" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" depth="0.6" sourcerect="204,0,93,103" origin="0.6,0.5" />
+    <Body radius="20" height="20" density="15" />
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+      <damagemodifier afflictionidentifiers="lacerations,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.95" />
+      <sprite name="Descendant Commoner Hat" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" limb="Head" depth="0.1" hidewearablesoftype="Hair" hidelimb="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hideotherwearables="false" sourcerect="204,0,93,103" origin="0.58,0.57" />
+    </Wearable>
+  </Item>
+
+  <Item name="" identifier="descendantengineerhardhat" scale="0.35" category="Equipment" subcategory="descendants" tags="smallitem" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="crewcab,outpostcrewcabinet" secondary="divingcab,outpostdivingcab"/>
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.1" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="150" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="1" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="iron" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="192,64,64,64" origin="0.5,0.5" />
+    <Sprite name="Descendant Engineer Hard Hat" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" depth="0.6" sourcerect="311,0,98,98" origin="0.5,0.5" />
+    <Body radius="20" height="20" density="15" />
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect" displaycontainedstatus="true" armorvalue="10">
+      <damagemodifier afflictionidentifiers="lacerations, bitewounds, blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.7" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.7" damagesound="LimbArmor" deflectprojectiles="true " />
+      <SkillModifier skillidentifier="mechanical" skillvalue="5"/>
+      <sprite name="Descendant Engineer Hard Hat" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" limb="Head" depth="0.1" hidewearablesoftype="Hair" hidelimb="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hideotherwearables="false" sourcerect="311,0,98,98" origin="0.53,0.6" />
+    </Wearable>
+  </Item>
+
+  <Item name="" identifier="descendantmechanicshelmet" scale="0.38" category="Equipment" subcategory="descendants" tags="smallitem" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="crewcab,outpostcrewcabinet" secondary="divingcab,outpostdivingcab"/>
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.1" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="150" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="3" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="iron" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="256,64,64,64" origin="0.5,0.5" />
+    <Sprite name="Descendant Mechanics Helmet" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" depth="0.6" sourcerect="413,0,98,99" origin="0.5,0.5" />
+    <Body radius="20" height="20" density="15" />
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+      <damagemodifier afflictionidentifiers="lacerations, bitewounds, blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.7" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.7" damagesound="LimbArmor" deflectprojectiles="true " />
+      <SkillModifier skillidentifier="mechanical" skillvalue="5"/>
+      <sprite name="Descendant Mechanics Helmet" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" limb="Head" depth="0.1" hidewearablesoftype="Beard,Hair" hidelimb="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hideotherwearables="false" sourcerect="413,0,98,99" origin="0.48,0.58" />
+    </Wearable>
+  </Item>
+
+  <Item name="" identifier="descendantmediccap" scale="0.35" category="Equipment" subcategory="descendants" tags="smallitem" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="crewcab,outpostcrewcabinet" secondary="divingcab,outpostdivingcab"/>
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.2" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="75" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="3" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="320,64,64,64" origin="0.5,0.5" />
+    <Sprite name="Descendant Medical Officer Hat" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" depth="0.6" sourcerect="518,0,87,58" origin="0.5,0.5" />
+    <Body radius="20" height="20" density="15" />
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect" displaycontainedstatus="true">
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations,bitewounds" damagemultiplier="0.90" />
+      <SkillModifier skillidentifier="medical" skillvalue="5" />
+      <sprite name="Descendant Medical Officer Hat" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" limb="Head" depth="0.1" hidewearablesoftype="Hair" hidelimb="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hideotherwearables="false" sourcerect="518,0,87,58" origin="0.5,0.85" />
+    </Wearable>
+  </Item>
+
+  <Item name="" identifier="descendantsecurityhelmet" scale="0.35" category="Equipment" subcategory="descendants" tags="smallitem,helmet" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="crewcab,outpostcrewcabinet" secondary="divingcab,outpostdivingcab"/>
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.1" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="350" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="3" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="384,64,64,64" origin="0.5,0.5" />
+    <Sprite name="Descendant Sec Officer Helmet" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" depth="0.6" sourcerect="614,0,102,102" origin="0.5,0.5" />
+    <Body radius="20" height="20" density="15" />
+    <Deconstruct time="10">
+      <Item identifier="ballisticfiber" />
+    </Deconstruct>
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect" displaycontainedstatus="true" armorvalue="20.0">
+      <damagemodifier afflictionidentifiers="blunttrauma,lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.35" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.45" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.26" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
+      <SkillModifier skillidentifier="weapons" skillvalue="10" />
+      <sprite name="Descendant Sec Officer Helmet" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" limb="Head" depth="0.1" hidewearablesoftype="Beard,Hair" hidelimb="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hideotherwearables="false" sourcerect="614,0,102,102" origin="0.50,0.55" />
+    </Wearable>
+  </Item>
+
+  <Item name="" identifier="descendantsecurityhelmet2" scale="0.35" category="Equipment" subcategory="descendants" tags="smallitem,helmet" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_heavy">
+    <PreferredContainer primary="crewcab,outpostcrewcabinet" secondary="divingcab,outpostdivingcab"/>
+    <PreferredContainer primary="descendantcrewcab" amount="1" spawnprobability="0.1" notcampaign="true"/>
+    <PreferredContainer primary="descendantoutpostcrewcabinet,descendantlocker" amount="1" spawnprobability="0.1" />
+    <PreferredContainer secondary="outpoststoragecab"/>
+    <Price baseprice="350" requiredfaction="descendants">
+      <Price storeidentifier="merchantoutpostdescendants" minavailable="3" />
+    </Price>
+    <InventoryIcon texture="%ModDir%/Content/Items/Jobgear/Descendants_OutfitIcons.png" sourcerect="448,64,64,64" origin="0.5,0.5" />
+    <Sprite name="Descendant Watchman Helmet" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" depth="0.6" sourcerect="720,0,97,101" origin="0.5,0.5" />
+    <Body radius="20" height="20" density="15" />
+    <Deconstruct time="10">
+      <Item identifier="ballisticfiber" />
+    </Deconstruct>
+    <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect" displaycontainedstatus="true" armorvalue="20.0">
+      <damagemodifier afflictionidentifiers="blunttrauma,lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.35" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.45" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.26" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
+      <SkillModifier skillidentifier="weapons" skillvalue="10" />
+      <sprite name="Descendant Watchman Helmet" texture="%ModDir%/Content/Items/Jobgear/descendants_headgears.png" limb="Head" depth="0.1" hidewearablesoftype="Beard,Hair" hidelimb="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hideotherwearables="false" sourcerect="720,0,97,101" origin="0.52,0.55" />
+    </Wearable>
+  </Item>
+
+</Items>

@@ -1,0 +1,873 @@
+﻿<Items>
+  <Item identifier="devicecatalog" category="Equipment" tags="smallitem,tool" scale="0.5" impactsoundtag="impact_soft">
+    <InventoryIcon texture="%ModDir%/Content/UI/InventoryIconAtlas.png" sourcerect="256,64,64,64"/>
+    <Sprite texture="%ModDir%/Content/Items/SmallItems.png" sourcerect="2,2,41,57" depth="0.8"/>
+    <Body width="35" height="40" density="8"/>
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalog blueprintitem="blueprint" 
+                 DisallowPlacingOverAnyCatalogItemByDefault="true" DisallowAttachingOverTags="container,cargocontainer,planter,engine,reactor,command,largeswappabledevice" 
+                 RemoveIfNotInPlayerInventoryOrOutpostLevel="true" RemoveIfLevelChanged="true" 
+                 DrawHUDWhenEquipped="true" msg="ItemMsgDetach">
+      <GUIFrame relativesize="0.3,0.7" anchor="TopRight" style="GUIFrame" hidedragicons="true"/>
+      <Category identifier="admin">
+        <CatalogItem identifier="adminterminal" maxperoutpost="1">
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="statusmonitor" cost="500" maxperoutpost="10">
+          <RequiredResearch identifier="powergrid" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="outpostmanagerworkstation" cost="500" attachestofloor="true" maxperoutpost="1">
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="hrworkstation" cost="500" maxperoutpost="1">
+          <RequiredResearch identifier="dwellerfacilities" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="3"/>
+          <ResourceCost item="aluminium" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="storefrontworkstation" cost="500" attachestofloor="true" maxperoutpost="1">
+          <RequiredResearch identifier="dwellerfacilities" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="plastic" amount="2"/>
+        </CatalogItem>
+      </Category>
+      <Category identifier="security">
+        <CatalogItem identifier="securityworkstation" cost="200" attachestofloor="true" maxperoutpost="10">
+          <RequiredResearch identifier="militia" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="securityammoworkstation" cost="500" attachestofloor="true" maxperoutpost="10">
+          <RequiredResearch identifier="basicsecurity" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="steel" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="securitytrainingstation" cost="500" attachestofloor="true" maxperoutpost="10">
+          <RequiredResearch identifier="professionalsecurity" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="titaniumaluminiumalloy" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="sonarmonitor_transducer" cost="500" maxperoutpost="2">
+          <RequiredResearch identifier="militia" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="2"/>
+        </CatalogItem>
+      </Category>
+      <!-- Electricity management -->
+      <Category identifier="electricity">
+        <CatalogItem identifier="ethanolpowergenerator" overrideblueprintitem="blueprint_ethanolpowergenerator" cost="1000" maxpermodule="10" attachestofloor="true">
+          <ResourceCost item="steel" amount="2"/>
+          <ResourceCost item="rubber" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="junctionbox" overrideblueprintitem="blueprint_junctionbox" cost="300" maxpermodule="20">
+          <RequiredResearch identifier="powergrid" />
+          <ResourceCost item="iron" amount="2"/>
+          <ResourceCost item="electricalwire" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="battery" overrideblueprintitem="blueprint_battery" cost="500" maxpermodule="10">
+          <RequiredResearch identifier="powergrid" />
+          <ResourceCost item="steel" amount="2"/>
+          <ResourceCost item="lithium" amount="2"/>
+          <ResourceCost item="copper" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="supercapacitor" overrideblueprintitem="blueprint_supercapacitor" cost="700" maxpermodule="10" attachestofloor="true">
+          <RequiredResearch identifier="powergrid" />
+          <ResourceCost item="steel" amount="2"/>
+          <ResourceCost item="lithium" amount="2"/>
+          <ResourceCost item="copper" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="descendantchargingdock" cost="300" maxpermodule="10">
+          <RequiredResearch identifier="gloopweaponry" />
+          <ResourceCost item="fulgurium" amount="1"/>
+          <ResourceCost item="copper" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="descendantbattery" cost="300" maxpermodule="10">
+          <RequiredResearch identifier="descendantturrets" />
+          <ResourceCost item="fulgurium" amount="2"/>
+          <ResourceCost item="copper" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="descendantsupercapacitor" cost="300" maxpermodule="10">
+          <RequiredResearch identifier="descendantturrets" />
+          <ResourceCost item="fulgurium" amount="2"/>
+          <ResourceCost item="copper" amount="3"/>
+        </CatalogItem>
+      </Category>
+      <!-- Farming -->
+      <Category identifier="farming">
+        <CatalogItem identifier="ranchersworkstation" cost="200" attachestofloor="true" maxperoutpost="10">
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="3"/>
+          <RequiredResearch identifier="ranching" />
+        </CatalogItem>
+        <CatalogItem identifier="ranchingfence" cost="100" attachestofloor="true" MinSpriteDepth="0.1" MaxSpriteDepth="0.5">
+          <ResourceCost item="steel" amount="1"/>
+          <ResourceCost item="ballisticfiber" amount="1"/>
+          <RequiredResearch identifier="ranching" />
+        </CatalogItem>
+        <CatalogItem identifier="foodtrough" cost="100" attachestofloor="true" maxperhull="1" maxpersubmarine="0" MinSpriteDepth="0.1" MaxSpriteDepth="0.5">
+          <ResourceCost item="iron" amount="2"/>
+          <ResourceCost item="plastic" amount="1"/>
+          <RequiredResearch identifier="ranching" />
+        </CatalogItem>
+        <CatalogItem identifier="electrifiedranchingfence" cost="200" attachestofloor="true" MinSpriteDepth="0.1" MaxSpriteDepth="0.5">
+          <ResourceCost item="titaniumaluminiumalloy" amount="1"/>
+          <ResourceCost item="electricalwire" amount="1"/>
+          <RequiredResearch identifier="faunacontainment" />
+        </CatalogItem>
+
+        <CatalogItem identifier="fisherworkstation" attachestofloor="true" maxperoutpost="2">
+          <ResourceCost item="iron" amount="2"/>
+          <ResourceCost item="harpoongun" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="divergathererworkstation" attachestofloor="true" maxperoutpost="2">
+          <ResourceCost item="iron" amount="2"/>
+          <ResourceCost item="rubber" amount="2"/>
+          <ResourceCost item="plasmacutter" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="chefsworkstation" cost="500" attachestofloor="true" maxperoutpost="10">
+          <RequiredResearch identifier="dwellerutilities" />
+          <ResourceCost item="iron" amount="3"/>
+          <ResourceCost item="plastic" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="farmerworkstation" cost="200" attachestofloor="true" maxperoutpost="10">
+          <RequiredResearch identifier="basicfarming" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="smallplanter" cost="100" attachestofloor="true" maxpermodule="10">
+          <RequiredResearch identifier="basicfarming" />
+          <ResourceCost item="steel" amount="2"/>
+          <ResourceCost item="plastic" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="largeplanter" cost="300" attachestofloor="true" maxpermodule="10">
+          <RequiredResearch identifier="basicfarming" />
+          <ResourceCost item="steel" amount="3"/>
+          <ResourceCost item="plastic" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="hydroponicplanter" cost="500" attachestofloor="true" maxpermodule="10">
+          <RequiredResearch identifier="aquafarming" />
+          <ResourceCost item="steel" amount="4"/>
+          <ResourceCost item="plastic" amount="3"/>
+          <ResourceCost item="fpgacircuit" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="biofuelprocessor" cost="500" attachestofloor="true" maxpermodule="10">
+          <RequiredResearch identifier="biofuel" />
+          <ResourceCost item="steel" amount="5"/>
+          <ResourceCost item="plastic" amount="4"/>
+        </CatalogItem>
+        <CatalogItem identifier="growlight" cost="200" maxpermodule="10">
+          <RequiredResearch identifier="biofuel" />
+          <ResourceCost item="fpgacircuit" amount="1" />
+          <ResourceCost item="phosphorus" amount="4" />
+          <ResourceCost item="copper" amount="4" />
+        </CatalogItem>
+      </Category>
+      <Category identifier="devicesmaintenance">
+        <CatalogItem identifier="mechanicsworkstation" cost="200" attachestofloor="true" maxperoutpost="10">
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="electriciansworkstation" cost="500" attachestofloor="true" maxperoutpost="10">
+          <RequiredResearch identifier="engineering" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="copper" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="oxygendispenser" overrideblueprintitem="blueprint_oxygendispenser" attachestofloor="true" cost="500" maxpermodule="3">
+          <ResourceCost item="aluminium" amount="2"/>
+          <ResourceCost item="rubber" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="intakevent" cost="400" maxperhull="1" maxperoutpost="20" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="basicfarming" />
+          <ResourceCost item="aluminium" amount="2"/>
+          <ResourceCost item="rubber" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="minerworkstation" attachestofloor="true" maxperoutpost="1">
+          <RequiredResearch identifier="mining" />
+          <Sprite texture="Content/Items/Workstations/workstations.png" sourcerect="1024,672,416,336"/>
+          <ResourceCost item="fpgacircuit" amount="1"/>
+          <ResourceCost item="iron" amount="4"/>
+        </CatalogItem>
+      </Category>
+      <!-- Storage -->
+      <Category identifier="storage">
+        <CatalogItem identifier="suppliescabinet" cost="50" maxperoutpost="40">
+          <ResourceCost item="iron" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="mediumsteelcabinet" overrideblueprintitem="blueprint_mediumsteelcabinet" attachestofloor="true" cost="200" maxperoutpost="20">
+          <ResourceCost item="steel" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="steelcabinet" cost="250" attachestofloor="true" maxperoutpost="20">
+          <RequiredResearch identifier="dwellerutilities" />
+          <ResourceCost item="steel" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="securesteelcabinet" cost="50" maxperoutpost="10">
+          <RequiredResearch identifier="militia" />
+          <ResourceCost item="steel" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="medcabinet" cost="100" attachestofloor="true" maxperoutpost="10">
+          <RequiredResearch identifier="sterilefacilities" />
+          <ResourceCost item="steel" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="toxcabinet" cost="50" maxperoutpost="10">
+          <RequiredResearch identifier="sterilefacilities" />
+          <ResourceCost item="iron" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_cabinetsdorm" cost="50" maxperoutpost="10">
+          <RequiredResearch identifier="dwellerutilities" />
+          <ResourceCost item="iron" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_trashcan" cost="50" maxperoutpost="10" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="dwellerutilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="coilgunammoshelf" cost="100" attachestofloor="true" maxperoutpost="10">
+          <RequiredResearch identifier="basicsecurity" />
+          <ResourceCost item="iron" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="railgunshellrack" cost="100" attachestofloor="true" maxperoutpost="10">
+          <RequiredResearch identifier="basicsecurity" />
+          <ResourceCost item="iron" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="divingsuitlocker" cost="100" attachestofloor="false" maxperoutpost="20">
+          <ResourceCost item="iron" amount="3"/>
+          <ResourceCost item="rubber" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="oxygentankshelf2" cost="50" attachestofloor="false" maxperoutpost="20">
+          <ResourceCost item="iron" amount="1"/>
+          <ResourceCost item="rubber" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="extinguisherbracket" cost="50" maxpermodule="2">
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_medcompartment1" cost="50" maxpermodule="10">
+          <RequiredResearch identifier="sterilefacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_medcompartment2" cost="50" maxpermodule="10">
+          <RequiredResearch identifier="sterilefacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_medcompartment3" cost="50" maxpermodule="10">
+          <RequiredResearch identifier="sterilefacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="weaponholder" cost="50" maxperoutpost="20">
+          <RequiredResearch identifier="militia" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="crateshelf" cost="100" attachestofloor="true" maxperoutpost="20" maxpersubmarine="2">
+          <ResourceCost item="steel" amount="3"/>
+        </CatalogItem>
+        <CatalogItem identifier="unitloaddevice" cost="500" attachestofloor="true" maxperoutpost="20" maxpersubmarine="0">
+          <RequiredResearch identifier="shipyard" />
+          <ResourceCost item="steel" amount="6"/>
+          <ResourceCost item="fpgacircuit" amount="1"/>
+        </CatalogItem>
+      </Category>
+      <Category identifier="sleepingquarters">
+        <CatalogItem identifier="opdeco_prisonbed" cost="100" attachestofloor="true" maxpermodule="10">
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_bunkbeds" cost="200" attachestofloor="true" maxpermodule="10">
+          <RequiredResearch identifier="militia" />
+          <ResourceCost item="iron" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_bunks1" cost="200" attachestofloor="true" maxpermodule="10">
+          <RequiredResearch identifier="dwellerutilities" />
+          <ResourceCost item="iron" amount="2"/>
+        </CatalogItem>
+      </Category>
+      <Category identifier="medical">
+        <CatalogItem identifier="doctorsworkstation" cost="200" attachestofloor="true" maxperoutpost="1">
+          <RequiredResearch identifier="sterilefacilities" />
+          <ResourceCost item="computersystems" amount="1"/>
+          <ResourceCost item="aluminium" amount="2"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_hospitalbed" cost="200" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+          <ResourceCost item="steel" amount="3"/>
+          <ResourceCost item="organicfiber" amount="2"/>
+        </CatalogItem>
+      </Category>
+    </ItemCatalog>
+  </Item>
+  <Item identifier="decorationcatalog" category="Equipment" tags="smallitem,tool" scale="0.5" impactsoundtag="impact_soft">
+    <Sprite texture="%ModDir%/Content/Items/SmallItems.png" sourcerect="50,2,41,57" depth="0.8"/>
+    <InventoryIcon texture="%ModDir%/Content/UI/InventoryIconAtlas.png" sourcerect="320,64,64,64"/>
+    <Body width="35" height="40" density="8"/>
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalog blueprintitem="blueprint" DisallowPlacingOverAnyCatalogItemByDefault="false" RemoveIfNotInPlayerInventoryOrOutpostLevel="true" RemoveIfLevelChanged="true" drawhudwhenequipped="true" msg="ItemMsgDetach">
+      <GUIFrame relativesize="0.3,0.7" anchor="TopRight" style="GUIFrame" hidedragicons="true"/>
+      <!-- Lamps -->
+      <Category identifier="electricity">
+        <CatalogItem identifier="lamp" cost="100" overrideblueprintitem="blueprint_lamp" maxperhull="2" />
+        <CatalogItem identifier="lightfluorescentm01" cost="100" overrideblueprintitem="blueprint_lightfluorescentm01" maxperhull="2" />
+        <CatalogItem identifier="lightfluorescentm02" cost="100" overrideblueprintitem="blueprint_lightfluorescentm02" maxperhull="2" />
+        <CatalogItem identifier="lightfluorescentm03" cost="100" overrideblueprintitem="blueprint_lightfluorescentm03" maxperhull="2" />
+        <CatalogItem identifier="lightfluorescentm04" cost="100" overrideblueprintitem="blueprint_lightfluorescentm04" maxperhull="2" />
+        <CatalogItem identifier="lightfluorescentl01" cost="100" overrideblueprintitem="blueprint_lightfluorescentl01" maxperhull="2" />
+        <CatalogItem identifier="lightfluorescentl02" cost="100" overrideblueprintitem="blueprint_lightfluorescentl02" maxperhull="2" />
+        <CatalogItem identifier="lighthalogenmm01" cost="100" overrideblueprintitem="blueprint_lighthalogenmm01" maxperhull="2" />
+        <CatalogItem identifier="lighthalogenmm02" cost="100" overrideblueprintitem="blueprint_lighthalogenmm02" maxperhull="2" />
+        <CatalogItem identifier="lighthalogenmm03" cost="100" overrideblueprintitem="blueprint_lighthalogenmm03" maxperhull="2" />
+        <CatalogItem identifier="lighthalogenm04" cost="100" overrideblueprintitem="blueprint_lighthalogenm04" maxperhull="2" />
+        <CatalogItem identifier="lightleds01" cost="100" overrideblueprintitem="blueprint_lightleds01" maxperhull="2" />
+        <CatalogItem identifier="emergencylight" cost="80" overrideblueprintitem="blueprint_emergencylight" maxperhull="2" />
+        <CatalogItem identifier="op_lightbox1" cost="50" maxperhull="2" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_lightbox2" cost="50" maxperhull="2" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_lightbox3" cost="50" maxperhull="2" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_lightbox4" cost="50" maxperhull="2" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_lightbox5" cost="50" maxperhull="2" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="opdeco_heater" cost="50" maxperhull="2" attachestofloor="true" defaultSpriteDepth="0.8" />
+      </Category>
+      <!-- Posters -->
+      <Category identifier="walldecoration">
+        <CatalogItem identifier="op_clownposter1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_clownposter2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_rippedposter" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_sepposter1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_sepposter2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_sepposter3" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_huskposter1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_huskposter2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_huskposter3" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_painting1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_painting2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_inkpainting" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration01" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration02" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration03" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration04" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration05" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration06" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration07" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration08" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration09" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration10" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration11" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration12" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration13" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration14" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration15" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration16" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration17" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration18" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration19" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration20" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration21" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration22" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="shop_decoration23" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="opdeco_shopsuit1" cost="20" maxpermodule="1" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="opdeco_shopsuit2" cost="20" maxpermodule="1" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_wetsign" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_trophy1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_trophy2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_trophy3" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_sworddisplay" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_statue" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_shower" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_raptorhead" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_banner" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_boxcart" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_weaponstoresign" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_medicalstoresign" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_electricalstoresign" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_storesign1.png" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_shipyardsign2.png" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_shipyardsign1.png" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_jobgraffiti.png" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_storesign2.png" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_directionsign.png" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_hiringsign.png" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_circusposter.png" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_plaque.png" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="opdeco_hrflyers" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="float" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_husklabel" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+      </Category>
+      <Category identifier="leisure">
+      <!-- Tables -->
+        <CatalogItem identifier="op_cafeteriatable" cost="50" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="dwellerfacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="op_cafeteriachair" cost="50" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="dwellerfacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="op_metalchair" cost="50" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="dwellerfacilities" />
+        </CatalogItem>
+        <!-- Chairs -->
+        <CatalogItem identifier="opdeco_officechair" cost="50" attachestofloor="true" maxpermodule="3">
+          <RequiredResearch identifier="dwellerfacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_chair1" cost="50" attachestofloor="true" maxpermodule="3">
+          <RequiredResearch identifier="dwellerfacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_chair2" cost="50" attachestofloor="true" maxpermodule="3">
+          <RequiredResearch identifier="dwellerfacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="op_cafeteriabench" cost="50" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="dwellerfacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>        
+        <CatalogItem identifier="opdeco_diningtable" cost="50" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="dwellerfacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_diningtablesmall" cost="50" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="dwellerfacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="op_smallcouch" cost="50" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="dwellerfacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <!-- Nightclub / music -->
+        <CatalogItem identifier="op_clownjukebox" cost="100" maxperoutpost="5" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="leisure" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="bigspeaker" cost="100" maxperoutpost="5">
+          <RequiredResearch identifier="leisure" />
+          <ResourceCost item="fpgacircuit" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="discoball" cost="50" maxpermodule="3">
+          <RequiredResearch identifier="leisure" />
+        </CatalogItem>
+        <CatalogItem identifier="mediumspeaker" cost="50" maxpermodule="3">
+          <RequiredResearch identifier="leisure" />
+        </CatalogItem>
+        <CatalogItem identifier="smallspeaker" cost="50" maxpermodule="3">
+          <RequiredResearch identifier="leisure" />
+        </CatalogItem>
+        <!-- Bathouse -->
+        <CatalogItem identifier="bucket" cost="50" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="leisure" />
+        </CatalogItem>
+        <CatalogItem identifier="ladle" cost="50" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="leisure" />
+        </CatalogItem>
+      </Category>
+      <!-- Medical -->
+      <Category identifier="medical">
+        <CatalogItem identifier="opdeco_wheelchair2" cost="50" attachestofloor="true" maxpermodule="3">
+          <RequiredResearch identifier="sterilefacilities" />
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_surgicallights" cost="50" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+          <ResourceCost item="lightcomponent" amount="1"/>
+          <ResourceCost item="iron" amount="1"/>
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_mountedmonitor1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_xrayscreen" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_xrayscreen2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_xrayscreen3" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_medcurtain" cost="20" maxpermodule="1">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="opdeco_medcurtain2" cost="20" maxpermodule="1">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="op_husktable" cost="50" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+      </Category>
+      <Category identifier="sleepingquarters">
+        <CatalogItem identifier="op_clothesrack" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_washingmachine" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_towellocker" cost="20" maxpermodule="3" defaultSpriteDepth="0.8" />
+        <CatalogItem identifier="op_janitorcart" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8" />
+      </Category>
+      <Category identifier="research">
+        <CatalogItem identifier="op_researchcontainmenttank1" cost="50" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="op_researchcontainmenttank2" cost="50" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+        <CatalogItem identifier="op_researchcontainmenttank3" cost="50" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="sterilefacilities" />
+        </CatalogItem>
+      </Category>
+      <Category identifier="farming">
+        <CatalogItem identifier="op_gardenbags1" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="basicfarming" />
+        </CatalogItem>
+        <CatalogItem identifier="op_cafeteriacart" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="basicfarming" />
+        </CatalogItem>
+        <CatalogItem identifier="op_gardenbags2" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="basicfarming" />
+        </CatalogItem>
+        <CatalogItem identifier="op_gardenplanter" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="basicfarming" />
+        </CatalogItem>
+        <CatalogItem identifier="op_gardenproducebox" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="basicfarming" />
+        </CatalogItem>
+        <CatalogItem identifier="op_gardenplanter2" cost="20" maxpermodule="3" attachestofloor="true">
+          <RequiredResearch identifier="basicfarming" />
+        </CatalogItem>
+        <CatalogItem identifier="op_gardenplanter3" cost="20" maxpermodule="3" attachestofloor="false">
+          <RequiredResearch identifier="basicfarming" />
+        </CatalogItem>
+        <CatalogItem identifier="op_freezer" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="basicfarming" />
+        </CatalogItem>
+        <CatalogItem identifier="op_gardendistiller" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="biofuel" />
+        </CatalogItem>
+      </Category>
+      <Category identifier="clown">
+        <CatalogItem identifier="op_clowncurtain2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownmannequin1" cost="20" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clowninstrument1" cost="20" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownball1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownmic" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownmannequin3" cost="20" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownsign1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownmannequin2" cost="20" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownmask2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownmask3" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownmask4" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownmask1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownshow1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownsign3" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownsign2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownshow2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownmarquee" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clowninstrument2" cost="20" attachestofloor="true" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownball2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownshow3" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_clownshow4" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="clowndecoration" />
+        </CatalogItem>
+      </Category>
+      <Category identifier="husk">
+        <CatalogItem identifier="op_husksign" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskscribble" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskstatue1" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskstatue4" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskincubator" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_husklabel1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskcloak" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_humantank" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskstroller1" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskgraffiti" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskstroller2" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskphoto2" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskbody" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskstatue2" cost="20" maxpermodule="3" attachestofloor="true" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskstatue3" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+        <CatalogItem identifier="op_huskphoto1" cost="20" maxpermodule="3" defaultSpriteDepth="0.8">
+          <RequiredResearch identifier="huskdecoration" />
+        </CatalogItem>
+      </Category>
+    </ItemCatalog>
+  </Item>
+  <Item identifier="blueprint" category="Equipment" tags="smallitem,tool" isshootable="true" spritecolor="127,127,255,255" inventoryiconcolor="127,127,255,255" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="10" canbespecial="false" sold="false" />
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,576,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint/>
+  </Item>
+  <Item identifier="blueprint_ethanolpowergenerator" descriptionidentifier="ethanolpowergenerator" category="Electrical" tags="smallitem,tool" isshootable="true" spritecolor="127,127,255,255" inventoryiconcolor="127,127,255,255" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="2000" canbespecial="false" sold="false" minleveldifficulty="15">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="1" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,576,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="ethanolpowergenerator" InheritCatalogPropertiesFrom="devicecatalog" />
+  </Item>
+  <Item identifier="blueprint_oxygendispenser" descriptionidentifier="oxygendispenser" category="Machine" tags="smallitem,tool" isshootable="true" spritecolor="127,127,255,255" inventoryiconcolor="127,127,255,255" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="800" canbespecial="false" sold="false" minleveldifficulty="15">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="1" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,576,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="oxygendispenser" InheritCatalogPropertiesFrom="devicecatalog" />
+  </Item>
+  <Item identifier="blueprint_mediumsteelcabinet" descriptionidentifier="mediumsteelcabinet" category="Misc,Material" tags="smallitem,tool" isshootable="true" spritecolor="127,127,255,255" inventoryiconcolor="127,127,255,255" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="500" canbespecial="false" sold="false" minleveldifficulty="15">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="1" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,576,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="mediumsteelcabinet" InheritCatalogPropertiesFrom="devicecatalog" />
+  </Item>
+  <Item identifier="blueprint_junctionbox" descriptionidentifier="junctionbox" category="Electrical" tags="smallitem,tool" isshootable="true" spritecolor="127,127,255,255" inventoryiconcolor="127,127,255,255" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="500" canbespecial="false" sold="false" minleveldifficulty="15">
+       <Price storeidentifier="merchantengineering" sold="true" maxavailable="3" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,576,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="junctionbox" InheritCatalogPropertiesFrom="devicecatalog" />
+  </Item>
+  <Item identifier="blueprint_battery" descriptionidentifier="battery" category="Electrical" tags="smallitem,tool" isshootable="true" spritecolor="127,127,255,255" inventoryiconcolor="127,127,255,255" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="1000" canbespecial="false" sold="false" minleveldifficulty="35">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,576,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="battery" InheritCatalogPropertiesFrom="devicecatalog" />
+  </Item>
+  <Item identifier="blueprint_supercapacitor" descriptionidentifier="supercapacitor" category="Electrical" tags="smallitem,tool" isshootable="true" spritecolor="127,127,255,255" inventoryiconcolor="127,127,255,255" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="2000" canbespecial="false" sold="false" minleveldifficulty="35">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="1" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="512,576,64,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="supercapacitor" InheritCatalogPropertiesFrom="devicecatalog" />
+  </Item>
+  <!-- Lamps -->
+  <Item identifier="blueprint_lamp" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="304,528,64,96" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lamp" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lightfluorescentm01" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="0,528,80,112" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lightfluorescentm01" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lightfluorescentm02" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="80,528,80,112" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lightfluorescentm02" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lightfluorescentm03" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="160,528,64,112" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lightfluorescentm03" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lightfluorescentm04" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="224,528,80,112" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lightfluorescentm04" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lightfluorescentl01" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="0,816,240,64" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lightfluorescentl01" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lightfluorescentl02" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="0,896,288,48" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lightfluorescentl02" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lighthalogenmm01" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="0,672,80,128" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lighthalogenmm01" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lighthalogenmm02" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="80,672,128,80" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lighthalogenmm02" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lighthalogenmm03" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="208,672,112,128" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lighthalogenmm03" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lighthalogenm04" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="320,672,128,96" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lighthalogenm04" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_lightleds01" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="150" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="352,784,80,80" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="lightleds01" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+  <Item identifier="blueprint_emergencylight" nameidentifier="blueprint_lamp" descriptionidentifier="lamp" category="Electrical" tags="smallitem,tool" isshootable="true" scale="0.5" impactsoundtag="impact_soft">
+    <Price baseprice="120" canbespecial="false" sold="false">
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="3" />
+    </Price>
+    <Deconstruct time="0.5"/>
+    <InventoryIcon texture="Content/Items/Electricity/signalcomp.png" sourcerect="0,960,96,16" origin="0.5,0.5" />
+    <Sprite texture="Content/Items/Alien/AlienRuins_Items_02.png" sourcerect="0,1744,112,32" depth="0.6" origin="0.5,0.5" />
+    <Body width="110" height="30" density="8" />
+    <Holdable slots="Any,RightHand+LeftHand" handle1="-10,0" aimable="true" aimpos="85,-10" attachable="true" AttachedByDefault="false" msg="ItemMsgPickUpSelect"/>
+    <ItemCatalogBlueprint ItemToPlaceIdentifier="emergencylight" InheritCatalogPropertiesFrom="decorationcatalog" />
+  </Item>
+</Items>
