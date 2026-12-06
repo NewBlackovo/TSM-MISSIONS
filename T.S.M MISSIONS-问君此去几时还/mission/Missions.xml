@@ -153,11 +153,11 @@
   </MonsterMission>
   <NestMission name="黄道掠影" identifier="tsmmission46" tags="tsm_mission,tsm_mission_2" type="Nest" spawntype="cave" reward="14000" itemspawnradius="800" approachitemsradius="800" monsterspawnradius="4000" nestobjectradius="1500" nestobjectamount="20" difficulty="3" commonness="100">
     <Items>
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
+      <Item identifier="tsm_hdly_egg" />
+      <Item identifier="tsm_hdly_egg" />
+      <Item identifier="tsm_hdly_egg" />
+      <Item identifier="tsm_hdly_egg" />
+      <Item identifier="tsm_hdly_egg" />
     </Items>
     <monster character="Eclipticshadow" min="2" max="3" />
     <monster character="Eclipticshadow" min="4" max="5" multiplayeronly="true" />
@@ -167,11 +167,11 @@
   </NestMission>
   <NestMission name="穿云鲸" identifier="tsmmission47" tags="tsm_mission,tsm_mission_1" type="Nest" spawntype="cave" reward="13000" itemspawnradius="800" approachitemsradius="800" monsterspawnradius="4000" nestobjectradius="1500" nestobjectamount="20" difficulty="3" commonness="100">
     <Items>
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
     </Items>
     <monster character="Skypiercingdolphin" min="3" max="4" />
     <monster character="Skypiercingdolphin" min="5" max="6" multiplayeronly="true" />
@@ -217,7 +217,7 @@
       <Character identifier="tsm_husk_arm" min="4" max="6" multiplayeronly="true" />
       <Character identifier="tsm_husk_pucs" min="4" max="6" multiplayeronly="true" />
     </Characters>
-    <TriggerEvent state="0" delay="5" eventidentifier="tsmmission_indestructible_wall" campaignonly="true" />
+    <TriggerEvent state="0" delay="5" eventidentifier="tsm_indestructible_wall" campaignonly="true" />
     <message header="塔尔塔洛斯" text="奇迹之海找到了这批货物的信息，但请给我们一点时间解密这些信息，到时候我们会找到幕后黑手的，并且会让他们付出代价。" />
   </AbandonedOutpostMission>
   <AbandonedOutpostMission name="悲剧之城" identifier="tsmmission52" tags="abandonedoutpost" achievementidentifier="abandonedoutpostdestroymonsters" type="OutpostDestroy" reward="10000" difficulty="5" commonness="50" minleveldifficulty="20" maxleveldifficulty="40" allowretry="true" targetitem="reactor" sonarlabel="target" unhideentitysubcategories="abandonedmonster">
@@ -234,7 +234,7 @@
       <Character identifier="humaneyi" min="3" max="5" multiplayeronly="true" />
       <Character identifier="eyihugger" min="4" max="6" multiplayeronly="true" />
     </Characters>
-    <TriggerEvent state="0" delay="5" eventidentifier="tsmmission_indestructible_wall" campaignonly="true" />
+    <TriggerEvent state="0" delay="5" eventidentifier="tsm_indestructible_wall" campaignonly="true" />
     <message header="" text="" />
   </AbandonedOutpostMission>
   <!--奇迹之海-->
@@ -292,6 +292,7 @@
       <Character requirekill="true" from="beowulf_npcs" identifier="beowulf_zhong" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_beowulf" campaignonly="true" />
+    <TriggerEvent state="1" eventidentifier="tsm_hud_done_beowulf" campaignonly="true" />
     <message header="" text="" />
   </AbandonedOutpostMission>
   <AbandonedOutpostMission name="支配的王锡" identifier="tsm_combat_occupation" tags="abandonedoutpost" type="OutpostDestroy" reward="13000" difficulty="5" commonness="75" allowretry="true" targetitem="reactor" minleveldifficulty="50" unhideentitysubcategories="abandonedhuman">
@@ -323,6 +324,7 @@
       <Character requirekill="true" from="occupation_npcs" identifier="occupation_tj" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_occupation" campaignonly="true" />
+    <TriggerEvent state="1" eventidentifier="tsm_hud_done_occupation" campaignonly="true" />
     <message header="" text="" />
   </AbandonedOutpostMission>
   <OutpostDestroyMission name="执法者" identifier="tsm_combat_coalition" tags="abandonedoutpost" type="OutpostDestroy" reward="8000" difficulty="5" commonness="85" allowretry="true" unhideentitysubcategories="abandonedhuman" minleveldifficulty="5" maxleveldifficulty="30">
@@ -444,6 +446,7 @@
       <Character requirekill="true" from="yehuo_npcs" identifier="yehuo_s" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_yehuo" campaignonly="true" />
+    <TriggerEvent state="1" eventidentifier="tsm_hud_done_yehuo" campaignonly="true" />
     <message header="" text="" />
   </AbandonedOutpostMission>
   <OutpostDestroyMission name="串扰侵袭" identifier="tsm_combat_crosstalk" tags="abandonedoutpost" type="OutpostDestroy" reward="11000" difficulty="6" commonness="75" allowretry="true" minleveldifficulty="20" maxleveldifficulty="45" unhideentitysubcategories="abandonedhuman">
@@ -538,6 +541,7 @@
       <Character from="tsm_npcs" identifier="fkj_elite" requirekill="true" moduleflags="engineeringmodule" multiplayeronly="true" />
     </Characters>
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_advisers" campaignonly="true" />
+    <TriggerEvent state="1" eventidentifier="tsm_hud_done_advisers" campaignonly="true" />
     <message header="" text="" />
   </OutpostDestroyMission>
   <OutpostDestroyMission name="枪火" identifier="tsm_combat_nz" tags="abandonedoutpost" type="OutpostDestroy" reward="12000" difficulty="6" commonness="75" allowretry="true" minleveldifficulty="25" maxleveldifficulty="55" unhideentitysubcategories="abandonedhuman">
@@ -574,6 +578,7 @@
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_darkstormynight" campaignonly="true" />
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_cqb_combat_in_ship" campaignonly="true" />
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_indestructible_wall" campaignonly="true" />
+    <TriggerEvent state="1" eventidentifier="tsm_gunfire_storm_stop" campaignonly="true" />
     <Metadata identifier="tsm_gunfire_over" value="true" />
     <message header="" text="" />
   </OutpostDestroyMission>

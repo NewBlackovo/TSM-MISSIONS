@@ -1478,11 +1478,11 @@
     </EventSet>
   </EventSet>
   <!--军需官刷新-->
-  <EventSet identifier="tsm_oupost_quartermaster" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
+  <!--EventSet identifier="tsm_oupost_quartermaster" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
     <EventSet identifier="tsm_quartermaster" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_city,tsm_military,tsm_mine">
       <ScriptedEvent identifier="tsm_quartermaster_event" />
     </EventSet>
-  </EventSet>
+  </EventSet-->
   <!--站点安保/npc增强-->
   <EventSet identifier="tsm_outpost_npc_enhanced" leveltype="outpost" allowatstart="true" minleveldifficulty="0" maxleveldifficulty="100" chooserandom="true" ignorecooldown="true" additive="true" selectalways="true" commonness="100">
     <EventSet identifier="tsm_outpost_enhanced" minleveldifficulty="0" maxleveldifficulty="100" allowatstart="true" chooserandom="true" onceperoutpost="true" eventcount="1" additive="true" selectalways="true" locationtype="tsm_city,tsm_military,tsm_mine">

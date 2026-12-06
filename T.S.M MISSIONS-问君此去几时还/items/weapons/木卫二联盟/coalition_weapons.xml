@@ -6466,7 +6466,8 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <Containable items="68_51mag" hide="false" itempos="-4,-6" depth="0.56" setactive="true"></Containable>
+      <Containable items="68_51mag" hide="false" itempos="-4,-6" depth="0.56" setactive="true">
+      </Containable>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="618,214,56,40" origin="0.45,0.5" />
         <Containable items="tsm_grip_rk1" hide="false" itempos="10,-2" setactive="true" />

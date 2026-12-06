@@ -9,8 +9,8 @@ using Microsoft.Xna.Framework;
 namespace TSM.FogVeil
 {
     /// <summary>
-    /// 重度感染区。物品放在艇内就是区域中心，编辑器里可像 Hull 一样拖拽改大小（resizehorizontal/resizevertical）。
-    /// 物品本身 hiddeningame：游戏里不可见；雾的视觉效果由客户端雾贴图单独绘制。
+    /// 感染区。物品放在艇内就是区域中心，编辑器里可像 Hull 一样拖拽改大小（resizehorizontal/resizevertical）。
+    /// 物品本身 hiddeningame：游戏里完全不可见，没有任何视觉特效。
     /// </summary>
     public sealed class FogZoneComponent : ItemComponent
     {

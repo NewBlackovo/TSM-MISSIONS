@@ -90,7 +90,8 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <Containable items="tsm_mag" itempos="-2,-8.5" setactive="true" excludeditems="tsm_weightless_traction_laser_beam"></Containable>
+      <Containable items="tsm_mag" itempos="-2,-8.5" setactive="true" excludeditems="tsm_weightless_traction_laser_beam">
+      </Containable>
       <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="25,7.5" setactive="true" />

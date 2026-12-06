@@ -733,10 +733,10 @@
       </StatusEffect>
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.5,0.5" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.5,0.5" anchor="Center" style="Itemui" />
     </ItemContainer>
     <CustomInterface canbeselected="true" drawhudwhenequipped="true">
-      <GuiFrame relativesize="0.15,0.1" anchor="CenterLeft" absoluteoffset="20,20" style="ItemUI" />
+      <GuiFrame relativesize="0.15,0.1" anchor="CenterLeft" absoluteoffset="20,20" style="Itemui" />
       <Button text="滚出去">
         <StatusEffect type="OnUse" targettype="Contained" disabledeltatime="true">
           <Sound file="%ModDir%/items/containers/trashcan.ogg" type="OnUse" range="500" />
@@ -771,7 +771,7 @@
       <StatValue stattype="MovementSpeed" value="-0.2" />
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="false" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.25,0.45" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.25,0.45" anchor="Center" style="Itemui" />
       <Containable items="smallitem,mediumitem" excludedidentifiers="mobilecontainer" />
       <SubContainer capacity="3" maxstacksize="1">
         <SlotIcon texture="Content/UI/CommandUIAtlas.png" sourcerect="639,926,128,80" origin="0.5,0.5" />
@@ -819,7 +819,7 @@
       <StatValue stattype="MovementSpeed" value="-0.05" />
     </Holdable>
     <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui" />
       <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
     </ItemContainer>
   </Item>
@@ -863,7 +863,7 @@
       <StatValue stattype="MovementSpeed" value="-0.05" />
     </Holdable>
     <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui" />
       <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
     </ItemContainer>
   </Item>
@@ -907,7 +907,7 @@
       <StatValue stattype="MovementSpeed" value="-0.05" />
     </Holdable>
     <ItemContainer capacity="25" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui" />
       <Containable items="smallitem,ammobox,magazine,tsm_ammobox,lm_ammobox,fkj_ammobox" />
     </ItemContainer>
   </Item>
@@ -951,7 +951,7 @@
       <StatValue stattype="MovementSpeed" value="-0.03" />
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.25,0.35" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.25,0.35" anchor="Center" style="Itemui" />
       <Containable items="smallitem" />
     </ItemContainer>
   </Item>
@@ -992,7 +992,7 @@
       <StatValue stattype="MovementSpeed" value="-0.1" />
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui" />
       <Containable items="gun,gunsmith,mountableweapon" excludedidentifiers="tsm_qc_weapon_box" />
     </ItemContainer>
   </Item>
@@ -1036,7 +1036,7 @@
       <StatValue stattype="MovementSpeed" value="-0.1" />
     </Holdable>
     <ItemContainer capacity="20" slotsperrow="5" canbeselected="true" hideitems="true" keepopenwhenequipped="true" movableframe="true" showcontainedstateindicator="true" msg="ItemMsgInteractSelect">
-      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="ItemUI" />
+      <GuiFrame relativesize="0.28,0.42" anchor="Center" style="Itemui" />
       <Containable items="clothing,vest,helmet,tsm_clothing" />
     </ItemContainer>
   </Item>

@@ -299,6 +299,27 @@
       <StatusEffectAction targettag="targetwall">
         <StatusEffect target="This" indestructible="true" />
       </StatusEffectAction>
+      <TriggerEventAction identifier="tsm_despawnable_watch" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_despawnable_watch">
+      <TagAction Criteria="itemtag:reactor" Tag="tsm_outpost_reactor" SubmarineType="Outpost" continueifnotargetsfound="true" />
+      <Label Name="watchloop" />
+      <ClearTagAction Tag="tsm_despawnable" />
+      <TagAction Criteria="speciesname:Human" Tag="tsm_despawnable" Team="None" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true" />
+      <StatusEffectAction TargetTag="tsm_despawnable">
+        <StatusEffect target="This" enabledespawn="true"/>
+      </StatusEffectAction>
+      <CheckItemAction TargetTag="tsm_outpost_reactor" Amount="1">
+        <conditional Condition="lte 0" />
+        <Success>
+          <EventObjectiveAction type="complete" identifier="tsm.outpost.beowulf.reactor" />
+          <EventObjectiveAction type="complete" identifier="tsm.outpost.occupation.reactor" />
+          <EventObjectiveAction type="complete" identifier="tsm.outpost.yehuo.reactor" />
+        </Success>
+        <Failure></Failure>
+      </CheckItemAction>
+      <WaitAction time="1" />
+      <GoTo Name="watchloop" />
     </ScriptedEvent>
     <!--进船ai下达入侵者-->
     <ScriptedEvent identifier="tsm_cqb_combat_in_ship">
@@ -791,6 +812,15 @@
       <TriggerEventAction identifier="tsm_beowulf_buff_2" />
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf">
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.main" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.reactor" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.call" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave1" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave2" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave3" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave4" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.main" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.reactor" ParentObjectiveId="tsm.outpost.beowulf.main" />
       <TriggerEventAction identifier="tsm_indestructible_wall" />
       <TriggerEventAction identifier="tsm_cqb_combat_in_ship" />
       <TriggerEventAction identifier="tsm_remove_husk" />
@@ -817,6 +847,7 @@
           <Sound file="%ModDir%/mission/beowulf_reinforcement.ogg" range="10000" stream="true" />
         </StatusEffect>
       </StatusEffectAction>
+      <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.call" ParentObjectiveId="tsm.outpost.beowulf.main" />
       <Label name="mainforce" />
       <RNGAction chance="0.5">
         <Success>
@@ -840,6 +871,8 @@
         </StatusEffect>
       </StatusEffectAction>
       <WaitAction time="40" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.call" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.wave1" ParentObjectiveId="tsm.outpost.beowulf.main" />
       <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_yueying" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="1" />
       <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_ml" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -868,6 +901,8 @@
       <CountTargetsAction targettag="player" MinAmount="15">
         <Success>
           <GoTo name="delay" maxtimes="90" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave1" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.wave2" ParentObjectiveId="tsm.outpost.beowulf.main" />
           <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_zx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="2" />
           <TriggerEventAction identifier="tsm_beowulf_qrf_spawn" />
@@ -888,6 +923,8 @@
             </Failure>
           </RNGAction>
           <GoTo name="delay2" maxtimes="100" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave2" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.wave3" ParentObjectiveId="tsm.outpost.beowulf.main" />
           <TriggerEventAction identifier="tsm_beowulf_qrf_spawn" />
           <Label name="delay3" />
           <RNGAction chance="0.5">
@@ -906,11 +943,38 @@
             </Failure>
           </RNGAction>
           <GoTo name="delay3" maxtimes="90" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave3" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.wave4" ParentObjectiveId="tsm.outpost.beowulf.main" />
           <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_zx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="2" />
           <TriggerEventAction identifier="tsm_beowulf_qrf_spawn" />
         </Success>
         <Failure></Failure>
+      </CountTargetsAction>
+      <!-- 敌人清空即勾选主目标（与反应堆/人质条件解耦） -->
+      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Outpost" continueifnotargetsfound="true" />
+      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Player" continueifnotargetsfound="true" />
+      <Label Name="tsm_clear_check" />
+      <ClearTagAction Tag="tsm_alive_enemies" />
+      <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
+      <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
+        <Success>
+          <WaitAction time="5" />
+          <ClearTagAction Tag="tsm_alive_enemies" />
+          <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
+          <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
+            <Success>
+              <EventObjectiveAction type="complete" identifier="tsm.outpost.beowulf.main" />
+            </Success>
+            <Failure>
+              <GoTo Name="tsm_clear_check" />
+            </Failure>
+          </CountTargetsAction>
+        </Success>
+        <Failure>
+          <WaitAction time="3" />
+          <GoTo Name="tsm_clear_check" />
+        </Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf_arf_bgm">
@@ -1585,6 +1649,15 @@
       <TriggerEventAction identifier="tsm_beowulf_buff_2" />
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_occupation">
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.main" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.reactor" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.call" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave1" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave2" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave3" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave4" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.main" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.reactor" ParentObjectiveId="tsm.outpost.occupation.main" />
       <TriggerEventAction identifier="tsm_indestructible_wall" />
       <TriggerEventAction identifier="tsm_cqb_combat_in_ship" />
       <TriggerEventAction identifier="tsm_remove_husk" />
@@ -1601,6 +1674,7 @@
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.call" ParentObjectiveId="tsm.outpost.occupation.main" />
       <Label name="mainforce" />
       <RNGAction chance="0.5">
         <Success>
@@ -1623,6 +1697,8 @@
           <Sound file="%ModDir%/mission/Blood for the Blood.ogg" range="10000" stream="true" />
         </StatusEffect>
       </StatusEffectAction>
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.call" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.wave1" ParentObjectiveId="tsm.outpost.occupation.main" />
       <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_xlqf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="1" />
       <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1651,6 +1727,8 @@
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
           <GoTo name="delay" maxtimes="90" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave1" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.wave2" ParentObjectiveId="tsm.outpost.occupation.main" />
           <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_bp" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1673,6 +1751,8 @@
             </Failure>
           </RNGAction>
           <GoTo name="delay2" maxtimes="100" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave2" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.wave3" ParentObjectiveId="tsm.outpost.occupation.main" />
           <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1697,6 +1777,8 @@
             </Failure>
           </RNGAction>
           <GoTo name="delay3" maxtimes="90" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave3" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.wave4" ParentObjectiveId="tsm.outpost.occupation.main" />
           <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_bp" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1706,6 +1788,31 @@
           <TriggerEventAction identifier="tsm_occupation_qjbd_spawn" />
         </Success>
         <Failure></Failure>
+      </CountTargetsAction>
+      <!-- 敌人清空即勾选主目标（与反应堆/人质条件解耦） -->
+      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Outpost" continueifnotargetsfound="true" />
+      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Player" continueifnotargetsfound="true" />
+      <Label Name="tsm_clear_check" />
+      <ClearTagAction Tag="tsm_alive_enemies" />
+      <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
+      <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
+        <Success>
+          <WaitAction time="5" />
+          <ClearTagAction Tag="tsm_alive_enemies" />
+          <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
+          <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
+            <Success>
+              <EventObjectiveAction type="complete" identifier="tsm.outpost.occupation.main" />
+            </Success>
+            <Failure>
+              <GoTo Name="tsm_clear_check" />
+            </Failure>
+          </CountTargetsAction>
+        </Success>
+        <Failure>
+          <WaitAction time="3" />
+          <GoTo Name="tsm_clear_check" />
+        </Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--雇佣兵-->
@@ -1998,6 +2105,15 @@
       <TriggerEventAction identifier="tsm_beowulf_buff_2" />
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_yehuo">
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.main" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.reactor" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.call" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave1" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave2" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave3" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave4" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.main" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.reactor" ParentObjectiveId="tsm.outpost.yehuo.main" />
       <TriggerEventAction identifier="tsm_indestructible_wall" />
       <TriggerEventAction identifier="tsm_cqb_combat_in_ship" />
       <TriggerEventAction identifier="tsm_remove_husk" />
@@ -2014,6 +2130,7 @@
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.call" ParentObjectiveId="tsm.outpost.yehuo.main" />
       <Label name="mainforce" />
       <RNGAction chance="0.5">
         <Success>
@@ -2036,6 +2153,8 @@
           <Sound file="%ModDir%/mission/Allied Combat Uprising.ogg" range="10000" stream="true" />
         </StatusEffect>
       </StatusEffectAction>
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.call" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.wave1" ParentObjectiveId="tsm.outpost.yehuo.main" />
       <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="2" />
       <TriggerEventAction identifier="tsm_yehuo_warhammer_spawn" />
@@ -2058,6 +2177,8 @@
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
           <GoTo name="delay" maxtimes="80" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave1" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.wave2" ParentObjectiveId="tsm.outpost.yehuo.main" />
           <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_yehuo_warhammer_spawn" />
@@ -2083,6 +2204,8 @@
               <Sound file="%ModDir%/mission/Battleground of the Bear.ogg" range="10000" stream="true" />
             </StatusEffect>
           </StatusEffectAction>
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave2" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.wave3" ParentObjectiveId="tsm.outpost.yehuo.main" />
           <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_h" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_yehuo_warhammer_spawn" />
@@ -2103,6 +2226,8 @@
             </Failure>
           </RNGAction>
           <GoTo name="delay3" maxtimes="80" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave3" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.wave4" ParentObjectiveId="tsm.outpost.yehuo.main" />
           <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -2112,6 +2237,31 @@
           <TriggerEventAction identifier="tsm_yehuo_warhammer_spawn" />
         </Success>
         <Failure></Failure>
+      </CountTargetsAction>
+      <!-- 敌人清空即勾选主目标（与反应堆/人质条件解耦） -->
+      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Outpost" continueifnotargetsfound="true" />
+      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Player" continueifnotargetsfound="true" />
+      <Label Name="tsm_clear_check" />
+      <ClearTagAction Tag="tsm_alive_enemies" />
+      <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
+      <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
+        <Success>
+          <WaitAction time="5" />
+          <ClearTagAction Tag="tsm_alive_enemies" />
+          <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
+          <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
+            <Success>
+              <EventObjectiveAction type="complete" identifier="tsm.outpost.yehuo.main" />
+            </Success>
+            <Failure>
+              <GoTo Name="tsm_clear_check" />
+            </Failure>
+          </CountTargetsAction>
+        </Success>
+        <Failure>
+          <WaitAction time="3" />
+          <GoTo Name="tsm_clear_check" />
+        </Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--制裁行动-->
@@ -2444,6 +2594,13 @@
       <TriggerEventAction identifier="tsm_beowulf_buff_2" />
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_advisers">
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.main" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.call" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave1" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave2" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave3" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave4" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.advisers.main" />
       <TriggerEventAction identifier="tsm_indestructible_wall" />
       <TriggerEventAction identifier="tsm_cqb_combat_in_ship" />
       <TriggerEventAction identifier="tsm_remove_husk" />
@@ -2462,6 +2619,7 @@
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.advisers.call" ParentObjectiveId="tsm.outpost.advisers.main" />
       <Label name="mainforce" />
       <RNGAction chance="0.5">
         <Success>
@@ -2484,6 +2642,8 @@
           <Sound file="%ModDir%/mission/四面楚歌.ogg" range="10000" stream="true" />
         </StatusEffect>
       </StatusEffectAction>
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.call" />
+      <EventObjectiveAction type="add" identifier="tsm.outpost.advisers.wave1" ParentObjectiveId="tsm.outpost.advisers.main" />
       <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_naiya" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="1" />
       <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_baidi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -2508,6 +2668,8 @@
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
           <GoTo name="delay" maxtimes="80" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave1" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.advisers.wave2" ParentObjectiveId="tsm.outpost.advisers.main" />
           <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -2546,6 +2708,8 @@
             </Failure>
           </RNGAction>
           <GoTo name="delay2" maxtimes="80" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave2" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.advisers.wave3" ParentObjectiveId="tsm.outpost.advisers.main" />
           <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_bg" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_bg" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -2584,9 +2748,36 @@
             </Failure>
           </RNGAction>
           <GoTo name="delay3" maxtimes="100" />
+          <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave3" />
+          <EventObjectiveAction type="add" identifier="tsm.outpost.advisers.wave4" ParentObjectiveId="tsm.outpost.advisers.main" />
           <TriggerEventAction identifier="tsm_advisers_spawn" />
         </Success>
         <Failure></Failure>
+      </CountTargetsAction>
+      <!-- 敌人清空即勾选主目标（与反应堆/人质条件解耦） -->
+      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Outpost" continueifnotargetsfound="true" />
+      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Player" continueifnotargetsfound="true" />
+      <Label Name="tsm_clear_check" />
+      <ClearTagAction Tag="tsm_alive_enemies" />
+      <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
+      <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
+        <Success>
+          <WaitAction time="5" />
+          <ClearTagAction Tag="tsm_alive_enemies" />
+          <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
+          <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
+            <Success>
+              <EventObjectiveAction type="complete" identifier="tsm.outpost.advisers.main" />
+            </Success>
+            <Failure>
+              <GoTo Name="tsm_clear_check" />
+            </Failure>
+          </CountTargetsAction>
+        </Success>
+        <Failure>
+          <WaitAction time="3" />
+          <GoTo Name="tsm_clear_check" />
+        </Failure>
       </CountTargetsAction>
     </ScriptedEvent>
     <!--牛仔对决-->
@@ -2659,7 +2850,6 @@
                 </Success>
               </RNGAction>
               <AfflictionAction targettag="player" affliction="tsm_lightthunder" strength="1" multiplybymaxvitality="true" />
-              <Label name="eventloop" />
               <WaitAction time="0.2" />
               <RNGAction chance="0.5">
                 <Success>
@@ -2679,6 +2869,16 @@
         </Success>
         <Failure></Failure>
       </CheckDataAction>
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_gunfire_storm_stop">
+      <CancelEventAction identifier="tsm_darkstormynight" />
+      <TagAction criteria="player" tag="player" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true" />
+      <StatusEffectAction targettag="player">
+        <StatusEffect target="This">
+          <ReduceAffliction identifier="tsm_darknight" strength="100" />
+          <ReduceAffliction identifier="tsm_lightthunder" strength="100" />
+        </StatusEffect>
+      </StatusEffectAction>
     </ScriptedEvent>
     <!--航道跳帮人员事件-->
     <ScriptedEvent identifier="tsm_mtf_xingshi">
@@ -2711,6 +2911,41 @@
           <ReduceAffliction identifier="tsm_ondeath" strength="100" />
         </StatusEffect>
       </StatusEffectAction>
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_hud_done_beowulf">
+      <EventObjectiveAction type="complete" identifier="tsm.outpost.beowulf.main" />
+      <EventObjectiveAction type="complete" identifier="tsm.outpost.beowulf.reactor" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.call" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave1" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave2" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave3" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave4" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_hud_done_occupation">
+      <EventObjectiveAction type="complete" identifier="tsm.outpost.occupation.main" />
+      <EventObjectiveAction type="complete" identifier="tsm.outpost.occupation.reactor" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.call" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave1" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave2" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave3" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave4" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_hud_done_yehuo">
+      <EventObjectiveAction type="complete" identifier="tsm.outpost.yehuo.main" />
+      <EventObjectiveAction type="complete" identifier="tsm.outpost.yehuo.reactor" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.call" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave1" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave2" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave3" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave4" />
+    </ScriptedEvent>
+    <ScriptedEvent identifier="tsm_hud_done_advisers">
+      <EventObjectiveAction type="complete" identifier="tsm.outpost.advisers.main" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.call" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave1" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave2" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave3" />
+      <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave4" />
     </ScriptedEvent>
   </EventPrefabs>
 </Randomevents>

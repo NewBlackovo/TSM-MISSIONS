@@ -11,9 +11,8 @@ namespace Barotrauma.TSM
     /// 1.15 起，站点生成器连「直接对接的两个模块」也用整个模块的外框矩形判重叠。
     /// TSM 军事站主模块左下角的舱室比对接口低，外框会罩住停靠模块，于是每次都判定重叠、
     /// 退回预制站点（"Failed to generate an outpost with a valid layout..."）。
-    /// 这里只对军事站的停靠模块 + 主模块这一对直接对接的模块，改成逐个舱室 / 墙体判重叠：
-    /// 真正穿模的照样判重叠，只是外框误判不再算。其他模块（含 TSM 城市站、矿站）保持原版判定，
-    /// 以免联机时一端有补丁、一端没有而生成出不同的站点。
+    /// 这里只对两个都是 TSM 的、直接对接的模块，改成逐个舱室 / 墙体判重叠：
+    /// 真正穿模的照样判重叠，只是外框误判不再算。
     /// 站点在服务端和客户端都会按同一种子各自生成，所以放在 Shared。
     /// </summary>
     public sealed class OutpostModuleOverlapPlugin : IAssemblyPlugin
@@ -34,20 +33,29 @@ namespace Barotrauma.TSM
         public void Dispose()
         {
             harmony?.UnpatchSelf();
+            tsmModuleFiles = null;
         }
 
-        // 只处理军事站这一对模块（原版判定下它必然失败）。城市站、矿站原版本来就能生成，
-        // 不能改变它们的结果：站点由服务端和客户端各自生成，两边结果必须一致，
-        // 任何一端没跑这个补丁（例如未启用 C#）都会导致 "Level equality check failed" 断线。
-        // 判断依据是模块标记（两端读的是同一份数据），不依赖文件路径或已启用包的缓存。
-        private static readonly Identifier MilitaryDock = "tsm_military_dock".ToIdentifier();
-        private static readonly Identifier MilitaryMain = "tsm_military_main".ToIdentifier();
+        private static HashSet<string> tsmModuleFiles;
 
-        private static bool HasFlag(PlacedModule m, Identifier flag) =>
-            m.Info?.OutpostModuleInfo?.ModuleFlags?.Contains(flag) ?? false;
-
-        private static bool IsMilitaryPair(PlacedModule a, PlacedModule b) =>
-            (HasFlag(a, MilitaryDock) && HasFlag(b, MilitaryMain)) || (HasFlag(a, MilitaryMain) && HasFlag(b, MilitaryDock));
+        private static bool IsTsmModule(SubmarineInfo info)
+        {
+            if (info?.FilePath == null) { return false; }
+            if (tsmModuleFiles == null)
+            {
+                var set = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                foreach (var package in ContentPackageManager.EnabledPackages.All)
+                {
+                    if (!package.Name.Contains("T.S.M")) { continue; }
+                    foreach (var file in package.GetFiles<OutpostModuleFile>())
+                    {
+                        set.Add(System.IO.Path.GetFullPath(file.Path.Value));
+                    }
+                }
+                tsmModuleFiles = set;
+            }
+            return tsmModuleFiles.Contains(System.IO.Path.GetFullPath(info.FilePath));
+        }
 
         private static Rectangle ToRect(MapEntity e, Vector2 offset)
         {
@@ -60,7 +68,7 @@ namespace Barotrauma.TSM
             try
             {
                 bool attached = module1.PreviousModule == module2 || module2.PreviousModule == module1;
-                if (!attached || !IsMilitaryPair(module1, module2)) { return true; }
+                if (!attached || !IsTsmModule(module1.Info) || !IsTsmModule(module2.Info)) { return true; }
                 if (module1.Entities.Count == 0 || module2.Entities.Count == 0) { return true; }
 
                 Vector2 Pos(PlacedModule m) => (modulesAlreadyInPlace ? m.PositionRelativeToSub : m.Offset) + m.TemporaryMoveOffset;

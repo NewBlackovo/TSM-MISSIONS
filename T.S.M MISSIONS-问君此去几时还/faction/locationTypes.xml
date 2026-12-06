@@ -21,6 +21,7 @@
     <Hireable identifier="medicaldoctor" commonness="5" />
     <Hireable identifier="securityofficer" commonness="5" />
     <Hireable identifier="captain" commonness="5" />
+    <Hireable identifier="tsm_soldier" commonness="2" />
     <Store maxreputationmodifier="0.15" sellpricemodifier="0.3" dailyspecialpricemodifier="0.7" requestgoodpricemodifier="2" initialbalance="10000" pricemodifierrange="5" dailyspecialscount="5" requestedgoodscount="3" />
     <ChangeTo type="none" RequiredDurationRange="1,1" MessageTag="locationchange.tsm_city.changeto.none">
       <Modifier RequireHuntingGrounds="true" ProbabilityModifier="0.2" RequiredProximity="0" />
@@ -46,6 +47,7 @@
     <Hireable identifier="engineer" commonness="2" AlwaysAvailableIfMissingFromCrew="true" />
     <Hireable identifier="mechanic" commonness="2" AlwaysAvailableIfMissingFromCrew="true" />
     <Hireable identifier="medicaldoctor" commonness="2" AlwaysAvailableIfMissingFromCrew="true" />
+    <Hireable identifier="tsm_soldier" commonness="3" AlwaysAvailableIfMissingFromCrew="true" />
     <Store maxreputationmodifier="0.1" sellpricemodifier="0.3" dailyspecialpricemodifier="0.5" requestgoodpricemodifier="2" initialbalance="8000" pricemodifierrange="5" />
     <ChangeTo type="Abandoned" RequiredDurationRange="5,7" MaxPopulation="0.25" Probability="1.0" MessageTag="locationchange.insufficientpopulation.abandoned" />
   </tsm_military>

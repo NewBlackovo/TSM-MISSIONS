@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--自杀式袭击-->
   <Item name="自杀式背心" identifier="tsm_suecide_vest" subcategory="war preparation" Health="100" category="Weapon" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="tsm_metalcrate" HideConditionBar="true" impactsoundtag="impact_soft">
@@ -561,7 +561,7 @@
       <QualityStat stattype="ExplosionDamage" value="0.1" />
     </Quality>
   </Item>
-  <Item name="碰炸型进攻手雷" identifier="tsm_fraggrenade_if" category="Weapon" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert,handgrenade" scale="0.2" impacttolerance="6" impactsoundtag="impact_metal_heavy">
+  <Item name="碰炸型进攻手雷" identifier="tsm_fraggrenade_if" category="Weapon" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert,handgrenade" scale="0.2" impacttolerance="4" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.1" notcampaign="true" notpvp="true" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab,piratearmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
     <PreferredContainer primary="outpostsecarmcab" secondary="armcab,outpostarmcab" />
@@ -591,7 +591,7 @@
     <Sprite texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="1446,26,67,107" depth="0.55" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir%/items/weapons/战备/grenade.png" name="fraggrenade" sourcerect="1582,26,64,107" depth="0.55" origin="0.5,0.5" maxcondition="99.9" />
     <Body radius="40" density="10" friction="1.0" angulardamping="20.0" />
-    <Throwable characterusable="false" slots="Any,RightHand,LeftHand" throwforce="5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
+        <Throwable characterusable="false" slots="Any,RightHand,LeftHand" throwforce="5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
         <sound file="%ModDir%/items/weapons/战备/进攻雷爆炸.ogg" range="10000" />
         <Explosion range="300.0" ballastfloradamage="100" structuredamage="20" levelwalldamage="140" itemdamage="500" force="5" severlimbsprobability="0.5" decal="explosion" decalsize="0.5">
@@ -608,10 +608,12 @@
         </Explosion>
         <Remove />
       </StatusEffect>
+
       <StatusEffect type="OnImpact" target="This" Condition="0.0" setvalue="true" disabledeltatime="true">
         <Conditional IsActive="true" targetitemcomponent="ItemComponent" />
         <Conditional hasstatustag="! throw5" />
       </StatusEffect>
+
       <!-- 直接投掷：打上 throw5 标签，再走一次原版 Use 拉环；手动拉环后投掷不会重复触发 -->
       <StatusEffect type="OnSecondaryUse" target="This" tags="throw5" duration="10" stackable="false" disabledeltatime="true">
         <Conditional IsActive="false" targetitemcomponent="ItemComponent" />
@@ -620,6 +622,7 @@
         <Conditional IsActive="false" targetitemcomponent="ItemComponent" />
         <Use />
       </StatusEffect>
+
       <StatusEffect type="OnUse" targettype="This" Condition="0" setvalue="true" comparison="OR">
         <Conditional HasTag="detonator" targetcontainer="true" />
         <Conditional HasTag="railgunammo" targetcontainer="true" />
@@ -632,6 +635,7 @@
         <ParticleEmitter particle="grenadelever" emitinterval="10" particleamount="1" anglemin="120" anglemax="210" velocitymin="100" velocitymax="200" copyentityangle="true" scalemin="0.5" scalemax="0.5" />
         <Sound file="%ModDir%/items/weapons/战备/进攻雷拉环.ogg" range="720" />
       </StatusEffect>
+
       <!-- 3.5 秒引信：没有 throw5 标签 -->
       <StatusEffect type="OnActive" targettype="This" Condition="-28.286">
         <Conditional hasstatustag="! throw5" />

@@ -1415,4 +1415,9 @@
   <!--节日（自 English_weapons.xml 移入）-->
   <tsm.hd.mc>Merry Christmas</tsm.hd.mc>
   <tsm.hd.mc1>This gift is for all the captains still fighting.</tsm.hd.mc1>
+  <!--奇迹之海军需终端 / 军需分类-->
+  <entityname.tsmqm_terminal>Military Supply Terminal</entityname.tsmqm_terminal>
+  <entitydescription.tsmqm_terminal>A Mirage Sea outpost military supply terminal. Approach and press the use key to browse goods and exchange stock.</entitydescription.tsmqm_terminal>
+  <tsm.buji>Supply packs</tsm.buji>
+  <tsm.dh.zstz>Uniform kits</tsm.dh.zstz>
 </infotexts>

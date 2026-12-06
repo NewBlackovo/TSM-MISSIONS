@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <infotexts language="Traditional Chinese" nowhitespace="true" translatedname="中文(繁體)">
   <faction.tsm>奇蹟之海</faction.tsm>
   <faction.tsm.description>奇蹟之海公司逐漸演變為一個重要的陣營勢力。憑藉其廣泛的影響力和資源，公司的角色不僅限於商業運營，還擴展到深海世界中的政治和軍事領域，形成了一個強大的陣營，對深海探險和區域安全產生了深遠的影響。</faction.tsm.description>
@@ -1410,8 +1410,7 @@
   <subcategory.the_adventists>降臨派</subcategory.the_adventists>
   <subcategory.tsm_separatists>反抗軍</subcategory.tsm_separatists>
   <subcategory.tsm_coalition>聯盟</subcategory.tsm_coalition>
-  <displayname.防護服改造>[物品名稱]（防護服改裝）</displayname.防護服改造>
-  <tos>關閉感測器</tos>
+    <tos>關閉感測器</tos>
   <dm>拆除地雷</dm>
   <tsm_on>啟用功能</tsm_on>
   <tsm_gun_up>撩槍射擊</tsm_gun_up>
@@ -3847,11 +3846,11 @@
   <missionmessage0.tsmmission_origin21>再次沉睡</missionmessage0.tsmmission_origin21>
   <missionsonarlabel.tsmmission_origin21>懸賞目標</missionsonarlabel.tsmmission_origin21>
   <!-- 賞金運輸任務：桶裝油氣 + 物品描述補充 -->
-  <missionname.tsmcargo_hydrocarbons>易燃品賞金：油氣運輸</missionname.tsmcargo_hydrocarbons>
-  <missiondescription.tsmcargo_hydrocarbons>[location1]的礦業聯合體積壓了一批桶裝油氣，急需運往[location2]的精煉設施。報酬按桶結算：每桶200馬克，單次最多15桶。注意——這批貨是實打實的易爆品，爆炸衝擊或火焰都會讓整桶油氣化作火球。固定好貨艙，離火遠點。</missiondescription.tsmcargo_hydrocarbons>
-  <missionheader0.tsmcargo_hydrocarbons>貨物已裝載</missionheader0.tsmcargo_hydrocarbons>
-  <missionmessage0.tsmcargo_hydrocarbons>桶裝油氣已裝上潛艇。再次提醒：遠離火源，遠離交火區。</missionmessage0.tsmcargo_hydrocarbons>
-  <entitydescription.tsm_hydrocarbons>高度易燃的加壓油氣混合物。</entitydescription.tsm_hydrocarbons>
+  <missionname.tsmmission_origin22>易燃品賞金：油氣運輸</missionname.tsmmission_origin22>
+  <missiondescription.tsmmission_origin22>[location1]的礦業聯合體積壓了一批桶裝油氣，急需運往[location2]的精煉設施。報酬按桶結算：每桶200馬克，單次最多15桶。注意——這批貨是實打實的易爆品，爆炸衝擊或火焰都會讓整桶油氣化作火球。固定好貨艙，離火遠點。</missiondescription.tsmmission_origin22>
+  <missionheader0.tsmmission_origin22>貨物已裝載</missionheader0.tsmmission_origin22>
+  <missionmessage0.tsmmission_origin22>桶裝油氣已裝上潛艇。再次提醒：遠離火源，遠離交火區。</missionmessage0.tsmmission_origin22>
+  <entitydescription.tsmmission_origin22>高度易燃的加壓油氣混合物。</entitydescription.tsmmission_origin22>
   <!--運輸任務-->
   <missionname.tsmmission_origin13>運送衰變物質</missionname.tsmmission_origin13>
   <missiondescription.tsmmission_origin13>有幾箱正在衰變的急需運往[location2]，注意！你只有十分鐘的時間</missiondescription.tsmmission_origin13>
@@ -4209,7 +4208,7 @@
   <talentdescription.tsm_unyielding>角色等級 ≥13 級，進入第二血條後強制清醒並倒地15秒：攻擊力降低30%，攻擊速度降低30%，移速提高40%，額外獲得40%物理傷害/流血抗性，並清除身上所有毒素。每巡迴最多觸發一次；若同時擁有破釜沉舟，第一次倒地先觸發破釜沉舟，第二次倒地才觸發本天賦。</talentdescription.tsm_unyielding>
   <afflictionname.tsm_unyielding_down>不屈</afflictionname.tsm_unyielding_down>
   <afflictiondescription.tsm_unyielding_down>先進作戰部啟動：攻擊力 -30%，攻擊速度 -30%，物理傷害/流血抗性 +40%，持續15秒。</afflictiondescription.tsm_unyielding_down>
-  <displayname.防護服改造>[itemname]（防護服改裝）</displayname.防護服改造>
+  <displayname.防护服改造>[itemname]（防護服改裝）</displayname.防护服改造>
   <red>紅</red>
   <green>綠</green>
   <blue>藍</blue>
@@ -4310,4 +4309,42 @@
   <!-- 2026-11-20 tsm_rap_overlay -->
   <afflictionname.tsm_rap_overlay>暴亂挺進者戰術投影</afflictionname.tsm_rap_overlay>
   <afflictiondescription.tsm_rap_overlay>暴亂挺進者裝甲內建的戰術投影，穿上後視野中會顯示作戰投影介面。</afflictiondescription.tsm_rap_overlay>
+  <tsm.outpost.beowulf.main>清理站點內所有敵人</tsm.outpost.beowulf.main>
+  <tsm.outpost.beowulf.reactor>炸毀站點反應爐</tsm.outpost.beowulf.reactor>
+  <tsm.outpost.beowulf.call>敵方呼叫增援，增援正在趕來</tsm.outpost.beowulf.call>
+  <tsm.outpost.beowulf.wave1>第 1 波增援到達</tsm.outpost.beowulf.wave1>
+  <tsm.outpost.beowulf.wave2>第 2 波增援到達</tsm.outpost.beowulf.wave2>
+  <tsm.outpost.beowulf.wave3>第 3 波增援到達</tsm.outpost.beowulf.wave3>
+  <tsm.outpost.beowulf.wave4>第 4 波增援到達</tsm.outpost.beowulf.wave4>
+  <tsm.outpost.occupation.main>清理站點內所有敵人</tsm.outpost.occupation.main>
+  <tsm.outpost.occupation.reactor>炸毀站點反應爐</tsm.outpost.occupation.reactor>
+  <tsm.outpost.occupation.call>敵方呼叫增援，增援正在趕來</tsm.outpost.occupation.call>
+  <tsm.outpost.occupation.wave1>第 1 波增援到達</tsm.outpost.occupation.wave1>
+  <tsm.outpost.occupation.wave2>第 2 波增援到達</tsm.outpost.occupation.wave2>
+  <tsm.outpost.occupation.wave3>第 3 波增援到達</tsm.outpost.occupation.wave3>
+  <tsm.outpost.occupation.wave4>第 4 波增援到達</tsm.outpost.occupation.wave4>
+  <tsm.outpost.yehuo.main>清理站點內所有敵人</tsm.outpost.yehuo.main>
+  <tsm.outpost.yehuo.reactor>炸毀站點反應爐</tsm.outpost.yehuo.reactor>
+  <tsm.outpost.yehuo.call>敵方呼叫增援，增援正在趕來</tsm.outpost.yehuo.call>
+  <tsm.outpost.yehuo.wave1>第 1 波增援到達</tsm.outpost.yehuo.wave1>
+  <tsm.outpost.yehuo.wave2>第 2 波增援到達</tsm.outpost.yehuo.wave2>
+  <tsm.outpost.yehuo.wave3>第 3 波增援到達</tsm.outpost.yehuo.wave3>
+  <tsm.outpost.yehuo.wave4>第 4 波增援到達</tsm.outpost.yehuo.wave4>
+  <tsm.outpost.advisers.main>清理站點內所有敵人</tsm.outpost.advisers.main>
+  <tsm.outpost.advisers.call>敵方呼叫增援，增援正在趕來</tsm.outpost.advisers.call>
+  <tsm.outpost.advisers.wave1>第 1 波增援到達</tsm.outpost.advisers.wave1>
+  <tsm.outpost.advisers.wave2>第 2 波增援到達</tsm.outpost.advisers.wave2>
+  <tsm.outpost.advisers.wave3>第 3 波增援到達</tsm.outpost.advisers.wave3>
+  <tsm.outpost.advisers.wave4>第 4 波增援到達</tsm.outpost.advisers.wave4>
+  <!--奇蹟之海軍需終端 / 軍需分類 / 油氣物品說明-->
+  <entityname.tsmqm_terminal>軍需終端</entityname.tsmqm_terminal>
+  <entitydescription.tsmqm_terminal>奇蹟之海站點軍需終端。靠近後按使用鍵查看商品與兌換庫存。</entitydescription.tsmqm_terminal>
+  <tsm.buji>物資補給</tsm.buji>
+  <tsm.dh.zstz>制式套裝</tsm.dh.zstz>
+  <entitydescription.tsm_hydrocarbons>遠離火源</entitydescription.tsm_hydrocarbons>
+  <!--DF-42G「東風」21型戰術級熱核彈-->
+  <entityname.tsm_df42g>DF-42G「東風」21型戰術級熱核彈</entityname.tsm_df42g>
+  <entitydescription.tsm_df42g>五洲震盪風雷激，四海翻騰雲水怒。一款用於遠程摧毀航道、打擊最大威脅目標的軌道核武器，帶有高速火箭推進部。爆心半徑600米，毀滅性的高溫熱輻射甚至會將整個航道的生物灼傷，釋放的電磁脈衝會影響整個海域，但為了盡可能減少對生態環境的污染，爆炸殘留輻射量被控制得較小。奇蹟之海承諾不會在任何場景或軍事衝突中主動對人類使用「東風」打擊。在「壓電行動」中，奇蹟之海將東風42首次投入實戰，劇烈的爆炸重創了雷龍，但雷龍吸收了東風42的電磁脈衝，很快重新甦醒……</entitydescription.tsm_df42g>
+  <entityname.tsm_df42g_core>高濃縮鈾核單元</entityname.tsm_df42g_core>
+  <entitydescription.tsm_df42g_core>封裝在加固運輸箱中的高濃縮鈾核單元，作為DF-42G的核心材料。可使用鈾與FPGA電路製造。</entitydescription.tsm_df42g_core>
 </infotexts>

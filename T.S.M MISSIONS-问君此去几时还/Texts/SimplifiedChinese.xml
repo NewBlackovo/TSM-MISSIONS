@@ -142,6 +142,8 @@
   <tsm_54_hy_a3>会议落幕，参会人员陆续离场，唯有列瑟芬留在了会议室中。</tsm_54_hy_a3>
   <tsm_54_hy_a4>运气好，处理一些棘手的事件罢了，不值得一提</tsm_54_hy_a4>
   <!--军需官对话-->
+  <entityname.tsmqm_terminal>军需终端</entityname.tsmqm_terminal>
+  <entitydescription.tsmqm_terminal>奇迹之海站点军需终端。靠近后按使用键查看商品和兑换库存。</entitydescription.tsmqm_terminal>
   <tsm.no.id>您身上并没有友军识别码，请您不要浪费我的时间</tsm.no.id>
   <tsm.no.faction>您并没有足够的声望，请您不要浪费我的时间</tsm.no.faction>
   <tsm.dh.faction.50>兑换矿物补给需要声望大于50，兑换弹药补给需要声望大于55，兑换医疗补给或者氚核心罐需要声望大于60</tsm.dh.faction.50>
@@ -149,6 +151,7 @@
   <tsm.dh.yjsbm>用友军识别码兑换物品</tsm.dh.yjsbm>
   <tsm.dh.faction>用奇迹之海声望兑换物品</tsm.dh.faction>
   <tsm.dh.vip>VIP服务</tsm.dh.vip>
+  <tsm.dh.zstz>制式套装</tsm.dh.zstz>
   <tsm.dh.vip.js>当您的声望达到一定水平后，我们将指派专业保镖为您提供全方位的人身安全保护服务。</tsm.dh.vip.js>
   <tsm.dh.vip.60.success>尊敬的客户，您好！您已成为我们尊贵的VIP客户，我们将特别为您提供安全保护，蚍蜉将会跟随您，为您的安全与权益保驾护航。</tsm.dh.vip.60.success>
   <tsm.dh.vip.60.failure>尊敬的客户，您好！经查询您的声望值，目前尚未达到60，未能达到VIP服务的标准。对此我们深表遗憾，感谢您的理解与支持！</tsm.dh.vip.60.failure>
@@ -162,7 +165,7 @@
   <tsm.dh.yl>兑换医疗补给</tsm.dh.yl>
   <tsm.dh.dy>兑换弹药补给</tsm.dh.dy>
   <tsm.dh.hw>兑换护卫服务</tsm.dh.hw>
-  <tsm.dh.bg>兑换氚核心包</tsm.dh.bg>
+  <tsm.dh.bg>兑换氚核心罐</tsm.dh.bg>
   <tsm.dh.jiuzhou>兑换九州套装</tsm.dh.jiuzhou>
   <tsm.dh.nujiang>兑换怒江套装</tsm.dh.nujiang>
   <tsm.dh.mingfu>兑换冥府套装</tsm.dh.mingfu>
@@ -176,6 +179,7 @@
   <tsm.ammo_resupply_next>记得在安全的地方使用，我们看到信号后给你投放补给，目前是两个联盟弹药箱+两个反抗军弹药+两个奇迹之海弹药箱</tsm.ammo_resupply_next>
   <tsm.bg2>先生，经过验证，许可证是真的，这里是你需要的核心包，请您妥善保管。</tsm.bg2>
   <tsm.wait>我稍后再来</tsm.wait>
+  <tsm.buji>物资补给</tsm.buji>
   <tsm.wait1></tsm.wait1>
   <!--test:charactor-->
   <npctitle.TSMnpc_1>狼隼小队队长</npctitle.TSMnpc_1>

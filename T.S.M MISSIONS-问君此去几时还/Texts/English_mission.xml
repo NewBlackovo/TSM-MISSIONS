@@ -945,4 +945,31 @@
   <tsm_escort_lm>The situation has changed. Everyone, drop your weapons and surrender. We need to requisition this ship for military use.</tsm_escort_lm>
   <tsm_escort_lm>Military requisition, drop your weapons.</tsm_escort_lm>
   <tsm_escort_lm>Open fire, eliminate these basters</tsm_escort_lm>
+  <tsm.outpost.beowulf.main>Clear out all enemies in the station</tsm.outpost.beowulf.main>
+  <tsm.outpost.beowulf.reactor>Destroy the station reactor</tsm.outpost.beowulf.reactor>
+  <tsm.outpost.beowulf.call>The enemy has called in reinforcements</tsm.outpost.beowulf.call>
+  <tsm.outpost.beowulf.wave1>Reinforcement wave 1 has arrived</tsm.outpost.beowulf.wave1>
+  <tsm.outpost.beowulf.wave2>Reinforcement wave 2 has arrived</tsm.outpost.beowulf.wave2>
+  <tsm.outpost.beowulf.wave3>Reinforcement wave 3 has arrived</tsm.outpost.beowulf.wave3>
+  <tsm.outpost.beowulf.wave4>Reinforcement wave 4 has arrived</tsm.outpost.beowulf.wave4>
+  <tsm.outpost.occupation.main>Clear out all enemies in the station</tsm.outpost.occupation.main>
+  <tsm.outpost.occupation.reactor>Destroy the station reactor</tsm.outpost.occupation.reactor>
+  <tsm.outpost.occupation.call>The enemy has called in reinforcements</tsm.outpost.occupation.call>
+  <tsm.outpost.occupation.wave1>Reinforcement wave 1 has arrived</tsm.outpost.occupation.wave1>
+  <tsm.outpost.occupation.wave2>Reinforcement wave 2 has arrived</tsm.outpost.occupation.wave2>
+  <tsm.outpost.occupation.wave3>Reinforcement wave 3 has arrived</tsm.outpost.occupation.wave3>
+  <tsm.outpost.occupation.wave4>Reinforcement wave 4 has arrived</tsm.outpost.occupation.wave4>
+  <tsm.outpost.yehuo.main>Clear out all enemies in the station</tsm.outpost.yehuo.main>
+  <tsm.outpost.yehuo.reactor>Destroy the station reactor</tsm.outpost.yehuo.reactor>
+  <tsm.outpost.yehuo.call>The enemy has called in reinforcements</tsm.outpost.yehuo.call>
+  <tsm.outpost.yehuo.wave1>Reinforcement wave 1 has arrived</tsm.outpost.yehuo.wave1>
+  <tsm.outpost.yehuo.wave2>Reinforcement wave 2 has arrived</tsm.outpost.yehuo.wave2>
+  <tsm.outpost.yehuo.wave3>Reinforcement wave 3 has arrived</tsm.outpost.yehuo.wave3>
+  <tsm.outpost.yehuo.wave4>Reinforcement wave 4 has arrived</tsm.outpost.yehuo.wave4>
+  <tsm.outpost.advisers.main>Clear out all enemies in the station</tsm.outpost.advisers.main>
+  <tsm.outpost.advisers.call>The enemy has called in reinforcements</tsm.outpost.advisers.call>
+  <tsm.outpost.advisers.wave1>Reinforcement wave 1 has arrived</tsm.outpost.advisers.wave1>
+  <tsm.outpost.advisers.wave2>Reinforcement wave 2 has arrived</tsm.outpost.advisers.wave2>
+  <tsm.outpost.advisers.wave3>Reinforcement wave 3 has arrived</tsm.outpost.advisers.wave3>
+  <tsm.outpost.advisers.wave4>Reinforcement wave 4 has arrived</tsm.outpost.advisers.wave4>
 </infotexts>

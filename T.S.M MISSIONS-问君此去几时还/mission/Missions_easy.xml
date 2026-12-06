@@ -138,11 +138,11 @@
   </MonsterMission>
   <NestMission name="黄道掠影" identifier="tsmmission46_easy" tags="tsm_mission_easy,tsm_mission_2" type="Nest" spawntype="cave" reward="14000" itemspawnradius="800" approachitemsradius="800" monsterspawnradius="4000" nestobjectradius="1500" nestobjectamount="20" difficulty="3" commonness="100">
     <Items>
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
+      <Item identifier="tsm_hdly_egg" />
+      <Item identifier="tsm_hdly_egg" />
+      <Item identifier="tsm_hdly_egg" />
+      <Item identifier="tsm_hdly_egg" />
+      <Item identifier="tsm_hdly_egg" />
     </Items>
     <monster character="Eclipticshadow_easy" min="2" max="3" />
     <monster character="Eclipticshadow_easy" min="1" max="2" multiplayeronly="true" />
@@ -152,11 +152,11 @@
   </NestMission>
   <NestMission name="穿云鲸" identifier="tsmmission47_easy" tags="tsm_mission_easy,tsm_mission_1_easy" type="Nest" spawntype="cave" reward="13000" itemspawnradius="800" approachitemsradius="800" monsterspawnradius="4000" nestobjectradius="1500" nestobjectamount="20" difficulty="3" commonness="100">
     <Items>
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
-      <Item identifier="tsm_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
     </Items>
     <monster character="Skypiercingdolphin_easy" min="3" max="3" />
     <monster character="Skypiercingdolphin_easy" min="2" max="2" multiplayeronly="true" />

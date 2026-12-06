@@ -386,7 +386,7 @@
   <entityname.tsm_ic>Integrated Circuit</entityname.tsm_ic>
   <entitydescription.tsm_ic>High-precision circuit boards, mostly in stock, are used for manufacturing various instruments.</entitydescription.tsm_ic>
   <entityname.tsm_hydrocarbons>Barreled fuel and gas.</entityname.tsm_hydrocarbons>
-  <entitydescription.tsm_hydrocarbons></entitydescription.tsm_hydrocarbons>
+  <entitydescription.tsm_hydrocarbons>Keep away from fire.</entitydescription.tsm_hydrocarbons>
   <entityname.tsm_helmet_thermalgoggles>Thermal goggles for helmets</entityname.tsm_helmet_thermalgoggles>
   <entitydescription.tsm_helmet_thermalgoggles>Unlock Thermal Camera Vision by putting it into your helmet, has a battery inside, charge it when the battery is dead,Normal function can't be enabled if durability below 5%.</entitydescription.tsm_helmet_thermalgoggles>
   <entityname.tsm_ballistic_faceshield_big>Ballistic visor for helmet(large)</entityname.tsm_ballistic_faceshield_big>
@@ -1816,4 +1816,9 @@
   <!--其他-->
   <!--定制-->
   <pump_action>pump-action</pump_action>
+  <!--DF-42G "Dongfeng" Type-21 Tactical Thermonuclear Warhead-->
+  <entityname.tsm_df42g>DF-42G "Dongfeng" Type-21 Tactical Thermonuclear Warhead</entityname.tsm_df42g>
+  <entitydescription.tsm_df42g>Wind and thunder shake the five continents; clouds and waters surge across the four seas. A railgun nuclear weapon built to devastate sea lanes from extreme range and strike targets of the greatest threat, equipped with a high-speed rocket booster stage. Its 600-meter blast radius and catastrophic thermal radiation scorch every creature in the channel, and the released electromagnetic pulse blankets the entire sea - yet its residual fallout is deliberately kept low to limit ecological damage. Miracle Sea pledges never to deliberately use "Dongfeng" against humanity in any scenario or conflict. In Operation Piezo, Miracle Sea deployed the DF-42 for the first time; the detonation gravely wounded the Thunder Dragon, but the creature absorbed the electromagnetic pulse and soon reawakened...</entitydescription.tsm_df42g>
+  <entityname.tsm_df42g_core>High-Enriched Uranium Core Unit</entityname.tsm_df42g_core>
+  <entitydescription.tsm_df42g_core>A high-enriched uranium core unit sealed in a reinforced transport case, used as the core material for the DF-42G. Can be fabricated from uranium and an FPGA circuit.</entitydescription.tsm_df42g_core>
 </infotexts>

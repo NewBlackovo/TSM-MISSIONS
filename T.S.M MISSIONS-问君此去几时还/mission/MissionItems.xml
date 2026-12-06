@@ -139,10 +139,10 @@
     <Holdable slots="RightHand,LeftHand" holdpos="0,-80" handle1="0,50" handle2="0,50" aimable="false" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--任务目标-->
-  <Item name="蛋" identifier="tsm_egg" Tags="largeitem,ignorebyai,mudraptoregg" hideinmenus="true" health="60" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.4" impactsoundtag="impact_soft">
+  <Item name="蛋" identifier="tsm_cyj_egg" Tags="largeitem,ignorebyai,mudraptoregg" hideinmenus="true" health="60" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.4" impactsoundtag="impact_soft">
     <Upgrade gameversion="0.20.15.0" scale="0.4" />
     <Price baseprice="1000" sold="false" />
-    <Sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.18" sourcerect="80,105,124,147" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/mission/tsm_mission_item.png" depth="0.18" sourcerect="318,435,280,268" origin="0.5,0.5" />
     <Deconstruct time="10">
       <Item identifier="alienblood" amount="2" />
       <Item identifier="adrenalinegland" amount="2" />
@@ -160,11 +160,33 @@
       </StatusEffect>
       <StatusEffect type="OnFire" target="This" Condition="-5.0" />
     </Holdable>
-    <LightComponent range="5" lightcolor="127,196,196,61" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false" pulsefrequency="1" pulseamount="0.30">
-      <sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.025" sourcerect="300,291,98,113" origin="0.5,0.5" alpha="1.0" />
+    <LightComponent range="5" lightcolor="50,50,100,61" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false" pulsefrequency="1" pulseamount="0.30">
+      <sprite texture="%ModDir%/mission/tsm_mission_item.png" depth="0.025" sourcerect="380,217,153,159" origin="0.5,0.5" alpha="1.0" />
     </LightComponent>
-    <LightComponent range="40" lightcolor="255,199,0,58" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false">
-      <sprite texture="Content/Items/CreatureLoot/CreatureLoot.png" depth="0.025" sourcerect="410,301,88,95" origin="0.5,0.5" alpha="1.0" />
+  </Item>
+  <Item name="蛋" identifier="tsm_hdly_egg" Tags="largeitem,ignorebyai,mudraptoregg" hideinmenus="true" health="60" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" scale="0.4" impactsoundtag="impact_soft">
+    <Upgrade gameversion="0.20.15.0" scale="0.4" />
+    <Price baseprice="1000" sold="false" />
+    <Sprite texture="%ModDir%/mission/tsm_mission_item.png" depth="0.18" sourcerect="654,526,299,165" origin="0.5,0.5" />
+    <Deconstruct time="10">
+      <Item identifier="alienblood" amount="2" />
+      <Item identifier="adrenalinegland" amount="2" />
+    </Deconstruct>
+    <Body width="120" height="120" friction="1.0" restitution="0.01" angulardamping="1.0" density="12" />
+    <Holdable slots="RightHand+LeftHand" holdpos="0,-80" handle1="-30,14" handle2="30,14" aimable="false">
+      <StatusEffect type="OnBroken" target="This">
+        <particleemitter particle="whitegoosplash" particleamount="20" velocitymin="0" velocitymax="300" anglemin="0" anglemax="360" scalemin="0.5" scalemax="1.0" emitinterval="0" particlespersecond="0" highqualitycollisiondetection="False" copyentityangle="False" />
+        <particleemitter particle="mudrapeggbrownchunks" particleamount="100" velocitymin="100" velocitymax="2000" anglemin="0" anglemax="360" scalemin="0.2" scalemax="0.5" />
+        <Sound file="Content/Sounds/Damage/Gore6.ogg" range="500" />
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnDamaged" target="This">
+        <particleemitter particle="mudrapeggbrownchunks" particleamount="8" velocitymin="100" velocitymax="1000" anglemin="0" anglemax="360" scalemin="0.2" scalemax="0.5" />
+      </StatusEffect>
+      <StatusEffect type="OnFire" target="This" Condition="-5.0" />
+    </Holdable>
+    <LightComponent range="5" lightcolor="100,100,150,100" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false" pulsefrequency="1" pulseamount="0.30">
+      <sprite texture="%ModDir%/mission/tsm_mission_item.png" depth="0.025" sourcerect="380,217,153,159" origin="0.5,0.5" alpha="1.0" />
     </LightComponent>
   </Item>
   <Item name="信标基座" identifier="tsm_mission_egg" hideinmenus="true" health="20" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Misc" spritecolor="199,253,172,255" scale="0.5" impactsoundtag="impact_soft">

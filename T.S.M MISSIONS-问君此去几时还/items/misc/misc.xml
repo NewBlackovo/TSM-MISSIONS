@@ -1054,7 +1054,7 @@
     <Projectile characterusable="false" launchimpulse="18.0" sticktocharacters="true" launchrotation="-90" inheritstatuseffectsfrom="MeleeWeapon" inheritrequiredskillsfrom="MeleeWeapon" />
   </Item>
   <!--呼风唤雨-->
-  <Item name="下雪" identifier="tsmmissions_snow" subcategory="tsmmissions" category="Misc" hideinmenus="true" Tags="alien,smallitem,smallalienartifact" scale="0.5" impactsoundtag="impact_metal_heavy">
+  <Item name="下雪" identifier="tsmmissions_snow" subcategory="tsmmissions" category="Misc" hideinmenus="true" Tags="smallitem" scale="0.5" impactsoundtag="impact_metal_heavy">
     <Sprite texture="%ModDir:2852411866%/mission/MissionIcons.png" sourcerect="0,0,234,234" origin="0.5,0.5" />
     <Body width="30" height="55" density="20" />
     <Holdable slots="Any" holdpos="30,-15" handle1="0,5" handle2="0,-5" msg="ItemMsgPickUpSelect">
@@ -1066,7 +1066,7 @@
       </StatusEffect>
     </Holdable>
   </Item>
-  <Item name="下雨" identifier="tsmmissions_rain" subcategory="tsmmissions" category="Misc" hideinmenus="true" Tags="alien,smallitem,smallalienartifact" scale="0.5" impactsoundtag="impact_metal_heavy">
+  <Item name="下雨" identifier="tsmmissions_rain" subcategory="tsmmissions" category="Misc" hideinmenus="true" Tags="smallitem" scale="0.5" impactsoundtag="impact_metal_heavy">
     <Sprite texture="%ModDir:2852411866%/mission/MissionIcons.png" sourcerect="0,0,234,234" origin="0.5,0.5" />
     <Body width="30" height="55" density="20" />
     <Holdable slots="Any" holdpos="30,-15" handle1="0,5" handle2="0,-5" msg="ItemMsgPickUpSelect">

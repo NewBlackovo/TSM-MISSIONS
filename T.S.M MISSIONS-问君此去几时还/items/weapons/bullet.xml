@@ -38,7 +38,8 @@
     <PreferredContainer primary="secarmcab" secondary="armcab" />
     <PreferredContainer primary="handcannon" amount="6" spawnprobability="1.0" />
     <PreferredContainer secondary="wrecksecarmcab" minamount="1" maxamount="6" spawnprobability="0.02" />
-    <Price baseprice="50" sold="false" />
+    <Price baseprice="50" sold="false">
+    </Price>
     <Fabricate suitablefabricators="fabricator,tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="6">
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
@@ -70,13 +71,7 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <InventoryIcon texture="%ModDir%/items/weapons/其他/pistols.png" sourcerect="909,126,81,81" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/pistols.png" sourcerect="771,157,96,30" depth="0.55" origin="0.5,0.5" />
-    <Price baseprice="112" displaynonempty="true">
-      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantcity" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantmilitary" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantarmory" minavailable="0" maxavailable="0" />
+    <Price baseprice="166" sold="false">
     </Price>
     <!--Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="5" amount="3">
         <RequiredSkill identifier="weapons" level="50" />
@@ -111,13 +106,7 @@
     <PreferredContainer primary="secarmcab" secondary="armcab" />
     <PreferredContainer primary="handcannon" amount="6" spawnprobability="1.0" />
     <PreferredContainer secondary="wrecksecarmcab" minamount="1" maxamount="6" spawnprobability="0.02" />
-    <Price baseprice="112" displaynonempty="true">
-      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantcity" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantmilitary" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantarmory" minavailable="0" maxavailable="0" />
+    <Price baseprice="100" sold="false">
     </Price>
     <!--Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="20" requiresrecipe="false" amount="6">
         <RequiredSkill identifier="weapons" level="45" />
@@ -149,13 +138,7 @@
   </Item>
   <Item name="手炮子弹.357" identifier="tsm_handcannonround_357" category="Weapon" subcategory="other" maxstacksize="32" maxstacksizecharacterinventory="12" interactthroughwalls="true" cargocontaineridentifier="metalcrate" allowasextracargo="true" Scale="0.2" tags="smallitem,handcannonammo,handheldammo,pistolammoitem" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" secondary="armcab" />
-    <Price baseprice="112" displaynonempty="true">
-      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantcity" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantmilitary" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantarmory" minavailable="0" maxavailable="0" />
+    <Price baseprice="72" sold="false">
     </Price>
     <!--Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="20" requiresrecipe="false" amount="6">
         <RequiredSkill identifier="weapons" level="45" />
@@ -823,12 +806,13 @@
         <SpawnItem identifiers="tsm_12_ld" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="80" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="162" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -967,12 +951,13 @@
         <SpawnItem identifiers="tsm_sabot" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="112" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="162" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -1008,12 +993,13 @@
         <SpawnItem identifiers="tsm_12_ld" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="106" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="205" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -2918,6 +2904,14 @@
         <SpawnItem identifiers="tsm_58_fulgurium" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
+    <Price baseprice="146">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="tsm_magazine" amount="1" />
       <RequiredItem identifier="fulgurium" mincondition="0.25" />
@@ -2949,6 +2943,14 @@
         <SpawnItem identifiers="tsm_58_physicorium" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
+    <Price baseprice="146">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="tsm_magazine" amount="1" />
       <RequiredItem identifier="physicorium" mincondition="0.25" />
@@ -2980,6 +2982,14 @@
         <SpawnItem identifiers="tsm_58_sulphuriteshard" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
+    <Price baseprice="146">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="tsm_magazine" amount="1" />
       <RequiredItem identifier="sulphuriteshard" mincondition="0.25" />
@@ -3011,6 +3021,14 @@
         <SpawnItem identifiers="tsm_58_incendium" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
+    <Price baseprice="146">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="tsm_magazine" amount="1" />
       <RequiredItem identifier="incendium" mincondition="0.25" />
@@ -3615,12 +3633,13 @@
         <SpawnItem identifiers="pt545" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="243" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="115" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="4">
       <RequiredItem identifier="plastic" amount="4" />
@@ -3652,12 +3671,13 @@
         <SpawnItem identifiers="pt545" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="90" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="162" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="4" />
@@ -3696,12 +3716,13 @@
         <SpawnItem identifiers="cj545" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="90" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="154" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -3739,12 +3760,13 @@
         <SpawnItem identifiers="cj545" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="100" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="169" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -3788,12 +3810,13 @@
         <SpawnItem identifiers="gb545" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="95" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="146" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -3829,12 +3852,13 @@
         <SpawnItem identifiers="pt762*39" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="287" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="4" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="185" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -3867,12 +3891,13 @@
         <SpawnItem identifiers="pt762*39" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="100" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="204" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -3911,12 +3936,13 @@
         <SpawnItem identifiers="cj762*39" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="100" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="223" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -3954,12 +3980,13 @@
         <SpawnItem identifiers="cj762*39" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="120" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="238" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4003,12 +4030,13 @@
         <SpawnItem identifiers="gb762*39" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="100" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="215" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4074,12 +4102,13 @@
         <SpawnItem identifiers="pt762_51" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="100" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="246" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4112,12 +4141,13 @@
         <SpawnItem identifiers="pt762_51" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="110" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="265" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4156,12 +4186,13 @@
         <SpawnItem identifiers="pt762_51" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="120" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="292" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="3" />
@@ -4200,12 +4231,13 @@
         <SpawnItem identifiers="pt762_51_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="110" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="285" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -4243,12 +4275,13 @@
         <SpawnItem identifiers="pt762_51_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="120" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="300" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4293,12 +4326,13 @@
         <SpawnItem identifiers="9_39_pt" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="253" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.2" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.2" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="185" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4331,12 +4365,13 @@
         <SpawnItem identifiers="9_39_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="263" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="223" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -4371,12 +4406,13 @@
         <SpawnItem identifiers="9_39_pt" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="301" buyingpricemultiplier="1" minleveldifficulty="0" sold="false">
-      <Price locationtype="outpost" />
-      <Price locationtype="city" />
-      <Price locationtype="research" />
-      <Price locationtype="military" />
-      <Price locationtype="mine" />
+    <Price baseprice="204" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="3" />
@@ -4415,12 +4451,13 @@
         <SpawnItem identifiers="9_39_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="355" buyingpricemultiplier="1" minleveldifficulty="0" sold="false">
-      <Price locationtype="outpost" />
-      <Price locationtype="city" />
-      <Price locationtype="research" />
-      <Price locationtype="military" />
-      <Price locationtype="mine" />
+    <Price baseprice="238" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4462,12 +4499,13 @@
         <SpawnItem identifiers="pt545" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="120" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="262" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="4" />
@@ -4500,12 +4538,13 @@
         <SpawnItem identifiers="cj545" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="140" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="308" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="4" />
@@ -4542,12 +4581,13 @@
         <SpawnItem identifiers="pt762_54" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="150" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="469" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="3" />
@@ -4579,12 +4619,13 @@
         <SpawnItem identifiers="762_54_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="170" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="508" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="3" />
@@ -4621,12 +4662,13 @@
         <SpawnItem identifiers="pt545" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="110" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="308" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4706,12 +4748,13 @@
         <SpawnItem identifiers="pt762*39" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="333" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="431" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4751,12 +4794,13 @@
         <SpawnItem identifiers="cj762*39" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="333" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="331" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="2" />
@@ -4802,12 +4846,13 @@
         <SpawnItem identifiers="gb762*39" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="160" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="538" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="4" />
@@ -4845,12 +4890,13 @@
         <SpawnItem identifiers="pt762*54" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="100" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="246" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -4885,12 +4931,13 @@
         <SpawnItem identifiers="pt7.92*57" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="412" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="1" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="2" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="523" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="8" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="2" />
@@ -5558,12 +5605,13 @@
     </ItemContainer>
     <!--前哨、城市、研究、军事、矿山-->
     <!--outpost\city\research\military\mine-->
-    <Price baseprice="186" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="1" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="2" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="4" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="115" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="4">
       <RequiredItem identifier="plastic" amount="4" />
@@ -5773,12 +5821,13 @@
         <SpawnItem identifiers="tsm_58" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="313" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="1" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="2" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="308" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="8" requiresrecipe="false">
       <RequiredItem identifier="rubber" amount="1" />
@@ -5856,12 +5905,13 @@
     </ItemContainer>
     <!--前哨、城市、研究、军事、矿山-->
     <!--outpost\city\research\military\mine-->
-    <Price baseprice="186" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="1" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="2" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="4" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="115" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="4">
       <RequiredItem identifier="plastic" amount="4" />
@@ -6064,10 +6114,13 @@
   </Item>
   <Item name="新月弹匣" identifier="tsm_xymagazine" subcategory="TSM" scale="0.2" category="weapon" maxstacksize="4" cargocontaineridentifier="tsm_metalcrate" linkable="true" tags="tsm_xymagazine,sniper_86_zd,smallitem,magazine" impactsoundtag="impact_metal_light" health="6">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
-    <Price baseprice="401" soldeverywhere="false">
-      <Price locationtype="city" multiplier="1.25" minavailable="2" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="0.9" minavailable="2" />
+    <Price baseprice="308" soldeverywhere="false">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -6351,7 +6404,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="2">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,200,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="4" targetforce="25" itemdamage="100" severlimbsprobability="7" penetration="0.4">
+      <Attack structuredamage="4" targetforce="200" itemdamage="100" severlimbsprobability="7" penetration="0.4">
         <Affliction identifier="gunshotwound" strength="75" />
         <Affliction identifier="gunshotwound" strength="30" probability="0.5" />
         <Affliction identifier="bleeding" strength="50" />
@@ -7334,12 +7387,13 @@
         <SpawnItem identifiers="pt556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="120" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="262" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="3" />
@@ -7372,12 +7426,13 @@
         <SpawnItem identifiers="cj556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="130" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="308" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="3" />
@@ -7415,12 +7470,13 @@
         <SpawnItem identifiers="pt762_51" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="150" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="469" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="3" />
@@ -7453,12 +7509,13 @@
         <SpawnItem identifiers="pt762_51_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="160" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="508" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false">
       <RequiredItem identifier="plastic" amount="4" />
@@ -7498,12 +7555,13 @@
         <SpawnItem identifiers="pt556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="253" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="115" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="4">
       <RequiredItem identifier="plastic" amount="4" />
@@ -7535,12 +7593,13 @@
         <SpawnItem identifiers="pt556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="292" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="135" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="3">
       <RequiredItem identifier="plastic" amount="3" />
@@ -7579,12 +7638,13 @@
         <SpawnItem identifiers="pt556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="303" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="162" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="3" />
@@ -7624,12 +7684,13 @@
         <SpawnItem identifiers="pt556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="333" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="162" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="3" />
@@ -7669,12 +7730,13 @@
         <SpawnItem identifiers="cj556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="318" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="4" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="154" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -7712,12 +7774,13 @@
         <SpawnItem identifiers="cj556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="332" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="4" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="169" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="3">
       <RequiredItem identifier="plastic" amount="3" />
@@ -7761,12 +7824,13 @@
         <SpawnItem identifiers="cj556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="303" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="169" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -7810,12 +7874,13 @@
         <SpawnItem identifiers="gb556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="120" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="146" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="7" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -7850,12 +7915,13 @@
         <SpawnItem identifiers="762_35" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="253" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="185" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="4">
       <RequiredItem identifier="plastic" amount="4" />
@@ -7898,12 +7964,13 @@
         <SpawnItem identifiers="762_35" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="273" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="204" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -7940,12 +8007,13 @@
         <SpawnItem identifiers="68_51_pt" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="204" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="185" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -7978,12 +8046,13 @@
         <SpawnItem identifiers="68_51_pt" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="257" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="204" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -8022,12 +8091,13 @@
         <SpawnItem identifiers="68_51_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="257" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="223" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -8065,12 +8135,13 @@
         <SpawnItem identifiers="68_51_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="303" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="238" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -8114,12 +8185,13 @@
         <SpawnItem identifiers="68_51_kj" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="303" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="215" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -8157,12 +8229,13 @@
         <SpawnItem identifiers="68_51_pt" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="204" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="377" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -8195,12 +8268,13 @@
         <SpawnItem identifiers="68_51_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="215" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="415" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -8238,12 +8312,13 @@
         <SpawnItem identifiers="68_51_pt" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="331" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="431" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="3" />
@@ -8276,12 +8351,13 @@
         <SpawnItem identifiers="68_51_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="355" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="5" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="5" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="446" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="5" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="3" />
@@ -8319,12 +8395,13 @@
         <SpawnItem identifiers="pt762_51" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="120" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="246" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
@@ -8356,12 +8433,13 @@
         <SpawnItem identifiers="pt762_51" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="130" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="265" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -8399,12 +8477,13 @@
         <SpawnItem identifiers="pt762_51" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="150" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="292" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="3" />
@@ -8442,12 +8521,13 @@
         <SpawnItem identifiers="pt762_51_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="165" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="285" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="2">
       <RequiredItem identifier="plastic" amount="1" />
@@ -8484,12 +8564,13 @@
         <SpawnItem identifiers="pt762_51_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="170" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="300" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="2" />
@@ -8533,12 +8614,13 @@
         <SpawnItem identifiers="cj556*45" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="652" buyingpricemultiplier="1.2" minleveldifficulty="0">
-      <Price locationtype="outpost" multiplier="1.5" minavailable="0" maxavailable="1" />
-      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="2" />
-      <Price locationtype="research" multiplier="1.25" sold="false" />
-      <Price locationtype="military" multiplier="1.10" minavailable="2" maxavailable="6" />
-      <Price locationtype="mine" multiplier="1.25" sold="false" />
+    <Price baseprice="346" buyingpricemultiplier="1.2" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="6" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="5" />
@@ -8575,12 +8657,13 @@
         <SpawnItem identifiers="127_55_pt" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="120" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="246" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -8612,12 +8695,13 @@
         <SpawnItem identifiers="127_55_ap" spawnposition="ThisInventory" />
       </StatusEffect>
     </ItemContainer>
-    <Price baseprice="130" buyingpricemultiplier="1" minleveldifficulty="0">
-      <Price locationtype="outpost" minavailable="0" maxavailable="0" />
-      <Price locationtype="city" minavailable="0" maxavailable="0" />
-      <Price locationtype="research" minavailable="0" maxavailable="0" />
-      <Price locationtype="military" minavailable="0" maxavailable="0" />
-      <Price locationtype="mine" minavailable="0" maxavailable="0" />
+    <Price baseprice="285" buyingpricemultiplier="1" minleveldifficulty="0">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="1">
       <RequiredItem identifier="plastic" amount="1" />
@@ -8648,6 +8732,14 @@
     <BrokenSprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1388,838,112,229" maxcondition="0" depth="0.56" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1268,833,112,235" depth="0.56" origin="0.5,0.5" />
     <Body width="47" height="92" density="10" />
+    <Price baseprice="77">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" amount="4">
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -8674,6 +8766,14 @@
     <BrokenSprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1389,1092,114,231" maxcondition="0" depth="0.56" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1269,1087,114,237" depth="0.56" origin="0.5,0.5" />
     <Body width="47" height="92" density="10" />
+    <Price baseprice="104">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" amount="4">
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -8705,6 +8805,14 @@
     <BrokenSprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1096,0,78,150" maxcondition="0" depth="0.56" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1007,8,77,151" depth="0.56" origin="0.5,0.5" />
     <Body width="76" height="151" density="10" />
+    <Price baseprice="92">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" amount="2">
       <RequiredItem identifier="plastic" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -8731,6 +8839,14 @@
     <BrokenSprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1096,175,78,150" maxcondition="0" depth="0.56" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1007,183,77,151" depth="0.56" origin="0.5,0.5" />
     <Body width="76" height="151" density="11" />
+    <Price baseprice="115">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" amount="2">
       <RequiredItem identifier="plastic" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -8761,6 +8877,14 @@
     <BrokenSprite texture="%ModDir%/items/weapons/反抗军/separatists.png" sourcerect="2579,899,88,119" maxcondition="0" depth="0.56" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/反抗军/separatists.png" sourcerect="2471,899,88,119" depth="0.56" origin="0.5,0.5" />
     <Body width="47" height="92" density="11" />
+    <Price baseprice="112">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="6" amount="1">
       <RequiredItem identifier="plastic" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -8793,6 +8917,14 @@
     <InventoryIcon texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1282,18,73,107" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1299,176,196,30" depth="0.61" origin="0.5,0.5" />
     <Body width="196" height="30" density="10" />
+    <Price baseprice="77">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" amount="2">
       <RequiredItem identifier="plastic" amount="1" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -8821,6 +8953,14 @@
     <InventoryIcon texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1408,227,34,102" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1408,227,34,102" depth="0.61" origin="0.5,0.5" />
     <Body width="25" height="85" density="10" />
+    <Price baseprice="77">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" amount="4">
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -8851,6 +8991,14 @@
     <BrokenSprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1171,397,142,381" maxcondition="50" depth="0.56" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="985,418,147,372" maxcondition="0" depth="0.56" origin="0.5,0.5" />
     <Body width="134" height="356" density="10" />
+    <Price baseprice="77">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" amount="4">
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -8882,6 +9030,14 @@
     <InventoryIcon texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1440,0,60,137" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/smg.png" sourcerect="1440,0,60,137" depth="0.56" origin="0.5,0.5" />
     <Body width="65" height="95" density="10" />
+    <Price baseprice="92">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator,tsm_fabricator_ammo" requiredtime="10" amount="2">
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
@@ -8933,18 +9089,26 @@
         </Rule>
       </TSMWeaponAttachment>
     </Holdable>
+    <Price baseprice="112">
+      <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
   </Item>
   <Item name="手枪弹匣（9mm）" identifier="tsm_9_mag" scale="0.28" category="weapon" subcategory="other" maxstacksize="12" maxstacksizecharacterinventory="12" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,tsm_9_mag,tsm_9_mag_18,handheldammo,magazine,9mmpistolammo,handheldammo,pistols_9mm_zd" impactsoundtag="impact_metal_light" health="18">
     <InventoryIcon texture="%ModDir%/items/weapons/其他/pistols.png" sourcerect="221,431,46,76" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/pistols.png" sourcerect="221,431,46,76" depth="0.56" origin="0.5,0.5" />
     <Body width="46" height="76" density="10" />
-    <Price baseprice="112" displaynonempty="true">
+    <Price baseprice="32" displaynonempty="true">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantcity" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantmilitary" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
       <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantarmory" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo,fabricator" requiredtime="6" amount="4">
       <RequiredItem identifier="iron" amount="2" />
@@ -9681,7 +9845,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="2" launchimpulse="30.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="3" targetforce="23" targetimpluse="8" itemdamage="35" penetration="0.4" severlimbsprobability="5.5">
+      <Attack structuredamage="3" targetforce="200" targetimpluse="8" itemdamage="35" penetration="0.4" severlimbsprobability="5.5">
         <Affliction identifier="gunshotwound" strength="60" />
         <Affliction identifier="gunshotwound" strength="20" probability="0.4" />
         <Affliction identifier="bleeding" strength="20" />
@@ -9722,7 +9886,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="2" launchimpulse="40.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="10" targetforce="23" targetimpluse="8" itemdamage="50" penetration="0.55" severlimbsprobability="7">
+      <Attack structuredamage="10" targetforce="300" targetimpluse="8" itemdamage="50" penetration="0.55" severlimbsprobability="7">
         <Affliction identifier="gunshotwound" strength="65" />
         <Affliction identifier="gunshotwound" strength="25" probability="0.4" />
         <Affliction identifier="tsm_armorbreak_50" strength="25" />
@@ -9766,7 +9930,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="3" launchimpulse="50.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="10" targetforce="23" targetimpluse="8" itemdamage="80" penetration="0.6" severlimbsprobability="8">
+      <Attack structuredamage="10" targetforce="350" targetimpluse="8" itemdamage="80" penetration="0.6" severlimbsprobability="8">
         <Affliction identifier="gunshotwound" strength="80" />
         <Affliction identifier="gunshotwound" strength="30" probability="0.4" />
         <Affliction identifier="tsm_armorbreak_50" strength="50" />
@@ -9811,7 +9975,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="3" launchimpulse="55.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="10" targetforce="23" targetimpluse="8" itemdamage="100" penetration="0.65" severlimbsprobability="9">
+      <Attack structuredamage="10" targetforce="300" targetimpluse="8" itemdamage="100" penetration="0.65" severlimbsprobability="9">
         <Affliction identifier="gunshotwound" strength="90" />
         <Affliction identifier="gunshotwound" strength="60" probability="0.8" />
         <Affliction identifier="tsm_armorbreak_50" strength="50" />
@@ -9861,7 +10025,7 @@
     </Fabricate>
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="3" launchimpulse="55.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="10" targetforce="35" targetimpluse="8" itemdamage="100" penetration="0.7" severlimbsprobability="20">
+      <Attack structuredamage="10" targetforce="400" targetimpluse="8" itemdamage="100" penetration="0.7" severlimbsprobability="20">
         <Affliction identifier="gunshotwound" strength="110" />
         <Affliction identifier="burn" strength="20" />
         <Affliction identifier="burn" strength="40" probability="0.5" />
@@ -9903,7 +10067,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="2" launchimpulse="50.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="40" penetration="1" severlimbsprobability="10">
+      <Attack structuredamage="40" penetration="1" severlimbsprobability="10" targetforce="500">
         <Affliction identifier="explosiondamage" strength="60" />
         <StatusEffect type="OnUse" target="Limb" targetLimbs="Head">
           <Affliction identifier="explosiondamage" strength="60" penetration="1" />
@@ -9943,11 +10107,13 @@
     <PreferredContainer primary="grenadelauncher" amount="1" spawnprobability="0.01" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab,piratearmcab" minamount="0" maxamount="2" spawnprobability="0.05" />
     <PreferredContainer primary="secarmcab" secondary="armcab" />
-    <Price baseprice="130" sold="false">
-      <Price storeidentifier="merchantoutpost" multiplier="1.5" />
-      <Price storeidentifier="merchantcity" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" />
+    <Price baseprice="130">
+      <Price storeidentifier="merchantoutpost" multiplier="1.5" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" minavailable="0" maxavailable="3" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="0" maxavailable="0" />
     </Price>
     <InventoryIcon texture="%ModDir%/items/weapons/bullet.png" sourcerect="377,224,60,48" />
     <Sprite texture="%ModDir%/items/weapons/bullet.png" depth="0.55" sourcerect="122,398,58,28" origin="0.5,0.5" />
@@ -10041,6 +10207,7 @@
         </Explosion>
         <Remove />
       </StatusEffect>
+      <PositionalDistortionComponent distortamount="-0.3" radius="250" />
     </Projectile>
   </Item>
   <Item name="RPG反人员高爆破片弹" identifier="tsm_r_aix" category="Weapon" maxstacksize="3" subcategory="other" cargocontaineridentifier="metalcrate" sonarsize="3" tags="tsm_explosive,smallitem,rpg_grenade,provocativetohumanai,handheldammo" Scale="0.28" impactsoundtag="impact_metal_light">
@@ -10291,4 +10458,187 @@
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
+
+  <!-- 东风 -->
+  <Item name="东风" identifier="tsm_df42g" category="Weapon" subcategory="other" tags="railgunequipment,railgunammo,nuclearexplosive" showcontentsintooltip="true" sonarsize="5" scale="0.3" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="explosivecrate">
+    <PreferredContainer primary="railgunammoloader,railgunammocontainer" mincondition="1" />
+    <Price baseprice="9999" sold="false">
+      <Price storeidentifier="merchantmilitary" sold="true" multiplier="1.5" minavailable="1" minleveldifficulty="60" />
+      <Price storeidentifier="merchantarmory" sold="true" multiplier="1.5" minavailable="1" minleveldifficulty="60" />
+    </Price>
+    <Deconstruct time="20">
+      <Item identifier="nuclearshell" />
+      <Item identifier="tsm_df42g_core" />
+      <Item identifier="incendium" amount="2" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="60">
+      <RequiredSkill identifier="weapons" level="60" />
+      <RequiredItem identifier="nuclearshell" />
+      <RequiredItem identifier="tsm_df42g_core" mincondition="0.5" usecondition="false" />
+      <RequiredItem identifier="incendium" amount="2" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/df42g/shell_icon.png" sourcerect="0,0,83,81" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/df42g/shell.png" sourcerect="0,0,386,55" depth="0.55" origin="0.5,0.5" />
+    <Body width="380" height="50" density="35" />
+    <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect" />
+    <aitarget sightrange="1000" soundrange="10000" fadeouttime="25" sonarlabel="DF-42G" />
+    <Projectile characterusable="false" launchimpulse="180.0" maxtargetstohit="1" damagedoors="true">
+      <Attack structuredamage="150" itemdamage="100" severlimbsprobability="5" penetration="0.7" targetforce="1500">
+        <Affliction identifier="explosiondamage" strength="300" />
+        <Affliction identifier="bleeding" strength="50" />
+        <Affliction identifier="stun" strength="20" />
+      </Attack>
+      <!-- 发射后点亮红色信标（声呐可见红点） -->
+      <StatusEffect type="OnActive" target="This" targetitemcomponent="LightComponent" IsOn="true" setvalue="true" />
+      <StatusEffect type="OnActive" target="This">
+        <ParticleEmitter particle="bubbles" anglemin="0" anglemax="360" particleamount="5" velocitymin="0" velocitymax="50" scalemin="1" scalemax="3" />
+      </StatusEffect>
+      <!-- 第一段：光辐射，命中后立即生效 -->
+      <StatusEffect type="OnImpact" target="This" disabledeltatime="true">
+        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="60000" />
+        <!-- 玩家视野闪白（缩短到 0.25 秒，避免遮住蓝色光效） -->
+        <Explosion range="8000" structuredamage="0" itemdamage="0" force="0" smoke="false" sparks="false" flashrange="12000" flashduration="3.0" screencolor="255,255,255,255" screencolorrange="8000" screencolorduration="0.25" applyfireeffects="false" />
+        <!-- 潜艇晃动 -->
+        <Explosion range="6000" structuredamage="0" itemdamage="0" force="10" camerashake="800" camerashakerange="12000" smoke="false" flames="false" sparks="false" shockwave="false" underwaterbubble="false" applyfireeffects="false" />
+        <!-- 蓝色光球爆发（亮白蓝核心 + 蓝色光晕） -->
+        <ParticleEmitter particle="tsm_df_blue_flare" particleamount="1" velocitymin="0" velocitymax="0" scalemin="1.77" scalemax="2.13" />
+        <!-- 星芒 + 横向镜头光晕（叠加在柔光上） -->
+        <ParticleEmitter particle="tsm_df_blue_star" particleamount="1" velocitymin="0" velocitymax="0" scalemin="1" scalemax="1.3" />
+        <ParticleEmitter particle="tsm_df_blue_lens" particleamount="1" velocitymin="0" velocitymax="0" scalemin="1" scalemax="1.3" />
+        <!-- 蓝色旋转涡流（吸积盘式旋转聚合） -->
+        <ParticleEmitter particle="tsm_df_blue_vortex" particleamount="2" velocitymin="0" velocitymax="0" scalemin="1.77" scalemax="2.49" />
+        <!-- 放电特效 + 能量泡（持续约 4 秒） -->
+        <SpawnItem identifier="tsm_df42g_discharge" spawnposition="This" />
+        <!-- 声呐大型 EMP 光波（低伤害，仅让灯光闪烁） -->
+        <Explosion range="10000" force="0" smoke="false" sparks="false" empstrength="1.5" applyfireeffects="false" ignorecover="true">
+          <Affliction identifier="emp" strength="10" multiplybymaxvitality="true" />
+        </Explosion>
+        <!-- 全图 30 烧伤 + 40 视野破坏 -->
+        <Explosion range="10000" force="0" structuredamage="0" itemdamage="0" smoke="false" sparks="false" shockwave="false" flames="false" flash="false" applyfireeffects="false" ignorecover="true">
+          <Affliction identifier="burn" strength="30" />
+          <Affliction identifier="drunk" strength="40" />
+        </Explosion>
+      </StatusEffect>
+      <!-- 第二段：爆心，命中后 5 秒生效 -->
+      <StatusEffect type="OnImpact" target="This" Condition="-200.0" delay="5" disabledeltatime="true">
+        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="100000" />
+        <!-- 主核爆：1800 米 / 1800 结构伤 / 1800 物品伤
+             深层 3000（explosiondamage）2500 烧伤 300 辐射病 50 眩晕 95% 穿透 -->
+        <Explosion range="1800" structuredamage="1800" itemdamage="1800" ballastfloradamage="1800" force="100" severlimbsprobability="5" debris="true" decal="explosion" decalsize="1.5" camerashake="1500" camerashakerange="80000" flashrange="12000" flashduration="6.0" screencolor="255,255,255,255" screencolorrange="10000" screencolorduration="0.25" penetration="0.95">
+          <Affliction identifier="explosiondamage" strength="3000" />
+          <Affliction identifier="explosiondamage" strength="1500" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="burn" strength="2500" />
+          <Affliction identifier="burn" strength="1200" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="radiationsickness" strength="300" />
+          <Affliction identifier="radiationsickness" strength="150" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="50" />
+        </Explosion>
+        <!-- 大范围扩散光圈 -->
+        <ParticleEmitter particle="tsm_df_ring_expand" particleamount="2" velocitymin="25" velocitymax="40" />
+        <!-- 超大范围压力波 -->
+        <Explosion range="8000" structuredamage="600" itemdamage="1200" ballastfloradamage="1200" force="500" severlimbsprobability="10" debris="true" decal="explosion" decalsize="1.0" camerashake="1500" camerashakerange="80000" flashrange="12000" flashduration="6.0" screencolor="255,255,255,255" screencolorrange="10000" screencolorduration="0.25" penetration="0.9">
+          <Affliction identifier="explosiondamage" strength="1000" />
+          <Affliction identifier="explosiondamage" strength="500" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="burn" strength="800" />
+          <Affliction identifier="burn" strength="400" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="radiationsickness" strength="250" />
+          <Affliction identifier="radiationsickness" strength="125" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="stun" strength="25" />
+        </Explosion>
+        <!-- 温压弹冲击波特效 -->
+        <ParticleEmitter particle="tsm_explosion_df" anglemin="0" anglemax="360" particleamount="4" velocitymin="0" velocitymax="0" scalemin="26" scalemax="32" />
+        <ParticleEmitter particle="tsm_explosion_glow" anglemin="0" anglemax="360" particleamount="3" velocitymin="0" velocitymax="0" scalemin="22" scalemax="28" />
+        <!-- 超大范围 EMP（低伤害，仅灯光闪烁） -->
+        <Explosion range="12000" force="0" smoke="false" sparks="false" empstrength="2.0" applyfireeffects="false" ignorecover="true">
+          <Affliction identifier="emp" strength="15" multiplybymaxvitality="true" />
+        </Explosion>
+        <!-- 全图额外 30 烧伤 + 短暂耳鸣 + 短暂视野模糊 -->
+        <Explosion range="12000" force="0" structuredamage="0" itemdamage="0" smoke="false" sparks="false" shockwave="false" flames="false" flash="false" applyfireeffects="false" ignorecover="true">
+          <Affliction identifier="burn" strength="30" />
+          <Affliction identifier="sensoryoverload" strength="12" />
+        </Explosion>
+        <!-- 红色持续火光（跟随 5 秒爆心出现，持续 25 秒） -->
+        <SpawnItem identifier="tsm_df42g_fire" spawnposition="This" />
+        <!-- 残余辐射 -->
+        <SpawnItem identifier="tsm_df42g_aftereffect" spawnposition="This" />
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+      <PositionalDistortionComponent distortamount="-1" radius="25" />
+    </Projectile>
+    <!-- 发射后声呐可见的红色信标灯 -->
+    <LightComponent characterusable="false" LightColor="255,40,40,255" range="300" blinkfrequency="0" IsOn="false" castshadows="false" />
+  </Item>
+
+  <!-- 高浓缩铀核单元（U-235 核心运输箱）——DF-42G 核心材料 -->
+  <Item name="" identifier="tsm_df42g_core" category="Material" tags="smallitem,advmunition_core" maxstacksize="2" maxstacksizecharacterinventory="1" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_heavy">
+    <Price baseprice="1200" sold="false">
+      <Price storeidentifier="merchantmilitary" sold="true" multiplier="1.2" minavailable="1" minleveldifficulty="40" />
+      <Price storeidentifier="merchantarmory" sold="true" multiplier="1.2" minavailable="1" minleveldifficulty="40" />
+    </Price>
+    <Deconstruct time="10">
+      <Item identifier="uranium" amount="3" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="30">
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem identifier="uranium" amount="6" />
+      <RequiredItem identifier="fpgacircuit" amount="1" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/df42g/core_closed.png" sourcerect="0,0,210,274" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/df42g/core_closed.png" sourcerect="0,0,210,274" depth="0.55" origin="0.5,0.5" />
+    <Body width="210" height="270" density="25" />
+    <Holdable slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" handle2="30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect" />
+  </Item>
+
+  <!-- 火光持续 25 秒的发光体 -->
+  <Item name="DF-42G爆心火光" identifier="tsm_df42g_fire" scale="0.5" tags="" sonarsize="30" hideinmenus="true">
+    <aitarget sightrange="1000" soundrange="1000" sonardisruption="15" static="true" />
+    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
+    <ItemComponent>
+      <StatusEffect type="Always" target="This" condition="-4">
+        <ParticleEmitter particle="tsm_explosion_glow" anglemin="0" anglemax="360" particlespersecond="4" velocitymin="0" velocitymax="0" scalemin="24" scalemax="34" distancemin="0" distancemax="300" colormultiplier="255,105,75,255" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </ItemComponent>
+    <LightComponent lightcolor="255,45,20,255" range="2000" castshadows="false" IsOn="true" />
+  </Item>
+
+  <!-- 残余辐射（残留量被控制得较小） -->
+  <Item name="DF-42G残余辐射" identifier="tsm_df42g_aftereffect" scale="0.5" tags="" sonarsize="20" hideinmenus="true">
+    <aitarget sightrange="1000" soundrange="1000" sonardisruption="10" static="true" />
+    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
+    <ItemComponent>
+      <StatusEffect type="Always" target="This" condition="-5">
+        <ParticleEmitter particle="risingbubbles" anglemin="0" anglemax="360" particlespersecond="50" velocitymin="0" velocitymax="50" scalemin="1" scalemax="6" distancemin="0" distancemax="500" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="NearbyCharacters" range="1000">
+        <Affliction identifier="radiationsickness" strength="3" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </ItemComponent>
+  </Item>
+
+  <!-- 第一段放电体：持续约 4 秒放出蓝色能量泡与放电环 -->
+  <Item name="DF-42G放电" identifier="tsm_df42g_discharge" scale="0.5" tags="" sonarsize="20" hideinmenus="true">
+    <aitarget sightrange="1000" soundrange="1000" sonardisruption="5" static="true" />
+    <Sprite texture="Content/Items/Weapons/weapons_new.png" sourcerect="0,0,2,2" depth="0.55" origin="0.5,0.5" />
+    <ItemComponent>
+      <StatusEffect type="Always" target="This" condition="-25">
+        <ParticleEmitter particle="tsm_df_blue_vortex" anglemin="0" anglemax="360" particlespersecond="2.5" velocitymin="0" velocitymax="0" scalemin="1.77" scalemax="2.49" />
+        <ParticleEmitter particle="tsm_ring_df" anglemin="0" anglemax="360" particlespersecond="2" velocitymin="0" velocitymax="0" scalemin="17.77" scalemax="28.44" colormultiplier="120,180,255,255" />
+        <ParticleEmitter particle="tsm_energybubble_df" anglemin="0" anglemax="360" particlespersecond="3" velocitymin="0" velocitymax="0" scalemin="14.22" scalemax="21.33" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </ItemComponent>
+    <LightComponent lightcolor="70,160,255,255" range="2200" castshadows="false" IsOn="true" flicker="0.6" flickerspeed="6" />
+  </Item>
+
 </Items>
