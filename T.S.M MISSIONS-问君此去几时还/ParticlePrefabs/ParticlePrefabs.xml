@@ -261,8 +261,7 @@
           priority="1">
     <animatedsprite texture="%ModDir%/ParticlePrefabs/tsm_energybubble_df.png" sourcerect="0,0,1536,768" columns="6" rows="3" origin="0.5,0.5" premultiplyalpha="false" />
   </tsm_energybubble_df>
-
-  <!-- 5秒爆心：温压弹式大范围扩散光圈（自有 tsm_ring_df 环素材，实心白环） -->
+  <!-- 5秒爆心：温压弹式大范围扩散光圈-->
   <tsm_df_ring_expand
           lifetime="3.0"
           lifetimemin="2.6"
@@ -282,23 +281,22 @@
           deleteoncollision="False"
           friction="0.5"
           restitution="0.5"
-          startsizemin="10,10"
+          startsizemin="20,20"
           startsizemax="14,14"
-          sizechangemin="40,40"
-          sizechangemax="55,55"
-          growtime="2.2"
-          startcolor="255,255,255,220"
-          endcolor="255,255,255,0"
+          sizechangemin="200,200"
+          sizechangemax="240,240"
+          growtime="10"
+          startcolor="255,255,255,255"
+          endcolor="255,255,255,255"
           drawtarget="Both"
           blendstate="AlphaBlend"
           animduration="1"
           loopanim="True"
           drawontop="True"
-          priority="2">
+          priority="3">
     <sprite texture="%ModDir%/ParticlePrefabs/tsm_ring_df.png" sourcerect="0,0,256,256" origin="0.5,0.5" premultiplyalpha="false" />
   </tsm_df_ring_expand>
-
-  <!-- 第一段蓝色光球：小点急速膨胀、随后淡出（柔和径向光晕） -->
+  <!-- 第一段蓝色光球：小点急速膨胀、随后淡出 -->
   <tsm_df_blue_flare
           lifetime="1.3"
           lifetimemin="1.1"
@@ -335,7 +333,6 @@
           priority="1">
     <sprite texture="%ModDir%/ParticlePrefabs/tsm_glow_df.png" sourcerect="0,0,512,512" origin="0.5,0.5" />
   </tsm_df_blue_flare>
-
   <!-- 蓝色旋转涡流：生成即大，随后一路向内缩到零 -->
   <tsm_df_blue_vortex
           lifetime="1.7"
@@ -373,8 +370,7 @@
           priority="1">
     <sprite texture="%ModDir%/ParticlePrefabs/tsm_vortex_df.png" sourcerect="0,0,512,512" origin="0.5,0.5" />
   </tsm_df_blue_vortex>
-
-  <!-- 蓝色十字星芒：叠加在柔和光晕上的“星芒感” -->
+  <!-- 蓝色十字星芒：叠加在柔和光晕上的星芒感 -->
   <tsm_df_blue_star
           lifetime="1.0"
           lifetimemin="0.8"
@@ -409,7 +405,6 @@
           priority="3">
     <sprite texture="%ModDir%/ParticlePrefabs/lightflare.png" sourcerect="0,0,256,256" origin="0.5,0.5" />
   </tsm_df_blue_star>
-
   <!-- 蓝色横向镜头光晕光条 -->
   <tsm_df_blue_lens
           lifetime="0.9"
@@ -445,5 +440,74 @@
           priority="3">
     <sprite texture="%ModDir%/ParticlePrefabs/lightflare2.png" sourcerect="0,0,512,512" origin="0.5,0.5" />
   </tsm_df_blue_lens>
-
+  <!-- 第一段收束：冲击波倒放 -->
+  <tsm_df_revshock
+          lifetime="2.0"
+          lifetimemin="1.8"
+          startdelaymin="0"
+          startdelaymax="0.05"
+          angularvelocitymin="0"
+          angularvelocitymax="0"
+          startrotationmin="0"
+          startrotationmax="360"
+          rotatetodirection="False"
+          drag="0"
+          waterdrag="0"
+          velocitychange="0,0"
+          velocitychangewater="0,0"
+          collisionradius="1"
+          usecollision="False"
+          deleteoncollision="False"
+          friction="0.5"
+          restitution="0.5"
+          startsizemin="60,60"
+          startsizemax="85,85"
+          sizechangemin="-60,-60"
+          sizechangemax="-85,-85"
+          growtime="1.2"
+          startcolor="200,230,255,255"
+          endcolor="255,255,255,0"
+          drawtarget="Both"
+          blendstate="Additive"
+          animduration="1"
+          loopanim="True"
+          drawontop="True"
+          priority="2">
+    <sprite texture="%ModDir%/ParticlePrefabs/tsm_ring_df.png" sourcerect="0,0,256,256" origin="0.5,0.5" premultiplyalpha="false" />
+  </tsm_df_revshock>
+  <!-- 电光：伴随白屏放大出现，缓慢缩小至红色火焰结束 -->
+  <tsm_lighting
+          lifetime="7.0"
+          lifetimemin="6.5"
+          startdelaymin="0"
+          startdelaymax="0.05"
+          angularvelocitymin="0"
+          angularvelocitymax="0"
+          startrotationmin="0"
+          startrotationmax="360"
+          rotatetodirection="False"
+          drag="0"
+          waterdrag="0"
+          velocitychange="0,0"
+          velocitychangewater="0,0"
+          collisionradius="1"
+          usecollision="False"
+          deleteoncollision="False"
+          friction="0.5"
+          restitution="0.5"
+          startsizemin="50.0,50.0"
+          startsizemax="60.0,60.0"
+          sizechangemin="-50.0,-50.0"
+          sizechangemax="-60.0,-60.0"
+          growtime="7.0"
+          startcolor="255,255,255,255"
+          endcolor="200,230,255,0"
+          drawtarget="Both"
+          blendstate="AlphaBlend"
+          animduration="1"
+          loopanim="True"
+          drawontop="True"
+          priority="3">
+    <sprite texture="%ModDir%/ParticlePrefabs/tsm_lighting.png" sourcerect="0,0,2160,1620" origin="0.5,0.5" />
+  </tsm_lighting>
 </prefabs>

@@ -1371,5 +1371,9 @@
   <entityname.tsm_df42g>DF-42G“东风”21型战术级热核弹</entityname.tsm_df42g>
   <entitydescription.tsm_df42g>五洲震荡风雷激，四海翻腾云水怒。一款用于远程摧毁航道、打击最大威胁目标的轨道核武器，带有高速火箭推进部。爆心半径600米，毁灭性的高温热辐射甚至会将整个航道的生物灼伤，释放的电磁脉冲会影响整个海域，但为了尽可能减少对生态环境的污染，爆炸残留辐射量被控制得较小。奇迹之海承诺不会在任何场景或军事冲突中主动对人类使用“东风”打击。在“压电行动”中，奇迹之海将东风42首次投入实战，剧烈的爆炸重创了雷龙，但雷龙吸收了东风42的电磁脉冲，很快重新苏醒……</entitydescription.tsm_df42g>
   <entityname.tsm_df42g_core>高浓缩铀核单元</entityname.tsm_df42g_core>
-  <entitydescription.tsm_df42g_core>封装在加固运输箱中的高浓缩铀核单元，作为DF-42G的核心材料。可使用铀与FPGA电路制造。</entitydescription.tsm_df42g_core>
+  <entitydescription.tsm_df42g_core>一罐在屏蔽装置内的高浓缩武器级核原料，这种材料及其生产技术受到欧罗巴公约和奇迹之海进出口管制的严格约束。即使已经层层封装约束了辐射，但存放不当仍然有损坏泄露的风险，如泄露可启动紧急冷冻程序销毁
+我们曾以为，理解自然，就是不断向它索取答案。直到深入原子内部，触碰到那股沉睡了亿万年的力量，自此人类文明打开了一扇从未有过的门。当知识让我们拥有了前所未有的力量，文明需要学习的便不再只是如何创造，更是如何克制</entitydescription.tsm_df42g_core>
+
+<entityname.tsm_df42g_core_frozen>冰冻的高浓缩铀核单元</entityname.tsm_df42g_core_frozen>
+<entitydescription.tsm_df42g_core_frozen>被紧急冷冻程序冻结的高浓缩铀核单元，辐射已经停止，现在只是一块无害的冰块。</entitydescription.tsm_df42g_core_frozen>
 </infotexts>

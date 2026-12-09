@@ -1356,4 +1356,58 @@
       </StatusEffect>
     </Repairable>
   </Item>
+  <!-- 高浓缩铀核单元（屏蔽装置内的武器级核原料） -->
+  <Item name="" identifier="tsm_df42g_core" category="Misc" subcategory="tsmmissions" tags="largeitem,advmunition_core" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_heavy" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymonsters="true" damagedbymeleeweapons="true" damagedbyrepairtools="true">
+    <Price baseprice="1500" sold="false">
+      <Price storeidentifier="merchantmilitary" sold="true" multiplier="1.2" minavailable="1" minleveldifficulty="45" />
+      <Price storeidentifier="merchantarmory" sold="true" multiplier="1.2" minavailable="1" minleveldifficulty="45" />
+    </Price>
+    <Deconstruct time="15">
+      <Item identifier="tsm_identifier" />
+      <Item identifier="fuelrod" amount="4" />
+      <Item identifier="fulguriumfuelrod" />
+      <Item identifier="lithium" amount="2" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="45">
+      <RequiredSkill identifier="electrical" level="50" />
+      <RequiredItem identifier="tsm_identifier" />
+      <RequiredItem identifier="fuelrod" amount="4" />
+      <RequiredItem identifier="fulguriumfuelrod" />
+      <RequiredItem identifier="lead" amount="5" />
+      <RequiredItem identifier="lithium" amount="2" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="445,48,75,83" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="94,8,206,270" depth="0.55" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="99,602,210,274" depth="0.55" origin="0.5,0.5" maxcondition="50" />
+    <BrokenSprite texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="97,310,206,270" depth="0.55" origin="0.5,0.5" maxcondition="0" />
+    <Body width="210" height="270" density="25" />
+    <Holdable slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" handle2="30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect" />
+    <LightComponent lightcolor="80,255,120,255" range="250" castshadows="false" IsOn="true" />
+    <ItemComponent>
+      <StatusEffect type="OnBroken" target="This,NearbyCharacters" range="800" AllowWhenBroken="true">
+        <Conditional Condition="eq 0" />
+        <Affliction identifier="radiationsickness" strength="10" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This" AllowWhenBroken="true">
+        <sound file="%ModDir%/items/misc/geiger.ogg" range="3000" loop="true"/>
+        <Explosion range="250" structuredamage="40" itemdamage="150" force="10" smoke="true" sparks="true" shockwave="true" underwaterbubble="true" />
+        <Explosion range="1200" force="0" smoke="false" sparks="false" empstrength="1.5" applyfireeffects="false" ignorecover="true" />
+        <Remove />
+      </StatusEffect>
+    </ItemComponent>
+    <Button text="紧急销毁">
+      <StatusEffect type="OnUse" target="This" disabledeltatime="true" AllowWhenBroken="true">
+        <SpawnItem identifier="tsm_df42g_core_frozen" spawnposition="This" />
+        <Remove />
+      </StatusEffect>
+    </Button>
+  </Item>
+
+  <!-- 冰冻的高浓缩铀核单元（紧急销毁后的无害冰块） -->
+  <Item name="" identifier="tsm_df42g_core_frozen" category="Misc" tags="largeitem" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_heavy">
+    <InventoryIcon texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="419,309,210,274" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="419,309,210,274" depth="0.55" origin="0.5,0.5" />
+    <Body width="210" height="270" density="25" />
+    <Holdable slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" handle2="30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect" />
+  </Item>
 </Items>

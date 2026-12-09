@@ -149,7 +149,7 @@ local function setChargeLock(item)
         warn('charge ' .. id(item), err)
     end
 end
-local poseFields = {'HoldPos', 'AimPos', 'HoldAngle', 'AimAngle'}
+local poseFields = {'HoldPos', 'AimPos', 'HoldAngle', 'AimAngle', 'Handle1', 'Handle2'}
 local angleFields = {HoldAngle = true, AimAngle = true}
 local function writePose(hold, pose)
     for _, field in ipairs(poseFields) do
@@ -161,6 +161,34 @@ local function writePose(hold, pose)
                 poseAccess.SetPoint(hold, field, v.x, v.y)
             end
         end
+    end
+end
+
+-- 解析 profile 事件里的姿势参数（"x,y" 与角度字符串）为可直接写入 Holdable 的字段
+local poseKeyMap = {holdpos = 'HoldPos', aimpos = 'AimPos', holdangle = 'HoldAngle', aimangle = 'AimAngle', handle1 = 'Handle1', handle2 = 'Handle2'}
+local function parsePose(pose)
+    if not pose then
+        return nil
+    end
+    local to = {}
+    for k, v in pairs(pose) do
+        local f = poseKeyMap[k]
+        if f then
+            if angleFields[f] then
+                local n = tonumber(v)
+                if n then
+                    to[f] = n
+                end
+            else
+                local x, y = tostring(v):match('^%s*([%d%.%-]+)%s*,%s*([%d%.%-]+)%s*$')
+                if x and y then
+                    to[f] = makeVector2(tonumber(x), tonumber(y))
+                end
+            end
+        end
+    end
+    if next(to) then
+        return to
     end
 end
 local function snapshot(h)
@@ -349,8 +377,10 @@ local function boltBeat(plan)
     return selected or plan.duration * .80
 end
 local trialPlayer
+-- 这些重武器在 profiles 里编排了自己的分阶段姿势，由 preparePose 播放，不启用通用 C# 试验动作
+local POSE_DRIVEN = {tsm_rpg = true, tsm_bazooka = true}
 local function beginTrial(s)
-    if SERVER or not stockPoseOnly or not config(s.item) then
+    if SERVER or not stockPoseOnly or not config(s.item) or POSE_DRIVEN[id(s.item)] then
         return
     end
     local ok, active = pcall(function()
@@ -451,14 +481,36 @@ function backend.pause(s)
         heldShellPoses[s.key].raised = false
     end
 end
-local function preparePose(s)
-    if s.transition or s.trial or heldShellPoses[s.key] then
+local function preparePose(s, ev)
+    if s.trial or heldShellPoses[s.key] then
         return
     end
-    local stockPose = makeVector2(20, -40)
+    if ev == nil then
+        -- 重新拿起武器时：采用下一个待播放事件的姿势
+        local nextEv = s.plan and s.plan.events[s.next]
+        if nextEv and nextEv.pose and next(nextEv.pose) then
+            ev = nextEv
+        end
+    end
+    local to = ev and parsePose(ev.pose)
+    if not to then
+        if ev then
+            -- 事件本身没有姿势：保持当前姿态
+            return
+        end
+        -- 兜底：默认翘枪姿势
+        local stockPose = makeVector2(20, -40)
+        to = {HoldPos = stockPose, AimPos = stockPose, HoldAngle = 70, AimAngle = 70}
+    end
+    if s.transition and not s.transition.applied then
+        -- 上一段过渡尚未播完（例如补同步回放）：直接更新目标姿势
+        s.transition.to = to
+        s.pose = to
+        return
+    end
     s.transition = {
         from = snapshot(s.hold),
-        to = {HoldPos = stockPose, AimPos = stockPose, HoldAngle = 70, AimAngle = 70},
+        to = to,
         start = s.elapsed,
         duration = math.min(.10, s.plan.duration * .32)
     }

@@ -328,7 +328,7 @@
       <StatusEffect statuseffecttags="medical" type="OnUse" Condition="-1.0" target="This" disabledeltatime="true">
         <Sound file="%ModDir%/items/medical/cat.ogg" range="500" />
       </StatusEffect>
-      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="Limb" comparison="or">
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="Limb" comparison="or" duration="3">
         <Conditional LimbType="LeftArm" />
         <Conditional LimbType="RightArm" />
         <Conditional LimbType="LeftForearm" />
@@ -341,10 +341,11 @@
         <Conditional LimbType="RightLeg" />
         <Conditional LimbType="LeftFoot" />
         <Conditional LimbType="RightFoot" />
-        <ReduceAffliction type="bleeding" amount="90" />
+        <ReduceAffliction type="bleeding" amount="28" />
+        <ReduceAffliction type="amputationtrauma" amount="6" />
         <Sound file="%ModDir%/items/medical/cat.ogg" range="500" />
       </StatusEffect>
-      <StatusEffect statuseffecttags="medical" type="OnFailure" target="Limb" comparison="or">
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="Limb" comparison="or" duration="3">
         <Conditional LimbType="LeftArm" />
         <Conditional LimbType="RightArm" />
         <Conditional LimbType="LeftForearm" />
@@ -357,8 +358,9 @@
         <Conditional LimbType="RightLeg" />
         <Conditional LimbType="LeftFoot" />
         <Conditional LimbType="RightFoot" />
-        <ReduceAffliction type="bleeding" amount="45" />
-        <Affliction identifier="organdamage" amount="5" />
+        <ReduceAffliction type="bleeding" amount="15" />
+        <ReduceAffliction type="amputationtrauma" amount="3" />
+        <Affliction identifier="organdamage" amount="3" />
         <Sound file="%ModDir%/items/medical/cat.ogg" range="500" />
       </StatusEffect>
       <StatusEffect type="OnBroken" target="This">

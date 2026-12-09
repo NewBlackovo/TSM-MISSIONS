@@ -32747,63 +32747,135 @@ return {
         ["baseline"] = {
             {
                 ["time"] = 0,
-                ["pose"] = {["holdpos"] = "30,-25", ["holdangle"] = "45"},
+                ["pose"] = {},
                 ["conditions"] = {},
                 ["finish"] = false,
                 ["sounds"] = {
                     {
-                        ["file"] = "%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg",
+                        ["file"] = "%ModDir%/items/weapons/reload_ogg/rpg装填.ogg",
                         ["volume"] = "0.7",
                         ["range"] = "250",
-                        ["asset"] = "Lua/Reload/Audio/2c7ed07ee13498f7.ogg",
-                        ["seconds"] = 2.535854,
-                        ["markers"] = {0.9, 1.34, 1.68, 2.2600000000000002}
+                        ["asset"] = "items/weapons/reload_ogg/rpg装填.ogg",
+                        ["seconds"] = 2.821,
+                        ["markers"] = {0.7, 1.3, 1.9, 2.1}
                     }
                 },
                 ["set"] = true,
                 ["particles"] = {}
             },
             {
-                ["time"] = 2.5,
+                ["time"] = 0.4,
+                ["pose"] = {["handle2"] = "0,-200"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 0.7,
+                ["pose"] = {["holdpos"] = "-10,8", ["holdangle"] = "24"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 1.3,
+                ["pose"] = {["handle2"] = "300,30"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 2.1,
+                ["pose"] = {["holdpos"] = "1,8", ["holdangle"] = "-10"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 2.8,
                 ["pose"] = {},
                 ["conditions"] = {},
                 ["finish"] = true,
                 ["sounds"] = {},
                 ["set"] = true,
                 ["particles"] = {}
-            }
+            },
         },
         ["groups"] = {
             {
                 ["tokens"] = {"rpg_grenade"},
                 ["events"] = {
+            {
+                ["time"] = 0,
+                ["pose"] = {},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {
                     {
-                        ["time"] = 0,
-                        ["pose"] = {["holdpos"] = "30,-25", ["holdangle"] = "45"},
-                        ["conditions"] = {},
-                        ["finish"] = false,
-                        ["sounds"] = {
-                            {
-                                ["file"] = "%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg",
-                                ["volume"] = "0.7",
-                                ["range"] = "250",
-                                ["asset"] = "Lua/Reload/Audio/2c7ed07ee13498f7.ogg",
-                                ["seconds"] = 2.535854,
-                                ["markers"] = {0.9, 1.34, 1.68, 2.2600000000000002}
-                            }
-                        },
-                        ["set"] = true,
-                        ["particles"] = {}
-                    },
-                    {
-                        ["time"] = 2.5,
-                        ["pose"] = {},
-                        ["conditions"] = {},
-                        ["finish"] = true,
-                        ["sounds"] = {},
-                        ["set"] = true,
-                        ["particles"] = {}
+                        ["file"] = "%ModDir%/items/weapons/reload_ogg/rpg装填.ogg",
+                        ["volume"] = "0.7",
+                        ["range"] = "250",
+                        ["asset"] = "items/weapons/reload_ogg/rpg装填.ogg",
+                        ["seconds"] = 2.821,
+                        ["markers"] = {0.7, 1.3, 1.9, 2.1}
                     }
+                },
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 0.4,
+                ["pose"] = {["handle2"] = "0,-200"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 0.7,
+                ["pose"] = {["holdpos"] = "-10,8", ["holdangle"] = "24"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 1.3,
+                ["pose"] = {["handle2"] = "300,30"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 2.1,
+                ["pose"] = {["holdpos"] = "1,8", ["holdangle"] = "-10"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 2.8,
+                ["pose"] = {},
+                ["conditions"] = {},
+                ["finish"] = true,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
                 },
                 ["loose"] = false,
                 ["magpos"] = "0,-10",
@@ -32814,7 +32886,7 @@ return {
         ["ammo"] = {
             ["tsm_r_thermobaric"] = {["group"] = 1, ["kind"] = "normal", ["extra"] = 0, ["score"] = 1},
             ["tsm_r_aix"] = {["group"] = 1, ["kind"] = "normal", ["extra"] = 0, ["score"] = 1},
-            ["tsm_r_heat"] = {["group"] = 1, ["kind"] = "normal", ["extra"] = 0, ["score"] = 1}
+            ["tsm_r_heat"] = {["group"] = 1, ["kind"] = "normal", ["extra"] = 0, ["score"] = 1},
         },
         ["looseSlots"] = nil,
         ["sequential"] = false
@@ -32825,63 +32897,171 @@ return {
         ["baseline"] = {
             {
                 ["time"] = 0,
-                ["pose"] = {["holdpos"] = "30,-25", ["holdangle"] = "45"},
+                ["pose"] = {},
                 ["conditions"] = {},
                 ["finish"] = false,
                 ["sounds"] = {
                     {
-                        ["file"] = "%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg",
+                        ["file"] = "%ModDir%/items/weapons/reload_ogg/巴祖卡装填.ogg",
                         ["volume"] = "0.7",
                         ["range"] = "250",
-                        ["asset"] = "Lua/Reload/Audio/2c7ed07ee13498f7.ogg",
-                        ["seconds"] = 2.535854,
-                        ["markers"] = {0.9, 1.34, 1.68, 2.2600000000000002}
+                        ["asset"] = "items/weapons/reload_ogg/巴祖卡装填.ogg",
+                        ["seconds"] = 2.064,
+                        ["markers"] = {0.3, 0.7, 1.1, 1.4}
                     }
                 },
                 ["set"] = true,
                 ["particles"] = {}
             },
             {
-                ["time"] = 2.5,
+                ["time"] = 0.3,
+                ["pose"] = {["handle2"] = "0,-200"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 0.4,
+                ["pose"] = {["holdpos"] = "60,4", ["holdangle"] = "-125"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 0.7,
+                ["pose"] = {["holdpos"] = "60,-14"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 1.1,
+                ["pose"] = {["handle2"] = "-320,10"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 1.4,
+                ["pose"] = {["handle2"] = "-230,0"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 1.7,
+                ["pose"] = {["handle2"] = "-300,30"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 2.1,
                 ["pose"] = {},
                 ["conditions"] = {},
                 ["finish"] = true,
                 ["sounds"] = {},
                 ["set"] = true,
                 ["particles"] = {}
-            }
+            },
         },
         ["groups"] = {
             {
                 ["tokens"] = {"bazooka_grenade"},
                 ["events"] = {
+            {
+                ["time"] = 0,
+                ["pose"] = {},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {
                     {
-                        ["time"] = 0,
-                        ["pose"] = {["holdpos"] = "30,-25", ["holdangle"] = "45"},
-                        ["conditions"] = {},
-                        ["finish"] = false,
-                        ["sounds"] = {
-                            {
-                                ["file"] = "%ModDir%/items/weapons/reload_ogg/reload_2_5.ogg",
-                                ["volume"] = "0.7",
-                                ["range"] = "250",
-                                ["asset"] = "Lua/Reload/Audio/2c7ed07ee13498f7.ogg",
-                                ["seconds"] = 2.535854,
-                                ["markers"] = {0.9, 1.34, 1.68, 2.2600000000000002}
-                            }
-                        },
-                        ["set"] = true,
-                        ["particles"] = {}
-                    },
-                    {
-                        ["time"] = 2.5,
-                        ["pose"] = {},
-                        ["conditions"] = {},
-                        ["finish"] = true,
-                        ["sounds"] = {},
-                        ["set"] = true,
-                        ["particles"] = {}
+                        ["file"] = "%ModDir%/items/weapons/reload_ogg/巴祖卡装填.ogg",
+                        ["volume"] = "0.7",
+                        ["range"] = "250",
+                        ["asset"] = "items/weapons/reload_ogg/巴祖卡装填.ogg",
+                        ["seconds"] = 2.064,
+                        ["markers"] = {0.3, 0.7, 1.1, 1.4}
                     }
+                },
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 0.3,
+                ["pose"] = {["handle2"] = "0,-200"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 0.4,
+                ["pose"] = {["holdpos"] = "60,4", ["holdangle"] = "-125"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 0.7,
+                ["pose"] = {["holdpos"] = "60,-14"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 1.1,
+                ["pose"] = {["handle2"] = "-320,10"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 1.4,
+                ["pose"] = {["handle2"] = "-230,0"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 1.7,
+                ["pose"] = {["handle2"] = "-300,30"},
+                ["conditions"] = {},
+                ["finish"] = false,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
+            {
+                ["time"] = 2.1,
+                ["pose"] = {},
+                ["conditions"] = {},
+                ["finish"] = true,
+                ["sounds"] = {},
+                ["set"] = true,
+                ["particles"] = {}
+            },
                 },
                 ["loose"] = false,
                 ["magpos"] = "0,-10",
@@ -32890,7 +33070,7 @@ return {
             }
         },
         ["ammo"] = {
-            ["tsm_b_rocket"] = {["group"] = 1, ["kind"] = "normal", ["extra"] = 0, ["score"] = 1}
+            ["tsm_b_rocket"] = {["group"] = 1, ["kind"] = "normal", ["extra"] = 0, ["score"] = 1},
         },
         ["looseSlots"] = nil,
         ["sequential"] = false

@@ -4346,5 +4346,9 @@
   <entityname.tsm_df42g>DF-42G「東風」21型戰術級熱核彈</entityname.tsm_df42g>
   <entitydescription.tsm_df42g>五洲震盪風雷激，四海翻騰雲水怒。一款用於遠程摧毀航道、打擊最大威脅目標的軌道核武器，帶有高速火箭推進部。爆心半徑600米，毀滅性的高溫熱輻射甚至會將整個航道的生物灼傷，釋放的電磁脈衝會影響整個海域，但為了盡可能減少對生態環境的污染，爆炸殘留輻射量被控制得較小。奇蹟之海承諾不會在任何場景或軍事衝突中主動對人類使用「東風」打擊。在「壓電行動」中，奇蹟之海將東風42首次投入實戰，劇烈的爆炸重創了雷龍，但雷龍吸收了東風42的電磁脈衝，很快重新甦醒……</entitydescription.tsm_df42g>
   <entityname.tsm_df42g_core>高濃縮鈾核單元</entityname.tsm_df42g_core>
-  <entitydescription.tsm_df42g_core>封裝在加固運輸箱中的高濃縮鈾核單元，作為DF-42G的核心材料。可使用鈾與FPGA電路製造。</entitydescription.tsm_df42g_core>
+  <entitydescription.tsm_df42g_core>一罐在屏蔽裝置內的高濃縮武器級核原料，這種材料及其生產技術受到歐羅巴公約和奇蹟之海進出口管制的嚴格約束。即使已經層層封裝約束了輻射，但存放不當仍然有損壞洩露的風險，如洩露可啟動緊急冷凍程序銷毀
+我們曾以為，理解自然，就是不斷向它索取答案。直到深入原子內部，觸碰到那股沉睡了億萬年的力量，自此人類文明打開了一扇從未有過的門。當知識讓我們擁有了前所未有的力量，文明需要學習的便不再只是如何創造，更是如何克制</entitydescription.tsm_df42g_core>
+
+<entityname.tsm_df42g_core_frozen>冰凍的高濃縮鈾核單元</entityname.tsm_df42g_core_frozen>
+<entitydescription.tsm_df42g_core_frozen>被緊急冷凍程序凍結的高濃縮鈾核單元，輻射已經停止，現在只是一塊無害的冰塊。</entitydescription.tsm_df42g_core_frozen>
 </infotexts>
