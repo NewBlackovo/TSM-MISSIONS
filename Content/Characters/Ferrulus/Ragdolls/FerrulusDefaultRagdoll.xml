@@ -1,6 +1,0 @@
-﻿<Ragdoll type="Ferrulus" Texture="Content/BackgroundCreatures/BackgroundCreatures.png" SpritesheetOrientation="90" LimbScale="0.3" JointScale="0.3" ColliderHeightFromFloor="15" ImpactTolerance="20" CanWalk="False">
-  <collider Name="Main Collider" Radius="40" Height="50" Width="50" />
-  <limb SpriteOrientation="270" Name="Head" ID="0" Type="Head" Radius="50" Height="50" Width="100" SineAmplitudeMultiplier="0.5">
-    <sprite subdivisions="3,3" SourceRect="263,2,152,160" Origin="0.5302719,0.46590528" Depth="0.01" />
-  </limb>
-</Ragdoll>

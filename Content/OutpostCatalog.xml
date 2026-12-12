@@ -1,5 +1,0 @@
-﻿<?xml version="1.0" encoding="UTF-8" ?>
-<OutpostCatalogs>
-  <OutpostCatalog identifier="devicecatalog" DisplayName="entityname.devicecatalog" ToolTip="devicecatalog.tooltip" CatalogItemIdentifier="devicecatalog" RequiresOutpostManagement="true" ButtonStyle="DeviceCatalogButton" DisabledButtonStyle="DeviceCatalogButtonDisabled" />
-  <OutpostCatalog identifier="decorationcatalog" DisplayName="entityname.decorationcatalog" ToolTip="decorationcatalog.tooltip" CatalogItemIdentifier="decorationcatalog" RequiresOutpostManagement="true" RequiredTechnologyIdentifier="dwellerfacilities" ButtonStyle="DecorationCatalogButton" DisabledButtonStyle="DecorationCatalogButtonDisabled" />
-</OutpostCatalogs>

@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<EconomySettings>
-  <!--
-  TODO: could be useful for something later? keep it for now?
-  <City identifier="City" population="100,999" />
-  <Mine identifier="Mine" population="30,99" />
-  -->
-
-</EconomySettings>
