@@ -172,7 +172,7 @@ namespace TSM.WeaponAttachments
                 {
                     continue;
                 }
-                if (HumanAIController.IsFriendly(attacker, target))
+                if (global::TSM.FriendlinessCompatibility.IsFriendly(attacker, target))
                 {
                     continue;
                 }

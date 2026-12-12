@@ -69,7 +69,7 @@ namespace Barotrauma.TSM
                 prefix: new HarmonyMethod(typeof(AbandonedOutpostReinforcementsPlugin), nameof(UpdatePrefix)));
             // 在状态真正改变前拦截，避免先弹完成/接管提示再撤回状态。
             // 不跳过整段任务更新，因此人质死亡等失败判定仍能正常执行。
-            harmony.Patch(AccessTools.PropertySetter(typeof(AbandonedOutpostMission), nameof(Mission.State)),
+            harmony.Patch(AccessTools.DeclaredPropertySetter(typeof(Mission), nameof(Mission.State)),
                 prefix: new HarmonyMethod(typeof(AbandonedOutpostReinforcementsPlugin), nameof(StatePrefix)));
         }
 

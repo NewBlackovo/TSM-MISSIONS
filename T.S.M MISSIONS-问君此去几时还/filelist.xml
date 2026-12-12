@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<contentpackage name="T.S.M MISSIONS-问君此去几时还" modversion="1.1.333" corepackage="False" steamworkshopid="2852411866" gameversion="1.15.34.1" AccentColor="{R:255 G:255 B:255 A:255}">
+<contentpackage name="T.S.M MISSIONS-问君此去几时还" modversion="1.1.336" corepackage="False" steamworkshopid="2852411866" gameversion="1.15.34.1" AccentColor="{R:255 G:255 B:255 A:255}">
   <Dependency identifier="luacs" names="LuaCsForBarotrauma" ids="2559634234" SteamAppIds="" isoptional="False" order="Below" />
   <Character file="%ModDir%/Characters/实验体/T044Y/T044Y.xml" />
   <Character file="%ModDir%/Characters/实验体/T044Y/T044Y_easy.xml" />
@@ -28,7 +28,7 @@
   <Character file="%ModDir%/Characters/分形/红海卫/FractalCrimsonHarbinger.xml" />
   <Character file="%ModDir%/Characters/分形/蓝海卫/FractalAzureVanguard.xml" />
   <Character file="%ModDir%/Characters/分形/分形清理者/tsm_portalguardian_cave.xml" />
-  <Character file="%ModDir%/Characters/分形/异星人的宴请/tsm_portalguardian.xml" />
+  <Character file="%ModDir%/Characters/分形/异星人的宴请/tsm_Portalguardian.xml" />
   <Character file="%ModDir%/Characters/分形/Guardianrepairbot/tsm_Guardianrepairbot.xml" />
   <Character file="%ModDir%/Characters/极具摩洛克/极具摩洛克.xml" />
   <Character file="%ModDir%/Characters/AlbinismMoloch/AlbinismMoloch.xml" />
@@ -40,8 +40,8 @@
   <Character file="%ModDir%/Characters/微观捕勾兽/tsm_latcher_m.xml" />
   <Character file="%ModDir%/Characters/Skypiercingdolphin/Skypiercingdolphin.xml" />
   <Character file="%ModDir%/Characters/Skypiercingdolphin/Skypiercingdolphin_easy.xml" />
-  <Character file="%ModDir%/Characters/Eclipticshadow/eclipticshadow.xml" />
-  <Character file="%ModDir%/Characters/Eclipticshadow/Shadowreave/shadowreave.xml" />
+  <Character file="%ModDir%/Characters/Eclipticshadow/Eclipticshadow.xml" />
+  <Character file="%ModDir%/Characters/Eclipticshadow/Shadowreave/Shadowreave.xml" />
   <Character file="%ModDir%/Characters/husk/beast/tsm_beast.xml" />
   <Character file="%ModDir%/Characters/husk/tsm_husk_arm/tsm_husk_arm.xml" />
   <Character file="%ModDir%/Characters/husk/husk_arm_pucs/tsm_husk_pucs.xml" />
@@ -144,7 +144,7 @@
   <Item file="%ModDir%/items/medical/medical.xml" />
   <Item file="%ModDir%/items/turrets/turrets.xml" />
   <Structure file="%ModDir%/map/OutpostStructurePrefabs.xml" />
-  <Structure file="%ModDir%/Map/blood.xml" />
+  <Structure file="%ModDir%/map/blood.xml" />
   <Afflictions file="%ModDir%/Afflictions/Afflictions.xml" />
   <Afflictions file="%ModDir%/Afflictions/Afflictions_eyi.xml" />
   <Afflictions file="%ModDir%/Afflictions/Afflictions_accessories.xml" />

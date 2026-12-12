@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Charactervariant inherit="Charybdis" speciesname="巨型女妖" usebosshealthbar="true">
+<Charactervariant inherit="Charybdis" speciesname="巨型女妖" texture="Content/Characters/Charybdis/Charybdis.png" usebosshealthbar="true">
   <health vitality="12000" />
   <ragdoll scalemultiplier="1.5" />
   <attack damagemultiplier="3" rangemultiplier="3" impactmultiplier="2" />

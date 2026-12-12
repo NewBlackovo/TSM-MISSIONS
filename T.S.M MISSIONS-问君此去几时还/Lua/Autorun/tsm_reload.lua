@@ -18,6 +18,7 @@ local function authority()
 end
 local NET = 'tsm_reload_v1'
 local objects, blocked, sequences, pending = {}, {}, {}, {}
+local observedMagazines = {}
 local tickClock = 0
 local shellQueues = {}
 local heldShellPoses = {}
@@ -111,7 +112,7 @@ local function preparePoseAccess()
         return true
     end
     poseAccessFailed = true
-    warn('pose access', tostring(res) .. '（找不到 C# ' .. name .. '，LuaCs 可能未启用 C#；换弹动作与逐发装填已降级）')
+    warn('pose access', tostring(res) .. '（找不到 C# ' .. name .. '，LuaCs 可能未启用 C#；逐发装填改走原版库存接口）')
     return false
 end
 local function makeVector2(x, y)
@@ -128,7 +129,9 @@ local function lockCharge(item)
     if not weapon then
         return
     end
-    preparePoseAccess()
+    if not preparePoseAccess() then
+        return
+    end
     local previous = poseAccess.ReadChargeLimit(weapon)
     poseAccess.ChargeLimit(weapon, 999)
     chargeLocks[item.ID] = {item = item, weapon = weapon, previous = previous}
@@ -422,7 +425,7 @@ function backend.start(s)
         if held.raised then
             s.transition = {applied = true}
         end
-    else
+    elseif preparePoseAccess() then
         local ok, saved = pcall(snapshot, s.hold)
         if ok then
             s.saved = saved
@@ -433,6 +436,8 @@ function backend.start(s)
             s.poseDisabled = true;
             warn('pose ' .. id(s.item), saved)
         end
+    else
+        s.poseDisabled = true
     end
     s.channels = {};
     s.audioFiles = {};
@@ -494,8 +499,8 @@ local function preparePose(s, ev)
     end
     local to = ev and parsePose(ev.pose)
     if not to then
-        if ev then
-            -- 事件本身没有姿势：保持当前姿态
+        -- 分段动作保留自己的起始姿态。其他枪如果没有自定义动作，仍使用默认翘枪。
+        if ev and (s.transition or POSE_DRIVEN[id(s.item)]) then
             return
         end
         -- 兜底：默认翘枪姿势
@@ -720,6 +725,41 @@ local function start(item, ammo)
         warn('start ' .. id(item), err)
     end
 end
+
+local function isDetachableMagazine(cfg, ammo)
+    if not cfg or not ammo or not ammo.OwnInventory or not ammo.HasTag('magazine') then
+        return false
+    end
+    local profile = resolveAmmo(cfg, ammo)
+    return profile and not cfg.groups[profile.group].loose
+end
+
+local function rememberMagazine(item, ammo)
+    observedMagazines[item.ID] = {item = item, ammo = ammo}
+end
+
+-- A runtime inventory move can skip inserted effects. Compare with the last
+-- observed magazine before letting a different magazine fire. First sight of
+-- a preloaded weapon leaves it ready, including weapons restored from a save.
+local function checkMagazineChange(item)
+    local cfg = config(item)
+    if not cfg or not item.OwnInventory then
+        return
+    end
+    local ammo = item.OwnInventory.GetItemAt(0)
+    if not isDetachableMagazine(cfg, ammo) then
+        return
+    end
+    local previous = observedMagazines[item.ID]
+    if previous and previous.item == item and previous.ammo == ammo then
+        return
+    end
+    rememberMagazine(item, ammo)
+    if previous and previous.item == item then
+        start(item, ammo)
+    end
+end
+
 -- Gate the actual firing entry. Native shot cooldown, charge time, damage and ammo use remain intact.
 Hook.Patch('tsm_reload_fire_gate', 'Barotrauma.Items.Components.RangedWeapon', 'Use',
 {'System.Single', 'Barotrauma.Character'}, function(instance, p)
@@ -727,6 +767,9 @@ Hook.Patch('tsm_reload_fire_gate', 'Barotrauma.Items.Components.RangedWeapon', '
         return
     end
     local item = instance.Item
+    if Game.RoundStarted and authority() and not engine.states[item.ID] then
+        checkMagazineChange(item)
+    end
     local queue = shellQueues[item.ID]
     if blocked[item.ID] == item or (queue and queue.item == item and queue.first <= queue.last and holds(item, queue.actor)) then
         p.PreventExecution = true
@@ -739,8 +782,12 @@ Hook.Patch('tsm_reload_insert', 'Barotrauma.Items.Components.ItemContainer', 'On
         return
     end
     local item, ammo = container.Item, p['containedItem']
-    if ammo and ammo.ParentInventory == item.OwnInventory and config(item) then
+    local cfg = config(item)
+    if ammo and ammo.ParentInventory == item.OwnInventory and cfg then
         start(item, ammo)
+        if Game.RoundStarted and isDetachableMagazine(cfg, ammo) and item.OwnInventory.GetItemAt(0) == ammo then
+            rememberMagazine(item, ammo)
+        end
     end
 end, Hook.HookMethodType.After)
 -- Queue item references only. The native inventory move happens when the shell
@@ -812,12 +859,16 @@ end
 -- The old XML locked firing once for a full reload. Divide that budget by the
 -- physical capacity, including both tubes where fitted, so top-ups are proportional.
 local function timeShell(plan, item, cfg, ammo)
-    if not preparePoseAccess() then
-        return
-    end
+    local inventory = item.OwnInventory
+    local hasBridge = preparePoseAccess()
     local capacity = 0
     for slot in pairs(cfg.looseSlots) do
-        capacity = capacity + poseAccess.ShellCapacity(item.OwnInventory, ammo, tonumber(slot))
+        local index = tonumber(slot)
+        if hasBridge then
+            capacity = capacity + poseAccess.ShellCapacity(inventory, ammo, index)
+        else
+            capacity = capacity + math.min(ammo.Prefab.GetMaxStackSize(inventory), inventory.Container.GetMaxStackSize(index))
+        end
     end
     if capacity <= 1 then
         return
@@ -860,10 +911,7 @@ local function serviceShellQueues()
                     local slot = shellSlot(item, cfg, ammo, entry.preferred)
                     local plan = slot and Core.plan(cfg, id(ammo), context(item, actor), cfg.looseSlots[tostring(slot)])
                     if plan then
-                        local ok, err = pcall(function()
-                            preparePoseAccess()
-                            timeShell(plan, item, cfg, ammo)
-                        end)
+                        local ok, err = pcall(timeShell, plan, item, cfg, ammo)
                         if not ok then
                             warn('shell timing ' .. id(item), err)
                         end
@@ -908,16 +956,35 @@ shellFinish = function(state, reason)
     if not slot then
         return
     end
-    if not preparePoseAccess() then
-        return
-    end
+    local inventory = item.OwnInventory
     insertingShell = ammo
-    local ok, err = pcall(function()
-        return poseAccess.CommitShell(item.OwnInventory, ammo, slot, actor)
+    local ok, inserted = pcall(function()
+        if preparePoseAccess() then
+            local bridgeOk, result = pcall(function()
+                return poseAccess.CommitShell(inventory, ammo, slot, actor)
+            end)
+            if bridgeOk then
+                return result
+            end
+            warn('shell bridge ' .. id(item), result)
+            if ammo.ParentInventory ~= entry.source then
+                return ammo.ParentInventory == inventory
+            end
+        end
+        -- Match the C# transaction: no swapping, combining or inserted effects.
+        -- Synchronize the two settled inventories rather than broadcasting a drop.
+        if not inventory.TryPutItem(ammo, slot, false, false, actor, false, false, false, false, false) then
+            return false
+        end
+        if SERVER then
+            entry.source.CreateNetworkEvent()
+            inventory.CreateNetworkEvent()
+        end
+        return true
     end)
     insertingShell = nil
-    if not ok then
-        warn('shell insert ' .. id(item), err)
+    if not ok or not inserted then
+        warn('shell insert ' .. id(item), ok and '库存拒绝装入这发子弹' or inserted)
     end
 end
 -- Read the native drag list through typed methods. Collection userdata can
@@ -1109,6 +1176,12 @@ Hook.Patch('tsm_reload_remove', 'Barotrauma.Items.Components.ItemContainer', 'On
     end
     local item, ammo = container.Item, p['containedItem'];
     local cfg = config(item)
+    if Game.RoundStarted and isDetachableMagazine(cfg, ammo) then
+        local magazine = item.OwnInventory.GetItemAt(0)
+        if not magazine or magazine == ammo then
+            rememberMagazine(item, ammo)
+        end
+    end
     if cfg and cfg.looseSlots and ammo and cfg.ammo[id(ammo)] and cfg.groups[cfg.ammo[id(ammo)].group].loose then
         return
     end
@@ -1266,6 +1339,7 @@ Hook.Add('roundEnd', 'tsm_reload_reset', function()
     shellRequestAt = {};
     objects = {};
     blocked = {};
+    observedMagazines = {};
     sequences = {};
     pending = {};
     syncAt = {}

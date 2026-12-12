@@ -178,7 +178,7 @@ namespace WeaponMaster
             return attacker != null
                 && target != null
                 && target != attacker
-                && !HumanAIController.IsFriendly(attacker, target, onlySameTeam: false, ignoreHuskDisguising: false);
+                && !global::TSM.FriendlinessCompatibility.IsFriendly(attacker, target);
         }
 
         public static Item GetWeapon(Attack attack, Character attacker)
