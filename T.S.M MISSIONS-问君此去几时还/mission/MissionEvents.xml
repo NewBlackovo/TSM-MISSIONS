@@ -618,7 +618,7 @@
       <CountTargetsAction targettag="player" MinAmount="2">
         <Success></Success>
         <Failure>
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_single" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_single" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_beowulf_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -642,15 +642,15 @@
       <WaitAction time="1" />
       <CountTargetsAction targettag="player" MinAmount="14">
         <Success>
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_cheng" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_cheng" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhuan" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhuan" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_he" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_he" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_beowulf_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -675,19 +675,19 @@
       <WaitAction time="1" />
       <CountTargetsAction targettag="player" MinAmount="23">
         <Success>
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_cheng" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_cheng" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhuan" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhuan" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_he" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_he" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhong" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhong" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_beowulf_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -712,21 +712,21 @@
       <WaitAction time="1" />
       <CountTargetsAction targettag="player" MinAmount="30">
         <Success>
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_qi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_cheng" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_cheng" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhuan" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhuan" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhuan" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhuan" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_he" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_he" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhong" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_zhong" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_beowulf_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -745,19 +745,19 @@
         <Success>
           <CountTargetsAction targettag="player" MinAmount="12">
             <Success>
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_gcz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_gcz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_beowulf_buff_1" nextround="false" />
               <WaitAction time="1" />
@@ -768,19 +768,19 @@
               <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Success>
             <Failure>
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_gcz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_gcz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_beowulf_buff_1" nextround="false" />
               <WaitAction time="1" />
@@ -793,15 +793,15 @@
           </CountTargetsAction>
         </Success>
         <Failure>
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_gcz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_gcz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_qmx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_tsx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_beowulf_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -873,9 +873,9 @@
       <WaitAction time="40" />
       <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.call" />
       <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.wave1" ParentObjectiveId="tsm.outpost.beowulf.main" />
-      <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_yueying" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+      <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_yueying" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="1" />
-      <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_ml" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+      <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="beowulf_ml" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="1" />
       <TriggerEventAction identifier="tsm_beowulf_qrf_spawn" />
       <WaitAction time="1" />
@@ -903,7 +903,7 @@
           <GoTo name="delay" maxtimes="90" />
           <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave1" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.wave2" ParentObjectiveId="tsm.outpost.beowulf.main" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_zx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_zx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="2" />
           <TriggerEventAction identifier="tsm_beowulf_qrf_spawn" />
           <Label name="delay2" />
@@ -945,37 +945,13 @@
           <GoTo name="delay3" maxtimes="90" />
           <EventObjectiveAction type="remove" identifier="tsm.outpost.beowulf.wave3" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.beowulf.wave4" ParentObjectiveId="tsm.outpost.beowulf.main" />
-          <SpawnAction npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_zx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="beowulf_npcs" npcidentifier="rapidreaction_zx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="2" />
           <TriggerEventAction identifier="tsm_beowulf_qrf_spawn" />
         </Success>
         <Failure></Failure>
       </CountTargetsAction>
-      <!-- 敌人清空即勾选主目标（与反应堆/人质条件解耦） -->
-      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Outpost" continueifnotargetsfound="true" />
-      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Player" continueifnotargetsfound="true" />
-      <Label Name="tsm_clear_check" />
-      <ClearTagAction Tag="tsm_alive_enemies" />
-      <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
-      <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
-        <Success>
-          <WaitAction time="5" />
-          <ClearTagAction Tag="tsm_alive_enemies" />
-          <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
-          <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
-            <Success>
-              <EventObjectiveAction type="complete" identifier="tsm.outpost.beowulf.main" />
-            </Success>
-            <Failure>
-              <GoTo Name="tsm_clear_check" />
-            </Failure>
-          </CountTargetsAction>
-        </Success>
-        <Failure>
-          <WaitAction time="3" />
-          <GoTo Name="tsm_clear_check" />
-        </Failure>
-      </CountTargetsAction>
+      <!-- 主目标仅由任务进入状态 1 后的 tsm_hud_done 事件勾选。 -->
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf_arf_bgm">
       <TagAction criteria="player" tag="BGM" />
@@ -1062,17 +1038,17 @@
       <TagAction criteria="bot" tag="bot" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
-          <SpawnAction npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_pt_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -1094,17 +1070,17 @@
       <TagAction criteria="bot" tag="bot" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
-          <SpawnAction npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_pt_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -1190,23 +1166,23 @@
       <TagAction criteria="bot" tag="bot" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
-          <SpawnAction npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_jsb" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_jsb" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_py" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_py" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_py" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_py" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_txz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_txz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_txz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_txz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_txz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_txz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_txz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_txz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_xx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_xx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_xx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_xx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_Anonymous_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -1294,31 +1270,31 @@
       <TagAction criteria="bot" tag="bot" />
       <CountTargetsAction targettag="player" MinAmount="20">
         <Success>
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_pt_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -1329,15 +1305,15 @@
           <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
         <Failure>
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_pt_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -1435,21 +1411,21 @@
       <WaitAction time="10" />
       <CountTargetsAction targettag="player" MinAmount="10">
         <Success>
-          <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_2" lootingisstealing="true" targettag="TSM" spawnpointtag="banditleader" spawnlocation="outpost" TeamID="Team1" allowinplayerview="false" CanInventoryBeAccessed="false" />
           <WaitAction time="1" />
@@ -1470,7 +1446,7 @@
           <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
         </Success>
         <Failure>
-          <SpawnAction npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_adventists_npcs" npcidentifier="adventists_tf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_2" lootingisstealing="true" targettag="TSM" spawnpointtag="banditleader" spawnlocation="outpost" TeamID="Team1" allowinplayerview="false" CanInventoryBeAccessed="false" />
           <WaitAction time="1" />
@@ -1588,17 +1564,17 @@
         <Success>
           <CountTargetsAction targettag="player" MinAmount="10">
             <Success>
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_pz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_pz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_occupation_buff_1" nextround="false" />
               <WaitAction time="1" />
@@ -1607,17 +1583,17 @@
               <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Success>
             <Failure>
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_pz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_pz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_tj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_occupation_buff_1" nextround="false" />
               <WaitAction time="1" />
@@ -1628,15 +1604,15 @@
           </CountTargetsAction>
         </Success>
         <Failure>
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_pz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_pz" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_occupation_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -1699,13 +1675,13 @@
       </StatusEffectAction>
       <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.call" />
       <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.wave1" ParentObjectiveId="tsm.outpost.occupation.main" />
-      <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_xlqf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+      <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_xlqf" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="1" />
-      <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+      <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="1" />
-      <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_bug" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+      <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_bug" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="1" />
-      <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_lj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+      <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_lj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="2" />
       <TriggerEventAction identifier="tsm_occupation_qjbd_spawn" />
       <Label name="delay" />
@@ -1729,9 +1705,9 @@
           <GoTo name="delay" maxtimes="90" />
           <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave1" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.wave2" ParentObjectiveId="tsm.outpost.occupation.main" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_bp" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_bp" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_occupation_qjbd_spawn" />
           <Label name="delay2" />
@@ -1753,11 +1729,11 @@
           <GoTo name="delay2" maxtimes="100" />
           <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave2" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.wave3" ParentObjectiveId="tsm.outpost.occupation.main" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_qx" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_occupation_qjbd_spawn" />
           <Label name="delay3" />
@@ -1779,41 +1755,17 @@
           <GoTo name="delay3" maxtimes="90" />
           <EventObjectiveAction type="remove" identifier="tsm.outpost.occupation.wave3" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.occupation.wave4" ParentObjectiveId="tsm.outpost.occupation.main" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="qjbd_jj" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_bp" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_bp" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="occupation_npcs" npcidentifier="occupation_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_occupation_qjbd_spawn" />
         </Success>
         <Failure></Failure>
       </CountTargetsAction>
-      <!-- 敌人清空即勾选主目标（与反应堆/人质条件解耦） -->
-      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Outpost" continueifnotargetsfound="true" />
-      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Player" continueifnotargetsfound="true" />
-      <Label Name="tsm_clear_check" />
-      <ClearTagAction Tag="tsm_alive_enemies" />
-      <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
-      <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
-        <Success>
-          <WaitAction time="5" />
-          <ClearTagAction Tag="tsm_alive_enemies" />
-          <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
-          <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
-            <Success>
-              <EventObjectiveAction type="complete" identifier="tsm.outpost.occupation.main" />
-            </Success>
-            <Failure>
-              <GoTo Name="tsm_clear_check" />
-            </Failure>
-          </CountTargetsAction>
-        </Success>
-        <Failure>
-          <WaitAction time="3" />
-          <GoTo Name="tsm_clear_check" />
-        </Failure>
-      </CountTargetsAction>
+      <!-- 主目标仅由任务进入状态 1 后的 tsm_hud_done 事件勾选。 -->
     </ScriptedEvent>
     <!--雇佣兵-->
     <ScriptedEvent identifier="tsm_hiredgun_buff_1">
@@ -1890,19 +1842,19 @@
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_fire" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_fire" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_med" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_med" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_hard" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_hard" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_hard" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_hard" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_hiredgun_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -1924,21 +1876,21 @@
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_fire" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_fire" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_fire" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_fire" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_med" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_med" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_hard" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_hard" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_hard" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun_hard" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_abandonedoutpostnpcs" npcidentifier="tsm_hiredgun" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_hiredgun_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -2036,19 +1988,19 @@
         <Success>
           <CountTargetsAction targettag="player" MinAmount="10">
             <Success>
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_yehuo_buff_1" nextround="false" />
               <WaitAction time="1" />
@@ -2057,19 +2009,19 @@
               <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Success>
             <Failure>
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
               <TriggerEventAction identifier="tsm_yehuo_buff_1" nextround="false" />
               <WaitAction time="1" />
@@ -2080,19 +2032,19 @@
           </CountTargetsAction>
         </Success>
         <Failure>
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_yehuo_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -2155,7 +2107,7 @@
       </StatusEffectAction>
       <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.call" />
       <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.wave1" ParentObjectiveId="tsm.outpost.yehuo.main" />
-      <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+      <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="2" />
       <TriggerEventAction identifier="tsm_yehuo_warhammer_spawn" />
       <Label name="delay" />
@@ -2179,7 +2131,7 @@
           <GoTo name="delay" maxtimes="80" />
           <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave1" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.wave2" ParentObjectiveId="tsm.outpost.yehuo.main" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_yehuo_warhammer_spawn" />
           <Label name="delay2" />
@@ -2206,7 +2158,7 @@
           </StatusEffectAction>
           <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave2" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.wave3" ParentObjectiveId="tsm.outpost.yehuo.main" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_h" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_h" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_yehuo_warhammer_spawn" />
           <Label name="delay3" />
@@ -2228,41 +2180,17 @@
           <GoTo name="delay3" maxtimes="80" />
           <EventObjectiveAction type="remove" identifier="tsm.outpost.yehuo.wave3" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.yehuo.wave4" ParentObjectiveId="tsm.outpost.yehuo.main" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_l" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_xt" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="yehuo_npcs" npcidentifier="warhammer_f" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_yehuo_warhammer_spawn" />
         </Success>
         <Failure></Failure>
       </CountTargetsAction>
-      <!-- 敌人清空即勾选主目标（与反应堆/人质条件解耦） -->
-      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Outpost" continueifnotargetsfound="true" />
-      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Player" continueifnotargetsfound="true" />
-      <Label Name="tsm_clear_check" />
-      <ClearTagAction Tag="tsm_alive_enemies" />
-      <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
-      <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
-        <Success>
-          <WaitAction time="5" />
-          <ClearTagAction Tag="tsm_alive_enemies" />
-          <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
-          <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
-            <Success>
-              <EventObjectiveAction type="complete" identifier="tsm.outpost.yehuo.main" />
-            </Success>
-            <Failure>
-              <GoTo Name="tsm_clear_check" />
-            </Failure>
-          </CountTargetsAction>
-        </Success>
-        <Failure>
-          <WaitAction time="3" />
-          <GoTo Name="tsm_clear_check" />
-        </Failure>
-      </CountTargetsAction>
+      <!-- 主目标仅由任务进入状态 1 后的 tsm_hud_done 事件勾选。 -->
     </ScriptedEvent>
     <!--制裁行动-->
     <ScriptedEvent identifier="tsm_aria_buff_1">
@@ -2374,25 +2302,25 @@
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="10">
         <Success>
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_bg" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_bg" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_hl" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_hl" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_hl" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_hl" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_tp" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_tp" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_ss" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_ss" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_ss" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier_ss" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_soldier" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
           <TriggerEventAction identifier="tsm_aria_buff_1" nextround="false" />
           <WaitAction time="1" />
@@ -2519,21 +2447,21 @@
         <Success>
           <CountTargetsAction targettag="player" MinAmount="15">
             <Success>
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_2" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_2" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_2" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_2" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="2" />
               <TriggerEventAction identifier="tsm_advisers_buff_1" nextround="false" />
               <WaitAction time="2" />
@@ -2544,21 +2472,21 @@
               <TriggerEventAction identifier="tsm_cqb_combat_in_ship" nextround="false" />
             </Success>
             <Failure>
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_2" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_2" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="1" />
-              <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_2" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+              <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_2" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
               <WaitAction time="2" />
               <TriggerEventAction identifier="tsm_beowulf_buff_1" nextround="false" />
               <WaitAction time="1" />
@@ -2571,15 +2499,15 @@
           </CountTargetsAction>
         </Success>
         <Failure>
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_1" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="2" />
           <TriggerEventAction identifier="tsm_advisers_buff_1" nextround="false" />
           <WaitAction time="2" />
@@ -2644,9 +2572,9 @@
       </StatusEffectAction>
       <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.call" />
       <EventObjectiveAction type="add" identifier="tsm.outpost.advisers.wave1" ParentObjectiveId="tsm.outpost.advisers.main" />
-      <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_naiya" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+      <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_naiya" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="1" />
-      <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_baidi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+      <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_outpost_combat_nj_baidi" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
       <WaitAction time="2" />
       <TriggerEventAction identifier="tsm_advisers_spawn" />
       <Label name="delay" />
@@ -2670,21 +2598,21 @@
           <GoTo name="delay" maxtimes="80" />
           <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave1" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.advisers.wave2" ParentObjectiveId="tsm.outpost.advisers.main" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advanced_zy" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="2" />
           <TriggerEventAction identifier="tsm_advisers_buff_1" />
           <WaitAction time="2" />
@@ -2710,21 +2638,21 @@
           <GoTo name="delay2" maxtimes="80" />
           <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave2" />
           <EventObjectiveAction type="add" identifier="tsm.outpost.advisers.wave3" ParentObjectiveId="tsm.outpost.advisers.main" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_bg" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_bg" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_bg" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_bg" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="1" />
-          <SpawnAction npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
+          <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_npcs" npcidentifier="tsm_advisers_ab" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
           <WaitAction time="2" />
           <TriggerEventAction identifier="tsm_advisers_buff_1" />
           <WaitAction time="2" />
@@ -2754,31 +2682,7 @@
         </Success>
         <Failure></Failure>
       </CountTargetsAction>
-      <!-- 敌人清空即勾选主目标（与反应堆/人质条件解耦） -->
-      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Outpost" continueifnotargetsfound="true" />
-      <TagAction Criteria="hull" Tag="tsm_outpost_hulls" SubmarineType="Player" continueifnotargetsfound="true" />
-      <Label Name="tsm_clear_check" />
-      <ClearTagAction Tag="tsm_alive_enemies" />
-      <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
-      <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
-        <Success>
-          <WaitAction time="5" />
-          <ClearTagAction Tag="tsm_alive_enemies" />
-          <TagAction Criteria="bot" Team="None" Tag="tsm_alive_enemies" continueifnotargetsfound="true" />
-          <CountTargetsAction TargetTag="tsm_alive_enemies" HullTag="tsm_outpost_hulls" MaxAmount="0">
-            <Success>
-              <EventObjectiveAction type="complete" identifier="tsm.outpost.advisers.main" />
-            </Success>
-            <Failure>
-              <GoTo Name="tsm_clear_check" />
-            </Failure>
-          </CountTargetsAction>
-        </Success>
-        <Failure>
-          <WaitAction time="3" />
-          <GoTo Name="tsm_clear_check" />
-        </Failure>
-      </CountTargetsAction>
+      <!-- 主目标仅由任务进入状态 1 后的 tsm_hud_done 事件勾选。 -->
     </ScriptedEvent>
     <!--牛仔对决-->
     <ScriptedEvent identifier="tsm_gunfire_buff_1">

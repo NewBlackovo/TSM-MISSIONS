@@ -5,19 +5,8 @@ using HarmonyLib;
 
 namespace Barotrauma.TSM
 {
-    /// <summary>
-    /// 废弃站点任务（AbandonedOutpostMission / OutpostDestroyMission）只把任务 XML 里标了
-    /// requirekill 的敌人算作目标，TSM 事件后来刷出来的增援不在名单里。于是第一波敌人一死，
-    /// 任务就进入「目标完成」状态；Home &amp; Harbor DLC 会在这一刻弹出接管站点的提示，
-    /// 一接管，站点里还活着的增援就全部变成友军。
-    ///
-    /// 这里在 TSM 自己的废弃站点任务尚未完成时，把当前活着的敌对人类（TeamID None，
-    /// 包括事件刷出的增援）补进 requireKill。对于配置了增援的任务，还要等待主事件和
-    /// 所有生成子事件结束（包括仍在队列里的事件），才能从状态 0 进入状态 1。
-    /// “全部生成”的标记直接来自本回合事件实例，不使用会跨回合残留的战役数据。
-    /// 敌人被击杀或被铐回主潜艇、反应堆被摧毁等条件仍由原版判断。
-    /// 只作用于 TSM 包里的任务，原版和其他 mod 的任务不受影响。
-    /// </summary>
+    // SpawnAction tags belong to one event instance. Only collect hostiles from
+    // the registered events of this mission, never all neutral humans in a level.
     public sealed class AbandonedOutpostReinforcementsPlugin : IAssemblyPlugin
     {
         private Harmony harmony;
@@ -57,16 +46,13 @@ namespace Barotrauma.TSM
 
         private static readonly AccessTools.FieldRef<AbandonedOutpostMission, HashSet<Character>> RequireKill =
             AccessTools.FieldRefAccess<AbandonedOutpostMission, HashSet<Character>>("requireKill");
-        private static readonly AccessTools.FieldRef<AbandonedOutpostMission, HashSet<Character>> RequireRescue =
-            AccessTools.FieldRefAccess<AbandonedOutpostMission, HashSet<Character>>("requireRescue");
+        private static readonly Identifier ReinforcementTag = "tsm_mission_reinforcement".ToIdentifier();
 
         public void Initialize() { }
 
         public void PreInitPatching()
         {
             harmony = new Harmony("tsm.abandonedoutpost.reinforcements");
-            harmony.Patch(AccessTools.Method(typeof(AbandonedOutpostMission), "UpdateMissionSpecific"),
-                prefix: new HarmonyMethod(typeof(AbandonedOutpostReinforcementsPlugin), nameof(UpdatePrefix)));
             // 在状态真正改变前拦截，避免先弹完成/接管提示再撤回状态。
             // 不跳过整段任务更新，因此人质死亡等失败判定仍能正常执行。
             harmony.Patch(AccessTools.DeclaredPropertySetter(typeof(Mission), nameof(Mission.State)),
@@ -86,77 +72,55 @@ namespace Barotrauma.TSM
         private static bool IsNetworkClient =>
             GameMain.NetworkMember != null && GameMain.NetworkMember.IsClient;
 
-        private static bool HaveReinforcementsFinishedSpawning(Mission mission, ReinforcementEvents events)
+        // Called only when vanilla is ready to complete. A newly registered target
+        // defers the transition by one update so vanilla applies its own capture,
+        // removal and death checks. No second win condition or timer.
+        private static bool CanComplete(AbandonedOutpostMission mission, ReinforcementEvents events)
         {
             var manager = GameMain.GameSession?.EventManager;
             if (manager == null) { return false; }
+            var required = RequireKill(mission);
+            bool rootFinished = false, pending = false, added = false;
 
-            bool rootFinished = false;
-            foreach (var ev in manager.ActiveEvents)
+            void Inspect(Event ev)
             {
-                if (ev.Prefab?.ContentPackage != mission.Prefab.ContentPackage) { continue; }
+                if (ev.Prefab?.ContentPackage != mission.Prefab.ContentPackage) { return; }
                 string id = ev.Prefab.Identifier.ToString();
-                if (!events.Spawners.Contains(id)) { continue; }
-                if (!ev.IsFinished) { return false; }
-                if (string.Equals(id, events.Root, StringComparison.OrdinalIgnoreCase)) { rootFinished = true; }
-            }
+                if (!events.Spawners.Contains(id)) { return; }
+                if (!ev.IsFinished) { pending = true; }
+                else if (string.Equals(id, events.Root, StringComparison.OrdinalIgnoreCase)) { rootFinished = true; }
 
-            // 兼容已完成事件被移出活动列表的情况。
-            foreach (var ev in manager.FinishedEvents)
-            {
-                if (ev.IsFinished && ev.Prefab?.ContentPackage == mission.Prefab.ContentPackage &&
-                    string.Equals(ev.Prefab.Identifier.ToString(), events.Root, StringComparison.OrdinalIgnoreCase))
+                if (ev is ScriptedEvent script && script.Targets.TryGetValue(ReinforcementTag, out var targets))
                 {
-                    rootFinished = true;
+                    foreach (var entity in targets)
+                    {
+                        if (entity is Character c && !c.Removed && !c.IsDead && c.TeamID == CharacterTeamType.None)
+                        {
+                            added |= required.Add(c);
+                        }
+                    }
                 }
             }
 
-            // 主事件可能已经结束，但最后一波的子事件还没从队列进入活动列表。
+            foreach (var ev in manager.ActiveEvents) { Inspect(ev); }
+            foreach (var ev in manager.FinishedEvents) { Inspect(ev); }
+            if (!rootFinished || pending || added) { return false; }
             foreach (var ev in manager.QueuedEvents)
             {
                 if (ev.Prefab?.ContentPackage == mission.Prefab.ContentPackage &&
                     events.Spawners.Contains(ev.Prefab.Identifier.ToString())) { return false; }
             }
-
-            // 主事件尚未启动也返回 false，覆盖任务起始的 5 秒延迟。
-            return rootFinished;
+            return true;
         }
 
         public static bool StatePrefix(Mission __instance, int value)
         {
-            if (IsNetworkClient || !(__instance is AbandonedOutpostMission) ||
-                __instance.State != 0 || value != 1 || !IsTsmMission(__instance) ||
+            if (value != 1 || !(__instance is AbandonedOutpostMission mission) ||
+                mission.State != 0 || IsNetworkClient || !IsTsmMission(mission) ||
                 !(GameMain.GameSession?.GameMode is CampaignMode)) { return true; }
 
-            if (!Reinforcements.TryGetValue(__instance.Prefab.Identifier.ToString(), out var events)) { return true; }
-            return HaveReinforcementsFinishedSpawning(__instance, events);
-        }
-
-        public static void UpdatePrefix(AbandonedOutpostMission __instance)
-        {
-            try
-            {
-                if (IsNetworkClient || __instance.State != 0 || !IsTsmMission(__instance)) { return; }
-                var requireKill = RequireKill(__instance);
-                var requireRescue = RequireRescue(__instance);
-                if (requireKill == null) { return; }
-
-                foreach (Character c in Character.CharacterList)
-                {
-                    if (c == null || c.Removed || c.IsDead || !c.IsHuman) { continue; }
-                    if (c.TeamID != CharacterTeamType.None) { continue; }
-                    if (requireRescue != null && requireRescue.Contains(c)) { continue; }
-                    // 已被铐住并带回我方潜艇的，原版也视为解决
-                    if (c.LockHands && c.Submarine == Submarine.MainSub) { continue; }
-                    // 只算站点、我方潜艇或开阔水域里的人；别的潜艇（例如路过的海盗船）不算
-                    if (c.Submarine != null && c.Submarine != Level.Loaded?.StartOutpost && c.Submarine.Info?.Type != SubmarineType.Player) { continue; }
-                    requireKill.Add(c);
-                }
-            }
-            catch (Exception e)
-            {
-                DebugConsole.AddWarning("[TSM] 废弃站点增援计入任务目标时出错：" + e.Message);
-            }
+            return !Reinforcements.TryGetValue(mission.Prefab.Identifier.ToString(), out var events)
+                || CanComplete(mission, events);
         }
     }
 }
