@@ -606,12 +606,17 @@
     <ScriptedEvent identifier="tsm_beowulf_spawn_enemy_1">
       <TagAction criteria="crew" tag="crew" />
       <TagAction criteria="player" tag="player" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <Label name="waitforspotting" />
       <WaitAction time="1" />
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
@@ -631,12 +636,17 @@
     <ScriptedEvent identifier="tsm_beowulf_spawn_enemy_14">
       <TagAction criteria="crew" tag="crew" />
       <TagAction criteria="player" tag="player" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <Label name="waitforspotting" />
       <WaitAction time="1" />
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
@@ -664,12 +674,17 @@
     <ScriptedEvent identifier="tsm_beowulf_spawn_enemy_23">
       <TagAction criteria="crew" tag="crew" />
       <TagAction criteria="player" tag="player" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <Label name="waitforspotting" />
       <WaitAction time="1" />
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
@@ -701,12 +716,17 @@
     <ScriptedEvent identifier="tsm_beowulf_spawn_enemy_30">
       <TagAction criteria="crew" tag="crew" />
       <TagAction criteria="player" tag="player" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <Label name="waitforspotting" />
       <WaitAction time="1" />
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
@@ -739,7 +759,7 @@
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_beowulf_qrf_spawn">
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="3">
         <Success>
@@ -832,13 +852,18 @@
       <TriggerEventAction identifier="tsm_beowulf_spawn_enemy_23" />
       <TriggerEventAction identifier="tsm_beowulf_spawn_enemy_30" />
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
-      <TagAction criteria="player" tag="crew" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
+      <TagAction criteria="player" tag="player" />
       <Label name="waitforspotting" />
       <WaitAction time="1" />
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
@@ -1035,7 +1060,7 @@
       <TriggerEventAction identifier="tsm_pt_buff_2" />
       <TagAction criteria="crew" tag="crew" />
       <TagAction criteria="player" tag="player" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
           <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_coalition_npcs" npcidentifier="coalition_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1067,7 +1092,7 @@
       <TriggerEventAction identifier="tsm_pt_buff_2" />
       <TagAction criteria="crew" tag="crew" />
       <TagAction criteria="player" tag="player" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
           <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="tsm_separatists_npcs" npcidentifier="separatists_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1163,7 +1188,7 @@
       <TriggerEventAction identifier="tsm_Anonymous_buff_2" />
       <TagAction criteria="crew" tag="crew" />
       <TagAction criteria="player" tag="player" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
           <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="Anonymous_npcs" npcidentifier="tsm_anonymous_jsb" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1267,7 +1292,7 @@
       <TriggerEventAction identifier="tsm_crosstalk_buff_3" />
       <TagAction criteria="crew" tag="crew" />
       <TagAction criteria="player" tag="player" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <CountTargetsAction targettag="player" MinAmount="20">
         <Success>
           <SpawnAction targettag="tsm_mission_reinforcement" npcsetidentifier="crosstalk_npcs" npcidentifier="crosstalk_leader" lootingisstealing="false" spawnlocation="outpost" TeamID="None" allowinplayerview="false" />
@@ -1395,17 +1420,27 @@
       <TriggerEventAction identifier="tsm_dyqd_buff_2" />
       <TagAction criteria="player" tag="player" />
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <ConversationAction text="tsm_combat_adventists_event_tsm" />
       <Label name="waitforspotting" />
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="10" />
@@ -1558,7 +1593,7 @@
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_occupation_qjbd_spawn">
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="3">
         <Success>
@@ -1640,13 +1675,18 @@
       <TriggerEventAction identifier="tsm_occupation_buff_1" />
       <TriggerEventAction identifier="tsm_occupation_buff_2" />
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <Label name="waitforspotting" />
       <WaitAction time="1" />
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
@@ -1838,7 +1878,7 @@
       <TriggerEventAction identifier="tsm_hiredgun_buff_1" />
       <TriggerEventAction identifier="tsm_hiredgun_buff_2" />
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
@@ -1872,7 +1912,7 @@
       <TriggerEventAction identifier="tsm_hiredgun_buff_1" />
       <TriggerEventAction identifier="tsm_hiredgun_buff_2" />
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="12">
         <Success>
@@ -1982,7 +2022,7 @@
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_yehuo_warhammer_spawn">
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="3">
         <Success>
@@ -2072,13 +2112,18 @@
       <TriggerEventAction identifier="tsm_yehuo_buff_1" />
       <TriggerEventAction identifier="tsm_yehuo_buff_2" />
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <Label name="waitforspotting" />
       <WaitAction time="1" />
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />
@@ -2298,7 +2343,7 @@
       <TriggerEventAction identifier="tsm_aria_buff_2" />
       <TriggerEventAction identifier="tsm_aria_bb" />
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="10">
         <Success>
@@ -2441,7 +2486,7 @@
     </ScriptedEvent>
     <ScriptedEvent identifier="tsm_advisers_spawn">
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <CountTargetsAction targettag="player" MinAmount="3">
         <Success>
@@ -2537,13 +2582,18 @@
       <TriggerEventAction identifier="tsm_advisers_buff_3" />
       <TriggerEventAction identifier="tsm_advisers_bb" />
       <TagAction criteria="crew" tag="crew" />
-      <TagAction criteria="bot" tag="bot" />
+      <TagAction criteria="bot" tag="bot" continueifnotargetsfound="true" />
       <TagAction criteria="player" tag="player" />
       <Label name="waitforspotting" />
       <WaitAction time="1" />
       <CheckVisibilityAction entitytag="bot" excludedentitytag="crew" targettag="crew">
         <Failure>
-          <Goto name="waitforspotting" />
+          <ClearTagAction tag="tsm_wave_observer" />
+          <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
+          <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
+            <Success><Goto name="waitforspotting" /></Success>
+            <Failure></Failure>
+          </CountTargetsAction>
         </Failure>
       </CheckVisibilityAction>
       <WaitAction time="1" />

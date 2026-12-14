@@ -130,8 +130,8 @@
     <TriggerEvent state="0" delay="5" eventidentifier="tsm_mission_fire_water" campaignonly="true" />
   </MonsterMission>
   <MonsterMission name="血肉运输" identifier="tsmmission40_easy" type="Monster" tags="tsm_mission_easy,tsm_mission_1_easy" commonness="100" reward="12000" sonarlabel="" maxsonarmarkerdistance="30000" difficulty="5">
-    <monster character="AlbinismMoloch_easy" min="1" max="1" />
-    <monster character="AlbinismMoloch_easy" min="1" max="2" multiplayeronly="true" />
+    <monster character="AlbinismMoloch" min="1" max="1" />
+    <monster character="AlbinismMoloch" min="1" max="2" multiplayeronly="true" />
     <Reputation identifier="tsm" amount="2" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="2898,905,345,344" color="255,255,255" />
     <message header="" text="" />

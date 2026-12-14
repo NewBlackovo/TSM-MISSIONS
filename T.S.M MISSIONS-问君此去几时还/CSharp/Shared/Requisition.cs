@@ -133,6 +133,25 @@ namespace TSM.Quartermaster
                 user.CanInteractWith(terminal, checkLinked: false);
         }
 
+        // Catalog data lives inside the terminal, outside the item's component list.
+        // Continue reading legacy offers from other content packs.
+        private static IEnumerable<ContentXElement> OfferElements(ItemPrefab prefab)
+        {
+            foreach (var node in prefab.ConfigElement.Elements())
+            {
+                if (node.NameAsIdentifier() == "tsmterminaloffer") { yield return node; }
+                if (node.NameAsIdentifier() != "tsmterminal") { continue; }
+                foreach (var catalog in node.Elements())
+                {
+                    if (catalog.NameAsIdentifier() != "tsmoffers") { continue; }
+                    foreach (var offer in catalog.Elements())
+                    {
+                        if (offer.NameAsIdentifier() == "tsmterminaloffer") { yield return offer; }
+                    }
+                }
+            }
+        }
+
         private static Offer[] GetCatalog(Item terminal)
         {
             ContentXElement component = terminal.Prefab.ConfigElement.Elements()
@@ -146,7 +165,7 @@ namespace TSM.Quartermaster
             var entries = new List<Offer>();
             var badges = new HashSet<Identifier>();
             foreach (ItemPrefab itemPrefab in ItemPrefab.Prefabs)
-                foreach (var xml in itemPrefab.ConfigElement.Elements().Where(e => e.NameAsIdentifier() == "tsmterminaloffer"))
+                foreach (var xml in OfferElements(itemPrefab))
                 {
                     if (xml.GetAttributeIdentifier("catalog", "tsm") != catalog)
                     {

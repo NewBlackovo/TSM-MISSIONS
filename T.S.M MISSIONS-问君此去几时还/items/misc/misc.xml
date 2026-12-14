@@ -1395,12 +1395,14 @@
         <Remove />
       </StatusEffect>
     </ItemComponent>
-    <Button text="紧急销毁">
-      <StatusEffect type="OnUse" target="This" disabledeltatime="true" AllowWhenBroken="true">
-        <SpawnItem identifier="tsm_df42g_core_frozen" spawnposition="This" />
-        <Remove />
-      </StatusEffect>
-    </Button>
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true">
+      <Button text="紧急销毁">
+        <StatusEffect type="OnUse" target="This" disabledeltatime="true" AllowWhenBroken="true">
+          <SpawnItem identifier="tsm_df42g_core_frozen" spawnposition="This" />
+          <Remove />
+        </StatusEffect>
+      </Button>
+    </CustomInterface>
   </Item>
 
   <!-- 冰冻的高浓缩铀核单元（紧急销毁后的无害冰块） -->

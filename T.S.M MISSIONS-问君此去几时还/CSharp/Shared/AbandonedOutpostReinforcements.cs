@@ -53,6 +53,12 @@ namespace Barotrauma.TSM
         public void PreInitPatching()
         {
             harmony = new Harmony("tsm.abandonedoutpost.reinforcements");
+            // A network client only receives the original mission roster. Its local
+            // update must not predict completion. Leave ClientRead/ClientReadInitial alone.
+            harmony.Patch(AccessTools.DeclaredMethod(typeof(AbandonedOutpostMission), "UpdateMissionSpecific"),
+                prefix: new HarmonyMethod(typeof(AbandonedOutpostReinforcementsPlugin), nameof(UpdatePrefix)));
+            harmony.Patch(AccessTools.DeclaredMethod(typeof(AbandonedOutpostMission), "EndMissionSpecific"),
+                postfix: new HarmonyMethod(typeof(AbandonedOutpostReinforcementsPlugin), nameof(EndPostfix)));
             // 在状态真正改变前拦截，避免先弹完成/接管提示再撤回状态。
             // 不跳过整段任务更新，因此人质死亡等失败判定仍能正常执行。
             harmony.Patch(AccessTools.DeclaredPropertySetter(typeof(Mission), nameof(Mission.State)),
@@ -72,45 +78,58 @@ namespace Barotrauma.TSM
         private static bool IsNetworkClient =>
             GameMain.NetworkMember != null && GameMain.NetworkMember.IsClient;
 
-        // Called only when vanilla is ready to complete. A newly registered target
-        // defers the transition by one update so vanilla applies its own capture,
-        // removal and death checks. No second win condition or timer.
+        private static bool IsTracked(AbandonedOutpostMission mission) =>
+            IsTsmMission(mission) && Reinforcements.ContainsKey(mission.Prefab.Identifier.ToString()) &&
+            GameMain.GameSession?.GameMode is CampaignMode;
+
+        public static bool UpdatePrefix(AbandonedOutpostMission __instance) =>
+            !IsNetworkClient || !IsTracked(__instance);
+
+        public static void EndPostfix(AbandonedOutpostMission __instance, bool __0)
+        {
+            if (IsNetworkClient || !IsTracked(__instance)) { return; }
+            Console.WriteLine($"[TSM Outpost] {__instance.Prefab.Identifier} state={__instance.State} " +
+                $"completed={__0} forcedFailure={__instance.ForceFailure}");
+        }
+
+        // Only native mission targets and explicitly tagged spawns are mandatory.
+        // Never use current team, position, unconsciousness or handcuffs as proof of death.
         private static bool CanComplete(AbandonedOutpostMission mission, ReinforcementEvents events)
         {
             var manager = GameMain.GameSession?.EventManager;
-            if (manager == null) { return false; }
-            var required = RequireKill(mission);
-            bool rootFinished = false, pending = false, added = false;
-
-            void Inspect(Event ev)
+            if (manager == null || mission.ForceFailure) { return false; }
+            foreach (var target in RequireKill(mission))
             {
-                if (ev.Prefab?.ContentPackage != mission.Prefab.ContentPackage) { return; }
-                string id = ev.Prefab.Identifier.ToString();
-                if (!events.Spawners.Contains(id)) { return; }
-                if (!ev.IsFinished) { pending = true; }
-                else if (string.Equals(id, events.Root, StringComparison.OrdinalIgnoreCase)) { rootFinished = true; }
+                if (!target.IsDead) { return false; }
+            }
 
-                if (ev is ScriptedEvent script && script.Targets.TryGetValue(ReinforcementTag, out var targets))
+            bool rootFinished = false;
+            bool Ready(Event ev)
+            {
+                if (ev.Prefab?.ContentPackage != mission.Prefab.ContentPackage) { return true; }
+                string id = ev.Prefab.Identifier.ToString();
+                if (!events.Spawners.Contains(id)) { return true; }
+                if (!ev.IsFinished || !(ev is ScriptedEvent script)) { return false; }
+                if (string.Equals(id, events.Root, StringComparison.OrdinalIgnoreCase)) { rootFinished = true; }
+                if (script.Targets.TryGetValue(ReinforcementTag, out var targets))
                 {
                     foreach (var entity in targets)
                     {
-                        if (entity is Character c && !c.Removed && !c.IsDead && c.TeamID == CharacterTeamType.None)
-                        {
-                            added |= required.Add(c);
-                        }
+                        if (entity is Character c && !c.IsDead) { return false; }
                     }
                 }
+                return true;
             }
 
-            foreach (var ev in manager.ActiveEvents) { Inspect(ev); }
-            foreach (var ev in manager.FinishedEvents) { Inspect(ev); }
-            if (!rootFinished || pending || added) { return false; }
+            // Repeated waves share a prefab but own separate target lists.
+            foreach (var ev in manager.ActiveEvents) { if (!Ready(ev)) { return false; } }
+            foreach (var ev in manager.FinishedEvents) { if (!Ready(ev)) { return false; } }
             foreach (var ev in manager.QueuedEvents)
             {
                 if (ev.Prefab?.ContentPackage == mission.Prefab.ContentPackage &&
                     events.Spawners.Contains(ev.Prefab.Identifier.ToString())) { return false; }
             }
-            return true;
+            return rootFinished;
         }
 
         public static bool StatePrefix(Mission __instance, int value)
