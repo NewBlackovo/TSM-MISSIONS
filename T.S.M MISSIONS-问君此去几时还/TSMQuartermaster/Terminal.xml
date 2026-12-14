@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item name="奇迹之海军需终端" identifier="tsmqm_terminal" description="奇迹之海站点军需终端。靠近后按使用键查看商品和兑换库存。" category="Machine" tags="tsmqm_terminal" scale="0.19" interactdistance="160" indestructible="true">
+    <Sprite sourcerect="0,0,584,620" texture="%ModDir%/TSMQuartermaster/terminal.png" depth="0.82" origin="0.5,0.5" canflipx="false" canflipy="false" />
+    <LightComponent lightcolor="31,195,177,125" range="92" castshadows="false" lightoffset="-15,10" powerconsumption="0" ison="true" pulsefrequency="0.58" pulseamount="0.16" canbeselected="false" />
+    <TSMTerminal catalog="tsm" canbeselected="true" selectkey="Use">
+      <TSMOffers>
+        <TSMTerminalOffer id="tokens_mineral" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="mineral" name="矿物补给" nameen="Minerals" payment="tokens" rewards="tsm_wz_cl_flare" tokencost="1" campaignlimit="0" />
+        <TSMTerminalOffer id="tokens_medical" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="medical" name="医疗补给" nameen="Medical" payment="tokens" rewards="tsm_wz_yl_flare" tokencost="1" campaignlimit="0" />
+        <TSMTerminalOffer id="tokens_ammo" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="ammo" name="弹药补给" nameen="Ammunition" payment="tokens" rewards="tsm_ammunition_resupply" tokencost="1" campaignlimit="0" />
+        <TSMTerminalOffer id="tokens_tritium" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="tritium" name="氚核心包" nameen="Tritium" payment="tokens" rewards="tsm_triton_bag" tokencost="1" campaignlimit="0" />
+        <TSMTerminalOffer id="tokens_jiuzhou" catalog="tsm" category="equipment" subcategory="kits" subcategoryname="制式套装" subcategorynameen="Uniform kits" product="jiuzhou" name="九州套装" nameen="Jiuzhou kit" payment="tokens" rewards="tsm_jz_uniform,tsm_jz_helmet,tsm_jz_vest" tokencost="1" campaignlimit="0" />
+        <TSMTerminalOffer id="tokens_nujiang" catalog="tsm" category="equipment" subcategory="kits" subcategoryname="制式套装" subcategorynameen="Uniform kits" product="nujiang" name="怒江套装" nameen="Nujiang kit" payment="tokens" rewards="tsm_helmet_outpost_combat,tsm_nujiang_uniform,tsm_nujiang_vest" tokencost="1" campaignlimit="0" />
+        <TSMTerminalOffer id="tokens_mingfu" catalog="tsm" category="equipment" subcategory="kits" subcategoryname="制式套装" subcategorynameen="Uniform kits" product="mingfu" name="冥府套装" nameen="Mingfu kit" payment="tokens" rewards="tsm_mingfu_uniform,tsm_mingfu_vest,lm_mingfu_helmet" tokencost="1" campaignlimit="0" />
+        <TSMTerminalOffer id="tokens_niaochao" catalog="tsm" category="equipment" subcategory="kits" subcategoryname="制式套装" subcategorynameen="Uniform kits" product="niaochao" name="鸟巢套装" nameen="Niaochao kit" payment="tokens" rewards="tsm_niaochao_uniform,tsm_niaochao_vest,tsm_niaochao_helmet" tokencost="1" campaignlimit="0" />
+        <TSMTerminalOffer id="reputation_mineral" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="mineral" name="矿物补给" nameen="Minerals" payment="reputation" rewards="tsm_wz_cl_flare" minreputation="25" reputationcost="5" campaignlimit="12" />
+        <TSMTerminalOffer id="reputation_medical" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="medical" name="医疗补给" nameen="Medical" payment="reputation" rewards="tsm_wz_yl_flare" minreputation="25" reputationcost="5" campaignlimit="12" />
+        <TSMTerminalOffer id="reputation_ammo" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="ammo" name="弹药补给" nameen="Ammunition" payment="reputation" rewards="tsm_ammunition_resupply" minreputation="25" reputationcost="5" campaignlimit="12" />
+        <TSMTerminalOffer id="reputation_tritium" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="tritium" name="氚核心包" nameen="Tritium" payment="reputation" rewards="tsm_triton_bag" minreputation="50" reputationcost="4" campaignlimit="0" />
+        <TSMTerminalOffer id="tsmqm_vip_grant" category="services" subcategory="personnel" subcategoryname="人员招募" subcategorynameen="Recruitment" name="蚍蜉护卫" nameen="Pifu bodyguard" payment="vip" minreputation="59" campaignlimit="1" />
+      </TSMOffers>
+    </TSMTerminal>
+  </Item>
+</Items>
