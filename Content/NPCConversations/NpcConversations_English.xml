@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Conversations identifier="dlcconversations" Language="English" nowhitespace="False">
 
-  <Conversation line="You ever wonder if Earth even remembers we exist?" speaker="0" maxintensity="0.2">
+  <Conversation line="You ever wonder if Earth even remembers we exist?" speaker="0" maxintensity="0.2" requiremetadatafalse="sirenssong_completed">
     <Conversation line="If they do, it's probably as a footnote in some dusty history book." speaker="1">
       <Conversation line="Fifty years, no contact. Not a single transmission. Makes you think, maybe they just gave up on us." speaker="0">
         <Conversation line="Or maybe… they can't send a word even if they wanted to." speaker="1" />
@@ -9,7 +9,7 @@
     </Conversation>
   </Conversation>
 
-  <Conversation line="Ever wonder if we could build a rocket to get back to Earth and finally figure out why we haven't heard from them?" speaker="0" maxintensity="0.2">
+  <Conversation line="Ever wonder if we could build a rocket to get back to Earth and finally figure out why we haven't heard from them?" speaker="0" maxintensity="0.2" requiremetadatafalse="sirenssong_completed">
     <Conversation line="I read somewhere they tried that not long after the communications blackout." speaker="1">
       <Conversation line="Apparently, it was too difficult to pull off. The two, or was it three, rockets they built barely made it off the launch pad before exploding. Then they ran out of some parts they didn't know how to make and just gave up." speaker="0">
         <Conversation line="Oh. And I don't suppose we have any rocket scientists around nowadays who could give it another try." speaker="1">
@@ -18,6 +18,23 @@
       </Conversation>
     </Conversation>
   </Conversation>
+
+  <!-- Descendants have appeared in the main story -->
+  <Conversation line="Did you hear? Strange vessels have been coming out of some kind of alien portals, and the people on board claim to be human." speaker="0" maxintensity="0.2" flags="OutpostNPC" requiremetadatatrue="descendantsevent_completed">
+    <Conversation line="The Descendants, I think they call themselves. Scientists who've been cut off from the rest of us for decades, apparently." speaker="1">
+      <Conversation line="Strange times." speaker="0" />
+    </Conversation>
+  </Conversation>
+
+  <Conversation line="So, what's going on with these Descendant folks? Has the Coalition been able to get in touch with them yet?" speaker="0" maxintensity="0.2" flags="OutpostNPC" requiremetadatatrue="descendantsevent_completed">
+    <Conversation line="As far as I know, we still know next to nothing. It's as if they were avoiding us." speaker="1">
+      <Conversation line="Sounds awfully suspicious. If it was up to me, I'd blockade those portals." speaker="0" />
+    </Conversation>
+  </Conversation>
+
+  <Conversation line="You know, I'm still not sure whose side those Descendants are on. I think they'd better make their choice soon, or we'll need to show them who's in charge here." speaker="0" maxintensity="0.2" flags="OutpostNPCCoalition" requiremetadatatrue="descendantsevent_completed" />
+
+  <Conversation line="A bunch of scientists with alien tech popping out of nowhere. If the Coalition gets them on their side, we're in trouble." speaker="0" maxintensity="0.2" flags="OutpostNPCSeparatists" requiremetadatatrue="descendantsevent_completed" />
 
   <Conversation line="You should've seen the charyb I nearly caught the other day! Had to weigh at least 300 kilos." speaker="0" maxintensity="0.2">
     <Conversation line="Yeah, right. They migrate to the abyss to molt into baby charybdis long before they can grow anywhere near that big." speaker="1">

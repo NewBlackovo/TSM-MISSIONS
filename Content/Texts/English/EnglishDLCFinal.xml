@@ -1703,7 +1703,6 @@
 
 <entityname.bladderkelp>Bladder Kelp</entityname.bladderkelp>
 <entityname.molochbolete>Moloch Bolete</entityname.molochbolete>
-<entitydescription.molochbolete>A big cultivated tree-like mushroom native to Europa. Also suitable for growing in dark indoor spaces, but requires space to grow. Cannot be planted in small planters. Edible as is, but cooking is advised to ensure safe consumption.</entitydescription.molochbolete>
 <entityname.halophytegrainseed>Halophyte Grain Seed</entityname.halophytegrainseed>
 <entitydescription.halophytegrainseed>The seed of the halophyte grain. Originally an Earth crop, bioengineered to grow reliably in outpost planters under artificial light while also tolerating occasional submersion and salinity.</entitydescription.halophytegrainseed>
 <entityname.halophytegrain>Halophyte Grain</entityname.halophytegrain>
@@ -2304,7 +2303,6 @@
 <missionname.freelancetransportessentials1>Freelance supply transport</missionname.freelancetransportessentials1>
 <missionname.playeroutpostexpedition1>Expedition</missionname.playeroutpostexpedition1>
 <missionmessage0.playeroutpostexpedition1>You receive a radio transmission: “Greetings! This is an expedition vessel charting the waters ahead. Please keep your distance, we have a long way to go.”\n\nYou can choose to protect the submarine—or obstruct its mission.</missionmessage0.playeroutpostexpedition1>
-<missionsuccess.playeroutpostexpedition1>The expedition has safely reached [location2].</missionsuccess.playeroutpostexpedition1>
 <missionfailure.playeroutpostexpedition1>The expedition submarine has been destroyed, and will not be making it to [destination].</missionfailure.playeroutpostexpedition1>
 <eventlog.expeditionarrived>An expedition sent from your outpost has reached [destination]. Check the campaign map for the newly discovered locations: the destination can now be reached through its shortcut, if it has one.</eventlog.expeditionarrived>
 <missionname.descendantsattackplayeroutpost_travel1>Incoming outpost assault</missionname.descendantsattackplayeroutpost_travel1>

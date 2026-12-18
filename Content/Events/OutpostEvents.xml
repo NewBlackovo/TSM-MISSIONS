@@ -205,8 +205,16 @@
           <SetDataAction identifier="bolt3000race_dead" value="true"/>
         </Success>
         <Failure>
-          <WaitAction time="1" />
-          <GoTo name="loop" />
+          <!-- Removing prosthetics means the event doesn't repeat anymore -->
+          <CheckItemAction TargetTag="bolt3000" ItemIdentifiers="prostheticbasicleg_descendant_fast" Amount="2" RequireEquipped="true">
+            <Success>
+              <WaitAction time="1" />
+              <GoTo name="loop" />
+            </Success>
+            <Failure>
+              <SetDataAction identifier="bolt3000race_dead" value="true"/>
+            </Failure>
+          </CheckItemAction>
         </Failure>
       </CheckConditionalAction>
 

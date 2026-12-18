@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="" identifier="plasmathruster" tags="engine" category="Machine" Scale="0.5" GrabWhenSelected="true" ShowInStatusMonitor="true" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbyrepairtools="true" damagedbymeleeweapons="true" focusonselected="true" offsetonselected="200">
+  <Item name="" identifier="plasmathruster" tags="engine" category="Machine" Scale="0.5" GrabWhenSelected="true" ShowInStatusMonitor="true" damagedbyexplosions="false" damagedbyprojectiles="false" damagedbyrepairtools="false" damagedbymeleeweapons="false" focusonselected="true" offsetonselected="200">
     <Sprite texture="%ModDir%/Content/Items/Thruster.png" depth="0.6" sourcerect="9,4,495,375" canflipx="true" origin="0.5,0.5" />
     <MinimapIcon name="Command_Weapons_Pulselaser" texture="Content/UI/CommandUIAtlas.png" sourcerect="384,768,128,128" />
     <aitarget minsightrange="1000" maxsightrange="4000" soundrange="6000" fadeouttime="5"/>
@@ -39,7 +39,7 @@
       <MoveSound file="Content/Items/Weapons/RailgunLoop.ogg" frequencymultiplier="0.8"/>
       <StartMoveSound file="Content/Items/Weapons/RailgunStart.ogg" frequencymultiplier="0.8" />
       <EndMoveSound file="Content/Items/Weapons/RailgunStop.ogg" frequencymultiplier="0.8" />
-      <WeaponIndicator texture="Content/UI/WeaponUI.png" sourcerect="500,913,66,32" origin="0.227, 0.5" />
+      <WeaponIndicator texture="%ModDir%/Content/UI/DescendantsWeaponUI.png" sourcerect="163,388,81,44" origin="0.227, 0.5" />
     </Turret>
     <LightComponent range="1000.0" lightcolor="120,120,255,255" powerconsumption="0" flicker="0.1" pulseamount="0.5" pulsefrequency="10.0" IsOn="true" castshadows="true" allowingameediting="false">
       <IsActive targetitemcomponent="Engine" force="gt 1" />

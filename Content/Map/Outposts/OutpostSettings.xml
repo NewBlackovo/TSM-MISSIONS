@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<!--
+HullDirtinessMultiplier:
+  Multiplier on how much dirt hulls in player-owned outposts accumulate per world step (from pets and flooding) between visits.
+  1 = default, 0 = hulls never get dirty.
+
+OilDecalChanceMultiplier:
+  Multiplier on the chance of (non-maintained) machines leaving oil decals in their hulls per world step between visits.
+  The base chance is 5% per world step. 1 = default, 0 = no oil decals.
+-->
+<OutpostSettings
+  HullDirtinessMultiplier="1.0"
+  OilDecalChanceMultiplier="1.0" />

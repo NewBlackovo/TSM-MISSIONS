@@ -106,6 +106,9 @@
     <Unlock tag="technologyunlock.catalogitem">
       <Replace tag="[item]" value="entityname.hydroponicplanter"/>
     </Unlock>
+    <Unlock tag="technologyunlock.recipe">
+      <Replace tag="[item]" value="entityname.hydroponicplanter"/>
+    </Unlock>
   </Technology>
   <Technology category="farming" tier="advanced" identifier="faunacontainment" cost="18" row="2">
     <Prerequisite identifiers="ranching" />

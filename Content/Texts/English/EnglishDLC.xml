@@ -1,16 +1,25 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <infotexts language="English" nowhitespace="false" translatedname="English">
 
-  <!-- When adding new text, do it so at the bottom under the 'New values' & 'Modified values' sections. If it's a new tag entirely, put it under the new additions one; If it's an update to an existing value, put it under the changed values one. -->
-  <!-- DO NOT EDIT EXISTING TAGS FOR ALREADY TRANSLATED LINES -> if you need a new tag for something, add it under the 'New values' header and comment if there's some other tag that should be replaced -->
+<!-- When adding new text, do it so at the bottom under the 'New values' & 'Modified values' sections. If it's a new tag entirely, put it under the new additions one; If it's an update to an existing value, put it under the changed values one. -->
+<!-- DO NOT EDIT EXISTING TAGS FOR ALREADY TRANSLATED LINES -> if you need a new tag for something, add it under the 'New values' header and comment if there's some other tag that should be replaced -->
 
-  <!-- ****************************************************************************************************************************************************** -->
-  <!-- Modified values for DLC hotfix 1 -->
-  <!-- ****************************************************************************************************************************************************** -->
+<!-- ****************************************************************************************************************************************************** -->
+<!-- Modified values for DLC hotfix 2 -->
+<!-- ****************************************************************************************************************************************************** -->
+<missionsuccess.playeroutpostexpedition1>The expedition has safely reached [location2] and brought back items of interest.</missionsuccess.playeroutpostexpedition1>
+<entitydescription.molochbolete>A big cultivated tree-like mushroom native to Europa. Has to be grown in dark indoor spaces and requires space to grow. Cannot be planted in small planters. Edible as is, but cooking is advised to ensure safe consumption.</entitydescription.molochbolete>
 
 
-  <!-- ****************************************************************************************************************************************************** -->
-  <!-- New values for DLC hotfix 1 -->
-  <!-- ****************************************************************************************************************************************************** -->
+<!-- ****************************************************************************************************************************************************** -->
+<!-- New values for DLC hotfix 2 -->
+<!-- ****************************************************************************************************************************************************** -->
+
+<technologytier.activeresearchtierlocked>Research will not continue until a dweller is assigned</technologytier.activeresearchtierlocked>
+
+<outpostbuilderui.producedresourcemaxitemcountreached>Not being produced right now: the outpost has already reached the maximum number of this item ([max]).</outpostbuilderui.producedresourcemaxitemcountreached>
+
+<resource.biofuelprocessableitems>Biofuel materials</resource.biofuelprocessableitems>
+<resource.creatureproducts>Creature products</resource.creatureproducts>
 
 </infotexts>

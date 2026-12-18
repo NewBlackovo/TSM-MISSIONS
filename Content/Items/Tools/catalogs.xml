@@ -1,4 +1,23 @@
 ﻿<Items>
+  <!--
+    Catalog items can also be defined in the item itself instead of the catalog, so mods can add items to catalogs without overriding the whole catalog.
+    - catalog: identifier(s) or tag(s) of the catalog(s) to add the item to (comma-separated)
+    - category: category to add the item to. If the catalog doesn't have the category, a new one is added. The icon is taken from the "ItemCatalogCategory.[identifier]" GUI style and the name from the "catalog.[identifier]" text: if they're not defined, a placeholder icon and the plain identifier are used
+    - no identifier attribute: the item to place is always the item the CatalogItem is defined in
+    - other attributes and child elements work the same as in the catalog
+    - an item-defined CatalogItem replaces a CatalogItem for the same item defined in the catalog
+    - item variants inherit the CatalogItem like other elements
+
+    Example:
+    <Item identifier="mymodlamp" ...>
+      ...
+      <CatalogItem catalog="decorationcatalog" category="electricity" cost="150" maxperoutpost="10">
+        <RequiredResearch identifier="powergrid" />
+        <ResourceCost item="aluminium" amount="2"/>
+        <ResourceCost item="copper" amount="1"/>
+      </CatalogItem>
+    </Item>
+  -->
   <Item identifier="devicecatalog" category="Equipment" tags="smallitem,tool" scale="0.5" impactsoundtag="impact_soft">
     <InventoryIcon texture="%ModDir%/Content/UI/InventoryIconAtlas.png" sourcerect="256,64,64,64"/>
     <Sprite texture="%ModDir%/Content/Items/SmallItems.png" sourcerect="2,2,41,57" depth="0.8"/>
@@ -138,17 +157,17 @@
           <ResourceCost item="fpgacircuit" amount="1"/>
           <ResourceCost item="iron" amount="3"/>
         </CatalogItem>
-        <CatalogItem identifier="smallplanter" cost="100" attachestofloor="true" maxpermodule="10">
+        <CatalogItem identifier="smallplanter" cost="100" attachestofloor="true" maxpermodule="10" defaultSpriteDepth="0.65">
           <RequiredResearch identifier="basicfarming" />
           <ResourceCost item="steel" amount="2"/>
           <ResourceCost item="plastic" amount="1"/>
         </CatalogItem>
-        <CatalogItem identifier="largeplanter" cost="300" attachestofloor="true" maxpermodule="10">
+        <CatalogItem identifier="largeplanter" cost="100" attachestofloor="true" maxpermodule="10" defaultSpriteDepth="0.65">
           <RequiredResearch identifier="basicfarming" />
           <ResourceCost item="steel" amount="3"/>
           <ResourceCost item="plastic" amount="2"/>
         </CatalogItem>
-        <CatalogItem identifier="hydroponicplanter" cost="500" attachestofloor="true" maxpermodule="10">
+        <CatalogItem identifier="hydroponicplanter" cost="100" attachestofloor="true" maxpermodule="10" defaultSpriteDepth="0.65">
           <RequiredResearch identifier="aquafarming" />
           <ResourceCost item="steel" amount="4"/>
           <ResourceCost item="plastic" amount="3"/>
@@ -159,7 +178,7 @@
           <ResourceCost item="steel" amount="5"/>
           <ResourceCost item="plastic" amount="4"/>
         </CatalogItem>
-        <CatalogItem identifier="growlight" cost="200" maxpermodule="10">
+        <CatalogItem identifier="growlight" cost="100" maxpermodule="10">
           <RequiredResearch identifier="biofuel" />
           <ResourceCost item="fpgacircuit" amount="1" />
           <ResourceCost item="phosphorus" amount="4" />

@@ -4,8 +4,8 @@
     <PreferredContainer primary="constructionmaterialshelf" />
     <PreferredContainer secondary="cargocontainer" />
     <Price baseprice="1000" canbespecial="false" sold="false">
-      <Price storeidentifier="merchantengineering" sold="true" minavailable="1" maxavailable="2" minleveldifficulty="35"/>
-      <Price storeidentifier="merchantcity" sold="true" maxavailable="2" minleveldifficulty="35" />
+      <Price storeidentifier="merchantengineering" sold="true" minavailable="1" maxavailable="2" minleveldifficulty="15"/>
+      <Price storeidentifier="merchantcity" sold="true" minavailable="1" maxavailable="2" minleveldifficulty="15" />
       <Price storeidentifier="merchantuusiturcu" sold="true" minavailable="3" maxavailable="3" lifetimeavailable="3" />
       <Price storeidentifier="merchantnewiapetus" sold="true" minavailable="1" maxavailable="2" lifetimeavailable="4" />
     </Price>
@@ -26,8 +26,8 @@
     <PreferredContainer primary="constructionmaterialshelf" />
     <PreferredContainer secondary="cargocontainer" />
     <Price baseprice="1500" canbespecial="false" sold="false" minleveldifficulty="15">
-      <Price storeidentifier="merchantengineering" sold="true" maxavailable="2" minleveldifficulty="35"/>
-      <Price storeidentifier="merchantcity" sold="true" maxavailable="2" minleveldifficulty="35" />
+      <Price storeidentifier="merchantengineering" sold="true" maxavailable="1" minleveldifficulty="15"/>
+      <Price storeidentifier="merchantcity" sold="true" minavailable="1" maxavailable="2" minleveldifficulty="15" />
       <Price storeidentifier="merchantnewiapetus" sold="true" minavailable="1" maxavailable="1" lifetimeavailable="2" />
     </Price>
     <Fabricate suitablefabricators="fabricator" requiredtime="60" requiresrecipe="true">

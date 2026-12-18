@@ -13,7 +13,7 @@
                           SkillIncreasePerWorldStep="100.0"
                           IndicatorColor="154,213,163,255">
       <ResourceGenerator>
-        <ProducedResource identifier="creaturefood" amount="6">
+        <ProducedResource identifier="creaturefood" amount="6" MaxItemCount="64">
           <ItemResourceItem item="compactedmeatchunk" />
         </ProducedResource>
       </ResourceGenerator>
@@ -200,9 +200,7 @@
             <ProducedItem item="elastin" Amount="3" />
           </ConvertItem>
           <!-- Base generation (ensures at least a base amount of medicines are generated)-->
-          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="0.5" AmountAtMaxSkill="3" displaynametag="tags.medical">
-            <ItemResourceItem item="opium" />
-            <ItemResourceItem item="antibleeding1" />
+          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="0.5" AmountAtMaxSkill="3" displaynametag="tags.medical" MaxItemCount="12">
             <ItemResourceItem item="antibloodloss1" />
           </ProducedResource>
         </ResourceGenerator>
@@ -220,7 +218,8 @@
                             IndicatorColor="0.5,0.86,0.9" 
                             ResourceUIIdentifier="producedgoods"
                             SkillIdentifier="mechanical"
-                            SkillIncreasePerWorldStep="100.0">
+                            SkillIncreasePerWorldStep="100.0"
+                            MachinesMaintained="20">
         <!-- Note: we don't define any assigned orders above, like
             OrdersToAssign="repairmechanical;fixleaks;refuelitems" 
             That would just force the bot to keep doing the last one, as if they'd been manually assigned that as the 1st prio order.
@@ -231,20 +230,17 @@
             <ConsumedItem item="yeastshroom"/>
             <ProducedItem item="ethanol" amount="3"/>
           </ConvertItem>
-          <!-- if there's less than 3 welding fuel tanks available, convert ethanol to tanks (= mechanic's fabricate new tanks) -->
           <ConvertItem resource="ethanol" OutputResource="goods_essentials">
             <ConsumedItem item="ethanol"/>
-            <ProducedItem item="weldingfueltank"/>            
+            <ProducedItem item="weldingfueltank"/>
           </ConvertItem>
-          <ProducedResource identifier="goods_essentials" AmountAtMinSkill="1" AmountAtMaxSkill="4" >
+          <ProducedResource identifier="goods_essentials" AmountAtMinSkill="1" AmountAtMaxSkill="4" MaxItemCount="16">
             <ItemResourceItem item="oxygentank" />
-            <Requirement item="oxygentank" condition="lt 12"/>
           </ProducedResource>
-          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="0.1" AmountAtMaxSkill="0.4">
+          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="0.1" AmountAtMaxSkill="0.4" MaxItemCount="8">
             <ItemResourceItem item="weldingtool" />
-            <Requirement item="weldingtool" condition="lt 8"/>
           </ProducedResource>
-          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="0.1" AmountAtMaxSkill="0.4">
+          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="0.1" AmountAtMaxSkill="0.4" MaxItemCount="8">
             <ItemResourceItem item="divingmask" />
           </ProducedResource>
         </ResourceGenerator>
@@ -278,11 +274,10 @@
             <ConsumedItem item="fulgurium" Amount="1" />
             <ProducedItem item="fulguriumfuelrod" Amount="2" />
           </ConvertItem>
-          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="0.1" AmountAtMaxSkill="0.4">
+          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="0.1" AmountAtMaxSkill="0.4" MaxItemCount="8">
             <ItemResourceItem item="batterycell" />
-            <Requirement item="batterycell" condition="lt 8"/>
           </ProducedResource>
-          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="1" AmountAtMaxSkill="4" DisplayNameTag="entityname.wire">
+          <ProducedResource identifier="workstation_goods" AmountAtMinSkill="1" AmountAtMaxSkill="4" DisplayNameTag="entityname.wire" MaxItemCount="20">
             <ItemResourceItem item="electricalwire" />
           </ProducedResource>
         </ResourceGenerator>

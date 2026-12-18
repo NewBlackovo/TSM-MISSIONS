@@ -5,7 +5,7 @@
   <bloodemitter Particle="blood" ParticleAmount="10" />
   <bloodemitter Particle="waterblood" ParticleAmount="1" />
   <gibemitter Particle="gib" AngleMax="360" VelocityMin="200" VelocityMax="700" ParticleAmount="20" />
-  <health Vitality="25" BleedingReduction="0.2" HealthRegenerationWhenEating="10" PoisonVulnerability="0.2">
+  <health Vitality="12" BleedingReduction="0.2" HealthRegenerationWhenEating="10" PoisonVulnerability="0.2">
     <Limb name="Torso" />
   </health>
   <Inventory AccessibleWhenAlive="True" />
@@ -19,7 +19,7 @@
     <target Tag="weaker" State="Attack" Priority="80" />
     <!-- Flee from humans when lower number, attack when in a group (other scurrywags within GroupRadius distance) -->
     <target Tag="human" State="Avoid" Priority="80" ReactDistance="2000" MaxGroupSize="2" GroupRadius="1000" />
-    <target Tag="human" State="Attack" Priority="80" MinGroupSize="3" GroupRadius="1000" />
+    <target Tag="human" State="PassiveAggressive" Priority="80" MinGroupSize="3" GroupRadius="1000" />
     <target Tag="nasonov" State="Attack" Priority="70" />
     <target Tag="leucocyte" State="Avoid" Priority="50" ReactDistance="1000" />
     <target Tag="engine" State="Avoid" Priority="50" ReactDistance="400" IgnoreInside="True" />

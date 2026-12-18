@@ -315,7 +315,7 @@
         </ProducedResource>
       </CreatureGenerator>
 
-      <CreatureGenerator speciesname="mudraptor" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.25" MinWorldStepsToReproduce="6" MinCreaturesToReproduce="2">
+      <CreatureGenerator speciesname="mudraptor" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.1" MinWorldStepsToReproduce="9" MinCreaturesToReproduce="2">
         <ProducedResource identifier="creatureproducts" amount="1">
           <ItemResourceItem item="smallmudraptoregg" />
         </ProducedResource>
@@ -336,7 +336,7 @@
         </ProducedResource>
       </CreatureGenerator>
 
-      <CreatureGenerator speciesname="crawler" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.4" MinWorldStepsToReproduce="3" MinCreaturesToReproduce="2">
+      <CreatureGenerator speciesname="crawler" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.2" MinWorldStepsToReproduce="6" MinCreaturesToReproduce="2">
         <ProducedResource identifier="creatureproducts" amount="2">
           <ItemResourceItem item="alienblood" />
         </ProducedResource>
@@ -350,7 +350,7 @@
         </ProducedResource>
       </CreatureGenerator>
 
-      <CreatureGenerator speciesname="peanut" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.3" MinWorldStepsToReproduce="5" MinCreaturesToReproduce="2">
+      <CreatureGenerator speciesname="peanut" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.05" MinWorldStepsToReproduce="10" MinCreaturesToReproduce="2">
         <ProducedResource identifier="creatureproducts" amount="1">
           <ItemResourceItem item="mucusball" />
         </ProducedResource>
@@ -360,7 +360,7 @@
         </ProducedResource>
       </CreatureGenerator>
 
-      <CreatureGenerator speciesname="psilotoad" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.4" MinWorldStepsToReproduce="4" MinCreaturesToReproduce="1">
+      <CreatureGenerator speciesname="psilotoad" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.1" MinWorldStepsToReproduce="10" MinCreaturesToReproduce="1">
         <ProducedResource identifier="creatureproducts" amount="1">
           <ItemResourceItem item="hallucinogenicbufotoxin" />
         </ProducedResource>
@@ -370,7 +370,7 @@
         </ProducedResource>
       </CreatureGenerator>
 
-      <CreatureGenerator speciesname="balloon" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.3" MinWorldStepsToReproduce="5" MinCreaturesToReproduce="2">
+      <CreatureGenerator speciesname="balloon" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.12" MinWorldStepsToReproduce="10" MinCreaturesToReproduce="2">
         <ProducedResource identifier="goods_mining" amount="2">
           <ItemResourceItem item="dementonite" />
         </ProducedResource>
@@ -380,7 +380,7 @@
         </ProducedResource>
       </CreatureGenerator>
 
-      <CreatureGenerator speciesname="orangeboy" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.3" MinWorldStepsToReproduce="5" MinCreaturesToReproduce="2">
+      <CreatureGenerator speciesname="orangeboy" requiredresource="creaturefood" requiredamount="1" ReproductionChance="0.14" MinWorldStepsToReproduce="10" MinCreaturesToReproduce="2">
         <ProducedResource identifier="creatureproducts" amount="1">
           <ItemResourceItem item="chitin" />
         </ProducedResource>

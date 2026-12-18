@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Resources>
-  <VariableResource identifier="happiness" amounttexts="0:happinessamount.verylow,20:happinessamount.low,40:happinessamount.average,60:happinessamount.high,80:happinessamount.veryhigh" hidden="true"
+  <VariableResource identifier="happiness" amounttexts="0:happinessamount.verylow,20:happinessamount.low,40:happinessamount.average,60:happinessamount.high,80:happinessamount.veryhigh"
                     DecreaseOnNPCDeath="3" DecreaseDurationOnNPCDeath="5" MinAmount="0" MaxAmount="100" 
                     ShowInResourcesUI="true" MenuOrder="1"
                     ConsistsOfSubResources="false">

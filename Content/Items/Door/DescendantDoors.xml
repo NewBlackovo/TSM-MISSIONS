@@ -13,10 +13,6 @@
       <sound />
       <sound />
     </Door>
-    <LightComponent>
-      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
-      <Upgrade />
-    </LightComponent>
   </Item>
   <Item name="" identifier="descendantwindoweddoor" variantof="windoweddoor">
     <Sprite texture="%ModDir%/Content/Items/Door/doorshatches_thedescendants.png" name="Door frame (Descendant)" sourcerect="0,1,72,416" />
@@ -49,11 +45,17 @@
     </Door>
     <trigger x="-50" />
     <LightComponent lightoffset="-52,13" lightcolor="200,200,200,0">
+      <!-- upgrade elements override the base prefab's ones by index: 1st = EMP immunity, 2nd = red lights -->
+      <!-- version bumped: the empty element below used to remove this one instead, so existing doors got saved as EMP-vulnerable -->
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
       <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
     </LightComponent>
     <LightComponent lightoffset="52,13" lightcolor="200,200,200,0">
+      <!-- upgrade elements override the base prefab's ones by index: 1st = EMP immunity, 2nd = red lights -->
+      <!-- version bumped: the empty element below used to remove this one instead, so existing doors got saved as EMP-vulnerable -->
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
       <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
@@ -76,12 +78,14 @@
     </Door>
     <trigger x="-50" />
     <LightComponent lightoffset="-48,13" lightcolor="200,200,200,0">
-      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
+      <!-- clear the 2nd upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
     </LightComponent>
     <LightComponent lightoffset="48,13" lightcolor="200,200,200,0">
-      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
+      <!-- clear the 2nd upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
     </LightComponent>
@@ -117,12 +121,14 @@
     </Door>
     <trigger width="200" />
     <LightComponent lightoffset="-63,14" lightcolor="200,200,200,0">
-      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
+      <!-- clear the 2nd upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
     </LightComponent>
     <LightComponent lightoffset="59,14" lightcolor="200,200,200,0">
-      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
+      <!-- clear the 2nd upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
     </LightComponent>
@@ -158,12 +164,14 @@
     </Door>
     <trigger x="175" y="61" width="70" height="210" />
     <LightComponent lightoffset="89,71" lightcolor="200,200,200,0">
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
       <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
     </LightComponent>
     <LightComponent lightoffset="89,-72" lightcolor="200,200,200,0">
-      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
+      <!-- clear the 2nd upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
     </LightComponent>
@@ -200,12 +208,14 @@
     </Door>
     <trigger x="175" y="51" width="70" height="240" />
     <LightComponent lightoffset="88,88" lightcolor="200,200,200,0">
-      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
+      <!-- clear the 2nd upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
     </LightComponent>
     <LightComponent lightoffset="88,-86" lightcolor="200,200,200,0">
-      <!-- clear the upgrade element, we don't want to upgrade to red lights here -->
+      <Upgrade gameversion="1.15.39.0" VulnerableToEMP="false" />
+      <!-- clear the 2nd upgrade element, we don't want to upgrade to red lights here -->
       <Upgrade />
       <sprite texture="%ModDir%/Content/Items/DLC_buttons.png" sourcerect="28,1,34,51" origin="0.5,0.5" alpha="0.9" />
     </LightComponent>

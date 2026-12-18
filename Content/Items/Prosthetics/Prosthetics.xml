@@ -88,6 +88,11 @@
         <Reputation faction="descendants" min="20"/>
       </Price>
     </Price>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="3" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="fpgacircuit" />
+    </Fabricate>
     <Deconstruct time="15">
       <Item identifier="titaniumaluminiumalloy" amount="2" />
       <Item identifier="steel" amount="2"/>
@@ -127,6 +132,11 @@
         <Reputation faction="descendants" min="20"/>
       </Price>
     </Price>
+    <Fabricate suitablefabricators="descendantfabricator" requiredtime="20" requiresrecipe="true">
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="3" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="fpgacircuit" />
+    </Fabricate>
     <Deconstruct time="15">
       <Item identifier="titaniumaluminiumalloy" amount="2" />
       <Item identifier="steel" amount="2"/>
@@ -711,7 +721,7 @@
     <MeleeWeapon slots="RightHand,LeftHand" aimpos="40,20" handle1="-20,-5"
                  EquipRotationDegrees="-90" EquipRotationDuration="0.05"
                  reload="1.2" range="90" aimangle="45" holdangle="0" msg="ItemMsgPickUpSelect"
-                 CombatPriority="40" preferredcontaineditems="phosphorus">
+                 CombatPriority="40" preferredcontaineditems="phosphorus" usablewhenempty="true">
       <Attack targetimpulse="20" itemdamage="20" structuredamage="20" severlimbsprobability="0.1" structuresoundtype="StructureBlunt" penetration="0.5">
         <Affliction identifier="blunttrauma" strength="30" />
         <Affliction identifier="stun" strength="1.0" />
@@ -1067,7 +1077,7 @@
   <Item identifier="prosthetic_propulsionarm" category="Weapon,Medical" tags="smallitem,prosthetic,multimodeprosthetic,weapon" scale="0.55" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="medcab" secondary="medcontainer,engcab,outpostcrewcabinet" />
     <InventoryIcon texture="%ModDir%/Content/UI/InventoryIconAtlas.png" sheetelementsize="64,64" sheetindex="1,3"/>
-    <Sprite texture="%ModDir%/Content/Items/Prosthetics/Prosthetics.png" sourcerect="121,1,22,72" depth="0.6"/>
+    <Sprite texture="%ModDir%/Content/Items/Prosthetics/Prosthetics.png" sourcerect="245,0,43,80" depth="0.6"/>
     <Body radius="8" height="60" density="15"/>
     <Price baseprice="1200" sold="false" />
     <Fabricate suitablefabricators="fabricator" requiredtime="20" requiresrecipe="true">
@@ -1098,7 +1108,7 @@
     </SwappableProsthetic>
   </Item>
   <Item name="" identifier="prosthetic_propulsionarm_propulsionitem" hideinmenus="true" category="Weapon" Tags="weapon,cuttingequipment" scale="0.1" impactsoundtag="impact_metal_light">
-    <InventoryIcon texture="%ModDir%/Content/UI/InventoryIconAtlas.png" sheetelementsize="64,64" sheetindex="1,3"/>
+    <InventoryIcon texture="%ModDir%/Content/UI/InventoryIconAtlas.png" sheetelementsize="64,64" sheetindex="2,3"/>
     <Sprite texture="%ModDir%/Content/Items/Prosthetics/Prosthetics.png" depth="0.55" sourcerect="290,0,46,96" origin="0.5,0.4" scale="0.5" />
     <Body radius="1" width="1" />
     <Holdable slots="RightHand,LeftHand" aimpos="120,0" handle1="0,11" handle2="2,11" holdangle="0" usehandrotationforholdangle="true" />

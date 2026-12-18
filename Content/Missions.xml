@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="utf-8" ?>
 <Missions>
 
   <GotoMission
@@ -124,7 +124,6 @@
     ShowEndMessage="true"
     PickedUpMessage="pickedup.salvagedescendantlog_lostnetwork"
     RemoveItem="false"
-    TimeLimitWorldSteps="1"
     AllowMultipleInSameLevel="false">
     <Portrait texture="Content/Map/LocationPortraits/Wreck1.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
     <Portrait texture="Content/Map/LocationPortraits/Wreck2.png" sourcerect="0,0,2160,1080" premultiplyalpha="false"/>
@@ -348,6 +347,7 @@
     SubmarineSpecificIdCards="true"
     type="Encounter"
     team="FriendlyNPC"
+    IgnoreFactionHostility="false"
     tags="coalitionsub"
     faction="coalition"
     successmessage="missionsuccess.falseflag.eliminatecoalitioncrew"
@@ -1250,8 +1250,15 @@
     <ActionsOnSuccess>
       <Clear />
       <DiscoverLocationAction TargetLocation="EndLocation" MarkAsVisited="true"/>
-      <!-- samples and findings brought back from the expedition -->
-      <ModifyResourceAction Resource="goods_research" Operation="Add" Value="10" TargetLocation="StartLocation" LogTextTag="economylog.mission.expedition_research"/>
+      <!-- samples and findings brought back from the expedition, only if the level difficulty is high enough, otherwise return some ores -->
+      <CheckDifficultyAction TargetLocation="MissionEndLocation" MinDifficulty="35">
+        <Success>
+          <ModifyResourceAction Resource="goods_research" Operation="Add" Value="5" TargetLocation="StartLocation" LogTextTag="economylog.mission.expedition_research"/>
+        </Success>
+        <Failure>
+          <ModifyResourceAction Resource="goods_mining" Operation="Add" Value="5" TargetLocation="StartLocation" LogTextTag="economylog.mission.expedition_research"/>
+        </Failure>
+      </CheckDifficultyAction>
       <!-- notify the player -->
       <EventLogAction EventIdentifier="outpostmanagerconversation" id="expeditionarrived_[location2]" text="eventlog.expeditionarrived" Persistent="false" SendMessage="true"/>
     </ActionsOnSuccess>
@@ -1614,23 +1621,32 @@
     </CharacterTypes>
     <ActionsOnFailure>
       <Clear />
-      <CheckResourceAction resource="security" condition="gte 50" probabilitybased="true" TargetLocation="EndLocation">
+      <!-- Call off the assault if the destination is a player outpost: the players may have claimed it while the assault was pending (claimed when abandoned or conquered, or acquired through an event),
+        or the mission may have been unlocked with console commands. Also call it off if the story turned the destination into Tormsdale (or its saved version) while the assault was pending:
+        these have no resources, so the defense check would always fail, and the takeover would clear the story mission.
+        The crew and military supplies sent on the assault return to the origin (the wealth spent on it is not refunded). -->
+      <CheckLocationAction TargetLocation="MissionEndLocation" RequiredLocationType="PlayerOutpost;tormsdale;tormsdale_saved">
         <Success>
-          <!-- Defense successful, only lose some military supplies -->
-          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="30" TargetLocation="EndLocation" LogTextTag="economylog.mission.assault_militarygoods"/>
+          <ModifyResourceAction Resource="goods_military" Operation="Add" Value="30" TargetLocation="StartLocation" LogTextTag="economylog.mission.crewreturn_raid"/>
+          <ModifyResourceAction Resource="basepopulation" Operation="Add" Value="3" TargetLocation="StartLocation" LogTextTag="economylog.mission.crewreturn_raid"/>
         </Success>
         <Failure>
-          <!-- don't allow taking over descendant outposts-->
-          <CheckLocationAction TargetLocation="MissionEndLocation" RequiredFaction="descendants">
+          <CheckResourceAction resource="security" condition="gte 50" probabilitybased="true" TargetLocation="EndLocation">
+            <Success>
+              <!-- Defense successful, only lose some military supplies -->
+              <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="30" TargetLocation="EndLocation" LogTextTag="economylog.mission.assault_militarygoods"/>
+            </Success>
             <Failure>
-              <ModifyLocationAction Faction="coalition" TargetLocation="MissionEndLocation" ClearMissions="true"/>
-              <!-- These should not trigger on player outposts, but lets make sure the outpost is not player-owned in case e.g. the mission is unlocked with console commands.
-                Otherwise we might end up with a weird outpost that's both owned by a faction and player-owned-->
-              <SetOutpostOwnershipAction IsPlayerOwned="false" TargetLocation="MissionEndLocation" force="true"/>     
+              <!-- don't allow taking over descendant outposts-->
+              <CheckLocationAction TargetLocation="MissionEndLocation" RequiredFaction="descendants">
+                <Failure>
+                  <ModifyLocationAction Faction="coalition" TargetLocation="MissionEndLocation" ClearMissions="true"/>
+                </Failure>
+              </CheckLocationAction>
             </Failure>
-          </CheckLocationAction>
+          </CheckResourceAction>
         </Failure>
-      </CheckResourceAction>
+      </CheckLocationAction>
     </ActionsOnFailure>
   </SubmarineEncounterMission>
 
@@ -1685,23 +1701,32 @@
     </CharacterTypes>
     <ActionsOnFailure>
       <Clear />
-      <CheckResourceAction resource="security" condition="gte 50" probabilitybased="true" TargetLocation="EndLocation">
+      <!-- Call off the assault if the destination is a player outpost: the players may have claimed it while the assault was pending (claimed when abandoned or conquered, or acquired through an event),
+        or the mission may have been unlocked with console commands. Also call it off if the story turned the destination into Tormsdale (or its saved version) while the assault was pending:
+        these have no resources, so the defense check would always fail, and the takeover would clear the story mission.
+        The crew and military supplies sent on the assault return to the origin (the wealth spent on it is not refunded). -->
+      <CheckLocationAction TargetLocation="MissionEndLocation" RequiredLocationType="PlayerOutpost;tormsdale;tormsdale_saved">
         <Success>
-          <!-- Defense successful, only lose some military supplies -->
-          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="30" TargetLocation="EndLocation" LogTextTag="economylog.mission.assault_militarygoods"/>
+          <ModifyResourceAction Resource="goods_military" Operation="Add" Value="30" TargetLocation="StartLocation" LogTextTag="economylog.mission.crewreturn_raid"/>
+          <ModifyResourceAction Resource="basepopulation" Operation="Add" Value="3" TargetLocation="StartLocation" LogTextTag="economylog.mission.crewreturn_raid"/>
         </Success>
         <Failure>
-          <!-- don't allow taking over descendant outposts-->
-          <CheckLocationAction TargetLocation="MissionEndLocation" RequiredFaction="descendants">
+          <CheckResourceAction resource="security" condition="gte 50" probabilitybased="true" TargetLocation="EndLocation">
+            <Success>
+              <!-- Defense successful, only lose some military supplies -->
+              <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="30" TargetLocation="EndLocation" LogTextTag="economylog.mission.assault_militarygoods"/>
+            </Success>
             <Failure>
-              <ModifyLocationAction Faction="separatists" TargetLocation="MissionEndLocation" ClearMissions="true"/>
-              <!-- These should not trigger on player outposts, but lets make sure the outpost is not player-owned in case e.g. the mission is unlocked with console commands.
-                Otherwise we might end up with a weird outpost that's both owned by a faction and player-owned-->
-              <SetOutpostOwnershipAction IsPlayerOwned="false" TargetLocation="MissionEndLocation" force="true"/>
+              <!-- don't allow taking over descendant outposts-->
+              <CheckLocationAction TargetLocation="MissionEndLocation" RequiredFaction="descendants">
+                <Failure>
+                  <ModifyLocationAction Faction="separatists" TargetLocation="MissionEndLocation" ClearMissions="true"/>
+                </Failure>
+              </CheckLocationAction>
             </Failure>
-          </CheckLocationAction>
+          </CheckResourceAction>
         </Failure>
-      </CheckResourceAction>
+      </CheckLocationAction>
     </ActionsOnFailure>
   </SubmarineEncounterMission>
 
@@ -1916,6 +1941,7 @@
     ForceAllowStealing="true"
     ForceDestructibleOutposts="true"
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Separatists"
     ForceOutpostTeamInMissionMode="Team1"
     ForceOutpostGenerationParametersInMissionMode="outpostdefense_mp"
@@ -2064,7 +2090,9 @@
     <ClearAll>
       <Reputation />
     </ClearAll>
+    <!-- override the base mission's subs, which are tagged as coalition -->
     <SubmarineTypes>
+      <Clear />
       <Submarine path="Content/Map/EnemySubmarines/Dugong_NPC.sub" preferreddifficulty="10"/>
       <Submarine path="Content/Map/EnemySubmarines/Orca_NPC.sub" preferreddifficulty="30"/>
       <Submarine path="Content/Map/EnemySubmarines/Humpback_NPC.sub" preferreddifficulty="50"/>
@@ -2125,6 +2153,13 @@
     DisallowMissionsOfSameType="true"
     DisallowSubSpawnWithMissionsOfSameType="true">
     <Reputation />
+    <!-- override the base mission's subs, which are tagged as coalition -->
+    <SubmarineTypes>
+      <Clear />
+      <Submarine path="Content/Map/EnemySubmarines/Dugong_NPC.sub" preferreddifficulty="10"/>
+      <Submarine path="Content/Map/EnemySubmarines/Orca_NPC.sub" preferreddifficulty="30"/>
+      <Submarine path="Content/Map/EnemySubmarines/Humpback_NPC.sub" preferreddifficulty="50"/>
+    </SubmarineTypes>
     <Characters>
       <Clear />
       <Character typeidentifier="piratecaptain" minamount="1" maxamount="1"/>
@@ -2174,6 +2209,13 @@
     successmessage="missionsuccess.loansharksattack_travel"
     failuremessage="missionfailure.loansharksattackplayeroutpost">
     <Reputation />
+    <!-- override the base mission's subs, which are tagged as coalition -->
+    <SubmarineTypes>
+      <Clear />
+      <Submarine path="Content/Map/EnemySubmarines/Dugong_NPC.sub" preferreddifficulty="10"/>
+      <Submarine path="Content/Map/EnemySubmarines/Orca_NPC.sub" preferreddifficulty="30"/>
+      <Submarine path="Content/Map/EnemySubmarines/Humpback_NPC.sub" preferreddifficulty="50"/>
+    </SubmarineTypes>
     <Characters>
       <Clear />
       <Character typeidentifier="piratecaptain" minamount="1" maxamount="1"/>
@@ -2455,6 +2497,7 @@
     ForceAllowStealing="true"
     ForceDestructibleOutposts="true"
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Separatists"
     ForceOutpostTeamInMissionMode="Team1"
     DifficultyBasedOnFurthestExploredLevel="true"
@@ -2643,6 +2686,7 @@
     ForceDestructibleOutposts="true"   
     ForceAllowStealing="true" 
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Coalition"
     ForceOutpostGenerationParametersInMissionMode="outpostdefense_mp"
     GiveIdCardTagsToEveryoneInMissionMode="id_security"
@@ -2664,8 +2708,21 @@
       <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
     </ActionsOnSuccess>
     <ActionsOnFailure CampaignOnly="true">
-      <!-- lose 1 dweller if you don't complete the mission (e.g. leave without killing the monsters) -->
-      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="1" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+      <CheckResourceAction resource="security" condition="gte 30" probabilitybased="true" TargetLocation="EndLocation">
+        <Success>
+          <!-- Player left during the defense, but the defense was succesful anyways (lose some military supplies) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="8" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+        </Success>
+        <Failure>
+          <!-- Player left during the defense, and the dwellers couldn't defend themselves (lose more supplies and chance of losing population) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="12" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+          <RNGAction chance="0.5">
+            <Success>
+              <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="1" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+            </Success>
+          </RNGAction>
+        </Failure>
+      </CheckResourceAction>
     </ActionsOnFailure>
     <OverrideMusic state="0" type="pvp" />
   </MonsterMission>
@@ -2684,12 +2741,16 @@
     sonarlabel="character.crawler"
     maxsonarmarkerdistance="10000"
     sideobjective="true"
+    MinDistFromSubs="1000"
+    SeparateSpawnPositionForEachMonster="true"
     FailureCondition="OutpostDestroyed"
+    FailIfMonstersNotKilled="true"
     AllowOutpostSelectionFromTag="PvPOutpost"
     AllowOutpostSelectionProcedurallyGenerated="true"
     ForceDestructibleOutposts="true"   
     ForceAllowStealing="true" 
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Coalition"
     ForceOutpostGenerationParametersInMissionMode="outpostdefense_mp"
     GiveIdCardTagsToEveryoneInMissionMode="id_security"
@@ -2706,12 +2767,27 @@
     <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
     <message header="missionheader0.killmudraptors1" text="missionsuccess.outpostdefensecrawlers1"/>
     <ActionsOnSuccess CampaignOnly="true">
-      <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
+      <ModifyResourceAction Resource="happiness" Operation="Add" Value="4" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
     </ActionsOnSuccess>
     <ActionsOnFailure CampaignOnly="true">
-      <ModifyResourceAction Resource="happiness" Operation="Subtract" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostsubattack_resourcelost"/>
-      <!-- lose 1 dweller if you don't complete the mission (e.g. leave without killing the monsters) -->
-      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="1" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+      <CheckResourceAction resource="security" condition="gte 45" probabilitybased="true" TargetLocation="EndLocation">
+        <Success>
+          <!-- Player left during the defense, but the defense was succesful anyways (lose some military supplies) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="10" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+        </Success>
+        <Failure>
+          <!-- Player left during the defense, and the dwellers couldn't defend themselves (lose more supplies and chance of losing 1 or 2 population) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="14" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+          <RNGAction chance="0.5">
+            <Success>
+              <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="1" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+            </Success>
+            <Failure>
+              <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="2" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+            </Failure>
+          </RNGAction>
+        </Failure>
+      </CheckResourceAction>
     </ActionsOnFailure>
     <OverrideMusic state="0" type="pvp" />
   </MonsterMission>
@@ -2739,6 +2815,7 @@
     ForceDestructibleOutposts="true"
     ForceAllowStealing="true"
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Coalition"
     ForceOutpostGenerationParametersInMissionMode="outpostdefense_mp"
     GiveIdCardTagsToEveryoneInMissionMode="id_security"
@@ -2760,9 +2837,24 @@
       <ModifyResourceAction Resource="happiness" Operation="Add" Value="4" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
     </ActionsOnSuccess>
     <ActionsOnFailure CampaignOnly="true">
-      <!-- lose dwellers if you don't complete the mission (e.g. leave without killing the monsters) -->
-      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="4" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
-      <ModifyResourceAction Resource="happiness" Operation="Subtract" Value="4" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostsubattack_resourcelost"/>
+      <CheckResourceAction resource="security" condition="gte 45" probabilitybased="true" TargetLocation="EndLocation">
+        <Success>
+          <!-- Player left during the defense, but the defense was succesful anyways (lose some military supplies) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="10" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+        </Success>
+        <Failure>
+          <!-- Player left during the defense, and the dwellers couldn't defend themselves (lose more supplies and chance of losing 1 or 2 population) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="14" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+          <RNGAction chance="0.5">
+            <Success>
+              <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="1" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+            </Success>
+            <Failure>
+              <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="2" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+            </Failure>
+          </RNGAction>
+        </Failure>
+      </CheckResourceAction>
     </ActionsOnFailure>
     <OverrideMusic state="0" type="pvp" />
   </MonsterMission>
@@ -2781,12 +2873,16 @@
     sonarlabel="character.mudraptor"
     maxsonarmarkerdistance="10000"
     sideobjective="true"
+    MinDistFromSubs="1000"
+    SeparateSpawnPositionForEachMonster="true"
     FailureCondition="OutpostDestroyed"
+    FailIfMonstersNotKilled="true"
     AllowOutpostSelectionFromTag="PvPOutpost"
     AllowOutpostSelectionProcedurallyGenerated="true"
     ForceDestructibleOutposts="true"
     ForceAllowStealing="true"
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Coalition"
     ForceOutpostGenerationParametersInMissionMode="outpostdefense_mp"
     GiveIdCardTagsToEveryoneInMissionMode="id_security"
@@ -2812,9 +2908,17 @@
       <ModifyResourceAction Resource="happiness" Operation="Add" Value="6" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
     </ActionsOnSuccess>
     <ActionsOnFailure CampaignOnly="true">
-      <ModifyResourceAction Resource="happiness" Operation="Subtract" Value="6" Duration="3" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostsubattack_resourcelost"/>
-      <!-- lose 2 dwellers if you don't complete the mission (e.g. leave without killing the monsters) -->
-      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="6" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+      <CheckResourceAction resource="security" condition="gte 60" probabilitybased="true" TargetLocation="EndLocation">
+        <Success>
+          <!-- Player left during the defense, but the defense was succesful anyways (lose some military supplies) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="15" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+        </Success>
+        <Failure>
+          <!-- Player left during the defense, and the dwellers couldn't defend themselves (lose more supplies and lose 2 population) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="20" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+          <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="2" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+        </Failure>
+      </CheckResourceAction>
     </ActionsOnFailure>
     <OverrideMusic state="0" type="pvp" />
   </MonsterMission>
@@ -2833,12 +2937,16 @@
     sonarlabel="character.husk"
     maxsonarmarkerdistance="10000"
     sideobjective="true"
+    MinDistFromSubs="1000"
+    SeparateSpawnPositionForEachMonster="true"
     FailureCondition="OutpostDestroyed"
+    FailIfMonstersNotKilled="true"
     AllowOutpostSelectionFromTag="PvPOutpost"
     AllowOutpostSelectionProcedurallyGenerated="true"
     ForceDestructibleOutposts="true"
     ForceAllowStealing="true"
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Coalition"
     ForceOutpostGenerationParametersInMissionMode="outpostdefense_mp"
     GiveIdCardTagsToEveryoneInMissionMode="id_security"
@@ -2857,16 +2965,31 @@
     <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
     <message header="missionheader0.killmudraptors1" text="missionsuccess.outpostdefensehusks1"/>
     <ActionsOnSuccess CampaignOnly="true">
-      <ModifyResourceAction Resource="happiness" Operation="Add" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
+      <ModifyResourceAction Resource="happiness" Operation="Add" Value="4" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
     </ActionsOnSuccess>
     <ActionsOnFailure CampaignOnly="true">
-      <ModifyResourceAction Resource="happiness" Operation="Subtract" Value="2" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostsubattack_resourcelost"/>
-      <!-- lose dwellers if you don't complete the mission (e.g. leave without killing the monsters) -->
-      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="2" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+      <CheckResourceAction resource="security" condition="gte 45" probabilitybased="true" TargetLocation="EndLocation">
+        <Success>
+          <!-- Player left during the defense, but the defense was succesful anyways (lose some military supplies) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="10" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+        </Success>
+        <Failure>
+          <!-- Player left during the defense, and the dwellers couldn't defend themselves (lose more supplies and chance of losing 1 or 2 population) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="14" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+          <RNGAction chance="0.5">
+            <Success>
+              <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="1" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+            </Success>
+            <Failure>
+              <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="2" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+            </Failure>
+          </RNGAction>
+        </Failure>
+      </CheckResourceAction>
     </ActionsOnFailure>
     <OverrideMusic state="0" type="pvp" />
   </MonsterMission>
-  
+
   <MonsterMission
     Type="OutpostDefenseMonsters"
     identifier="outpostdefensehusks2"
@@ -2881,12 +3004,16 @@
     sonarlabel="character.husk"
     maxsonarmarkerdistance="10000"
     sideobjective="true"
+    MinDistFromSubs="1000"
+    SeparateSpawnPositionForEachMonster="true"
     FailureCondition="OutpostDestroyed"
+    FailIfMonstersNotKilled="true"
     AllowOutpostSelectionFromTag="PvPOutpost"
     AllowOutpostSelectionProcedurallyGenerated="true"
     ForceDestructibleOutposts="true"
     ForceAllowStealing="true"
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Coalition"
     ForceOutpostGenerationParametersInMissionMode="outpostdefense_mp"
     GiveIdCardTagsToEveryoneInMissionMode="id_security"
@@ -2905,16 +3032,24 @@
     <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
     <message header="missionheader0.killmudraptors1" text="missionsuccess.outpostdefensehusks1"/>
     <ActionsOnSuccess CampaignOnly="true">
-      <ModifyResourceAction Resource="happiness" Operation="Add" Value="4" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
+      <ModifyResourceAction Resource="happiness" Operation="Add" Value="6" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
     </ActionsOnSuccess>
     <ActionsOnFailure CampaignOnly="true">
-      <ModifyResourceAction Resource="happiness" Operation="Subtract" Value="4" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostsubattack_resourcelost"/>
-      <!-- lose dwellers if you don't complete the mission (e.g. leave without killing the monsters) -->
-      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="4" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+      <CheckResourceAction resource="security" condition="gte 60" probabilitybased="true" TargetLocation="EndLocation">
+        <Success>
+          <!-- Player left during the defense, but the defense was succesful anyways (lose some military supplies) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="15" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+        </Success>
+        <Failure>
+          <!-- Player left during the defense, and the dwellers couldn't defend themselves (lose more supplies and lose 2 population) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="20" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+          <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="2" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+        </Failure>
+      </CheckResourceAction>
     </ActionsOnFailure>
     <OverrideMusic state="0" type="pvp" />
   </MonsterMission>
-  
+
   <MonsterMission
     Type="OutpostDefenseMonsters"
     identifier="outpostdefensehusks3"
@@ -2938,6 +3073,7 @@
     ForceDestructibleOutposts="true"
     ForceAllowStealing="true"
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Coalition"
     ForceOutpostGenerationParametersInMissionMode="outpostdefense_mp"
     GiveIdCardTagsToEveryoneInMissionMode="id_security"
@@ -2960,12 +3096,20 @@
     <Icon texture="%ModDir%/Content/UI/MissionIcons.png" sourcerect="256,0,256,256" color="214,50,48"/>
     <message header="missionheader0.killmudraptors1" text="missionsuccess.outpostdefensehusks1"/>
     <ActionsOnSuccess CampaignOnly="true">
-      <ModifyResourceAction Resource="happiness" Operation="Add" Value="6" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
+      <ModifyResourceAction Resource="happiness" Operation="Add" Value="8" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcegained"/>
     </ActionsOnSuccess>
     <ActionsOnFailure CampaignOnly="true">
-      <ModifyResourceAction Resource="happiness" Operation="Subtract" Value="6" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostsubattack_resourcelost"/>
-      <!-- lose dwellers if you don't complete the mission (e.g. leave without killing the monsters) -->
-      <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="6" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+      <CheckResourceAction resource="security" condition="gte 70" probabilitybased="true" TargetLocation="EndLocation">
+        <Success>
+          <!-- Player left during the defense, but the defense was succesful anyways (lose some military supplies) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="20" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+        </Success>
+        <Failure>
+          <!-- Player left during the defense, and the dwellers couldn't defend themselves (lose more supplies and chance of losing population) -->
+          <ModifyResourceAction Resource="goods_military" Operation="Subtract" Value="30" TargetLocation="EndLocation" LogTextTag="economylog.mission.outpostmonsterattack_resourcelost"/>
+          <ModifyResourceAction Resource="basepopulation" Operation="Subtract" Value="3" TargetLocation="EndLocation" LogTextTag="economylog.populationkilledinattack"/>
+        </Failure>
+      </CheckResourceAction>
     </ActionsOnFailure>
     <OverrideMusic state="0" type="pvp" />
   </MonsterMission>
@@ -2994,6 +3138,7 @@
     ForceDestructibleOutposts="true"
     ForceAllowStealing="true"
     ForceRespawnInsideOutpost="true"
+    ForceTeam1SpawnInsideSub="true"
     ForceOutpostFactionInMissionMode="Coalition"
     ForceOutpostGenerationParametersInMissionMode="outpostdefense_mp"
     GiveIdCardTagsToEveryoneInMissionMode="id_security"
@@ -3150,7 +3295,7 @@
     <ActionsOnSuccess CampaignOnly="true">
       <ModifyResourceAction Resource="happiness" Operation="Add" Value="5" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.nest"/>
       <!-- no new nests will appear in the next 5 rounds after clearing one -->
-      <ModifyResourceAction Resource="nestmissioncooldown" Operation="Set" Value="5" TargetLocation="EndLocation"/>
+      <ModifyResourceAction Resource="nestmissioncooldown" Operation="Set" Value="10" TargetLocation="EndLocation"/>
     </ActionsOnSuccess>
   </NestMission>
 
@@ -3194,7 +3339,7 @@
     <ActionsOnSuccess CampaignOnly="true">
       <ModifyResourceAction Resource="happiness" Operation="Add" Value="5" Duration="5" TargetLocation="EndLocation" LogTextTag="economylog.mission.nest"/>
       <!-- no new nests will appear in the next 5 rounds after clearing one -->
-      <ModifyResourceAction Resource="nestmissioncooldown" Operation="Set" Value="5" TargetLocation="EndLocation"/>
+      <ModifyResourceAction Resource="nestmissioncooldown" Operation="Set" Value="10" TargetLocation="EndLocation"/>
     </ActionsOnSuccess>
   </NestMission>
 

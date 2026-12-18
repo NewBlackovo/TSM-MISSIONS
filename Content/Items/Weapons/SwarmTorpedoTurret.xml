@@ -22,7 +22,7 @@
       <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoShot4.ogg" range="10000" type="OnUse"/>
       <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoShot5.ogg" range="10000" type="OnUse"/>
       <Sound file="%ModDir%/Content/Items/Weapons/Sounds/WEAPONS_swarmTorpedoShot6.ogg" range="10000" type="OnUse"/>
-      <WeaponIndicator texture="Content/UI/WeaponUI.png" sourcerect="425,913,66,36" origin="0.24,0.472"/>
+      <WeaponIndicator texture="%ModDir%/Content/UI/DescendantsWeaponUI.png" sourcerect="88,385,64,47" origin="0.24,0.472"/>
       <RailSprite texture="%ModDir%/Content/Items/Weapons/SwarmTorpedoTurret.png" depth="0.011" sourcerect="347,0,40,166" origin="0.52,0.5"/>
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,0,256,256"/>
       <CrosshairPointer texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,0,256,256"/>
@@ -394,7 +394,7 @@
       </Attack>
       <StatusEffect type="OnUse" target="This" setvalue="true" acceleration="1"/>
       <!-- Start tracking 0.5 second after being fired -->
-      <StatusEffect type="OnUse" target="This" delay="0.5" setvalue="true" trackingspeed="2000" acceleration="50"/>
+      <StatusEffect type="OnUse" target="This" delay="0.5" setvalue="true" trackingspeed="600" acceleration="50"/>
       <!-- Stop tracking 12.5 seconds after being fired (12 seconds of tracking) -->
       <StatusEffect type="OnUse" target="This" delay="12.5" setvalue="true" trackingspeed="0" acceleration="0" ProjectileActive="false" Indestructible="true"/>
       <StatusEffect type="OnActive" target="This">

@@ -12,15 +12,16 @@
     <PreferredContainer primary="crewcab"/>
     <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,piratestoragecab" amount="1" spawnprobability="0.1" />
     <PreferredContainer secondary="outpoststoragecab"/>
-    <Fabricate suitablefabricators="fabricator" requiredtime="45">
+    <Fabricate suitablefabricators="fabricator" requiredtime="45" requiresrecipe="true">
       <RequiredSkill identifier="mechanical" level="20" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="steel" />
-      <RequiredItem identifier="plastic" />
+      <RequiredItem identifier="steel" amount="4" />
+      <RequiredItem identifier="plastic" amount="3"/>
+      <RequiredItem identifier="fpgacircuit" amount="1"/>
     </Fabricate>
     <Deconstruct time="30">
-      <Item identifier="steel" mincondition="0.5" />
-      <Item identifier="plastic" mincondition="1" />
+      <Item identifier="steel" amount="3" />
+      <Item identifier="plastic" amount="2" />
+      <Item identifier="copper" />
     </Deconstruct>
     <Holdable pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" holdpos="0,-80" handle1="-20,20" handle2="20,20" attachable="true" aimable="true"
               AttachesToFloor="true" AllowAttachInsideDoors="false" DisallowAttachingOverTags="container,planter" AllowInGameSpriteDepthEditing="true">
@@ -38,15 +39,16 @@
     </DecorativeSprite>
     <DecorativeSprite texture="Content/Items/Gardening/PlantsItems2.png" sourcerect="386,408,42,30" depth="0.70" origin="0.5,0.5" offset="0,13">
       <isActiveConditional Voltage="gte 0.5" targetitemcomponent="Powered"/>
-      <isActiveConditional targetcontaineditem="true" condition="gt 0.0"/>
+      <isActiveConditional targetitemcomponent="Planter" HasLivingPlant="true"/>
     </DecorativeSprite>
     <LightComponent range="50.0" lightcolor="120,150,200,80" IsOn="true" castshadows="false" allowingameediting="false" PowerConsumption="0">
       <sprite texture="Content/Items/Gardening/PlantsItems2.png" depth="0.025" sourcerect="270,289,195,108" origin="0.5,0.5" alpha="1.0" />
       <IsActiveConditional targetitemcomponent="Powered" Voltage="gte 0.5"/>
+      <IsActiveConditional targetitemcomponent="Planter" HasLivingPlant="true"/>
     </LightComponent>
     <Powered PowerConsumption="50" IsActive="true" MinVoltage="0.5">
       <StatusEffect type="OnActive" target="This">
-        <Sound file="%ModDir%/Content/Items/Sounds/OTHER_hydroponicsLoop.ogg" range="300" volume="0.2" loop="true" />
+        <Sound file="%ModDir%/Content/Items/Sounds/OTHER_hydroponicsLoop.ogg" range="250" volume="0.1" loop="true" />
       </StatusEffect>
     </Powered>
     <Planter canbeselected="true" canbepicked="true" pickingtime="5.0" msg="ItemMsgPlantSeed" ShowTargetWaterLevel="true">
@@ -185,14 +187,14 @@
       <Item identifier="potassium" mincondition="0.5" />
       <Item identifier="carbon" mincondition="0.5" />
     </Deconstruct>
-    <!-- Grows in water (requires >99 water), no special fertilization or light requirements -->
+    <!-- Grows in water (requires >95 water), no special fertilization or light requirements -->
     <Growable
       grownplantname="entityname.bladderkelp"
       MinimumPlanterSize="1"
       SalinityEffect="0.0"
       growthspeed="0.0075" pickingtime="3"
       maximumvines="12" healthpervine="62" OxygenPerVine="1000"
-      TooDryThreshold="0.99" OverwaterThreshold="1.0"
+      TooDryThreshold="0.95" OverwaterThreshold="1.0"
       DrynessDamage="0.15" OverwaterDamage="0.0"
       WaterUsedPerVine="0.108"
       UnderfertilizedThreshold="0.2" OverfertilizedThreshold="0.8"
@@ -413,7 +415,7 @@
       SalinityEffect="0.0"
       growthspeed="0.076" pickingtime="3"
       maximumvines="15" healthpervine="30"
-      TooDryThreshold="0.99" OverwaterThreshold="1.0"
+      TooDryThreshold="0.95" OverwaterThreshold="1.0"
       DrynessDamage="0.15" OverwaterDamage="0.0"
       UnderfertilizedThreshold="0.2" OverfertilizedThreshold="0.8"
       UnderfertilizedDamage="0.1" OverfertilizedDamage="0.1"

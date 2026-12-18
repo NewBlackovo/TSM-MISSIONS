@@ -48,4 +48,8 @@
     overrideidentifier="advancedguidancesystems_homeandharbor"
     technologyprefab="advancedguidancesystems"
     unlockitemidentifiers="torpedo_supernuke,swarmtorpedoammobox_advanced" />
+  <TechnologyRecipeUnlock
+    overrideidentifier="aquafarming_homeandharbor"
+    technologyprefab="aquafarming"
+    unlockitemidentifiers="hydroponicplanter" />
 </TechnologyRecipeUnlocks>

@@ -8,7 +8,7 @@
   <Item name="" identifier="descendantsuppliescabinet_event" nameidentifier="suppliescabinet" variantof="suppliescabinet" tags="suppliescontainer" hideinmenus="true" category="misc" subcategory="descendants" scale="0.5">
     <Sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems.png" sourcerect="0,656,112,128" depth="0.84" origin="0.5,0.5" />
   </Item>
-  <Item name="" identifier="descendantcabinet" descriptionidentifier="opdeco_cabinetsdorm" variantof="opdeco_cabinetsdorm" tags="descendantscabinet" category="misc" subcategory="descendants" scale="0.5">
+  <Item name="" identifier="descendantcabinet" descriptionidentifier="opdeco_cabinetsdorm" variantof="opdeco_cabinetsdorm" tags="descendantscabinet,container" category="misc" subcategory="descendants" scale="0.5">
     <Sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems.png" sourcerect="0,336,112,304" depth="0.84" origin="0.5,0.5" />
   </Item>
   <Item name="" identifier="descendantextinguisherbracket" descriptionidentifier="extinguisherbracket" variantof="extinguisherbracket" subcategory="descendants">
@@ -17,34 +17,34 @@
     <ItemContainer itempos="33,-70" containedspritedepth="0.85" />
   </Item>
   
-  <Item name="" identifier="descendantbasicstorage" variantof="mediumsteelcabinet" descriptionidentifier="mediumsteelcabinet" tags="locker,container,descendantlocker" subcategory="descendants">
+  <Item name="" identifier="descendantbasicstorage" variantof="mediumsteelcabinet" descriptionidentifier="mediumsteelcabinet" tags="locker,container,descendantlocker,mediumsteelcabinet" subcategory="descendants">
     <LightComponent range="120" lightcolor="255,255,255,130" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false">
       <sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="543,765,115,165" premultiplyalpha="false" origin="0.5,0.95"/>
     </LightComponent>
     <Sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="0,0,160,368" />
   </Item>
-  <Item name="" identifier="descendantbasicstorage2" nameidentifier="descendantbasicstorage" variantof="mediumsteelcabinet" descriptionidentifier="mediumsteelcabinet" tags="locker,container,descendantlocker" subcategory="descendants">
+  <Item name="" identifier="descendantbasicstorage2" nameidentifier="descendantbasicstorage" variantof="mediumsteelcabinet" descriptionidentifier="mediumsteelcabinet" tags="locker,container,descendantlocker,mediumsteelcabinet" subcategory="descendants">
     <LightComponent range="120" lightcolor="255,255,255,100" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false">
       <sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="543,765,115,165" premultiplyalpha="false" origin="0.5,1.0"/>
     </LightComponent>
     <Sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="176,0,160,368" />
   </Item>
-  <Item name="" identifier="descendantbasicstoragebig" variantof="steelcabinet" descriptionidentifier="steelcabinet" tags="locker,container,descendantlocker" subcategory="descendants">
+  <Item name="" identifier="descendantbasicstoragebig" variantof="steelcabinet" descriptionidentifier="steelcabinet" tags="locker,container,descendantlocker,steelcabinet" subcategory="descendants">
     <LightComponent range="120" lightcolor="255,255,255,130" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false">
       <sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="543,765,285,165" premultiplyalpha="false" origin="0.5,0.95"/>
     </LightComponent>
     <Sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="352,0,336,368" />
   </Item>
-  <Item name="" identifier="descendanttoxcabinet" variantof="toxcabinet" descriptionidentifier="toxcabinet" tags="container,toxcontainer,descendantcontainer" subcategory="descendants">
+  <Item name="" identifier="descendanttoxcabinet" variantof="toxcabinet" descriptionidentifier="toxcabinet" tags="container,toxcontainer,descendantcontainer,toxcabinet" subcategory="descendants">
     <Sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="0,384,114,144" />
   </Item>
-  <Item name="" identifier="descendantmedcabinet" variantof="medcabinet" descriptionidentifier="medcabinet" tags="container,medcontainer,descendantcontainer" subcategory="descendants">
+  <Item name="" identifier="descendantmedcabinet" variantof="medcabinet" descriptionidentifier="medcabinet" tags="container,medcontainer,descendantcontainer,medcabinet" subcategory="descendants">
     <LightComponent range="80" lightcolor="255,255,255,130" powerconsumption="0" IsOn="true" castshadows="false" allowingameediting="false">
       <sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="1324,496,212,321" premultiplyalpha="false" origin="0.5,0.5"/>
     </LightComponent>
     <Sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="704,0,208,320" />
   </Item>
-  <Item name="" identifier="descendantsecuresteelcabinet" variantof="securesteelcabinet" descriptionidentifier="securesteelcabinet" tags="locker,container,securecontainer,descendantsecurecontainer" subcategory="descendants">
+  <Item name="" identifier="descendantsecuresteelcabinet" variantof="securesteelcabinet" descriptionidentifier="securesteelcabinet" tags="locker,container,securecontainer,descendantsecurecontainer,securesteelcabinet" subcategory="descendants">
     <Sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="120,384,120,160" />
   </Item>
   <Item name="" identifier="descendantcrateshelf" variantof="crateshelf" descriptionidentifier="crateshelf" subcategory="descendants">
@@ -84,6 +84,8 @@
   </Item>
   <Item name="" identifier="descendantrailgunshellrack" variantof="railgunshellrack" tags="container,thalesammocontainer,railgunammocontainer" descriptionidentifier="railgunshellrack" subcategory="descendants">
     <Sprite texture="%ModDir%/Content/Items/Containers/DescendantContainers.png" sourcerect="251,762,251,168" />
-    <ItemContainer itemrotation="0" capacity="4" slotsperrow="4" itempos="125,-34" iteminterval="0,-34" />
+    <ItemContainer itemrotation="0" capacity="4" slotsperrow="1" itempos="125,-34" iteminterval="0,-34">
+      <GuiFrame relativesize="0.14,0.55" />
+    </ItemContainer>
   </Item>
 </Items>

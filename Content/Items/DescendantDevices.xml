@@ -208,7 +208,7 @@
   </Item>
   
   <!-- Gunnery items -->
-  <Item identifier="descendantgunnerystation" tags="periscope" category="Machine,Weapon" subcategory="descendants" type="Controller" disableitemusagewhenselected="true" scale="0.5" isshootable="true" requireaimtouse="false" requireaimtosecondaryuse="false" canflipy="false" linkable="true" allowedlinks="turret">
+  <Item identifier="descendantgunnerystation" category="Machine,Weapon" subcategory="descendants" tags="nonswappableperiscope" type="Controller" disableitemusagewhenselected="true" scale="0.5" isshootable="true" requireaimtouse="false" requireaimtosecondaryuse="false" canflipy="false" linkable="true" allowedlinks="turret">
     <SwappableItem canbebought="false" origin="0,0" />
     <sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="1107,156,425,345" depth="0.85" premultiplyalpha="false" origin="0.5,0.5" />
     <Controller UserPos="10,30" direction="Right" hidehud="true" canbeselected="true" allowingameediting="False" AllowSelectingWhenSelectedByBot="true" AllowSelectingWhenSelectedByOther="false" msg="ItemMsgInteractSelect" drawuserbehind="false">
@@ -235,7 +235,7 @@
       <output name="signal_out3" displayname="connection.signaloutx~[num]=3" />
       <input name="set_enabled" displayname="connection.setenabled" />
     </ConnectionPanel>
-    <CustomInterface canbeselected="true" CloseByClickingOutsideGUIFrame="false" allowuioverlap="true">
+    <CustomInterface canbeselected="true" CloseByClickingOutsideGUIFrame="false" allowuioverlap="true" DisableWhenOperatedByOther="true">
       <GuiFrame relativesize="0.15,0.18" anchor="CenterLeft" pivot="CenterLeft" relativeoffset="0.005,0.000" style="ItemUI" />
       <Button text="nextturret" connection="signal_out1" keybind="NextFireMode" />
       <Button text="Signal out #2" connection="signal_out2" />

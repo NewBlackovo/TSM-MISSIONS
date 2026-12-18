@@ -1,5 +1,5 @@
 ﻿<Ragdoll type="scurrywag" Texture="%ModDir%/Content/Characters/Scurrywag/Scurrywag.png" SpritesheetOrientation="90" LimbScale="0.4" JointScale="0.4" ColliderHeightFromFloor="17" ImpactTolerance="20">
-  <collider Name="Main Collider" Radius="45" Height="40" Width="40" />
+  <collider Name="Main Collider" Radius="32" Height="70" />
   <limb Name="Head" ID="0" Type="Head" SteerForce="5" Height="40" Width="80" EatTorque="3">
     <deformablesprite subdivisions="3,3" SourceRect="36,88,94,62" Origin="0.41489363,0.48387095">
       <spritedeformation multiplier="1.0" typename="bendjoint" Sync="-1" BlendMode="Add" Strength="1" MaxRotation="30" UseMovementSine="False" StopWhenHostIsDead="False" OnlyInWater="False" SineOffset="0" Resolution="3,3" />

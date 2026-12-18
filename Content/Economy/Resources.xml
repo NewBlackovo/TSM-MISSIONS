@@ -269,7 +269,7 @@
     <MissionTrigger missiontag="miningmission_playeroutpost" RequireDestinationPlayerOutpost="true" probability="0.25" MaxDistanceFromDestinationOutpost="0" DifficultyBasedOnFurthestExploredLevel="true">
       <Conditional resource="currentpopulation" condition="gt 3"/>
     </MissionTrigger>
-    <MissionTrigger missiontag="nestmission_playeroutpost" RequireDestinationPlayerOutpost="true" probability="0.25" MaxDistanceFromDestinationOutpost="0" DifficultyBasedOnFurthestExploredLevel="true">
+    <MissionTrigger missiontag="nestmission_playeroutpost" RequireDestinationPlayerOutpost="true" probability="0.15" MaxDistanceFromDestinationOutpost="0" DifficultyBasedOnFurthestExploredLevel="true">
       <!-- 5 population required = doesn't appear until the player has progressed a bit with outpost building -->
       <Conditional resource="currentpopulation" condition="gt 5"/>      
       <Conditional resource="nestmissioncooldown" condition="lte 0"/>
@@ -443,8 +443,10 @@
     </Setter>
   </VariableResource>
   <VariableResource identifier="totalpowergeneration" hidden="true">
-    <ResourceStatusIndicator identifier="outofpower">
+    <!-- Also active when there's some power but not enough to run the oxygen generators -->
+    <ResourceStatusIndicator identifier="outofpower" conditionalComparison="Or">
       <Conditional resource="totalpowergeneration" condition="lte 0"/>
+      <Conditional resource="totalpowergeneration" condition="lt minimumoperatingpower"/>
       <icon texture="Content/UI/CommandUIAtlas.png" sourcerect="896,256,128,128" color="243,162,50,255" origin="0,0"/>
     </ResourceStatusIndicator>
     <Setter>
@@ -461,7 +463,15 @@
   <VariableResource identifier="growlightconsumption" hidden="true">
     <Setter>
       <Set resource="growlight"/>
-      <Multiply constant="1000"/>
+      <Multiply constant="500"/><!-- Matches the power consumption of the growlight item -->
+    </Setter>
+  </VariableResource>
+  <!-- Minimum power needed for the oxygen generators to run. Mirrors their minvoltage of 0.5: in-game they keep running as long as the supply covers half of the load. -->
+  <VariableResource identifier="minimumoperatingpower" hidden="true">
+    <Setter>
+      <Set resource="oxygengeneratorconsumption"/>
+      <Add resource="growlightconsumption"/>
+      <Multiply constant="0.5"/>
     </Setter>
   </VariableResource>
   <SimpleResource identifier="powergeneration" defaultamount="20000,20000" hidden="true">
@@ -533,6 +543,13 @@
     <GeneratedItem item="biofuelprocessable" ExcludedItem="seed" ratio="1" />
   </ItemResource>
 
+  <!-- Separate variable so the multiplication doesn't apply to the current oxygen amount in the generation below -->
+  <VariableResource identifier="oxygendispenseroutput" hidden="true">
+    <Setter>
+      <Set resource="oxygendispenser"/>
+      <Multiply constant="10"/>
+    </Setter>
+  </VariableResource>
   <SimpleResource identifier="oxygen" defaultamount="100,100" minamount="0" maxamount="100" hidden="true">
     <ResourceStatusIndicator identifier="outofoxygen">
       <Conditional resource="oxygen" condition="lte 0"/>
@@ -542,14 +559,13 @@
     <!-- Should be greater than 0 for population to live. Each (proper) source of oxygen provides roughly enough oxygen for 40 people. Should be clamped between 0 and 100 - cutting off power or killing all oxygen plants would kill population. -->
     <Generation Source="RelatedResource" RelatedResource="oxygengenerator">
       <Conditional resource="oxygengenerator" condition="gte 1"/>
-      <Conditional resource="powergeneration" condition="gt 0"/>
+      <Conditional resource="totalpowergeneration" condition="gte minimumoperatingpower"/>
       <Add constant="40"/>
     </Generation>
     <Generation Source="RelatedResource" RelatedResource="oxygendispenser">
       <Conditional resource="oxygendispenser" condition="gte 1"/>
       <Conditional resource="oxygentanks" condition="gt 0"/>
-      <Add resource="oxygendispenser" />
-      <Multiply constant="10" /><!-- Goal: Add 10 oxygen / timestep for every 1 oxygen dispenser. So 3 dispensers = 30 -->
+      <Add resource="oxygendispenseroutput" /><!-- Goal: Add 10 oxygen / timestep for every 1 oxygen dispenser. So 3 dispensers = 30 -->
     </Generation>
     <Generation Source="RelatedResource" RelatedResource="oxygenplant">
       <Conditional resource="intakevent" condition="gte 1"/>
@@ -1123,12 +1139,13 @@
       <Add resource="thalescannonturrets"/>
     </Setter>
   </VariableResource>
-  <VariableResource identifier="security_totalturretpower" hidden="true">
+  <VariableResource identifier="security_totalturretpower" MaxAmount="80" hidden="true">
     <Setter>
       <Set constant="0" />
     </Setter>
     <Setter>
-      <Conditional resource="powergeneration" condition="gt 0"/><!-- Turrets require power -->
+      <Conditional resource="totalpowergeneration" condition="gt 0"/><!-- Turrets require power -->
+      <Conditional resource="totalpowergeneration" condition="gte minimumoperatingpower"/>
       <Conditional HasResourceStatusIndicator="! turretsinoperative" />
       <Add resource="smallturretpower"/>
       <Add resource="largeturretpower"/>
@@ -1207,7 +1224,7 @@
       <Max constant="0"/>
     </Generation>
   </SimpleResource>
-  <VariableResource identifier="security_ammobonus" hidden="true">
+  <VariableResource identifier="security_ammobonus" MaxAmount="20" hidden="true">
     <Setter>
       <Set constant="0" />
       <Add resource="security_weaponammo"/>
@@ -1215,11 +1232,19 @@
       <Add resource="security_turretammo"/>
     </Setter>
   </VariableResource>
-  <VariableResource identifier="security_closequarterspower" hidden="true">
+  <!-- Sets a maximum security_closequarterspower bonus based on the number and skill of security personnel (see security_fightingpopulation, security officers always add +1 (up to +3) but weapon-skilled civilians can add +1 to +2 too) -->
+  <VariableResource identifier="security_closequarterspower_maximum" hidden="true">
     <Setter>
       <Set constant="0" />
-      <Add resource="security_meleeweaponpower"/><!-- Simulated: 2 -->
-      <Add resource="security_armoritempower"/><!-- Simulated: 2 or 4 -->
+      <Add resource="security_fightingpopulation"/>
+      <Multiply constant="10" />
+    </Setter>
+  </VariableResource>
+  <VariableResource identifier="security_closequarterspower" MaxAmount="70" hidden="true">
+    <Setter>
+      <Set constant="0" />
+      <Add resource="security_meleeweaponpower"/><!-- Simulated: 0 -->
+      <Add resource="security_armoritempower"/><!-- Simulated: 0 -->
       <Add resource="security_exosuitpower"/><!-- Simulated: 0 -->
     </Setter>
     <Setter>
@@ -1240,7 +1265,8 @@
       <Add resource="alienweaponpower"/><!-- Simulated: 0 -->
     </Setter>
     <Setter>
-      <Divide constant="2" /><!-- Simulated: 24/2=12 or 36/2=18-->
+      <Divide constant="2" /><!-- Simulated: 20/2=10, 40/2=20 on military or 30/2=15 on city-->
+      <Min resource="security_closequarterspower_maximum" />
     </Setter>
   </VariableResource>
 
@@ -1259,13 +1285,15 @@
       <Conditional resource="security_fightingpopulation" condition="gte 1"/>
       <Set constant="0"/>
       <Add resource="security_fightingpopulation"/>
-      <Add resource="security_fightingpopulation"/><!-- Typically 10 or 14 (2x 5 or 7). Added twice because it's usually a low value -->
-      <Add resource="security_totalturretpower"/><!-- Typically 12 or 16 -->
-      <Add resource="security_closequarterspower"/><!-- Typically 14 or 19 -->
-      <Add resource="security_ammobonus"/><!-- Max 35. Unlike the other values, this will vary a lot more -->
-      
-      <!-- Range of 36 (at no ammobonus) to 71 (at max ammo bonus) on non-military, non-city outposts. -->
-      <!-- Range of 47 (at no ammobonus) to 82 (at max ammo bonus) on non-military, non-city outposts. -->
+      <Add resource="security_fightingpopulation"/><!-- Simulated values: 8 (default, regular outpost), 12 (military) or 18 (city). Added twice because it's usually a low value -->
+      <Add resource="security_closequarterspower"/><!-- Simulated: 10 (default), 20 (military) or 15 (city). Max 70. -->
+      <Add resource="security_ammobonus"/><!-- Max 20. Unlike the other values, this will vary a lot more -->
+      <Min constant="80" /><!-- Without operational turrets, don't ever get more than 80 security unless there's a patrol bonus -->
+      <Add resource="security_totalturretpower"/><!-- Simulated: 16 (default), 24 (military) or 34 (city). Max 80. -->
+
+      <!-- Simulated security ranges from 34 (at no ammobonus) to 54 (at max ammo bonus) on non-military, non-city outposts. -->
+      <!-- Simulated security ranges from 56 (at no ammobonus) to 76 (at max ammo bonus) on military outposts. -->
+      <!-- Simulated security ranges from 67 (at no ammobonus) to 87 (at max ammo bonus) on city outposts. -->
       
       <Add resource="security_patrolbonus"/><!-- Patrols add 20 security temporarily (ticking down by 2 every world step)-->
       <Subtract resource="nestdanger"/><!-- An uncleared nest drains 1 security per world step it's been left alive, until it's cleared -->
@@ -1276,7 +1304,7 @@
     </Setter>
 
     <!-- Assaults, patrols and raids: use security, wealth and population as a means to expand factions and exert control  -->
-    <MissionTrigger missiontag="[faction]assaultnpcoutpost" RequireDifferentFactionDestinationOutpost="true" probability="0.15" AllowedFactions="Coalition,Separatists" MaxDistanceFromDestinationOutpost="2" DisallowIfMissionsOfTypeInPath="Encounter">
+    <MissionTrigger missiontag="[faction]assaultnpcoutpost" RequireDifferentFactionDestinationOutpost="true" AllowBiomeGateDestination="false" probability="0.15" AllowedFactions="Coalition,Separatists" MaxDistanceFromDestinationOutpost="2" DisallowIfMissionsOfTypeInPath="Encounter">
       <Conditional resource="currentpopulation" condition="gte 18"/>
       <Conditional resource="security" condition="gte 60" />
       <Conditional resource="goods_military" condition="gte 60" />
@@ -1492,7 +1520,8 @@
     </ResourceStatusIndicator>
 
     <GeneratedItem item="unidentifiedgeneticmaterial" ratio="2"/>
-    <GeneratedItem item="geneticmaterial"/>
+    <!-- Low quality, roughly in line with what you get from researching unidentified genetic material (10-60%) -->
+    <GeneratedItem item="geneticmaterial" ratio="0.1" conditionmin="0.1" conditionmax="0.4" threshold="10"/>
     <GeneratedItem item="smallalienartifact"/>
     <GeneratedItem item="floraresearchitem" ratio="3" /><!-- Mainly levelresource plants -->
     <GeneratedItem item="faunaresearchitem" ratio="3"/><!-- Mainly creature loot -->

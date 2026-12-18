@@ -24,9 +24,9 @@
   </Item>
   <Item name="" identifier="descendantbattery" variantof="battery" scale="0.5" category="Electrical,Machine" subcategory="descendants">
     <Sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="0,624,144,160" />
-    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="992,512,144,160" />
-    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="992,688,144,160" />
-    <PowerContainer capacity="3000.0" charge="3000.0" rechargespeed="300.0" maxrechargespeed="600.0" maxoutput="3000.0" canbeselected="true" indicatorposition="82,35" indicatorsize="32,44" ishorizontal="false" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="990,512,144,160" />
+    <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="990,688,144,160" />
+    <PowerContainer capacity="3000.0" charge="3000.0" rechargespeed="300.0" maxrechargespeed="600.0" maxoutput="2000.0" canbeselected="true" indicatorposition="82,35" indicatorsize="32,44" ishorizontal="false" />
     <LightComponent ZapSoundTag="zap_buzz" AllowInGameEditing="false">
       <sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="0,800,144,160" />
     </LightComponent>
@@ -35,7 +35,7 @@
     <Sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="160,624,96,144" />
     <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="912,0,96,144" />
     <BrokenSprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="1024,0,96,144" />
-    <PowerContainer capacity="4000.0" charge="2000.0" maxrechargespeed="500.0" maxoutput="3000.0" canbeselected="true" indicatorposition="24,41" indicatorsize="48,33" ishorizontal="true" />
+    <PowerContainer capacity="4000.0" charge="2000.0" maxrechargespeed="500.0" maxoutput="2000.0" canbeselected="true" indicatorposition="24,41" indicatorsize="48,33" ishorizontal="true" />
     <LightComponent ZapSoundTag="zap_buzz" AllowInGameEditing="false">
       <sprite texture="%ModDir%/Content/Items/DescendantsDecorativeItems2.png" sourcerect="160,800,96,144" />
       <IsActive Condition="gt 0.0" />
@@ -91,7 +91,8 @@
 
     <ConditionalResourceGeneratorComponent ShowOnInterfaceIdentifier="EthanolFuel">
       <ResourceGenerator>
-        <Requirement resource="powergeneration" condition="gt 0" />
+        <Requirement resource="totalpowergeneration" condition="gt 0" />
+        <Requirement resource="totalpowergeneration" condition="gte minimumoperatingpower" />
         <!-- Only produce ethanol while this outpost has raw plants (or other biofuelprocessableitems, excluding seeds), consume those items. Normal recipe is 4 biofuelprocessable items -> 1 ethanol, but made it cheaper to actually make biofuelprocessor worthwhile and enable some Ethanol Power Generator economy -->
         <Requirement resource="biofuelprocessableitems" condition="gte 4" />
         <Requirement resource="food" condition="gt currentpopulation" /> <!-- Avoid converting when close to starvation -->

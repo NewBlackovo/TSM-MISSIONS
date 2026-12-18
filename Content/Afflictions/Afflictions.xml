@@ -107,6 +107,10 @@
     </Effect>
     <Effect minstrength="75" maxstrength="99"
       strengthchange="0.05"
+      minscreendistort="0.0"
+      maxscreendistort="0.2"
+      minchromaticaberration="0.0"
+      maxchromaticaberration="2.0"
       tag="poisoned">
       <StatValue stattype="MeleeAttackSpeed" value="-0.05" />
       <StatValue stattype="RangedAttackSpeed" value="-0.05" />
@@ -117,6 +121,10 @@
     </Effect>
     <Effect minstrength="99" maxstrength="100"
       strengthchange="1"
+      minscreendistort="0.2"
+      maxscreendistort="0.2"
+      minchromaticaberration="2.0"
+      maxchromaticaberration="2.0"
       tag="poisoned">
       <StatValue stattype="MeleeAttackSpeed" value="-0.15" />
       <StatValue stattype="RangedAttackSpeed" value="-0.15" />

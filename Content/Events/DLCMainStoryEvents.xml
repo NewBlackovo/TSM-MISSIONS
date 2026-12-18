@@ -36,7 +36,7 @@
           <!-- Player has already collected the logbook from descendant shuttle -->
         </Success>
         <Failure>
-          <MissionAction missionidentifier="salvagedescendantlog_lostnetwork" CreateUnlockNotification="false"/>
+          <MissionAction missionidentifier="salvagedescendantlog_lostnetwork" CreateUnlockNotification="false" ExpireAfter="1"/>
         </Failure>
       </CheckDataAction>
     </ScriptedEvent>
@@ -70,7 +70,7 @@
           <CheckDataAction identifier="descendantsevent_completed" condition="eq true">
             <!-- "The Descendants" event has not been completed. This "Lost Network" event has more content and triggers continuation. -->
             <Failure>
-              <TagAction criteria="hullname:research" tag="researchmodule" submarinetype="Outpost" />
+              <TagAction criteria="hull" RequiredModuleTag="researchmodule" tag="researchmodule" submarinetype="Outpost" ContinueIfNoTargetsFound="true" />
               <NPCFollowAction npctag="apprentice1" targettag="player" follow="true" ForceWalk="true" />
               <WaitAction time="5" />
               <Label name="beginning1" />
@@ -490,6 +490,8 @@
                           <SetDataAction identifier="descendantsevent_completed" value="true" />
                           <EventLogAction EventIdentifier="lostnetwork1_goto" id="descendants_appear" Persistent="true" text="EventText.mainstorylog.descendantsevent_descendantsspreading" />
                           <EnableDescendantsSpreadingAction />
+                          <WaitAction time="2" />
+                          <ConversationAction text="EventText.descendantsevent_descendantoutpostsnotification" dialogtype="Small" eventsprite="dlcdescendantsigil" continueautomatically="true"/>
                         </Option>
                       </ConversationAction>
                     </Success>
@@ -644,6 +646,8 @@
                           <SetDataAction identifier="descendantsevent_completed" value="true" />
                           <EventLogAction EventIdentifier="lostnetwork1_goto" id="descendants_appear" Persistent="true" text="EventText.mainstorylog.descendantsevent_descendantsspreading" />
                           <EnableDescendantsSpreadingAction />
+                          <WaitAction time="2" />
+                          <ConversationAction text="EventText.descendantsevent_descendantoutpostsnotification" dialogtype="Small" eventsprite="dlcdescendantsigil" continueautomatically="true"/>
                         </Option>
                       </ConversationAction>
                     </Success>
@@ -3338,6 +3342,26 @@
     
     <ScriptedEvent identifier="rocketbay_rocketconstruction">
       <CheckDataAction identifier="rocketconstruction_event_state" condition="eq 3">
+        <Success>
+          <!-- Fallback: the rocket is complete but Siren's Song isn't available, running or completed -> unlock it again so the story can continue.
+               The unlock at the end of the construction event can fail, e.g. if an outpost attack mission was active in the outpost when the final conversation was completed. -->
+          <CheckDataAction identifier="sirenssong_completed" condition="true">
+            <Failure>
+              <!-- Only unlock the mission in an outpost that actually has the Rocket Bay (the player may own several outposts) -->
+              <TagAction criteria="hull" RequiredModuleTag="RocketBay" tag="rocketbayhull" ContinueIfNoTargetsFound="true" />
+              <CountTargetsAction TargetTag="rocketbayhull" MinAmount="1">
+                <Success>
+                  <!-- Skip if the mission is already unlocked in this location (also covers it being currently active) -->
+                  <CheckMissionAction Type="Available" MissionIdentifier="sirenssong">
+                    <Failure>
+                      <MissionAction missionidentifier="sirenssong" CreateUnlockNotification="false" />
+                    </Failure>
+                  </CheckMissionAction>
+                </Success>
+              </CountTargetsAction>
+            </Failure>
+          </CheckDataAction>
+        </Success>
         <Failure>
           <SpawnAction npcsetidentifier="dlccustomnpcs1" npcidentifier="rocketbayconstructionsupervisor" targettag="descendantsupervisor" spawnlocation="Outpost" SpawnPointTag="rocketbaydescendantspawn" RequireSpawnPointTag="true" />
           <NPCWaitAction NPCTag="descendantsupervisor" Wait="true" AbandonOnReset="false" />
@@ -3719,24 +3743,24 @@
 
       <WaitAction time="10" />
       <!-- First wave of cyberraptors -->
-      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="OutsideOutpost" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" />
-      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="OutsideOutpost" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" />
+      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="OutsideOutpost" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" ContinueIfFailedToSpawn="true" />
+      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="OutsideOutpost" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" ContinueIfFailedToSpawn="true" />
       <WaitAction time="2" />
-      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" />
-      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" minplayercount="3" />
+      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" ContinueIfFailedToSpawn="true" />
+      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" ContinueIfFailedToSpawn="true" minplayercount="3" />
       
       <WaitAction time="60" />
 
       <!-- Second wave of cyberraptors -->
-      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" />
+      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" ContinueIfFailedToSpawn="true" />
       <WaitAction time="2" />
-      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" />
+      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" ContinueIfFailedToSpawn="true" />
       <WaitAction time="2" />
-      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="OutsideOutpost" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" />
+      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="OutsideOutpost" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" ContinueIfFailedToSpawn="true" />
       <WaitAction time="2" />
-      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="OutsideOutpost" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" />
+      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="OutsideOutpost" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" ContinueIfFailedToSpawn="true" />
       <WaitAction time="2" />
-      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" minplayercount="3" />
+      <SpawnAction SpeciesName="Mudraptor_cyborg" targettag="cyberraptors" ForceFriendlyWithGroup="human" SpawnLocation="MainPath" amount="1" IgnoreSubmarineTeam="None" MinDistanceFromOutpost="5000" ContinueIfFailedToSpawn="true" minplayercount="3" />
 
       <Label name="mission_complete_check_loop" />
 

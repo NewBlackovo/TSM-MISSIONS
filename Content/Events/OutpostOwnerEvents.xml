@@ -288,6 +288,8 @@
 
       <Label name="claimforcoalition" />
       <ModifyLocationAction faction="coalition" ResetKilledCharacters="true" />
+      <!-- handed over to a faction, no longer counts as conquered by the players -->
+      <SetOutpostConqueredAction Conquered="false" />
       <CheckLocationAction RequiredLocationType="DescendantOutpost">
         <Success>
           <ModifyLocationAction Type="outpost" />
@@ -306,6 +308,8 @@
 
       <Label name="claimforseparatists" />
       <ModifyLocationAction faction="separatists" ResetKilledCharacters="true" />
+      <!-- handed over to a faction, no longer counts as conquered by the players -->
+      <SetOutpostConqueredAction Conquered="false" />
       <CheckLocationAction RequiredLocationType="DescendantOutpost">
         <Success>
           <ModifyLocationAction Type="outpost" />
@@ -323,6 +327,13 @@
       <GoTo name="end" />
 
       <Label name="claimforplayer" />
+      <!-- claiming an outpost the players have conquered counts as taking it by force, even if it's claimed some other way (e.g. after letting the remaining dwellers go) -->
+      <!-- must be checked before the ownership change, which clears the conquered state -->
+      <CheckOutpostConqueredAction>
+        <Success>
+          <SetDataAction identifier="outpostclaimedbyforce" value="true"/>
+        </Success>
+      </CheckOutpostConqueredAction>
       <SetOutpostOwnershipAction IsPlayerOwned="true" force="true" />
       <CheckDataAction identifier="outpostclaimedbyforce" condition="true">
         <Success>

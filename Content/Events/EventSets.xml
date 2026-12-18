@@ -211,7 +211,6 @@
     </EventSet>
     <!-- Monster events, max one per visit. -->
     <EventSet identifier="outpostevents.dlc.playerownedoutpost.monsters" locationtype="playeroutpost" chooserandom="true" eventcount="1" allowatstart="true">
-      <MonsterEvent characterfile="Hammerheadspawn" minamount="1" maxamount="5" spawntype="mainpath,sidepath" commonness="150" probability="0.6" />
       <MonsterEvent characterfile="Swarmfeeder" minamount="4" maxamount="5" spawntype="mainpath,sidepath" commonness="150" probability="0.6" />
       <MonsterEvent characterfile="Crawler_hatchling" minamount="1" maxamount="2" spawntype="mainpath,sidepath" commonness="50" probability="0.6" />
       <MonsterEvent characterfile="Tigerthresher_hatchling" minamount="1" maxamount="2" spawntype="mainpath,sidepath" commonness="50" probability="0.6" />

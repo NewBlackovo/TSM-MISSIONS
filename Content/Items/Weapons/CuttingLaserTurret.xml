@@ -1,5 +1,6 @@
 ﻿<Items>
-  <Item identifier="cuttinglaserturret" category="Machine,Weapon" subcategory="subweapons" tags="turret,smallturret" linkable="true" allowedlinks="cuttinglaserloader,turretcover" scale="0.5" focusonselected="true" offsetonselected="750">
+  <!-- minerals and other level resources check for the cuttingequipment tag, include it here so you can cut them with the laser -->
+  <Item identifier="cuttinglaserturret" category="Machine,Weapon" subcategory="subweapons" tags="turret,smallturret,cuttingequipment" linkable="true" allowedlinks="cuttinglaserloader,turretcover" scale="0.5" focusonselected="true" offsetonselected="750">
     <Sprite texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" depth="0.01" sourcerect="128,0,288,272" canflipy="false" /> 
     <MinimapIcon texture="Content/UI/CommandUIAtlas.png" sourcerect="768,0,128,128"/>
     <SwappableItem price="6000" replacementonuninstall="turrethardpoint" origin="128,207" swapidentifier="basicturret" requiredfactions="descendants,none">
@@ -11,14 +12,14 @@
     <UpgradePreviewSprite scale="2.5" texture="Content/UI/WeaponUI.png" sourcerect="7,810,109,65"/>
     <StaticBody width="80" radius="80"/>
     <Turret maxchargetime="2.3" ReloadWhenOutOfPower="2.0"
-            canbeselected="false" characterusable="false" linkable="true" barrelpos="144,145" firingoffset="0,-190" rotationlimits="180,360" powerconsumption="600" 
+            canbeselected="false" characterusable="false" linkable="true" barrelpos="144,145" firingoffset="0,-190" rotationlimits="180,360" powerconsumption="400" 
             showchargeindicator="true" showprojectileindicator="true" 
             recoildistance="0" reload="0.0" 
             springstiffnesslowskill="2" springstiffnesshighskill="50" springdampinglowskill="0.5" springdampinghighskill="10" rotationspeedlowskill="2" rotationspeedhighskill="12" MaxAngleOffset="10"
             AICurrentTargetPriorityMultiplier="1.1"
             LaunchWithoutProjectile="true"
             LaunchWithoutRequiredItemsInLoaders="false">
-      <WeaponIndicator texture="Content/UI/WeaponUI.png" sourcerect="425,913,66,36" origin="0.24, 0.472" />
+      <WeaponIndicator texture="%ModDir%/Content/UI/DescendantsWeaponUI.png" sourcerect="6,393,66,34" origin="0.24, 0.472" />
       <RailSprite texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" depth="0.011" sourcerect="0,0,128,320" origin="0.5, 0.8" />
       <ChargeSprite name="Chargeup bar" chargeoffset="0,48" texture="%ModDir%/Content/Items/Weapons/CuttingLaserTurret.png" depth="0.012"  sourcerect="448,0,7,48" origin="0.5,2.15" />
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="256,0,256,256" />
@@ -55,9 +56,10 @@
       <ParticleEmitterHitCharacter particle="FlareBubbles" particlespersecond="20" anglemin="0" anglemax="360" velocitymin="0" velocitymax="150" />
       <ParticleEmitterHitCharacter id="hit_character_burst" particle="laserdamageburst" colormultiplier="255,255,255,255" particlespersecond="20" anglemin="0" anglemax="0" velocitymin="0" velocitymax="0" />
       <ParticleEmitterHitCharacter id="hit_character_burstglow" particle="laserdamageburstglowing" colormultiplier="255,255,255,255" particlespersecond="150" anglemin="0" anglemax="0" velocitymin="0" velocitymax="0" />
-      <ParticleEmitterHitStructure id="hit_structure" particle="shrapnel" colormultiplier="255,255,255,0" particlespersecond="10" anglemin="-15" anglemax="15" velocitymin="500" velocitymax="1000" scalemin="0.3" scalemax="0.5" />
+      <ParticleEmitterHitStructure id="hit_structure" particle="shrapnel" colormultiplier="255,255,255,255" particlespersecond="10" anglemin="-15" anglemax="15" velocitymin="500" velocitymax="1000" scalemin="0.3" scalemax="0.5" />
       <ParticleEmitterHitStructure particle="laserdamageburstglowing" colormultiplier="255,255,255,255" particlespersecond="10" anglemin="-5" anglemax="5" velocitymin="0" />
       <ParticleEmitterHitStructure particle="FlareBubbles" particlespersecond="20" anglemin="0" anglemax="360" velocitymin="0" velocitymax="150" />
+      <ParticleEmitterHitStructure id="hit_structure_burstglow" particle="laserdamageburstglowing" colormultiplier="255,255,255,255" particlespersecond="150" anglemin="0" anglemax="0" velocitymin="0" velocitymax="0" />
       <ParticleEmitterHitItem identifiers="ore" particle="iceshards" particlespersecond="5" anglemin="-40" anglemax="40" velocitymin="10" velocitymax="300" scalemin="0.5" scalemax="1.0" />
       <ParticleEmitterHitItem id="hit_door" identifiers="door,hatch,ductblock" particle="muzzleflashpulselaser" colormultiplier="255,255,255,255"  particlespersecond="20" anglemin="0" anglemax="360" velocitymin="0" scalemin="0.3" scalemax="0.5" />
       <ParticleEmitterHitItem identifiers="door,hatch,ductblock" particle="FlareBubbles" particlespersecond="20" anglemin="0" anglemax="360" velocitymin="0" velocitymax="150" />
@@ -75,6 +77,9 @@
     </ConnectionPanel>
     <SkillRequirementHint identifier="weapons" level="50"/>
     <AITarget maxsightrange="3000" maxsoundrange="8000" fadeouttime="5"/>
+    <Upgrade gameversion="1.15.35.0">
+      <Turret powerconsumption="400" />
+    </Upgrade>
   </Item>
   
   <Item identifier="cuttinglaserloader" category="Machine,Weapon" subcategory="subweapons" tags="turretammosource,cuttinglaserequipment,cuttinglaserammosource,cuttinglaserammoloader" linkable="true" allowedlinks="cuttinglaserturret" scale="0.5" damagedbyexplosions="true" explosiondamagemultiplier="0.2">
@@ -176,8 +181,8 @@
     <TurretAmmo>
       <HitStatusEffect type="OnUse" target="Limb" severlimbsprobability="0.025">
         <Sound file="Content\Items\Tools\FlareLoop.ogg" range="10000" volume="0.4" frequencymultiplier="1.3" loop="true" dontmuffle="true" />
-        <Affliction identifier="burn" amount="40" penetration="0.2" />
-        <Affliction identifier="lacerations" amount="30" penetration="0.2" />
+        <Affliction identifier="burn" amount="45" penetration="0.3" />
+        <Affliction identifier="lacerations" amount="30" penetration="0.3" />
       </HitStatusEffect>
     </TurretAmmo>
     <ItemComponent>
@@ -223,6 +228,7 @@
       <ParticleEmitterColor id="hit_character" color="255,255,0,255"/>
       <ParticleEmitterColor id="hit_character_burst" color="255,255,0,255"/>
       <ParticleEmitterColor id="hit_character_burstglow" color="255,255,0,255"/>
+      <ParticleEmitterColor id="hit_structure_burstglow" color="255,255,0,255"/>
       <ParticleEmitterColor id="hit_structure" color="255,255,0,255"/>
       <ParticleEmitterColor id="hit_door" color="255,255,0,255"/>
       <!-- Focused laser: narrower beam -->

@@ -13,7 +13,7 @@
     <UpgradePreviewSprite scale="3.5" texture="Content/UI/WeaponUI.png" sourcerect="140,805,102,70" origin="0.5,0.5" />
     <StaticBody width="80" radius="80" />
     <Turret reload="1.5" singlechargedshot="true" maxchargetime="1.5" launchimpulse="150.0" canbeselected="false" characterusable="false" usefiringoffsetformuzzleflash="true" linkable="true" barrelpos="220, 150" firingoffset="0,-320" rotationlimits="180,360" powerconsumption="25000.0" showchargeindicator="true" showprojectileindicator="true" recoildistance="0" springstiffnesslowskill="2" springstiffnesshighskill="50" springdampinglowskill="0.5" springdampinghighskill="10" rotationspeedlowskill="1" rotationspeedhighskill="8" MaxAngleOffset="5" AICurrentTargetPriorityMultiplier="1" ChargeSoundWindupPitchSlide="0.5,3.0" LaunchWithoutProjectile="False" RailSpriteSpin="50">
-      <WeaponIndicator texture="Content/UI/WeaponUI.png" sourcerect="343,913,66,36" origin="0.227, 0.5" />
+      <WeaponIndicator texture="%ModDir%/Content/UI/DescendantsWeaponUI.png" sourcerect="6,442,71,48" origin="0.227, 0.5" />
       <RailSprite name="Thales cannon rail" texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.009" sourcerect="867,5,152,152" origin="0.5, 0.5" />
       <BarrelSprite name="Thales cannon barrel" texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.012" sourcerect="611,5,91,422" origin="0.5, 0.8" chargeoffset="0,-100"/>
       <ChargeSprite name="Thales cannon charge left" chargeoffset="-25, 0" chargerotation="-20" texture="%ModDir%/Content/Items/Weapons/ThalesCannon.png" depth="0.011"  sourcerect="452,5,153,422" origin="1.25,0.75" />

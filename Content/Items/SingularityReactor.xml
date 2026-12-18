@@ -18,11 +18,12 @@
     </DecorativeSprite>
     <aitarget sightrange="500" soundrange="4000" />
     <SingularityReactor canbeselected="true" 
-                        EscapeContainmentDelay="10" SingularityEscapeMinInstability="75" SingularityStrengthDamageThreshold="75" 
-                        maxpoweroutput="10000" fuelconsumptionrate="0.2" 
+                        EscapeContainmentDelay="10" SingularityEscapeMinInstability="80" SingularityStrengthDamageThreshold="95" 
+                        maxpoweroutput="10000" fuelconsumptionrate="0.15"
                         vulnerabletoemp="false" msg="ItemMsgInteractSelect"
                         SoundSelectionMode="All"
                         SingularityOffset="2,7">
+      <Upgrade gameversion="1.15.38.0" SingularityStrengthDamageThreshold="95" />      
       <StatusEffect type="InWater" target="This" condition="-0.5">
         <Conditional condition="gt 10" />
       </StatusEffect>
@@ -59,8 +60,8 @@
       <RequiredSkill identifier="electrical" level="50" />
       <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorLoop.ogg" type="OnActive" range="800.0" volumeproperty="SingularityStrength" volume="0.025" loop="true" />
       <!-- special sounds handled by the SingularityReactor class -->
-      <FeedingRateSound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorFeedingLoop.ogg" range="800.0"/>
-      <ContainmentRateSound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorContainmentLoop.ogg" range="800.0"/>
+      <FeedingRateSound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorFeedingLoop.ogg" range="800.0" volume="0.05"/>
+      <ContainmentRateSound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorContainmentLoop.ogg" range="800.0" volume="0.25"/>
       <StatusEffect type="OnActive" target="This">
         <Conditional targetitemcomponent="SingularityReactor" IsSingularityEscaping="eq true" />
         <sound file="%ModDir%/Content/Items/Sounds/MACHINERY_singularityReactorBlackHoleEscapingLoop.ogg" range="1500.0" loop="true" />
@@ -318,7 +319,7 @@
       <LightTexture texture="Content/Lights/pointlight_rays.png" origin="0.5, 0.5" size="1.0,1.0" />      
     </LightComponent>
     
-    <TriggerComponent triggeredby="Human, Item" force="45" radius="600">
+    <TriggerComponent triggeredby="Character, Item" force="45" radius="600">
       <IsActiveConditional iscontained="false" targetitemcomponent="SingularityComponent" />
       <Attack onlyhumans="true" severlimbsprobability="0.2">
         <Affliction identifier="radiationsickness" strength="1" />
@@ -326,7 +327,7 @@
     </TriggerComponent>
 
     <!--Heavily damage entities close to the center-->
-    <TriggerComponent triggeredby="Human, Item" force="150" radius="200">
+    <TriggerComponent triggeredby="Character, Item" force="150" radius="200">
       <IsActiveConditional iscontained="false" targetitemcomponent="SingularityComponent" />
       <sound file="Content/Items/Weapons/GRAVITYSHELLS_damageLoop.ogg" type="OnActive" range="1000.0" volumeproperty="NormalizedStrength" TargetItemComponent="SingularityComponent" loop="true" />
       <Attack onlyhumans="true" severlimbsprobability="0.2">
@@ -340,7 +341,7 @@
     </TriggerComponent>
     
     <!-- heavier and longer-distance pull when the singularity is large enough -->
-    <TriggerComponent triggeredby="Human, Item" force="75" radius="1200" distancebasedforce="true">
+    <TriggerComponent triggeredby="Character, Item" force="75" radius="1200" distancebasedforce="true">
       <IsActiveConditional strength="gt 25" targetitemcomponent="SingularityComponent" />      
       <IsActiveConditional iscontained="false" targetitemcomponent="SingularityComponent" />      
     </TriggerComponent>
