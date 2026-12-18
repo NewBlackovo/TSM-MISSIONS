@@ -113,3 +113,98 @@ function check(mode, gun, p, other)
     callbacks.roundEnd()
     return true
 end
+
+-- The inventory operation is native. Only dispatch the resulting hooks here.
+function magazineCheck(mode,gun,ammo,actor)
+    Character.Controlled=actor
+    Game.IsMultiplayer=SERVER or mode=='snapshot'
+    local inv=gun.OwnInventory
+    local states=TSM_LuaReload.engine.states
+    local function tick(dt) callbacks.think(dt) end
+    local function gate(blocked)
+        local p={}
+        callbacks.tsm_reload_fire_gate({Item=gun},p)
+        assert((p.PreventExecution==true)==blocked,'unexpected fire gate '..mode)
+    end
+    local function seated(effects)
+        callbacks.tsm_reload_insert({Item=gun},{containedItem=ammo,triggerOnInsertedEffects=effects})
+    end
+    local function insert(effects)
+        assert(inv.TryPutItem(ammo,0,false,false,actor,false,false,effects,false,false),'native insert')
+        assert(ammo.ParentInventory==inv,'magazine missing')
+        seated(effects)
+    end
+    if mode=='snapshot' then
+        receivers.tsm_reload_v1(packet) -- initial broadcast
+        receivers.tsm_reload_v1(packet) -- later progress snapshot
+        tick(.01)
+        local s=states[gun.ID]
+        assert(s and s.magazine and s.elapsed>.01 and not s.paused,'snapshot progress lost')
+        gate(true)
+        tick(s.plan.duration-s.elapsed+.01)
+        gate(false)
+        callbacks.roundEnd()
+        return true
+    end
+    if mode=='preload' then
+        Game.RoundStarted=false
+        insert(false)
+        Game.RoundStarted=true
+        gate(false)
+        assert(not states[gun.ID],'save restoration triggered reload')
+        callbacks.roundEnd()
+        return true
+    end
+    insert(mode~='silent')
+    local s=states[gun.ID]
+    assert(s and s.magazine and s.elapsed==0,'no immediate magazine cycle')
+    local duration=s.plan.duration
+    gate(true)
+    tick(duration*.4)
+    assert(not s.paused and s.elapsed>duration*.39,'timer suspended')
+    seated(false)
+    assert(states[gun.ID]==s and s.elapsed>duration*.39,'duplicate insertion reset')
+    if mode=='network' then
+        receivers.tsm_reload_snapshot_v1(nil,client)
+        return true
+    elseif mode=='remove' then
+        inv.RemoveItem(ammo)
+        callbacks.tsm_reload_remove({Item=gun},{containedItem=ammo})
+        assert(not states[gun.ID],'removed magazine kept timer')
+        gate(false)
+        insert(true)
+        s=states[gun.ID]
+        assert(s and s.elapsed==0,'reinsert skipped')
+        tick(duration*.4)
+    elseif mode=='handoff' then
+        actor.Inventory.RemoveItem(gun)
+        tick(duration*.1)
+        assert(s.elapsed>duration*.49,'dropped gun paused')
+        return true
+    end
+    tick(duration*.59)
+    gate(true)
+    tick(duration*.02)
+    gate(false)
+    seated(true)
+    gate(false)
+    assert(not states[gun.ID] and inv.GetItemAt(0)==ammo,'completion changed inventory or restarted')
+    if mode=='stored' then
+        actor.Inventory.RemoveItem(gun)
+        return true
+    end
+    callbacks.roundEnd()
+    return true
+end
+
+function finishHandoff(gun,ammo,actor)
+    Character.Controlled=actor
+    local s=TSM_LuaReload.engine.states[gun.ID]
+    if s then callbacks.think(s.plan.duration*.51) end
+    local p={}
+    callbacks.tsm_reload_fire_gate({Item=gun},p)
+    assert(not p.PreventExecution and not TSM_LuaReload.engine.states[gun.ID],'redraw restarted timer')
+    assert(gun.OwnInventory.GetItemAt(0)==ammo)
+    callbacks.roundEnd()
+    return true
+end

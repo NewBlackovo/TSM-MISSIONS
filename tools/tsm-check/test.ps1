@@ -100,3 +100,4 @@ foreach ($key in $guns) {
     "$key OK"
 }
 "$tests reload checks passed"
+. "$PSScriptRoot/magazines.ps1"

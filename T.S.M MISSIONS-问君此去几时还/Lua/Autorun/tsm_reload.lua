@@ -306,7 +306,7 @@ local function loadSound(file)
     warn('sound ' .. file, v)
 end
 local function context(item, char)
-    local c = {slots = {}, afflictions = {}, skills = {weapons = char.GetSkillLevel('weapons')}}
+    local c = {slots = {}, afflictions = {}, skills = {weapons = char and char.GetSkillLevel('weapons') or 0}}
     local inv = item.OwnInventory
     for i = 0, inv.Capacity - 1 do
         local v = inv.GetItemAt(i)
@@ -319,7 +319,7 @@ local function context(item, char)
         end
     end
     for _, aff in ipairs({'tsm_reload_grip_buff', 'tsm_mounts_grip_buff', 'tsm_grip_rk1_buff'}) do
-        c.afflictions[aff] = char.CharacterHealth.GetAfflictionStrengthByIdentifier(aff)
+        c.afflictions[aff] = char and char.CharacterHealth.GetAfflictionStrengthByIdentifier(aff) or 0
     end
     -- Read the actual reload grip. Recent attachment packages stopped applying
     -- the legacy character affliction, and a stored buff can belong to another gun.
@@ -341,7 +341,9 @@ local function broadcast(s, op, client)
         return
     end
     local m = Networking.Start(NET)
-    m.WriteByte(op);
+    -- Op 4 carries the same start payload, including late-join snapshots.
+    -- A remote client need not see the magazine in its inventory yet.
+    m.WriteByte(op == 1 and s.magazine and 4 or op);
     m.WriteUInt16(s.key);
     m.WriteUInt32(s.sequence or 0)
     if op == 1 then
@@ -447,6 +449,7 @@ function backend.start(s)
     s.applied = {};
     s.sequence = o.sequence;
     s.ammo = o.ammo;
+    s.magazine = o.magazine
     blocked[s.key] = s.item
     setChargeLock(s.item)
     beginTrial(s)
@@ -464,6 +467,11 @@ function backend.status(s)
     end
     if s.ammo and s.ammo.ParentInventory ~= s.item.OwnInventory then
         return 'removed'
+    end
+    -- Once seated, a detachable magazine uses the gun's clock. The shell
+    -- queue above still needs its loader because those rounds have not moved.
+    if s.magazine then
+        return 'held'
     end
     if s.paused and tickClock < (s.nextResumeCheck or 0) then
         return 'paused'
@@ -685,7 +693,7 @@ function backend.finish(s, reason)
     end
 end
 engine = Core.new(backend)
-local function start(item, ammo)
+local function start(item, ammo, magazine)
     -- Inventory restoration can already have a character owner while the round
     -- is still loading. Its preloaded magazine must remain immediately ready.
     if not Game.RoundStarted then
@@ -697,8 +705,8 @@ local function start(item, ammo)
         return
     end
     local char = owner(item)
-    -- World generation/preloaded inventories are ready, no synthetic reload on round start.
-    if not char then
+    -- Unowned magazines use base timing plus the gun's actual attachments.
+    if not char and not magazine then
         return
     end
     local key = item.ID
@@ -709,7 +717,7 @@ local function start(item, ammo)
     end
     if not engine.states[key] or (not cfg.sequential and engine.states[key].token ~= ammo.ID) then
         sequences[key] = (sequences[key] or 0) + 1
-        objects[key] = {item = item, ammo = ammo, sequence = sequences[key]}
+        objects[key] = {item = item, ammo = ammo, sequence = sequences[key], magazine = magazine}
     end
     local ok, err
     if cfg.sequential and engine.states[key] then
@@ -739,9 +747,8 @@ local function rememberMagazine(item, ammo)
     observedMagazines[item.ID] = {item = item, ammo = ammo}
 end
 
--- A runtime inventory move can skip inserted effects. Compare with the last
--- observed magazine before letting a different magazine fire. First sight of
--- a preloaded weapon leaves it ready, including weapons restored from a save.
+-- Fallback for inventory changes which bypass OnItemContained entirely.
+-- First sight of a preloaded weapon leaves it ready.
 local function checkMagazineChange(item)
     local cfg = config(item)
     if not cfg or not item.OwnInventory then
@@ -757,7 +764,7 @@ local function checkMagazineChange(item)
     end
     rememberMagazine(item, ammo)
     if previous and previous.item == item then
-        start(item, ammo)
+        start(item, ammo, true)
     end
 end
 
@@ -779,17 +786,27 @@ Hook.Patch('tsm_reload_fire_gate', 'Barotrauma.Items.Components.RangedWeapon', '
 end, Hook.HookMethodType.Before)
 Hook.Patch('tsm_reload_insert', 'Barotrauma.Items.Components.ItemContainer', 'OnItemContained',
 {'Barotrauma.Item', 'System.Boolean'}, function(container, p)
-    if not ready or not authority() or p['triggerOnInsertedEffects'] == false then
+    if not ready or not Game.RoundStarted or not authority() then
         return
     end
     local item, ammo = container.Item, p['containedItem']
     local cfg = config(item)
-    if ammo and ammo.ParentInventory == item.OwnInventory and cfg then
-        start(item, ammo)
-        if Game.RoundStarted and isDetachableMagazine(cfg, ammo) and item.OwnInventory.GetItemAt(0) == ammo then
-            rememberMagazine(item, ammo)
-        end
+    if not cfg or not ammo or not item.OwnInventory or ammo.ParentInventory ~= item.OwnInventory then
+        return
     end
+    local magazine = isDetachableMagazine(cfg, ammo)
+    if magazine then
+        -- Inventory swaps can suppress inserted effects or report the same
+        -- insertion twice. Only an actual removal permits a new cycle.
+        local last = observedMagazines[item.ID]
+        if last and last.item == item and last.ammo == ammo then
+            return
+        end
+        rememberMagazine(item, ammo)
+    elseif p['triggerOnInsertedEffects'] == false then
+        return
+    end
+    start(item, ammo, magazine)
 end, Hook.HookMethodType.After)
 -- Queue item references only. The native inventory move happens when the shell
 -- animation completes, with the actor, source inventory and slot checked again.
@@ -1214,9 +1231,9 @@ Hook.Patch('tsm_reload_remove', 'Barotrauma.Items.Components.ItemContainer', 'On
     local item, ammo = container.Item, p['containedItem'];
     local cfg = config(item)
     if Game.RoundStarted and isDetachableMagazine(cfg, ammo) then
-        local magazine = item.OwnInventory.GetItemAt(0)
-        if not magazine or magazine == ammo then
-            rememberMagazine(item, ammo)
+        local last = observedMagazines[item.ID]
+        if not last or last.item ~= item or last.ammo == ammo then
+            rememberMagazine(item, nil)
         end
     end
     if cfg and cfg.looseSlots and ammo and cfg.ammo[id(ammo)] and cfg.groups[cfg.ammo[id(ammo)].group].loose then
@@ -1284,6 +1301,7 @@ if not SERVER then
             elapsed = elapsed,
             sequence = seq,
             weapon = wid,
+            magazine = op == 4,
             expires = Timer.GetTime() + 3
         }
     end)
@@ -1349,7 +1367,7 @@ Hook.Add('think', 'tsm_reload_tick', function(deltaTime)
         for key, p in pairs(pending) do
             local item = Entity.FindEntityByID(key)
             if item and id(item) == p.weapon then
-                objects[key] = {item = item, sequence = p.sequence};
+                objects[key] = {item = item, sequence = p.sequence, magazine = p.magazine};
                 engine:begin(key, p.plan, p.sequence)
                 local s = engine.states[key]
                 if s then
@@ -1409,5 +1427,5 @@ Hook.Add('roundEnd', 'tsm_reload_reset', function()
     end
 end)
 ready = true
-TSM_LuaReload = {version = '0.2.5-shell-drag', profiles = Profiles, engine = engine}
-print('[TSM换弹] Lua换弹重制 0.2.5 逐发装填修订版已加载。')
+TSM_LuaReload = {version = '0.2.6-magazine', profiles = Profiles, engine = engine}
+print('[TSM换弹] Lua换弹重制 0.2.6 弹匣入枪计时版已加载。')
