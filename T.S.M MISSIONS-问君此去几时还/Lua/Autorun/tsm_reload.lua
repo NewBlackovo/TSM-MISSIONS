@@ -32,7 +32,8 @@ local insertingShell
 local shellFinish
 local SHELL_REQUEST = 'tsm_reload_shells_v1'
 local MAX_SHELL_REQUEST = 32
-local shellRequestAt = {}
+local shellRate = {}
+local serverReload
 local sounds, warnings = {}, {}
 local cacheUse, cacheClock = {}, 0
 local function warn(key, err)
@@ -987,31 +988,61 @@ shellFinish = function(state, reason)
         warn('shell insert ' .. id(item), ok and '库存拒绝装入这发子弹' or inserted)
     end
 end
--- Read the native drag list through typed methods. Collection userdata can
--- resolve to only the first shell through the LuaCs static Inventory descriptor.
+-- The inventory reports one move per item. A callback may start anywhere
+-- in the drag list. Only acknowledge a duplicate after the first move succeeded.
+local acceptedDrag, outgoingDrags = {}, {}
 local function draggedShells(item, cfg, ammo, actor)
     if not preparePoseAccess() then
         return {ammo}
     end
-    local result = {}
-    local containsDraggedAmmo = false
+    local result, found = {ammo}, false
     local count = poseAccess.DraggedItemCount()
     for i = 0, count - 1 do
         local shell = poseAccess.DraggedItem(i)
         if shell == ammo then
-            containsDraggedAmmo = true
-        end
-        if #result < MAX_SHELL_REQUEST and canLoadShell(item, cfg, shell, actor) then
+            found = true
+        elseif #result < MAX_SHELL_REQUEST and canLoadShell(item, cfg, shell, actor) then
             result[#result + 1] = shell
         end
     end
-    if not containsDraggedAmmo then
-        return {ammo}
+    return found and result or {ammo}
+end
+local function requestShells(item, actor, selected, destination)
+    if authority() then
+        return enqueueShells(item, actor, selected, destination)
     end
-    if result[1] ~= ammo then
+    -- Without the C# drag reader the UI calls TryPutItem once per shell.
+    -- Batch those callbacks too so the server never rate-limits part of a stack.
+    local batch = outgoingDrags[item.ID]
+    if not batch then
+        batch = {item = item, actor = actor, slot = destination, rounds = {}}
+        outgoingDrags[item.ID] = batch
+    end
+    if batch.item ~= item or batch.actor ~= actor or batch.slot ~= destination then
         return false
     end
-    return result
+    for _, shell in ipairs(selected) do
+        if not acceptedDrag[shell] and #batch.rounds < MAX_SHELL_REQUEST then
+            batch.rounds[#batch.rounds + 1] = shell
+            acceptedDrag[shell] = item
+        end
+    end
+    return acceptedDrag[selected[1]] == item
+end
+local function flushShellDrags()
+    for key, batch in pairs(outgoingDrags) do
+        outgoingDrags[key] = nil
+        if not batch.item.Removed and batch.actor == Character.Controlled and isHeld(batch.item, batch.actor) then
+            local m = Networking.Start(SHELL_REQUEST)
+            m.WriteUInt16(key)
+            m.WriteByte(batch.slot)
+            m.WriteByte(#batch.rounds)
+            for _, shell in ipairs(batch.rounds) do
+                m.WriteUInt16(shell.ID)
+            end
+            Networking.Send(m)
+        end
+    end
 end
 local function takeOverShellMove(inv, p, slot)
     local item, ammo, actor = inv.Owner, p['item'], p['user']
@@ -1023,7 +1054,12 @@ local function takeOverShellMove(inv, p, slot)
     if not cfg or not cfg.looseSlots or not isLooseShell(cfg, ammo) then
         return
     end
-    if not SERVER and actor ~= Character.Controlled then
+    if not SERVER and (actor ~= Character.Controlled or (Game.IsMultiplayer and serverReload == false)) then
+        return
+    end
+    -- Stored guns use the game's own access, capacity and network checks.
+    -- Never allow an in-progress reload to be bypassed by putting the gun away.
+    if not holds(item, actor) and not shellQueues[item.ID] and not blocked[item.ID] then
         return
     end
     p.PreventExecution = true
@@ -1037,29 +1073,26 @@ local function takeOverShellMove(inv, p, slot)
         enqueueShells(item, actor, {ammo}, slot)
         return false
     end
-    local ok, selected = pcall(draggedShells, item, cfg, ammo, actor)
-    if not ok then
-        warn('drag stack ' .. id(item), selected)
-        return false
-    end
-    if selected == false then
+    if acceptedDrag[ammo] == item then
         return true
     end
     local destination = shellSlot(item, cfg, ammo, slot)
-    if #selected == 0 or not destination then
+    if not destination then
+        return false
+    end
+    local ok, selected = pcall(draggedShells, item, cfg, ammo, actor)
+    if not ok then
+        warn('drag stack ' .. id(item), selected)
+        selected = {ammo}
+    end
+    if not requestShells(item, actor, selected, destination) then
         return false
     end
     if authority() then
-        return enqueueShells(item, actor, selected, slot)
+        for _, shell in ipairs(selected) do
+            acceptedDrag[shell] = item
+        end
     end
-    local m = Networking.Start(SHELL_REQUEST)
-    m.WriteUInt16(item.ID);
-    m.WriteByte(destination);
-    m.WriteByte(#selected)
-    for _, shell in ipairs(selected) do
-        m.WriteUInt16(shell.ID)
-    end
-    Networking.Send(m)
     return true
 end
 -- 1.15.30（Companion Update）给 TryPutItem 增加了 ignoreStuckInHand、allowReplacingIntactLimb 两个参数。
@@ -1148,10 +1181,14 @@ if SERVER then
         end
         local now = Timer.GetTime()
         local key = client.SessionId
-        if now - (shellRequestAt[key] or -1) < .15 then
-            return
+        -- Permit a short burst (e.g. both tubes), still bound work per client.
+        local rate = shellRate[key]
+        if not rate or now - rate.start >= 1 then
+            rate = {start = now, count = 0}
+            shellRate[key] = rate
         end
-        shellRequestAt[key] = now
+        if rate.count >= 8 then return end
+        rate.count = rate.count + 1
         local item = Entity.FindEntityByID(m.ReadUInt16())
         local slot, count = m.ReadByte(), m.ReadByte()
         local cfg = isItem(item) and config(item)
@@ -1196,6 +1233,7 @@ if not SERVER then
             return
         end
         local op, key, seq = m.ReadByte(), m.ReadUInt16(), m.ReadUInt32()
+        serverReload = true -- Active reloads also identify pre-0.2.5 servers.
         if seq < (sequences[key] or 0) then
             return
         end
@@ -1267,9 +1305,16 @@ if SERVER then
             return
         end
         syncAt[key] = now
+        -- Acknowledge even an empty snapshot. Without a server listener a
+        -- custom request would swallow the native inventory move indefinitely.
+        Networking.Send(Networking.Start(SYNC), client.Connection)
         for _, s in pairs(engine.states) do
             broadcast(s, 1, client)
         end
+    end)
+else
+    Networking.Receive(SYNC, function()
+        serverReload = true
     end)
 end
 Hook.Add('think', 'tsm_reload_tick', function(deltaTime)
@@ -1291,10 +1336,15 @@ Hook.Add('think', 'tsm_reload_tick', function(deltaTime)
             nextSync = Timer.GetTime() + .5;
             wasRunning = true
         end
-        if Game.IsMultiplayer and syncRetries > 0 and Timer.GetTime() >= nextSync then
-            Networking.Send(Networking.Start(SYNC));
-            syncRetries = syncRetries - 1;
-            nextSync = Timer.GetTime() + 2
+        if Game.IsMultiplayer and (syncRetries > 0 or serverReload == nil) and Character.Controlled and Timer.GetTime() >= nextSync then
+            if syncRetries > 0 then
+                Networking.Send(Networking.Start(SYNC))
+                syncRetries = syncRetries - 1
+                nextSync = Timer.GetTime() + 2
+            elseif serverReload == nil then
+                serverReload = false
+                warn('server sync', '服务端没有回应换弹同步，暂用游戏原生库存。请核对双方的 TSM 版本和服务端 LuaCs。')
+            end
         end
         for key, p in pairs(pending) do
             local item = Entity.FindEntityByID(key)
@@ -1321,6 +1371,8 @@ Hook.Add('think', 'tsm_reload_tick', function(deltaTime)
             end
         end
     end
+    if next(outgoingDrags) then flushShellDrags() end
+    if next(acceptedDrag) then acceptedDrag = {} end
     engine:step(dt)
     if authority() and next(shellQueues) then
         serviceShellQueues()
@@ -1336,7 +1388,9 @@ Hook.Add('roundEnd', 'tsm_reload_reset', function()
     end
     conditionBefore = {}
     shellQueues = {};
-    shellRequestAt = {};
+    shellRate = {};
+    serverReload = nil
+    acceptedDrag, outgoingDrags = {}, {}
     objects = {};
     blocked = {};
     observedMagazines = {};
@@ -1355,5 +1409,5 @@ Hook.Add('roundEnd', 'tsm_reload_reset', function()
     end
 end)
 ready = true
-TSM_LuaReload = {version = '0.2.4-stock-pose', profiles = Profiles, engine = engine}
-print('[TSM换弹] Lua换弹重制 0.2.4 翘枪版已加载。')
+TSM_LuaReload = {version = '0.2.5-shell-drag', profiles = Profiles, engine = engine}
+print('[TSM换弹] Lua换弹重制 0.2.5 逐发装填修订版已加载。')

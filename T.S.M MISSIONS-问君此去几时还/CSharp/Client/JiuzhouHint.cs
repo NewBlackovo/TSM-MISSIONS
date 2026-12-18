@@ -1,3 +1,5 @@
+#nullable enable annotations
+
 using System;
 using System.Collections.Generic;
 using System.Reflection.Emit;
@@ -47,24 +49,16 @@ namespace JiuzhouHint
 
         public void OnLoadCompleted()
         {
-            if (true)
+            harmonyInstance.UnpatchSelf();
+            foreach (Type patchType in typeof(JiuzhouHint).Assembly.GetTypes())
             {
-                harmonyInstance.UnpatchSelf();
-                foreach (Type patchType in typeof(JiuzhouHint).Assembly.GetTypes())
+                if (patchType.Namespace == "JiuzhouHint")
                 {
-                    if (patchType.Namespace == "JiuzhouHint")
-                    {
-                        harmonyInstance.PatchAll(patchType);
-                    }
+                    harmonyInstance.PatchAll(patchType);
                 }
-                LuaCsSetup.Instance.Hook.Add("think", "UpdateJiuzhouHint", UpdateJiuzhouHint);
-                LuaCsLogger.Log($"Jiuzhou Hint loaded!");
             }
-            else
-            {
-                harmonyInstance = null;
-                LuaCsLogger.Log($"Jiuzhou Hint has been disabled because other mod contains its function.");
-            }
+            LuaCsSetup.Instance.Hook.Add("think", "UpdateJiuzhouHint", UpdateJiuzhouHint);
+            LuaCsLogger.Log($"Jiuzhou Hint loaded!");
         }
 
         public void PreInitPatching()

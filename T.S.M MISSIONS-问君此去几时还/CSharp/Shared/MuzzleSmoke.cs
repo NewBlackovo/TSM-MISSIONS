@@ -20,7 +20,9 @@ namespace Barotrauma.TSM
 
         internal sealed class FiringSequence
         {
+#if CLIENT
             internal double NextVisible;
+#endif
             private double first, validUntil = double.NegativeInfinity, nextPuff;
             internal bool Record(double now, double cycle)
             {
