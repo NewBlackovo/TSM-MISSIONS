@@ -2,7 +2,7 @@
 # Use an isolated server folder. Samples forced horizontal modes without terrain, AI or network.
 param([Parameter(Mandatory)][string]$Game,[Parameter(Mandatory)][string]$Mod,
       [Parameter(Mandatory)][string]$OutputDirectory,[string]$Assemblies,[string]$LuaCs,
-      [ValidateSet('Eyichimeras','Eyimudraptor')][string]$Species='Eyichimeras', [switch]$Attacks, [ValidatePattern('^[a-zA-Z0-9_-]+$')][string]$Label='eyi',[switch]$Hits)
+      [ValidateSet('Eyichimeras','Eyimudraptor')][string]$Species='Eyichimeras', [switch]$Attacks, [ValidatePattern('^[a-zA-Z0-9_-]+$')][string]$Label='eyi',[switch]$Hits, [switch]$Sever)
 $ErrorActionPreference='Stop'
 if ($Assemblies) {
     $Assemblies=(Resolve-Path -LiteralPath $Assemblies).Path
@@ -47,10 +47,15 @@ $native.LoadFile()
 (Get-TestType AfflictionPrefab).GetMethod('LoadAllEffectsAndTreatmentSuitabilities',$static).Invoke($null,@())
 $ct=Get-TestType Character
 $make=$ct.GetMethods($static)|Where-Object {$_.Name -eq 'Create' -and $_.GetParameters()[0].ParameterType -eq [string]}|Select-Object -First 1
-function New-Body([string]$species){
- $make.Invoke($null,@($species,[Microsoft.Xna.Framework.Vector2]::new(0,1000),'tsm-measure',$null,[uint16]0,$false,$false,$false,$null,$true,$false,$false))
+function New-Body([string]$species,[bool]$hasAi=$false){
+ $make.Invoke($null,@($species,[Microsoft.Xna.Framework.Vector2]::new(0,1000),'tsm-measure',$null,[uint16]0,$false,$hasAi,$false,$null,$true,$false,$false))
 }
 $world=$main::World
+if ($Sever) {
+    if ($Species -ne 'Eyichimeras' -or $Attacks -or $Hits) { throw 'Run -Sever separately for Eyichimeras' }
+    . "$PSScriptRoot/sever.ps1"
+    return
+}
 
 $animType=Get-TestType AnimationType
 $rag=Get-TestType Ragdoll
