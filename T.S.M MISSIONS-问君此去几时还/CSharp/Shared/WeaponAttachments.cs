@@ -10,44 +10,63 @@ using HarmonyLib;
 namespace TSM.WeaponAttachments
 {
     // 与 ChargedSpellCard.cs 一样：原版组件 + XML 数据 + Harmony；不新增 ItemComponent。
-    public sealed class WeaponAttachmentsPlugin : IAssemblyPlugin
+    public sealed class WeaponAttachmentsPlugin : global::TSM.Runtime.IRuntimeModule
     {
-        private Harmony harmony;
-        public void Initialize()
-        {
-            harmony = new Harmony("tsm.weaponattachments.v1");
-        }
-        public void PreInitPatching()
-        {
-        }
+        // Scope rollback to features that must operate together. A missing
+        // posture or suit hook must not remove the entire attachment system.
+        private readonly Dictionary<string, Harmony> groups = new();
+        public void Initialize() { }
+        public void PreInitPatching() { }
         public void OnLoadCompleted()
         {
-            harmony.UnpatchSelf();
-            AttachmentData.Reset();
-            try
+            Dispose();
+            var groupsToPatch = new Dictionary<string, List<Type>>();
+            foreach (var type in typeof(WeaponAttachmentsPlugin).Assembly.GetTypes())
             {
-                foreach (Type type in typeof(WeaponAttachmentsPlugin).Assembly.GetTypes())
+                var scope = type.Namespace;
+                if (scope == "TSM.WeaponAttachments")
                 {
-                    // TSM.WeaponAttachments：配件/准星系统；Tsm.prone：趴下系统；Tsm.rap：暴乱挺进者水压免疫
-                    // （手动架设机枪 tsm_js_mg 已移除，原文件备份在模组外的 _备份_原始文件\架设机枪）
-                    if (type.Namespace == "TSM.WeaponAttachments" || type.Namespace == "Tsm.prone" || type.Namespace == "Tsm.rap")
+                    foreach (var feature in new[] { "Laser", "Buttstroke", "SightCrosshair", "MedicalSight", "TsmKeybind", "SeverResistance" })
                     {
-                        harmony.PatchAll(type);
+                        if (!type.Name.StartsWith(feature, StringComparison.Ordinal)) continue;
+                        scope = feature;
+                        break;
                     }
                 }
-                LuaCsLogger.LogMessage("[TSM配件] 已加载：武器实例计算，即时脚架、换弹和枪口条件。");
+                else if (scope != "Tsm.rap" && scope != "Tsm.prone") continue;
+                if (!groupsToPatch.TryGetValue(scope, out var groupTypes))
+                    groupsToPatch[scope] = groupTypes = new List<Type>();
+                groupTypes.Add(type);
             }
-            catch
+
+            foreach (var entry in groupsToPatch)
             {
-                // 不能留下半套补丁：本地迁移版已去掉旧 aff，必须明确报告初始化失败。
-                harmony.UnpatchSelf();
-                AttachmentData.Reset();
-                throw;
+                string scope = entry.Key;
+                var group = new Harmony(scope == "TSM.WeaponAttachments" ? "tsm.weaponattachments.v1" :
+                    "tsm.weaponattachments." + scope);
+                Type target = null;
+                try
+                {
+                    group.UnpatchSelf();
+                    foreach (Type type in entry.Value)
+                    {
+                        target = type;
+                        group.PatchAll(type);
+                    }
+                    groups.Add(scope, group);
+                    LuaCsLogger.LogMessage($"[TSM配件] {scope} 已加载。");
+                }
+                catch (Exception ex)
+                {
+                    group.UnpatchSelf();
+                    LuaCsLogger.LogError($"[TSM配件] {scope} 已停用，失败类型 {target?.FullName}: {ex}");
+                }
             }
         }
         public void Dispose()
         {
-            harmony?.UnpatchSelf();
+            foreach (var group in groups.Values) group.UnpatchSelf();
+            groups.Clear();
             AttachmentData.Reset();
         }
     }

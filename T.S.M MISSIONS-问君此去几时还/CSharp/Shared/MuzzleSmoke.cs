@@ -9,7 +9,7 @@ using Microsoft.Xna.Framework;
 
 namespace Barotrauma.TSM
 {
-    public sealed class MuzzleSmoke : IAssemblyPlugin
+    public sealed class MuzzleSmoke : global::TSM.Runtime.IRuntimeModule
     {
         private const string Message = "tsm.muzzle.hot.3";
         private const float PuffSendRange = 6000f;
@@ -56,14 +56,21 @@ namespace Barotrauma.TSM
                 new[] { typeof(float), typeof(Character) }), postfix: new HarmonyMethod(typeof(MuzzleSmoke), nameof(OnShot)));
 #endif
         }
+#if CLIENT
+        private bool listening;
+#endif
         public void OnLoadCompleted()
         {
 #if CLIENT
-            LuaCsSetup.Instance.NetworkingService.Receive(Message, ReceivePuff);
+            LuaCsSetup.Instance.NetworkingService.Receive(Message, msg => { if (listening) ReceivePuff(msg); });
+            listening = true;
 #endif
         }
         public void Dispose()
         {
+#if CLIENT
+            listening = false;
+#endif
             harmony.UnpatchSelf();
             sequences = new();
             budgetEnd = 0;

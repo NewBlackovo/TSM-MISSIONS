@@ -10,7 +10,7 @@ using HarmonyLib;
 
 namespace Barotrauma.TSM
 {
-    public sealed class MagazineFeedCompatibility : IAssemblyPlugin
+    public sealed class MagazineFeedCompatibility : global::TSM.Runtime.IRuntimeModule
     {
         private readonly Harmony harmony = new Harmony("tsm.magazine.feed");
         private sealed class FeedConfiguration
@@ -85,5 +85,14 @@ namespace Barotrauma.TSM
                         e.GetAttributeIdentifier("spawnposition", Identifier.Empty) == "thisinventory");
             return new FeedConfiguration { RefillsMagazine = refillsMagazine };
         }
+    }
+}
+
+namespace TSM.Runtime
+{
+    public sealed partial class TsmPlugin
+    {
+        partial void RegisterLegacyFeed() =>
+            host.Add(() => new global::Barotrauma.TSM.MagazineFeedCompatibility());
     }
 }

@@ -15,7 +15,7 @@ namespace Barotrauma.TSM
     /// 真正穿模的照样判重叠，只是外框误判不再算。
     /// 站点在服务端和客户端都会按同一种子各自生成，所以放在 Shared。
     /// </summary>
-    public sealed class OutpostModuleOverlapPlugin : IAssemblyPlugin
+    public sealed class OutpostModuleOverlapPlugin : global::TSM.Runtime.IRuntimeModule
     {
         private Harmony harmony;
 

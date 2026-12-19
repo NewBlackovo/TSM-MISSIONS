@@ -3,7 +3,7 @@
   <Item name="奇迹之海军需终端" identifier="tsmqm_terminal" description="奇迹之海站点军需终端。靠近后按使用键查看商品和兑换库存。" category="Machine" tags="tsmqm_terminal" scale="0.19" interactdistance="160" indestructible="true">
     <Sprite sourcerect="0,0,584,620" texture="%ModDir%/TSMQuartermaster/terminal.png" depth="0.82" origin="0.5,0.5" canflipx="false" canflipy="false" />
     <LightComponent lightcolor="31,195,177,125" range="92" castshadows="false" lightoffset="-15,10" powerconsumption="0" ison="true" pulsefrequency="0.58" pulseamount="0.16" canbeselected="false" />
-    <TSMTerminal catalog="tsm" canbeselected="true" selectkey="Use">
+    <ItemComponent tsmcomponent="shop" catalog="tsm" canbeselected="true" selectkey="Use">
       <TSMOffers>
         <TSMTerminalOffer id="tokens_mineral" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="mineral" name="矿物补给" nameen="Minerals" payment="tokens" rewards="tsm_wz_cl_flare" tokencost="1" campaignlimit="0" />
         <TSMTerminalOffer id="tokens_medical" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="medical" name="医疗补给" nameen="Medical" payment="tokens" rewards="tsm_wz_yl_flare" tokencost="1" campaignlimit="0" />
@@ -19,6 +19,6 @@
         <TSMTerminalOffer id="reputation_tritium" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="tritium" name="氚核心包" nameen="Tritium" payment="reputation" rewards="tsm_triton_bag" minreputation="50" reputationcost="4" campaignlimit="0" />
         <TSMTerminalOffer id="tsmqm_vip_grant" category="services" subcategory="personnel" subcategoryname="人员招募" subcategorynameen="Recruitment" name="蚍蜉护卫" nameen="Pifu bodyguard" payment="vip" minreputation="59" campaignlimit="1" />
       </TSMOffers>
-    </TSMTerminal>
+    </ItemComponent>
   </Item>
 </Items>

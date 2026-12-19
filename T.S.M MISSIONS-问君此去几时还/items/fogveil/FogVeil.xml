@@ -3,10 +3,10 @@
   <!-- 感染区：编辑器里放置的物品，可像 Hull 一样拖拽改大小（resizehorizontal / resizevertical）。
        hiddeningame="true"：游戏里物品本身完全不可见（没有任何视觉特效）。
        检测靠 identifier=tsm_radiation_zone，区域矩形即该物品拖拽后的大小。
-       组件元素名用 TSMFogZone 而不是 FogZoneComponent：东方潜渊行动组也有同名的 FogZoneComponent，
+       使用原生槽位和物品专属标识：东方潜渊行动组也有同名的 FogZoneComponent，
        两边都会按元素名拦截物品组件加载，同名时会互相抢走对方的感染区。 -->
   <Item name="感染区" identifier="tsm_radiation_zone" category="Misc" subcategory="TSM" resizehorizontal="true" resizevertical="true" minscale="0.01" scale="1" Size="400,400" hiddeningame="true" indestructible="true" maxstacksize="1" tags="fogzone">
     <Sprite texture="%ModDir%/items/fogveil/RadiationZoneMarker.png" sourcerect="0,0,400,400" origin="0.5,0.5" depth="0.5" />
-    <TSMFogZone />
+    <ItemComponent tsmcomponent="fog" />
   </Item>
 </Items>

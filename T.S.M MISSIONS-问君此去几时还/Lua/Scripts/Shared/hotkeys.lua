@@ -17,24 +17,13 @@ end
 
 -- 按键由 C# 的 Barotrauma.TSM.TsmKeybinds 统一管理（Esc 菜单 → TSM 按键设置，玩家可改）。
 -- C# 没加载时退回原来写死的 Alt+F / Alt+G / Alt+V。
-local TSMKeys
-pcall(function()
-    LuaUserData.RegisterType('Barotrauma.TSM.TsmKeybinds')
-    TSMKeys = LuaUserData.CreateStatic('Barotrauma.TSM.TsmKeybinds')
-end)
 local function keyHit(id, fallbackKey)
-    if TSMKeys then
-        local ok, hit = pcall(function()
-            return TSMKeys.IsHit(id)
-        end)
-        if ok then
-            return hit
-        end
-    end
+    local hit = TSM_Runtime.keyHit(id)
+    if hit ~= nil then return hit end
     return PlayerInput.IsAltDown() and PlayerInput.KeyHit(fallbackKey)
 end
 
-Hook.Add("think", "tsm_hotkeys", function()
+TSM_Runtime.hook("think", "tsm_hotkeys", function()
     if Character.Controlled == nil then
         return
     end

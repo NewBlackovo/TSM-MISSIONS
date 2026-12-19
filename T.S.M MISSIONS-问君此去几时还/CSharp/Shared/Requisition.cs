@@ -25,7 +25,7 @@ namespace TSM.Quartermaster
         }
     }
 
-    public sealed partial class Requisition : IAssemblyPlugin
+    public sealed partial class Requisition : global::TSM.Runtime.IRuntimeModule
     {
         private const string RequestId = "tsmqm.store.req.4";
         private const string ResponseId = "tsmqm.store.view.4";
@@ -64,9 +64,6 @@ namespace TSM.Quartermaster
         public void PreInitPatching()
         {
             harmony = new Harmony("tsm.requisition.store");
-            harmony.Patch(AccessTools.Method(typeof(ItemComponent), "Load",
-                new[] { typeof(ContentXElement), typeof(Item), typeof(bool) }),
-                prefix: new HarmonyMethod(typeof(Requisition), nameof(LoadComponent)));
             harmony.Patch(AccessTools.Method(typeof(EventManager), "StartRound", new[] { typeof(Level) }),
                 postfix: new HarmonyMethod(typeof(Requisition), nameof(NewRound)));
             ready = true;
@@ -80,9 +77,9 @@ namespace TSM.Quartermaster
             }
             var network = LuaCsSetup.Instance.NetworkingService;
 #if SERVER
-            network.Receive(RequestId, ReceiveRequest);
+            network.Receive(RequestId, (message, client) => { if (ready) ReceiveRequest(message, client); });
 #else
-            network.Receive(ResponseId, ReceiveView);
+            network.Receive(ResponseId, message => { if (ready) ReceiveView(message); });
             InstallGui(harmony);
 #endif
             LuaCsLogger.Log("[TSM 终端] 军需商店 0.4.0 已加载。");
@@ -90,26 +87,9 @@ namespace TSM.Quartermaster
 
         public void Dispose()
         {
-#if CLIENT
-            Close();
-#endif
-            NewRound();
-            harmony?.UnpatchSelf();
-        }
-
-        private static bool LoadComponent(ContentXElement __0, Item __1, ref ItemComponent __result)
-        {
-            switch (__0.Name.LocalName.ToLowerInvariant())
-            {
-                case "tsmterminal":
-                    __result = new TSMTerminal(__1, __0);
-                    return false;
-                case "tsmterminaloffer":
-                    __result = null;
-                    return false;
-                default:
-                    return true;
-            }
+            ready = false;
+            try { NewRound(); }
+            finally { harmony?.UnpatchSelf(); }
         }
 
         private static void NewRound()
@@ -140,7 +120,7 @@ namespace TSM.Quartermaster
             foreach (var node in prefab.ConfigElement.Elements())
             {
                 if (node.NameAsIdentifier() == "tsmterminaloffer") { yield return node; }
-                if (node.NameAsIdentifier() != "tsmterminal") { continue; }
+                if (!TSM.Runtime.TsmComponents.IsShop(node)) { continue; }
                 foreach (var catalog in node.Elements())
                 {
                     if (catalog.NameAsIdentifier() != "tsmoffers") { continue; }
@@ -155,7 +135,7 @@ namespace TSM.Quartermaster
         private static Offer[] GetCatalog(Item terminal)
         {
             ContentXElement component = terminal.Prefab.ConfigElement.Elements()
-                .First(e => e.NameAsIdentifier() == "tsmterminal");
+                .First(TSM.Runtime.TsmComponents.IsShop);
             Identifier catalog = component.GetAttributeIdentifier("catalog", "tsm");
             if (Catalogs.TryGetValue(catalog, out var cached))
             {
@@ -183,7 +163,7 @@ namespace TSM.Quartermaster
                     float min = xml.GetAttributeFloat("minreputation", 0), price = xml.GetAttributeFloat("reputationcost", 0);
                     var requirements = xml.Elements().Where(e => e.NameAsIdentifier() == "require").ToArray();
                     if (id.IsEmpty || (!vip && (goods.Length is < 1 or > 32 || goods.Any(g => g == null ||
-                            g.ConfigElement.Elements().Any(e => e.NameAsIdentifier() == "tsmterminal")))) ||
+                            g.ConfigElement.Elements().Any(TSM.Runtime.TsmComponents.IsShop)))) ||
                         !(payment == "reputation" || (payment == "tokens" && tokenCost is > 0 and <= 100) || vip) ||
                         !(category == "equipment" || category == "supplies" || category == "services") ||
                         round < 0 || total < 0 || !float.IsFinite(min) || !float.IsFinite(price) || price < 0 ||

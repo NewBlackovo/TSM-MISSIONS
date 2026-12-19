@@ -1,4 +1,4 @@
-Hook.Add("character.applyDamage", "TSM_helmet_ondamaged", function(characterHealth, attackResult, hitLimb)
+TSM_Runtime.hook("character.applyDamage", "TSM_helmet_ondamaged", function(characterHealth, attackResult, hitLimb)
     if hitLimb == nil or hitLimb.type ~= LimbType.Head or characterHealth == nil or attackResult == nil then
         return
     end

@@ -556,7 +556,7 @@ return function(path, Core, send)
             atlas = nil
         end
     end
-    Hook.Patch('tsm_poker_gui', 'Barotrauma.GameScreen', 'AddToGUIUpdateList', {}, function()
+    TSM_Runtime.patch('tsm_poker_gui', 'Barotrauma.GameScreen', 'AddToGUIUpdateList', {}, function()
         if showing and frame then
             frame.AddToGUIUpdateList()
         end

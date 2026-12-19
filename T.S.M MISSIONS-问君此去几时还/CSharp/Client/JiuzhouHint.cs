@@ -15,7 +15,7 @@ using Barotrauma.Items.Components;
 
 namespace JiuzhouHint
 {
-    public class JiuzhouHint : IAssemblyPlugin
+    public class JiuzhouHint : global::TSM.Runtime.IRuntimeModule
     {
         public readonly string Name = "Jiuzhou Hint";
         public static float HitHintTimer
@@ -35,6 +35,7 @@ namespace JiuzhouHint
         public static float IndicatorRotationAngle { get; set; } = 0.1389f * 2.0f * MathF.PI;
 
         public Harmony? harmonyInstance;
+        private bool hooked;
 
         public void Initialize()
         {
@@ -43,8 +44,16 @@ namespace JiuzhouHint
         }
         public void Dispose()
         {
-            harmonyInstance?.UnpatchSelf();
-            LuaCsLogger.Log("Jiuzhou Hint disposed!");
+            try
+            {
+                if (hooked) LuaCsSetup.Instance?.Hook?.Remove("think", "UpdateJiuzhouHint");
+            }
+            finally
+            {
+                hooked = false;
+                harmonyInstance?.UnpatchSelf();
+                harmonyInstance = null;
+            }
         }
 
         public void OnLoadCompleted()
@@ -58,6 +67,7 @@ namespace JiuzhouHint
                 }
             }
             LuaCsSetup.Instance.Hook.Add("think", "UpdateJiuzhouHint", UpdateJiuzhouHint);
+            hooked = true;
             LuaCsLogger.Log($"Jiuzhou Hint loaded!");
         }
 

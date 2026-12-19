@@ -108,61 +108,14 @@ namespace TSM.FogVeil
         }
     }
 
-    /// <summary>
-    /// 双端都要注册：客户端靠这个组件取区域参数，服务端靠它判感染。
-    /// 只接管 TSM 自己的感染区：元素名 TSMFogZone，或旧写法 FogZoneComponent 且物品是 tsm_radiation_zone。
-    /// 东方潜渊行动组也有一个同名的 FogZoneComponent 并用同样的方式拦截，
-    /// 以前两边都按元素名 "FogZoneComponent" 接管所有物品，先挂补丁的一方会抢走另一方的感染区。
-    /// </summary>
-    [HarmonyPatch(typeof(ItemComponent), nameof(ItemComponent.Load),
-        new[] { typeof(ContentXElement), typeof(Item), typeof(bool) })]
-    internal static class FogZoneComponentPatch
-    {
-        private const string ElementName = "TSMFogZone";
-        private const string LegacyElementName = "FogZoneComponent";
-        private static readonly Identifier ZonePrefab = "tsm_radiation_zone".ToIdentifier();
-
-        private static bool Prefix(ContentXElement element, Item item, ref ItemComponent __result)
-        {
-            try
-            {
-                string name = element.Name.ToString();
-                bool ours = name.Equals(ElementName, StringComparison.OrdinalIgnoreCase) ||
-                    (name.Equals(LegacyElementName, StringComparison.OrdinalIgnoreCase) && item?.Prefab?.Identifier == ZonePrefab);
-                if (!ours)
-                    return true;
-                __result = new FogZoneComponent(item, element);
-                return false;
-            }
-            catch
-            {
-                // 组件注册失败不能影响原版物品加载。
-                return true;
-            }
-        }
-    }
-
-    public sealed class FogVeilPlugin : IAssemblyPlugin
+    public sealed class FogVeilPlugin : global::TSM.Runtime.IRuntimeModule
     {
         private Harmony harmony;
-        public IPluginManagementService PluginService
-        {
-            get; set;
-        }
 
         public void PreInitPatching()
         {
-            try
-            {
-                harmony = new Harmony("TSMFogVeil.Shared");
-                harmony.PatchAll(typeof(FogZoneComponentPatch));
-                harmony.PatchAll(typeof(FogVeilDamage));
-            }
-            catch (Exception e)
-            {
-                // 只记警告：任何一个模组的插件初始化异常都不该拖垮整个 LuaCs 加载序列。
-                DebugConsole.AddWarning("[FogVeil] 感染区组件注册失败，按无感染处理：" + e.Message);
-            }
+            harmony = new Harmony("TSMFogVeil.Shared");
+            harmony.PatchAll(typeof(FogVeilDamage));
         }
 
         public void OnLoadCompleted()

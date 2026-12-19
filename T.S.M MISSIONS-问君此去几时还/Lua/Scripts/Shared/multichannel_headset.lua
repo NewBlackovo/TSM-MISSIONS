@@ -112,20 +112,20 @@ local function patch(instance, ptable)
     end
 end
 
-Hook.Patch("Barotrauma.Items.Components.WifiComponent", "CanReceive", patch)
-Hook.Patch("Barotrauma.Items.Components.WifiComponent", "CanTransmit", {"Barotrauma.Items.Components.WifiComponent"}, patch)
+TSM_Runtime.patch("tsm_multichannel_headset_CanReceive", "Barotrauma.Items.Components.WifiComponent", "CanReceive", patch)
+TSM_Runtime.patch("tsm_multichannel_headset_CanTransmit", "Barotrauma.Items.Components.WifiComponent", "CanTransmit", {"Barotrauma.Items.Components.WifiComponent"}, patch)
 
-Hook.Add("tsm_headset_channel_update", "tsm_headset_channel_update", function(effect, deltaTime, item, targets, worldPosition)
+TSM_Runtime.hook("tsm_headset_channel_update", "tsm_headset_channel_update", function(effect, deltaTime, item, targets, worldPosition)
     local wifi = item.GetComponentString("WifiComponent")
     local entry = radios[wifi]
     if entry == nil then entry = classify(wifi) end
     if entry then refresh(wifi, entry, Timer.GetTime(), true) end
 end)
 
-Hook.Patch("Barotrauma.Items.Components.WifiComponent", "RemoveComponentSpecific", function(wifi)
+TSM_Runtime.patch("tsm_multichannel_headset_RemoveComponentSpecific", "Barotrauma.Items.Components.WifiComponent", "RemoveComponentSpecific", function(wifi)
     radios[wifi] = nil
 end)
 
-Hook.Add("roundEnd", "tsm_headset_clear_radios", function()
+TSM_Runtime.hook("roundEnd", "tsm_headset_clear_radios", function()
     radios = {}
 end)

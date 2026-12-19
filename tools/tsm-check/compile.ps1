@@ -1,5 +1,5 @@
 #Requires -Version 7.2
-param([Parameter(Mandatory)][string]$Game,[Parameter(Mandatory)][string]$LuaCs,[Parameter(Mandatory)][string]$Mod)
+param([Parameter(Mandatory)][string]$Game,[Parameter(Mandatory)][string]$LuaCs,[Parameter(Mandatory)][string]$Mod,[string]$OutputDirectory)
 $ErrorActionPreference='Stop'
 $game=(Resolve-Path -LiteralPath $Game).Path
 $luaCs=(Resolve-Path -LiteralPath $LuaCs).Path
@@ -17,7 +17,9 @@ try {
     if ($LASTEXITCODE) { throw 'Failed to compile check tool' }
     $failed=@()
     foreach ($side in 'Client','Server') {
-        dotnet exec --runtimeconfig "$roslyn/csc.runtimeconfig.json" $exe $game $luaCs $mod $side
+        $extra = @()
+        if ($OutputDirectory) { $extra += (Resolve-Path -LiteralPath $OutputDirectory).Path }
+        dotnet exec --runtimeconfig "$roslyn/csc.runtimeconfig.json" $exe $game $luaCs $mod $side @extra
         if ($LASTEXITCODE) { $failed+=$side }
     }
     if ($failed.Count) { throw "Failed to compile or load $failed" }

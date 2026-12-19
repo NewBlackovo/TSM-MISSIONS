@@ -1,4 +1,4 @@
-Hook.Patch("Barotrauma.Mission", "End", function(instance, ptable)
+TSM_Runtime.patch("tsm_tsm_cqb_combatinship_End", "Barotrauma.Mission", "End", function(instance, ptable)
     if instance.Completed then
         return
     end
@@ -6,7 +6,7 @@ Hook.Patch("Barotrauma.Mission", "End", function(instance, ptable)
     instance.TimesAttempted = 0
 end, Hook.HookMethodType.After)
 
-Hook.Add("tsm_cqb_combatinship", "Iambecomedeath", function(effect, deltaTime, item, targets, worldPosition)
+TSM_Runtime.hook("tsm_cqb_combatinship", "Iambecomedeath", function(effect, deltaTime, item, targets, worldPosition)
     local order = Order(OrderPrefab.Prefabs["assaultenemy"]).WithManualPriority(CharacterInfo.HighestManualOrderPriority)
 
     targets[1].SetOrder(order, true, false)

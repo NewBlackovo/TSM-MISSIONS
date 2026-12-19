@@ -20,8 +20,8 @@ function New-ReloadScript([bool]$Server,[bool]$NoBridge) {
     $l.Globals['broadcast']=[Barotrauma.Networking.ReadWriteMessage]::new()
     $null=$l.DoString("sources={}")
     $sources=$l.Globals.Get("sources").Table
-    foreach ($n in 'core','profiles','crewprofiles') {
-        $file="/Lua/Reload/$n.lua"
+    foreach ($n in 'Reload/core','Reload/profiles','Reload/crewprofiles','Runtime/loader','Modules/tsm_reload') {
+        $file="/Lua/$n.lua"
         $sources.Set($file,$l.LoadString([IO.File]::ReadAllText("$Scripts$file"),$null,$n))
     }
     $null=$l.DoString([IO.File]::ReadAllText("$PSScriptRoot/fixture.lua"),$null,'fixture')

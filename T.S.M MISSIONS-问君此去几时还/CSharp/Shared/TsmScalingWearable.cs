@@ -13,7 +13,7 @@ namespace TsmScalingWearable.Components
         private const float MIN_SCALE = 0.1f;
         private const float MAX_SCALE = 10.0f;
 
-        //通过在xml中配置<TsmScalingWearable slots="XXX" ScaleMultiplier="X.X"/>即可应用。推荐安全范围是0.1-2.0。
+        //通过在xml中配置<Wearable tsmcomponent="scale" slots="OuterClothes" ScaleMultiplier="X.X"/>即可应用。推荐安全范围是0.1-2.0。
         [Serialize(1.0f, IsPropertySaveable.Yes, description: "缩放倍率 (0.1-10.0)")]
         public float ScaleMultiplier
         {

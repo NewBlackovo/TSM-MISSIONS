@@ -538,7 +538,7 @@
     <ContainedSprite name="rap Suit Behind Window" allowedcontainertags="divingsuitcontainerwindow" texture="%ModDir%/items/suit/RAP.png" sourcerect="694,0,91,207" depth="0.55" origin="0.03,-0.14" />
     <ContainedSprite name="rap Suit In Horizontal Locker" allowedcontainertags="divingsuitcontainerhorizontal" texture="%ModDir%/items/suit/RAP_items.png" sourcerect="0,193,230,63" depth="0.55" origin="0.6,0.5" />
     <Body width="150" height="88" density="35" />
-    <TsmScalingWearable slots="OuterClothes" msg="ItemMsgEquipSelect" ScaleMultiplier="1.05" displaycontainedstatus="true" canbeselected="false" canbepicked="true" pickkey="Select">
+    <Wearable tsmcomponent="scale" slots="OuterClothes" msg="ItemMsgEquipSelect" ScaleMultiplier="1.05" displaycontainedstatus="true" canbeselected="false" canbepicked="true" pickkey="Select">
       <!-- 断肢抗性（CSharp/Shared/SeverResistance.cs）：value=0.6 → 被打断手脚的概率降为原来的 40%；limbs 不写 = 全身 -->
       <TSMSeverResistance value="0.6" />
       <sprite name="RAP Head" texture="RAP.png" limb="Head" inheritscale="false" depthlimb="LeftArm" scale="0.3" hideotherwearables="true" hidelimb="true" sourcerect="532,0,101,117" origin="0.48,0.61">
@@ -585,7 +585,7 @@
         <Conditional IsDead="false" />
         <Affliction identifier="tsm_rap_overlay" amount="1" />
       </StatusEffect>
-    </TsmScalingWearable>
+    </Wearable>
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="0,-50" handle1="-10,-20" handle2="10,-20" holdangle="45" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Use">
       <Upgrade gameversion="0.1401.0.0" msg="ItemMsgPickUpUse" />
     </Holdable>
@@ -1040,7 +1040,7 @@
     <InventoryIcon texture="%ModDir%/items/suit/rongzhuang.png" sourcerect="383,400,129,105" origin="0.5,0.5" />
     <Sprite name="rz_3a Exosuit Item" texture="%ModDir%/items/suit/rz_yl.png" sourcerect="257,44,242,391" depth="0.55" origin="0.5,0.48" />
     <Body width="242" height="391" density="60" />
-    <TsmScalingWearable slots="OuterClothes" ScaleMultiplier="1.2" msg="ItemMsgEquipSelect" displaycontainedstatus="true" canbeselected="false" canbepicked="true" pickkey="Select" allowusewhenworn="true">
+    <Wearable tsmcomponent="scale" slots="OuterClothes" ScaleMultiplier="1.2" msg="ItemMsgEquipSelect" displaycontainedstatus="true" canbeselected="false" canbepicked="true" pickkey="Select" allowusewhenworn="true">
       <!-- 断肢抗性（CSharp/Shared/SeverResistance.cs）：value=0.85 → 被打断手脚的概率降为原来的 15%；limbs 不写 = 全身 -->
       <TSMSeverResistance value="0.85" />
       <sprite name="rz_3a Exosuit Helmet Wearable" texture="%ModDir%/items/suit/rongzhuang.png" limb="Head" hidelimb="true" inheritscale="true" ignorelimbscale="true" scale="0.65" hideotherwearables="true" hidewearablesoftype="" sourcerect="0,0,1,1" origin="0.5,0.5" />
@@ -1094,7 +1094,7 @@
       <StatValue stattype="FlowResistance" value="1" />
       <StatValue stattype="PropulsionSpeed" value="-0.6" />
       <StatValue stattype="movementspeed" value="-0.2" />
-    </TsmScalingWearable>
+    </Wearable>
     <ItemContainer capacity="0" hideitems="true" containedstateindicatorstyle="tank" containedstateindicatorslot="0">
       <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="64,448,64,64" origin="0.5,0.5" />
       <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="192,448,64,64" origin="0.5,0.5" />

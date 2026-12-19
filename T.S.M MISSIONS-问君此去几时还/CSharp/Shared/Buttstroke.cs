@@ -373,8 +373,10 @@ namespace TSM.WeaponAttachments
 
         public static void ReceiveEffect(IReadMessage msg)
         {
+            if (msg.LengthBits - msg.BitPosition < 49) return;
             ushort id = msg.ReadUInt16();
             bool hit = msg.ReadBoolean();
+            if (hit && msg.LengthBits - msg.BitPosition < 96) return;
             Vector2 pos = hit ? new Vector2(msg.ReadSingle(), msg.ReadSingle()) : Vector2.Zero;
             float longCooldown = msg.ReadSingle();
             if (Entity.FindEntityByID(id) is not Character attacker || attacker.Removed) { return; }
@@ -527,7 +529,7 @@ namespace TSM.WeaponAttachments
     }
 
     /// <summary>注册网络消息和改键命令。Harmony 补丁由 WeaponAttachmentsPlugin 按命名空间统一挂载。</summary>
-    public sealed class ButtstrokePlugin : IAssemblyPlugin
+    public sealed class ButtstrokePlugin : global::TSM.Runtime.IRuntimeModule
     {
 #if CLIENT
         private DebugConsole.Command command;
@@ -540,18 +542,21 @@ namespace TSM.WeaponAttachments
         {
         }
 
+        private bool listening;
         public void OnLoadCompleted()
         {
             Buttstroke.Reset();
             var net = LuaCsSetup.Instance.NetworkingService;
+            listening = true;
 #if SERVER
             net?.Receive(Buttstroke.RequestMessage, (msg, client) =>
             {
+                if (!listening) return;
                 Character c = client?.Character;
                 if (c != null && !c.Removed) { Buttstroke.Perform(c); }
             });
 #else
-            net?.Receive(Buttstroke.EffectMessage, Buttstroke.ReceiveEffect);
+            net?.Receive(Buttstroke.EffectMessage, msg => { if (listening) Buttstroke.ReceiveEffect(msg); });
             global::Barotrauma.TSM.TsmKeybinds.Load();
             if (!DebugConsole.Commands.Any(c => c.Names.Contains("tsmbash".ToIdentifier())))
             {
@@ -587,6 +592,7 @@ namespace TSM.WeaponAttachments
 
         public void Dispose()
         {
+            listening = false;
 #if CLIENT
             TsmKeybindMenu.Dispose();
             Buttstroke.RestoreAllJabs();

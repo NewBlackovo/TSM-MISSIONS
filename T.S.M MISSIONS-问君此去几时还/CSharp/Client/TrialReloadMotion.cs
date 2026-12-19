@@ -8,7 +8,7 @@ using Microsoft.Xna.Framework.Graphics;
 
 namespace Barotrauma.TSM
 {
-    public sealed class TrialReloadMotion : IAssemblyPlugin
+    public sealed class TrialReloadMotion : global::TSM.Runtime.IRuntimeModule
     {
         // Grip offsets use the gun's original, unflipped artwork coordinates.
         // Socket points follow the installed magazine variant; other points use the support grip.

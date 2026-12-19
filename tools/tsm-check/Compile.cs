@@ -24,7 +24,7 @@ class Check
         paths.Remove(side == "Client" ? "DedicatedServer" : "Barotrauma");
         AssemblyLoadContext.Default.Resolving += (ctx, name) =>
             paths.TryGetValue(name.Name, out var path) ? ctx.LoadFromAssemblyPath(path) : null;
-        return Compile(mod, side, paths, Path.Combine(lua, "Content", "Publicized", "Windows"));
+        return Compile(mod, side, paths, Path.Combine(lua, "Content", "Publicized", "Windows"), args.Length > 4 ? args[4] : null);
     }
 
     static void CheckInventoryHooks(Assembly game)
@@ -47,7 +47,7 @@ class Check
     }
 
     [MethodImpl(MethodImplOptions.NoInlining)]
-    static int Compile(string mod, string side, Dictionary<string,string> paths, string publicized)
+    static int Compile(string mod, string side, Dictionary<string,string> paths, string publicized, string outputDir)
     {
         var plugin = Assembly.LoadFrom(paths["LuaCsForBarotraumaPlugin" + side]);
         var manager = plugin.GetType("Barotrauma.LuaCs.PluginManagementService", true);
@@ -105,6 +105,12 @@ class Check
                 bridge.GetMethod("DraggedItem").Invoke(null, new object[] { 0 }) != shell)
                 throw new Exception("Failed to read native drag list");
             dragged.Clear();
+        }
+        if (outputDir != null)
+        {
+            using var file = new FileStream(Path.Combine(outputDir, side + ".dll"), FileMode.CreateNew);
+            output.Position = 0;
+            output.CopyTo(file);
         }
         Console.WriteLine($"Loaded {asm.GetTypes().Length} types and initialized ReloadPoseAccess");
         return 0;

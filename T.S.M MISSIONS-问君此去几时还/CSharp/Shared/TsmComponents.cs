@@ -1,0 +1,233 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Xml.Linq;
+using Barotrauma;
+using Barotrauma.Items.Components;
+using Barotrauma.LuaCs;
+using Barotrauma.Networking;
+using HarmonyLib;
+using TSM.FogVeil;
+using TSM.Quartermaster;
+using ScaleSuit = TsmScalingWearable.Components.TsmScalingWearable;
+using Tsmspace.Items;
+
+namespace TSM.Runtime
+{
+    // Native XML always reserves the slot. Use explicit constructors to avoid
+    // per-round reflection discovery of LuaCs types and cross-mod name clashes.
+    public sealed class TsmComponents : global::TSM.Runtime.IRuntimeModule
+    {
+        const string PatchId = "tsm.components.v1";
+        static readonly HashSet<string> Failed = new();
+        private sealed record Binding(string Role, string Legacy, Func<Item, ContentXElement, ItemComponent> Create)
+        {
+            public string Slot => Role == "scale" ? "Wearable" : "ItemComponent";
+            public bool Matches(ContentXElement xml) =>
+                xml.NameAsIdentifier() == Slot && xml.GetAttributeString("tsmcomponent", "") == Role;
+            public bool FormerName(ContentXElement xml) =>
+                xml.NameAsIdentifier() == Legacy || (Role == "fog" && xml.NameAsIdentifier() == "fogzonecomponent");
+        }
+
+        static readonly Binding Suit = new("scale", "TsmScalingWearable", (item, xml) => new ScaleSuit(item, xml));
+        static readonly Binding Terminal = new("shop", "TSMTerminal", (item, xml) => new TSMTerminal(item, xml));
+        static readonly Dictionary<Identifier, Binding> Prefabs = new()
+        {
+            ["tsm_rap_suit".ToIdentifier()] = Suit,
+            ["tsm_rz_3a".ToIdentifier()] = Suit,
+            ["tsmqm_terminal".ToIdentifier()] = Terminal,
+            ["tsm_radiation_zone".ToIdentifier()] = new("fog", "TSMFogZone", (item, xml) => new FogZoneComponent(item, xml)),
+            ["set_videoscreen".ToIdentifier()] = new("video", "VideoScreenComponent", (item, xml) => new VideoScreenComponent(item, xml))
+        };
+
+        Harmony harmony;
+        static bool active;
+
+        public void PreInitPatching()
+        {
+            active = false;
+            Failed.Clear();
+            harmony = new Harmony(PatchId);
+            harmony.UnpatchSelf();
+            var load = AccessTools.Method(typeof(ItemComponent), nameof(ItemComponent.Load),
+                new[] { typeof(ContentXElement), typeof(Item), typeof(bool) });
+            if (load == null) throw new MissingMethodException("TSM: ItemComponent.Load signature changed");
+            harmony.Patch(load, prefix: new HarmonyMethod(typeof(TsmComponents), nameof(BeforeLoad)));
+            active = true;
+            // Keep the component factory available even if a later game update
+            // changes the optional legacy save reader.
+            try
+            {
+                var read = AccessTools.Method(typeof(Item), nameof(Item.Load), new[]
+                {
+                    typeof(ContentXElement), typeof(Submarine), typeof(IdRemap), typeof(bool), typeof(bool)
+                });
+                if (read == null) throw new MissingMethodException("Item.Load");
+                harmony.Patch(read, prefix: new HarmonyMethod(typeof(TsmComponents), nameof(UpgradeSavedItem)));
+            }
+            catch (Exception e) { LuaCsLogger.LogError($"[TSM] 旧组件存档兼容未启用。{e}"); }
+        }
+
+        public void Initialize() { }
+
+        public void OnLoadCompleted()
+        {
+            if (!active) return;
+            int found = 0;
+            foreach (var (id, binding) in Prefabs)
+            {
+                if (ItemPrefab.Prefabs.TryGet(id, out var prefab) &&
+                    prefab.ConfigElement.Elements().Count(binding.Matches) == 1)
+                    found++;
+                else
+                    LuaCsLogger.LogError("[TSM组件] " + id + " 的物品或组件配置不匹配，请检查两端覆盖包及重复模组。");
+            }
+            LuaCsLogger.LogMessage($"[TSM组件] 原生槽位检查 {found}/{Prefabs.Count}，构造失败 {Failed.Count}。");
+            try { ScreenSync.Install(); }
+            catch (Exception e) { LuaCsLogger.LogError($"[TSM] 屏幕同步不可用。{e}"); }
+        }
+
+        internal static bool IsShop(ContentXElement xml) => Terminal.FormerName(xml) || Terminal.Matches(xml);
+
+        // Item.Load matches saved properties by XML tag. Translate only a legacy
+        // TSM slot and only in a private copy, leaving the caller's map intact.
+        static void UpgradeSavedItem(ref ContentXElement __0)
+        {
+            if (!active) return;
+            var id = __0.GetAttributeIdentifier("identifier", Identifier.Empty);
+            if (!Prefabs.TryGetValue(id, out var binding) ||
+                !ItemPrefab.Prefabs.TryGet(id, out var prefab) ||
+                !prefab.ConfigElement.Elements().Any(binding.Matches)) return;
+
+            var nodes = __0.Elements().ToList();
+            int index = nodes.FindIndex(binding.FormerName);
+            if (index < 0 || nodes.Any(node => node.NameAsIdentifier() == binding.Slot)) return;
+            XElement source = __0;
+            var copy = new XElement(source);
+            copy.Elements().ElementAt(index).Name = binding.Slot;
+            // Preserve the campaign version used by vanilla property migration.
+            var root = source.Document?.Root;
+            if (root?.Name.LocalName.Equals("gamesession", StringComparison.OrdinalIgnoreCase) == true)
+                _ = new XDocument(new XElement(root.Name, root.Attributes(), copy));
+            __0 = new ContentXElement(__0.ContentPackage, copy);
+        }
+
+        static bool BeforeLoad(ContentXElement __0, Item __1, ref ItemComponent __result)
+        {
+            if (!active || __1?.Prefab == null || !Prefabs.TryGetValue(__1.Prefab.Identifier, out var binding)) return true;
+            try
+            {
+                if (!binding.Matches(__0) && !binding.FormerName(__0)) return true;
+                __result = binding.Create(__1, __0);
+                return false;
+            }
+            catch (Exception e)
+            {
+                if (Failed.Add(__1.Prefab.Identifier.Value))
+                    LuaCsLogger.LogError($"[TSM组件] {__1.Prefab.Identifier} / {__0.Name} 使用原生组件。{e}");
+                return true;
+            }
+        }
+
+        public void Dispose()
+        {
+            active = false;
+            ScreenSync.Stop();
+            harmony?.UnpatchSelf();
+            harmony = null;
+            Failed.Clear();
+        }
+    }
+
+    // Screens no longer write native Item.ComponentState events. A peer without
+    // the optional renderer still has the exact same non-serializable base slot.
+    internal static class ScreenSync
+    {
+        const string Query = "tsm.screen.req.1", State = "tsm.screen.state.1";
+        static bool enabled;
+        public static void Install()
+        {
+            var net = LuaCsSetup.Instance.NetworkingService;
+#if SERVER
+            net.Receive(Query, Receive);
+#else
+            net.Receive(State, Receive);
+#endif
+            enabled = true;
+        }
+        public static void Stop()
+        {
+            enabled = false;
+#if SERVER
+            Limits.Clear();
+#endif
+        }
+
+        static VideoScreenComponent ReadScreen(IReadMessage msg)
+        {
+            if (msg.LengthBits - msg.BitPosition < 24) return null;
+            var item = Entity.FindEntityByID(msg.ReadUInt16()) as Item;
+            if (item == null || item.Removed || item.Prefab.Identifier != "set_videoscreen") return null;
+            return item.GetComponent<VideoScreenComponent>();
+        }
+
+#if SERVER
+        static readonly Dictionary<byte, (double start, int count)> Limits = new();
+        static void Receive(IReadMessage message, Client client)
+        {
+            if (!enabled || client?.Connection == null || GameMain.GameSession?.IsRunning != true) return;
+            var now = Timing.TotalTime;
+            var key = client.SessionId;
+            if (!Limits.TryGetValue(key, out var window) || now < window.start || now - window.start >= 1)
+                window = (now, 0);
+            if (++window.count > 32) return;
+            Limits[key] = window;
+            var screen = ReadScreen(message);
+            if (screen == null) return;
+            byte bits = message.ReadByte();
+            if (bits < 4 && client.Character != null && !client.Character.IsDead && screen.Item.CanClientAccess(client))
+            {
+                screen.ApplyState((bits & 1) != 0, (bits & 2) != 0);
+                Send(screen);
+            }
+            else Send(screen, client);
+        }
+
+        public static void Send(VideoScreenComponent screen, Client only = null)
+        {
+            if (!enabled || GameMain.Server == null || screen.Item == null || screen.Item.Removed ||
+                !screen.Item.FullyInitialized) return;
+            var net = LuaCsSetup.Instance.NetworkingService;
+            foreach (var peer in GameMain.Server.ConnectedClients)
+            {
+                if (peer.Connection == null || (only != null && only != peer)) continue;
+                var msg = net.Start(State);
+                msg.WriteUInt16(screen.Item.ID);
+                msg.WriteByte((byte)((screen.ShowVideo ? 1 : 0) | (screen.IsPaused ? 2 : 0)));
+                net.SendToClient(msg, peer.Connection);
+            }
+        }
+#else
+        static void Receive(IReadMessage message)
+        {
+            if (!enabled) return;
+            var screen = ReadScreen(message);
+            if (screen == null) return;
+            byte bits = message.ReadByte();
+            if (bits < 4) screen.ApplyState((bits & 1) != 0, (bits & 2) != 0);
+        }
+
+        public static bool Request(Item item, byte bits = 4)
+        {
+            if (!enabled || !GameMain.IsMultiplayer || GameMain.GameSession?.IsRunning != true ||
+                item == null || item.Removed || !item.FullyInitialized) return false;
+            var net = LuaCsSetup.Instance.NetworkingService;
+            var msg = net.Start(Query);
+            msg.WriteUInt16(item.ID);
+            msg.WriteByte(bits);
+            net.SendToServer(msg);
+            return true;
+        }
+#endif
+    }
+}

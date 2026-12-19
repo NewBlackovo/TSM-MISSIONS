@@ -12,7 +12,7 @@ using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 namespace TSM.Cloth
 {
-    public sealed class ClothPlugin : IAssemblyPlugin
+    public sealed class ClothPlugin : global::TSM.Runtime.IRuntimeModule
     {
         private sealed class Actor
         {
@@ -46,7 +46,7 @@ namespace TSM.Cloth
         private DateTime configMtime = DateTime.MinValue;
         private int configTick;
         private int queries, contacts;
-        public IPluginManagementService PluginService
+        public Func<IPluginManagementService> PluginService
         {
             get; set;
         }
@@ -55,7 +55,8 @@ namespace TSM.Cloth
         {
             try
             {
-                if (PluginService == null || !PluginService.TryGetPackageForPlugin<ClothPlugin>(out var package))
+                var service = PluginService?.Invoke();
+                if (service == null || !service.TryGetPackageForPlugin<global::TSM.Runtime.TsmPlugin>(out var package))
                     throw new InvalidOperationException("Cannot locate cloth content package.");
                 directory = package.Dir;
                 // 若还有别的模组也提供同一套衣料系统（Config/Cloth.xml），两套 transpiler 会争用
@@ -91,8 +92,7 @@ namespace TSM.Cloth
             }
             catch (Exception e)
             {
-                Dispose();
-                DebugConsole.NewMessage("[刚体衣料v2.4] 初始化未完成，保留原版衣装：" + e.Message, Color.Yellow);
+                throw new InvalidOperationException("衣料初始化失败，保留原版衣装。", e);
             }
         }
 

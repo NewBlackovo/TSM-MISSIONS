@@ -1,5 +1,5 @@
 using Barotrauma;
-using Barotrauma.Networking;
+using TSM.Runtime;
 using Barotrauma.Items.Components;
 
 namespace Tsmspace.Items
@@ -17,7 +17,7 @@ namespace Tsmspace.Items
     ///   toggle_pause  任意信号切换暂停
     ///   set_pause     "0" 继续，其他值暂停
     /// </summary>
-    partial class VideoScreenComponent : ItemComponent, IServerSerializable, IClientSerializable
+    partial class VideoScreenComponent : ItemComponent
     {
         private bool showVideo = true;
         private bool isPaused;
@@ -116,7 +116,7 @@ namespace Tsmspace.Items
         {
 #if SERVER
             // 编辑器/信号/控制台在服务端改了状态，就广播给所有客户端
-            if (GameMain.Server != null && item != null && !item.Removed && item.FullyInitialized) { item.CreateServerEvent(this); }
+            ScreenSync.Send(this);
 #endif
             OnStateChangedProjSpecific();
         }
@@ -154,30 +154,18 @@ namespace Tsmspace.Items
                 return;
             }
 #if CLIENT
-            requestedShow = show;
-            requestedPaused = paused;
-            item.CreateClientEvent(this);
+            ScreenSync.Request(item, (byte)((show ? 1 : 0) | (paused ? 2 : 0)));
 #endif
         }
 
-        // ---- 网络 ----
-#if SERVER
-        public void ServerEventWrite(IWriteMessage msg, Client c, NetEntityEvent.IData extraData = null)
+        internal void ApplyState(bool show, bool paused)
         {
-            msg.WriteBoolean(ShowVideo);
-            msg.WriteBoolean(IsPaused);
-        }
-
-        public void ServerEventRead(IReadMessage msg, Client c)
-        {
-            bool show = msg.ReadBoolean();
-            bool paused = msg.ReadBoolean();
-            // 只接受能碰到这件物品的玩家的请求
-            if (c?.Character == null || !item.CanClientAccess(c)) { item.CreateServerEvent(this); return; }
-            ShowVideo = show;
-            IsPaused = paused;
-            item.CreateServerEvent(this);
-        }
+            showVideo = show;
+            isPaused = paused;
+#if CLIENT
+            received = true;
 #endif
+            OnStateChangedProjSpecific();
+        }
     }
 }

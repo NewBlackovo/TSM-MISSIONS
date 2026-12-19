@@ -4,6 +4,6 @@
   <Item name="奇迹之海LOGO屏幕" identifier="set_videoscreen" category="Machine" subcategory="TSM" scale="0.5">
     <Sprite texture="%ModDir%/items/misc/screen.png" sourcerect="433,225,2964,1425" depth="0.88" origin="0.5,0.5" />
     <!-- VideoFile 只能是本模组目录内的 .webm；AudioRange 声音衰减距离，MaxActiveDistance 超出后释放解码器 -->
-    <VideoScreenComponent VideoFile="SplashScreens/tsm_logo.webm" AutoPlay="true" Loop="true" AudioVolume="0.5" AudioRange="1200" MaxActiveDistance="4000" ScreenScale="1.0" />
+    <ItemComponent tsmcomponent="video" VideoFile="SplashScreens/tsm_logo.webm" AutoPlay="true" Loop="true" AudioVolume="0.5" AudioRange="1200" MaxActiveDistance="4000" ScreenScale="1.0" />
   </Item>
 </Items>

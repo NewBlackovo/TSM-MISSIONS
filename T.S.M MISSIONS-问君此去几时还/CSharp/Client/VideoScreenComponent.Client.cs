@@ -4,7 +4,7 @@ using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Barotrauma;
 using Barotrauma.Media;
-using Barotrauma.Networking;
+using TSM.Runtime;
 using Barotrauma.Items.Components;
 
 namespace Tsmspace.Items
@@ -21,7 +21,9 @@ namespace Tsmspace.Items
         private string loadedFile;
         private Texture2D pausedFrame;      // 暂停时复制的一帧（原版 Video 没有暂停接口，只能静音+冻结画面）
         private bool wasFrozen;
-        private bool requestedShow, requestedPaused;
+        private bool received;
+        private int attempts;
+        private double requestAt;
 
         public Vector2 DrawSize => Vector2.Zero;
 
@@ -36,6 +38,12 @@ namespace Tsmspace.Items
 
         public override void Update(float deltaTime, Camera cam)
         {
+            if (!received && attempts < 3 && GameMain.IsMultiplayer && Timing.TotalTime >= requestAt &&
+                ScreenSync.Request(item))
+            {
+                attempts++;
+                requestAt = Timing.TotalTime + 2.0;
+            }
             if (item.Removed)
             {
                 Unload();
@@ -236,19 +244,6 @@ namespace Tsmspace.Items
         {
             Unload();
             base.RemoveComponentSpecific();
-        }
-
-        // ---- 网络 ----
-        public void ClientEventWrite(IWriteMessage msg, NetEntityEvent.IData extraData = null)
-        {
-            msg.WriteBoolean(requestedShow);
-            msg.WriteBoolean(requestedPaused);
-        }
-
-        public void ClientEventRead(IReadMessage msg, float sendingTime)
-        {
-            ShowVideo = msg.ReadBoolean();
-            IsPaused = msg.ReadBoolean();
         }
     }
 }

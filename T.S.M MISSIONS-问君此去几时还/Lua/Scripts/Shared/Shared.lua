@@ -1,6 +1,6 @@
 local activeCharge = {}
 
-Hook.Add("roundEnd", "tsm_jz_c4_reset_on_round_end", function()
+TSM_Runtime.hook("roundEnd", "tsm_jz_c4_reset_on_round_end", function()
     for i, v in pairs(activeCharge) do
         i.GetComponentString("Projectile").IgnoredBodies = {}
         i.GetComponentString("LightComponent").isOn = false
@@ -8,7 +8,7 @@ Hook.Add("roundEnd", "tsm_jz_c4_reset_on_round_end", function()
     activeCharge = {}
 end)
 
-Hook.Add("character.death", "tsm_jz_c4_reset_on_character_death", function(character)
+TSM_Runtime.hook("character.death", "tsm_jz_c4_reset_on_character_death", function(character)
     --Reset on death
     if activeCharge == nil or character == nil then
         return
@@ -22,7 +22,7 @@ Hook.Add("character.death", "tsm_jz_c4_reset_on_character_death", function(chara
     end
 end)
 
-Hook.Add("tsm_jz_m57detonator_onuse", "tsm_jz_m57detonator_onuse", function(effect, deltaTime, item, targets, worldPosition)
+TSM_Runtime.hook("tsm_jz_m57detonator_onuse", "tsm_jz_m57detonator_onuse", function(effect, deltaTime, item, targets, worldPosition)
     local usingCharacter = targets[1]
     if usingCharacter == nil then
         return
@@ -40,7 +40,7 @@ Hook.Add("tsm_jz_m57detonator_onuse", "tsm_jz_m57detonator_onuse", function(effe
     -- print("//TSM DEBUG MESSAGE// C4 DETONATOR USED BY", usingCharacter.Name .. ":", count, "CHARGE(S) DETONATED")
 end)
 
-Hook.Add("tsm_jz_c4_onuse", "tsm_jz_c4_onuse", function(effect, deltaTime, item, targets, worldPosition)
+TSM_Runtime.hook("tsm_jz_c4_onuse", "tsm_jz_c4_onuse", function(effect, deltaTime, item, targets, worldPosition)
     local usingCharacter = targets[1]
     if usingCharacter == nil then
         return
@@ -56,7 +56,7 @@ Hook.Add("tsm_jz_c4_onuse", "tsm_jz_c4_onuse", function(effect, deltaTime, item,
     item.GetComponentString("LightComponent").isOn = true
 end)
 
-Hook.Add("tsm_jz_c4_onpicked", "tsm_jz_c4_onpicked", function(effect, deltaTime, item, targets, worldPosition)
+TSM_Runtime.hook("tsm_jz_c4_onpicked", "tsm_jz_c4_onpicked", function(effect, deltaTime, item, targets, worldPosition)
     local pickingCharacter = targets[1]
     if pickingCharacter == nil or activeCharge[item] == nil then
         return

@@ -20,7 +20,7 @@ namespace WeaponMaster
     ///
     /// 全部是服务端命中/散布计算，没有每帧 Update 循环。
     /// </summary>
-    public sealed class WeaponMasterPlugin : IAssemblyPlugin
+    public sealed class WeaponMasterPlugin : global::TSM.Runtime.IRuntimeModule
     {
         private Harmony harmony;
 
@@ -37,6 +37,7 @@ namespace WeaponMaster
         {
             harmony.UnpatchSelf();
 
+            int failed = 0;
             // 标签补装失败不应该阻止后面真正打补丁。
             try
             {
@@ -44,6 +45,7 @@ namespace WeaponMaster
             }
             catch (Exception ex)
             {
+                failed++;
                 LuaCsLogger.LogError($"[WeaponMaster] weapon tag install failed: {ex}");
             }
 
@@ -69,10 +71,12 @@ namespace WeaponMaster
                     }
                     catch (Exception ex)
                     {
+                        failed++;
                         LuaCsLogger.LogError($"[WeaponMaster] patch {type.Name} failed: {ex}");
                     }
                 }
-                LuaCsLogger.LogMessage("[WeaponMaster] plugin loaded");
+                if (failed == 0) LuaCsLogger.LogMessage("[WeaponMaster] plugin loaded");
+                else LuaCsLogger.LogError($"[WeaponMaster] {failed} 个初始化步骤失败，详见上方日志。");
             }
             catch (Exception ex)
             {

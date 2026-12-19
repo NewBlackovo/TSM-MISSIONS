@@ -63,13 +63,13 @@ local function update_sprite(item)
     item.GetComponentString("Wearable").wearableSprites[1].Sprite.SourceRect = Rectangle(col * sprite_size, row * sprite_size, sprite_size, sprite_size)
 end
 
-Hook.Add("item.equip", "tsm_equip_helmet", function(item, character)
+TSM_Runtime.hook("item.equip", "tsm_equip_helmet", function(item, character)
     if item.HasTag("tsm_hashelmetinterface") then
         update_sprite(item)
     end
 end)
 
-Hook.Add("tsm_helmet_update_sprite", "tsm_helmet_update_sprite", function(effect, deltaTime, item, targets, worldPosition)
+TSM_Runtime.hook("tsm_helmet_update_sprite", "tsm_helmet_update_sprite", function(effect, deltaTime, item, targets, worldPosition)
     update_sprite(item)
 end)
 
@@ -207,7 +207,7 @@ local function update(item, character)
     end
 end
 
-Hook.Add("tsm_helmet_update", "tsm_helmet_update", function(effect, deltaTime, item, targets, worldPosition)
+TSM_Runtime.hook("tsm_helmet_update", "tsm_helmet_update", function(effect, deltaTime, item, targets, worldPosition)
     update_sprite(item)
     if LuaUserData.IsTargetType(targets[1], "Barotrauma.Character") then
         update(item, targets[1])
@@ -217,7 +217,7 @@ Hook.Add("tsm_helmet_update", "tsm_helmet_update", function(effect, deltaTime, i
     end
 end)
 
-Hook.Patch("Barotrauma.Items.Components.CustomInterface", "TickBoxToggled", function(instance, ptable)
+TSM_Runtime.patch("tsm_helmet_TickBoxToggled", "Barotrauma.Items.Components.CustomInterface", "TickBoxToggled", function(instance, ptable)
     local item = instance.item
     if item.HasTag("tsm_hashelmetinterface") then
         update_sprite(item)
@@ -236,7 +236,7 @@ Hook.Patch("Barotrauma.Items.Components.CustomInterface", "TickBoxToggled", func
     end
 end, Hook.HookMethodType.After)
 
-Hook.Patch("Barotrauma.Items.Components.Wearable", "Unequip", function(instance, ptable)
+TSM_Runtime.patch("tsm_helmet_Unequip", "Barotrauma.Items.Components.Wearable", "Unequip", function(instance, ptable)
     local character = ptable["character"]
     if not instance.item.HasTag("tsm_hashelmetinterface") then
         return

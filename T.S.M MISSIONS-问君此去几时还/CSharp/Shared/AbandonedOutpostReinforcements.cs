@@ -7,7 +7,7 @@ namespace Barotrauma.TSM
 {
     // SpawnAction tags belong to one event instance. Only collect hostiles from
     // the registered events of this mission, never all neutral humans in a level.
-    public sealed class AbandonedOutpostReinforcementsPlugin : IAssemblyPlugin
+    public sealed class AbandonedOutpostReinforcementsPlugin : global::TSM.Runtime.IRuntimeModule
     {
         private Harmony harmony;
 
