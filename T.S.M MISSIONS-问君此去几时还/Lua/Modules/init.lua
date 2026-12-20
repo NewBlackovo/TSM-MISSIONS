@@ -12,7 +12,6 @@ if Game.IsSingleplayer or SERVER then
     runtime.load(path, 'headset', 'Scripts/Shared/multichannel_headset')
 end
 if CLIENT then
-    runtime.load(path, 'crosstalkHelmet', 'Scripts/helmets/crosstalk_helmet')
     runtime.load(path, 'keys', 'Scripts/Shared/hotkeys')
 end
 if SERVER or not Game.IsMultiplayer then

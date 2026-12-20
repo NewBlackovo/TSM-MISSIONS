@@ -776,7 +776,7 @@
     </ItemContainer-->
     <Upgrade gameversion="0.18.0.0" />
   </Item>
-  <Item name="联盟串扰小队头盔" identifier="lm_crosstalk_helmet" subcategory="tsm_coalition" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio,tsm_crosstalk_interface" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.2">
+  <Item name="联盟串扰小队头盔" identifier="lm_crosstalk_helmet" subcategory="tsm_coalition" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.2">
     <Deconstruct time="10">
       <Item identifier="titaniumaluminiumalloy" />
     </Deconstruct>
@@ -794,17 +794,39 @@
         <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true" ObstructVision="true" />
       </sprite>
       <StatValue stattype="movementspeed" value="-0.01" />
-      <StatusEffect type="OnWearing" target="This" interval="0.15">
-        <LuaHook name="tsm_crosstalk_helmet_update" />
+      <!-- 热成像开启且电池有效时将穿戴贴图切换为 lm_ct_helmet_1，否则为 lm_ct_helmet_0 -->
+      <StatusEffect type="Always" target="This" targetitemcomponent="Wearable" variant="1" setvalue="true" comparison="And">
+        <Conditional targetitemcomponent="Wearable" HasStatusTag="eq active" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This" targetitemcomponent="Wearable" variant="0" setvalue="true" comparison="And">
+        <Conditional targetitemcomponent="Wearable" HasStatusTag="neq active" />
       </StatusEffect>
     </Wearable>
-    <StatusHUD range="3000" showdeadcharacters="false" showtexts="false" drawhudwhenequipped="false" thermalgoggles="true" overlaycolor="176,0,0,120" />
+    <StatusHUD range="3000" showdeadcharacters="false">
+      <StatusEffect type="OnWearing" target="This,Character" targetitemcomponent="StatusHUD" drawhudwhenequipped="true" thermalgoggles="true" setvalue="true" comparison="And">
+        <Conditional targetitemcomponent="StatusHUD" HasStatusTag="eq active" />
+        <Conditional targetitemcomponent="StatusHUD" drawhudwhenequipped="eq false" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This,Character" targetitemcomponent="StatusHUD" drawhudwhenequipped="false" thermalgoggles="false" setvalue="true" comparison="And">
+        <Conditional targetitemcomponent="StatusHUD" HasStatusTag="neq active" />
+        <Conditional targetitemcomponent="StatusHUD" drawhudwhenequipped="eq true" />
+      </StatusEffect>
+    </StatusHUD>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
       <Containable items="mobilebattery" />
+      <!-- 仅当按钮已开启（道具带有 thermal_on 标签）、装入了电池且电池耐久大于 0 时，才获得 active 状态 -->
+      <StatusEffect type="Always" target="This" statuseffecttags="active" duration="0.1" comparison="And">
+        <Conditional condition="gt 0" TargetContainedItem="true" />
+        <Conditional HasTag="thermal_on" />
+        <RequiredItem tag="mobilebattery" type="Contained" />
+      </StatusEffect>
     </ItemContainer>
     <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
       <GuiFrame relativesize="0.083,0.07" anchor="BottomLeft" relativeoffset="0.0043,0.4" style="ItemUI" />
-      <TickBox text="thermalgoggles" />
+      <TickBox text="thermalgoggles">
+        <StatusEffect type="OnUse" target="This" setvalue="true" interval="0.1" settags="thermal_on" />
+        <StatusEffect type="OnSecondaryUse" target="This" setvalue="true" interval="0.1" settags="" />
+      </TickBox>
     </CustomInterface>
   </Item>
   <Item name="联盟突击头盔" identifier="lm_fast_helmet" subcategory="tsm_coalition" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio,tsm_hashelmetinterface" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
@@ -1141,7 +1163,7 @@
       <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/fkj_helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.23" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="0,0,500,500" origin="0.52,0.545" />
     </Wearable>
   </Item>
-  <Item name="先知头盔" identifier="fkj_xz_helmet" subcategory="tsm_separatists" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,tsm_crosstalk_interface" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
+  <Item name="先知头盔" identifier="fkj_xz_helmet" subcategory="tsm_separatists" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
     <Deconstruct time="10">
       <Item identifier="aluminium" />
       <Item identifier="rubber" />
@@ -1161,17 +1183,38 @@
         <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true" ObstructVision="true" />
       </sprite>
       <StatValue stattype="movementspeed" value="-0.03" />
-      <StatusEffect type="OnWearing" target="This" interval="0.15">
-        <LuaHook name="tsm_crosstalk_helmet_update" />
+      <!-- 热成像开启且电池有效时将穿戴贴图切换为 yehuo_fg_helmet_1，否则为 yehuo_fg_helmet_0 -->
+      <StatusEffect type="Always" target="This" targetitemcomponent="Wearable" variant="1" setvalue="true" comparison="And">
+        <Conditional targetitemcomponent="Wearable" HasStatusTag="eq active" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This" targetitemcomponent="Wearable" variant="0" setvalue="true" comparison="And">
+        <Conditional targetitemcomponent="Wearable" HasStatusTag="neq active" />
       </StatusEffect>
     </Wearable>
-    <StatusHUD range="3000" showdeadcharacters="false" showtexts="false" drawhudwhenequipped="false" thermalgoggles="true" overlaycolor="176,0,0,120" />
+    <StatusHUD overlaycolor="176,0,0,120" range="3000" showdeadcharacters="false">
+      <StatusEffect type="OnWearing" target="This,Character" targetitemcomponent="StatusHUD" drawhudwhenequipped="true" thermalgoggles="true" setvalue="true" comparison="And">
+        <Conditional targetitemcomponent="StatusHUD" HasStatusTag="eq active" />
+        <Conditional targetitemcomponent="StatusHUD" drawhudwhenequipped="eq false" />
+      </StatusEffect>
+      <StatusEffect type="Always" target="This,Character" targetitemcomponent="StatusHUD" drawhudwhenequipped="false" thermalgoggles="false" setvalue="true" comparison="And">
+        <Conditional targetitemcomponent="StatusHUD" HasStatusTag="neq active" />
+        <Conditional targetitemcomponent="StatusHUD" drawhudwhenequipped="eq true" />
+      </StatusEffect>
+    </StatusHUD>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
       <Containable items="mobilebattery" />
+      <StatusEffect type="Always" target="This" statuseffecttags="active" duration="0.1" comparison="And">
+        <Conditional condition="gt 0" TargetContainedItem="true" />
+        <Conditional HasTag="thermal_on" />
+        <RequiredItem tag="mobilebattery" type="Contained" />
+      </StatusEffect>
     </ItemContainer>
     <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
       <GuiFrame relativesize="0.083,0.07" anchor="BottomLeft" relativeoffset="0.0043,0.4" style="ItemUI" />
-      <TickBox text="thermalgoggles" />
+      <TickBox text="thermalgoggles">
+        <StatusEffect type="OnUse" target="This" setvalue="true" interval="0.1" settags="thermal_on" />
+        <StatusEffect type="OnSecondaryUse" target="This" setvalue="true" interval="0.1" settags="" />
+      </TickBox>
     </CustomInterface>
   </Item>
   <!--其他-->

@@ -52,39 +52,10 @@ for side = 1, 3 do
     for id, record in pairs(runtime.modules) do
         assert(record.state=='ready', id .. ' / ' .. tostring(record.error))
     end
-    if sources['/Lua/Scripts/helmets/crosstalk_helmet.lua'] then
-        assert((runtime.modules.crosstalkHelmet ~= nil) == CLIENT)
-        if CLIENT then
-            local cell = { Condition=80 }
-            local slot = cell
-            local wearable, hud, toggle = { IsActive=true, Variant=1 }, {}, { State=false }
-            local components = { Wearable=wearable, StatusHUD=hud, CustomInterface={customInterfaceElementList={toggle}} }
-            local helmet = { InWater=false, HasTag=function(t) return t=='tsm_crosstalk_interface' end,
-                OwnInventory={GetItemAt=function(i) assert(i==0) return slot end},
-                GetComponentString=function(k) return components[k] end }
-            local function check(on)
-                hooks.tsm_crosstalk_helmet_update.fn(nil,0.15,helmet)
-                assert(wearable.Variant==(on and 1 or 0) and hud.DrawHudWhenEquipped==on, 'visor state')
-            end
-            hooks.tsm_crosstalk_equip.fn(helmet)
-            check(false)
-            toggle.State=true
-            check(true)
-            helmet.InWater=true
-            check(false)
-            helmet.InWater=false
-            cell.Condition=0
-            check(false)
-            cell.Condition=5
-            check(true)
-            slot=nil
-            check(false)
-            slot=cell
-            check(true)
-            toggle.State=false
-            check(false)
-        end
-    end
+    -- Both visor variants and their HUD are managed by the native XML again.
+    assert(runtime.modules.crosstalkHelmet == nil, 'unexpected helmet module')
+    assert(hooks.tsm_crosstalk_equip == nil and hooks.tsm_crosstalk_helmet_update == nil,
+        'unexpected helmet hook')
     assert(TSM_Poker and TSM_LuaReload and JZ_Main)
     assert((runtime.modules.keys ~= nil)==CLIENT)
     assert((runtime.modules.charges ~= nil)==(side ~= 2))
