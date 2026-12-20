@@ -512,27 +512,27 @@
   <entityname.tsm_operatorassistancesystems>Operator Assistance System (OAS)</entityname.tsm_operatorassistancesystems>
   <entitydescription.tsm_operatorassistancesystems>Operator, Rioter, Instigator
     The Operator Assistance System provides necessary medical treatment in critical moments and also offers communication functions\nA channel filter can be inserted to listen on multiple channels at once; enter channel numbers separated by commas.</entitydescription.tsm_operatorassistancesystems>
-  <entityname.tsm_grip_reload>Reload Grip</entityname.tsm_grip_reload>
+  <entityname.tsm_grip_reload>SI Cable-Managed Handstop</entityname.tsm_grip_reload>
   <entitydescription.tsm_grip_reload>Keeps your hand in a half-grip, half-support position for easier access to the release button during reloads.
     Increases reload speed
     -10% Spread
     -10% Movement Speed</entitydescription.tsm_grip_reload>
-  <entityname.tsm_grip_straight_light>Straight Grip with Tactical Light</entityname.tsm_grip_straight_light>
+  <entityname.tsm_grip_straight_light>M900L Lighted Vertical Grip</entityname.tsm_grip_straight_light>
   <entitydescription.tsm_grip_straight_light>Reduces arm shake when hit and provides illumination.
     -15% Movement Speed</entitydescription.tsm_grip_straight_light>
-  <entityname.tsm_grip_straight>Straight Grip</entityname.tsm_grip_straight>
+  <entityname.tsm_grip_straight>TD Long Vertical Grip</entityname.tsm_grip_straight>
   <entitydescription.tsm_grip_straight>Reduces arm shake when hit.
     -15% Movement Speed</entitydescription.tsm_grip_straight>
-  <entityname.tsm_grip_cqr>CQR Stop Grip</entityname.tsm_grip_cqr>
+  <entityname.tsm_grip_cqr>CQR Gen 1 Frame Grip</entityname.tsm_grip_cqr>
   <entitydescription.tsm_grip_cqr>Provides stability.
     -40% Spread
     -20% Movement Speed</entitydescription.tsm_grip_cqr>
-  <entityname.tsm_grip_triangle>Triangle Grip</entityname.tsm_grip_triangle>
+  <entityname.tsm_grip_triangle>PTK Angled Grip</entityname.tsm_grip_triangle>
   <entitydescription.tsm_grip_triangle>Provides moderate stability.
     -25% Spread
     -10% Movement Speed
     +100% Water Resistance</entitydescription.tsm_grip_triangle>
-  <entityname.tsm_grip_thumb>Thumb Grip</entityname.tsm_grip_thumb>
+  <entityname.tsm_grip_thumb>BCM Gunfighter Short Vertical Grip</entityname.tsm_grip_thumb>
   <entitydescription.tsm_grip_thumb>Movement speed is not affected when legs are injured.
     -10% Spread
     +10% Movement Speed</entitydescription.tsm_grip_thumb>
@@ -636,6 +636,27 @@
     -7% Movement Speed</entitydescription.tsm_sight_qmk152>
   <entityname.tsm_gun_grenade_lm>M203 Grenade Launcher</entityname.tsm_gun_grenade_lm>
   <entitydescription.tsm_gun_grenade_lm>An underbarrel attachment for the M4 and M16 series, allowing the weapon to fire grenades once installed.</entitydescription.tsm_gun_grenade_lm>
+  <entityname.tsm_sight_vudu>Vudu LPVO</entityname.tsm_sight_vudu>
+  <entitydescription.tsm_sight_vudu>Advanced 1–6×24 LPVO with variable magnification and a clear field of view.
+Significantly increases weapon sway when holding the weapon
+-25% Spread
++5% Attack Speed
+-10% Movement Speed
+Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_vudu>
+  <entityname.tsm_sight_vortex>Vortex LPVO</entityname.tsm_sight_vortex>
+  <entitydescription.tsm_sight_vortex>Advanced 1–6×24 LPVO with variable magnification and a clear field of view.
+Significantly increases weapon sway when holding the weapon
+-25% Spread
++5% Attack Speed
+-10% Movement Speed
+Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_vortex>
+  <entityname.tsm_sight_elcan>Elcan SpecterDR</entityname.tsm_sight_elcan>
+  <entitydescription.tsm_sight_elcan>Standard-issue 1–4× variable-power Elcan optic among Coalition frontline troops; rugged and reliable.
+Slightly increases weapon sway when holding the weapon
+-30% Spread
+-5% Attack Speed
+-10% Movement Speed
+Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
   <entityname.tsm_renou>Test Dummy Summoning</entityname.tsm_renou>
   <entitydescription.tsm_renou>Summon a dummy for damage testing purposes. The dummy has a base health of 300,only in player submarine
     Dummy Helmet: -80% Damage, -90% Bleeding
@@ -829,7 +850,7 @@
     RPM: 33
     Penetration: 10%</entitydescription.tsm_jm>
   <entityname.tsm_mr74>‖color:253,250,5,255‖'Gunfire' Competition Third-Place Hand Cannon‖color:end‖</entityname.tsm_mr74>
-  <entitydescription.tsm_mr74>Uses ‖color:0,200,0,255‖hand cannon rounds‖color:end‖. The most entry-level and widely used light hand cannon. Both Alliance captains and pirate scum are happy to have one in their collection.
+  <entitydescription.tsm_mr74>Uses ‖color:0,200,0,255‖hand cannon rounds‖color:end‖. The most entry-level and widely used light hand cannon. Both Coalition captains and pirate scum are happy to have one in their collection.
     WeaponDamageModifier: 1.1
     RPM: 40
     Penetration: 0%</entitydescription.tsm_mr74>
@@ -1822,7 +1843,6 @@
   <entityname.tsm_df42g_core>High-Enriched Uranium Core Unit</entityname.tsm_df42g_core>
   <entitydescription.tsm_df42g_core>A canister of weapons-grade highly-enriched nuclear material held inside a shielded unit. Both the material and its production technology are strictly regulated by the Europa Convention and Miracle-Sea import/export controls. Even though the radiation has been sealed and contained layer by layer, improper storage still carries the risk of damage and leakage; if a leak occurs, the emergency cryogenic disposal protocol can be activated.
 We once believed that to understand nature was to keep demanding answers from it. Only when we delved deep into the atom and touched that power which had slumbered for hundreds of millions of years did human civilization open a door it had never known. When knowledge granted us unprecedented power, what civilization needed to learn was no longer merely how to create, but how to exercise restraint.</entitydescription.tsm_df42g_core>
-
-<entityname.tsm_df42g_core_frozen>Frozen High-Enriched Uranium Core Unit</entityname.tsm_df42g_core_frozen>
-<entitydescription.tsm_df42g_core_frozen>A high-enriched uranium core unit frozen by the emergency cryogenic protocol. Its radiation has ceased; it is now just a harmless block of ice.</entitydescription.tsm_df42g_core_frozen>
+  <entityname.tsm_df42g_core_frozen>Frozen High-Enriched Uranium Core Unit</entityname.tsm_df42g_core_frozen>
+  <entitydescription.tsm_df42g_core_frozen>A high-enriched uranium core unit frozen by the emergency cryogenic protocol. Its radiation has ceased; it is now just a harmless block of ice.</entitydescription.tsm_df42g_core_frozen>
 </infotexts>

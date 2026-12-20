@@ -19,11 +19,11 @@
     <!--脚步-->
     <wendigostep file="%ModDir%/Characters/eyi/wendigo/wendigo_step.ogg" range="800" />
     <suit_setp1 file="%ModDir%/Sounds/suit_step1.ogg" range="400" />
-    <footstep_armor_heavy file="Content/Sounds/Footsteps/Armor/FootstepArmorHeavy1.ogg" range="400" volume="0.4"/>
-    <footstep_armor_heavy file="Content/Sounds/Footsteps/Armor/FootstepArmorHeavy2.ogg" range="400" volume="0.4"/>
-    <footstep_armor_heavy file="Content/Sounds/Footsteps/Armor/FootstepArmorHeavy3.ogg" range="400" volume="0.4"/>
-    <footstep_armor_heavy file="Content/Sounds/Footsteps/Armor/FootstepArmorHeavy4.ogg" range="400" volume="0.4"/>
-    <grenade_drop file="%ModDir%/Sounds/手雷落地.ogg" range="600" volume="1.2"/>
-    <attackgrenade_drop file="%ModDir%/Sounds/进攻雷落地.ogg" range="600" volume="1.2"/>
+    <footstep_armor_heavy file="Content/Sounds/Footsteps/Armor/FootstepArmorHeavy1.ogg" range="400" volume="0.4" />
+    <footstep_armor_heavy file="Content/Sounds/Footsteps/Armor/FootstepArmorHeavy2.ogg" range="400" volume="0.4" />
+    <footstep_armor_heavy file="Content/Sounds/Footsteps/Armor/FootstepArmorHeavy3.ogg" range="400" volume="0.4" />
+    <footstep_armor_heavy file="Content/Sounds/Footsteps/Armor/FootstepArmorHeavy4.ogg" range="400" volume="0.4" />
+    <grenade_drop file="%ModDir%/Sounds/手雷落地.ogg" range="600" volume="1.2" />
+    <attackgrenade_drop file="%ModDir%/Sounds/进攻雷落地.ogg" range="600" volume="1.2" />
   </sounds>
 </Override>

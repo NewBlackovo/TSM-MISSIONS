@@ -26,7 +26,7 @@ namespace TSM.WeaponAttachments
                 var scope = type.Namespace;
                 if (scope == "TSM.WeaponAttachments")
                 {
-                    foreach (var feature in new[] { "Laser", "Buttstroke", "SightCrosshair", "MedicalSight", "TsmKeybind", "SeverResistance" })
+                    foreach (var feature in new[] { "Laser", "Buttstroke", "SightWheelZoom", "SightCrosshair", "MedicalSight", "TsmKeybind", "SeverResistance" })
                     {
                         if (!type.Name.StartsWith(feature, StringComparison.Ordinal)) continue;
                         scope = feature;
@@ -89,6 +89,9 @@ namespace TSM.WeaponAttachments
         public float ThermalRange;
         public float ZoomFactor;
         public float ZoomCap;
+        // 滚轮变倍（可选）：相对 Camera.globalZoomScale 默认倍率的上下限，未配时禁用。
+        public float WheelZoomMin = 1f;
+        public float WheelZoomMax;
         public string CrosshairTexture;
         public string CrosshairRect;
         public string CrosshairPointerRect;
@@ -174,6 +177,10 @@ namespace TSM.WeaponAttachments
         public Character User;
         public bool CanRun, Crouching, SelectedEmpty, Stabilize;
         public float ThermalRange, ZoomFactor, ZoomCap;
+        // 滚轮变倍：WheelZoomLevel 是玩家用滚轮调出的倍率（相对 Camera.globalZoomScale 的默认值），
+        // 换瞄具时重置到下限；其余字段每次 Evaluate 按当前生效的 Rule 重新计算。
+        public float WheelZoomMin, WheelZoomMax, WheelZoomLevel = 1f;
+        public string WheelZoomKey;
         // 1=不修改；小于 1 表示弹丸/散布随机量按此倍率收束。
         public float PelletSpread = 1f;
         public AttachmentRule CrosshairRule;
@@ -215,7 +222,10 @@ namespace TSM.WeaponAttachments
             Stats.Clear();
             Resistances.Clear();
             Stabilize = false;
+            string previousWheelZoomKey = WheelZoomKey;
             ThermalRange = ZoomFactor = ZoomCap = 0;
+            WheelZoomMin = WheelZoomMax = 0;
+            WheelZoomKey = null;
             PelletSpread = 1f;
             CrosshairRule = null;
             foreach (var entry in Sources)
@@ -253,12 +263,30 @@ namespace TSM.WeaponAttachments
                         ZoomCap = rule.ZoomCap;
                         ZoomFactor = rule.ZoomFactor;
                     }
+                    if (rule.WheelZoomMin > 0f && rule.WheelZoomMax > rule.WheelZoomMin && float.IsFinite(rule.WheelZoomMax))
+                    {
+                        WheelZoomMin = rule.WheelZoomMin;
+                        WheelZoomMax = rule.WheelZoomMax;
+                        WheelZoomKey = rule.Key;
+                    }
                     // 第一个带准星数据的生效规则决定准星（单层瞄具只有 crosshairpointer 也要算）。
                     if (CrosshairRule == null && (rule.CrosshairRect != null || rule.CrosshairPointerRect != null))
                     {
                         CrosshairRule = rule;
                     }
                 }
+            }
+            if (WheelZoomKey != null)
+            {
+                if (previousWheelZoomKey != WheelZoomKey)
+                {
+                    WheelZoomLevel = WheelZoomMin;
+                }
+                WheelZoomLevel = Math.Max(WheelZoomMin, Math.Min(WheelZoomMax, WheelZoomLevel));
+            }
+            else
+            {
+                WheelZoomLevel = 1f;
             }
         }
         private void AddSource(Item source)
@@ -385,6 +413,8 @@ namespace TSM.WeaponAttachments
                             ThermalRange = node.GetAttributeFloat("thermalrange", 0),
                             ZoomFactor = node.GetAttributeFloat("zoomfactor", 0),
                             ZoomCap = node.GetAttributeFloat("zoomcap", 0),
+                            WheelZoomMin = node.GetAttributeFloat("wheelzoommin", 1),
+                            WheelZoomMax = node.GetAttributeFloat("wheelzoommax", 0),
                             CrosshairTexture = node.GetAttributeString("crosshairtexture", null),
                             CrosshairRect = node.GetAttributeString("crosshair", null),
                             CrosshairPointerRect = node.GetAttributeString("crosshairpointer", null),

@@ -81,7 +81,7 @@
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="bleeding" damagemultiplier="0.85" />
     </Wearable>
   </Item>
-  <Item name="奇迹之海宪兵纠察制服" identifier="tsm_gendarmerie_uniforms" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing" fireproof="true" cargocontaineridentifier="metalcrate" description="" scale="0.5" impactsoundtag="impact_soft" hideinmenus="true">
+  <Item name="奇迹之海宪兵纠察制服" identifier="tsm_gendarmerie_uniforms" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing" fireproof="true" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft" hideinmenus="true">
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
       <RequiredItem identifier="organicfiber" amount="4" />
       <RequiredItem identifier="ballisticfiber" amount="1" />
@@ -136,7 +136,7 @@
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.9" />
     </Wearable>
   </Item>
-  <Item name="65式军服" identifier="tsm_65_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="65式军服" identifier="tsm_65_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <PreferredContainer primary="secarmcab" amount="1" notcampaign="true" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab,outpostarmcab" amount="1" spawnprobability="0.05" />
     <Deconstruct time="10">
@@ -177,7 +177,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="冥府作战服" identifier="tsm_mingfu_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="冥府作战服" identifier="tsm_mingfu_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
     </Deconstruct>
@@ -220,7 +220,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="鸟巢作战服" identifier="tsm_niaochao_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="鸟巢作战服" identifier="tsm_niaochao_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
     </Deconstruct>
@@ -257,7 +257,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="怒江作战服" identifier="tsm_nujiang_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="怒江作战服" identifier="tsm_nujiang_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
     </Deconstruct>
@@ -294,7 +294,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="日暮山作战服" identifier="tsm_sundawn_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="日暮山作战服" identifier="tsm_sundawn_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
     </Deconstruct>
@@ -338,7 +338,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="先进作战服" identifier="tsm_advanced_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="先进作战服" identifier="tsm_advanced_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
       <Item identifier="titanium" />
@@ -382,7 +382,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="九州作战服" identifier="tsm_jz_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="九州作战服" identifier="tsm_jz_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="organicfiber" />
     </Deconstruct>
@@ -461,7 +461,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest" />
     </ItemContainer>
   </Item>
-  <Item name="三神丘作战服" identifier="tsm_kepuniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,tsm_kep_uniform,vset" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="三神丘作战服" identifier="tsm_kepuniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,tsm_kep_uniform,vset" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="organicfiber" />
     </Deconstruct>
@@ -508,7 +508,7 @@
       </StatusEffect>
     </Wearable>
   </Item>
-  <Item name="老式作战服" identifier="tsm_old_uniform" aliases="securityuniform" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing,vest" fireproof="false" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="老式作战服" identifier="tsm_old_uniform" aliases="securityuniform" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing,vest" fireproof="false" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Price baseprice="184" minavailable="1">
       <Price storeidentifier="merchantoutpost" minavailable="1" />
       <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" />
@@ -551,7 +551,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="'猫科动物'顾问服" identifier="tsm_advisers_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="'猫科动物'顾问服" identifier="tsm_advisers_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="organicfiber" />
     </Deconstruct>
@@ -583,7 +583,42 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <!--Item name="前线医疗官制服" identifier="tsm_medical_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="‘战车’作战服" identifier="tsm_zc_uniform" aliases="securityuniform" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <Deconstruct time="10">
+      <RequiredItem identifier="ballisticfiber" />
+      <RequiredItem identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon name="zhanche Icon" texture="%ModDir%/items/Jobgear/tsm_zc_female.png" sourcerect="464,0,74,151" origin="0.5,0.5" />
+    <Sprite name="zhanche" texture="%ModDir%/items/Jobgear/tsm_zc_female.png" sourcerect="464,180,124,76" depth="0.6" origin="0.5,0.5" />
+    <Body width="124" height="76" density="13" friction="0.8" restitution="0.01" />
+    <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
+      <sprite name="zhanche Torso" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Right Hand" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Left Hand" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Right Lower Arm" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Left Lower Arm" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Right Upper Arm" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Left Upper Arm" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="LeftForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Waist" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="Waist" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Right Thigh" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Left Thigh" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Right Leg" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Left Leg" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Left Shoe" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="LeftFoot" depthlimb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Right Shoe" texture="%ModDir%/items/Jobgear/tsm_zc_[GENDER].png" limb="RightFoot" depthlimb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma" damagemultiplier="0.80" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations" damagemultiplier="0.8" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="bitewounds" damagemultiplier="0.90" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="gunshotwound" damagemultiplier="0.8" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="stun" damagemultiplier="0.85" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="bleeding" damagemultiplier="0.7" />
+    </Wearable>
+    <ItemContainer capacity="4">
+      <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
+    </ItemContainer>
+  </Item>
+  <!--Item name="前线医疗官制服" identifier="tsm_medical_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
       <Item identifier="organicfiber" />
@@ -621,7 +656,7 @@
     </ItemContainer>
   </Item-->
   <!--联盟-->
-  <Item name="联盟快速反应作战服" identifier="lm_rapidreaction_uniform" subcategory="tsm_coalition" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="联盟快速反应作战服" identifier="lm_rapidreaction_uniform" subcategory="tsm_coalition" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <Item identifier="ballisticfiber" />
     </Deconstruct>
@@ -658,7 +693,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="联盟骇浪作战服" identifier="lm_stormyseas_uniform" aliases="securityuniform" subcategory="tsm_coalition" category="Equipment" tags="smallitem,clothing,vest" fireproof="false" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="联盟骇浪作战服" identifier="lm_stormyseas_uniform" aliases="securityuniform" subcategory="tsm_coalition" category="Equipment" tags="smallitem,clothing,vest" fireproof="false" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
       <RequiredItem identifier="organicfiber" amount="3" />
       <RequiredItem identifier="ballisticfiber" amount="2" />
@@ -696,7 +731,7 @@
       </ItemContainer>
     </Wearable>
   </Item>
-  <Item name="联盟占领军作战服" identifier="lm_occupation_uniform" aliases="securityuniform" subcategory="tsm_coalition" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="联盟占领军作战服" identifier="lm_occupation_uniform" aliases="securityuniform" subcategory="tsm_coalition" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <RequiredItem identifier="organicfiber" amount="2" />
       <RequiredItem identifier="ballisticfiber" amount="1" />
@@ -734,7 +769,7 @@
       </ItemContainer>
     </Wearable>
   </Item>
-  <Item name="联盟贝奥武夫作战服" identifier="lm_beowulf_uniform" aliases="securityuniform" subcategory="tsm_coalition" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="联盟贝奥武夫作战服" identifier="lm_beowulf_uniform" aliases="securityuniform" subcategory="tsm_coalition" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <RequiredItem identifier="organicfiber" amount="1" />
       <RequiredItem identifier="ballisticfiber" amount="1" />
@@ -775,7 +810,7 @@
     </Wearable>
   </Item>
   <!--反抗军-->
-  <Item name="反抗军尖锐突袭者作战服" identifier="fkj_anonymous_uniform" aliases="securityuniform" subcategory="tsm_separatists" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="反抗军尖锐突袭者作战服" identifier="fkj_anonymous_uniform" aliases="securityuniform" subcategory="tsm_separatists" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
       <RequiredItem identifier="organicfiber" amount="4" />
       <RequiredItem identifier="ballisticfiber" amount="3" />
@@ -817,7 +852,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="反抗军作战服" identifier="fkj_abyssrambler_uniform" aliases="securityuniform" subcategory="tsm_separatists" category="Equipment" tags="smallitem,clothing,vest" fireproof="false" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="反抗军作战服" identifier="fkj_abyssrambler_uniform" aliases="securityuniform" subcategory="tsm_separatists" category="Equipment" tags="smallitem,clothing,vest" fireproof="false" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
       <RequiredItem identifier="ballisticfiber" amount="1" />
       <RequiredItem identifier="organicfiber" amount="4" />
@@ -855,7 +890,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="野火反抗军作战服" identifier="fkj_yehuo_uniform" aliases="securityuniform" subcategory="tsm_separatists" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="野火反抗军作战服" identifier="fkj_yehuo_uniform" aliases="securityuniform" subcategory="tsm_separatists" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
       <RequiredItem identifier="ballisticfiber" amount="4" />
       <RequiredItem identifier="titanium" amount="2" />
@@ -898,6 +933,44 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
+  <Item name="野火副官作战服" identifier="fkj_yehuo_fg_uniform" aliases="securityuniform" subcategory="tsm_separatists" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <Deconstruct time="10">
+      <RequiredItem identifier="ballisticfiber" />
+      <RequiredItem identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon name="ye huo Icon" texture="%ModDir%/items/Jobgear/yehuo_fg_male.png" sourcerect="464,0,67,85" origin="0.5,0.5" />
+    <Sprite name="ye huo" texture="%ModDir%/items/Jobgear/yehuo_uniform_female.png" sourcerect="423,8,89,49" depth="0.6" origin="0.5,0.5" />
+    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
+      <sprite name="ye huo Torso" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Right Hand" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Left Hand" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Right Lower Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="RightArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Left Lower Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="LeftArm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Right Upper Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="RightForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Left Upper Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="LeftForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Waist" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="Waist" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Right Thigh" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="RightThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Left Thigh" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="LeftThigh" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Right Leg" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Left Leg" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Left Shoe" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Right Shoe" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="ye huo Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="blunttrauma" damagemultiplier="0.80" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="lacerations" damagemultiplier="0.7" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="bitewounds" damagemultiplier="0.90" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="gunshotwound" damagemultiplier="0.75" />
+      <damagemodifier armorsector="0.0,360.0" afflictiontypes="bleeding" damagemultiplier="0.65" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="acidburn" damagemultiplier="0.7" />
+      <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="burn" damagemultiplier="0.7" />
+      <SkillModifier skillidentifier="electrical" skillvalue="-10" />
+      <SkillModifier skillidentifier="mechanical" skillvalue="-10" />
+    </Wearable>
+    <ItemContainer capacity="4">
+      <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
+    </ItemContainer>
+  </Item>
   <!--降临派-->
   <Item name="降临派首领教袍" identifier="adventists_uniform" aliases="adventistsuniform" subcategory="the_adventists" category="Equipment" cargocontaineridentifier="metalcrate" tags="smallitem,clothing" scale="0.5" impactsoundtag="impact_soft">
     <Sprite name="adventists" texture="Content/Items/Jobgear/MiscJobGear.png" sourcerect="904,294,118,59" depth="0.6" origin="0.5,0.5" />
@@ -923,7 +996,7 @@
       <damagemodifier afflictionidentifiers="blunttrauma,lacerations,gunshotwound,bitewounds" armorsector="0.0,360.0" damagemultiplier="0.85" />
     </Wearable>
   </Item>
-  <Item name="降临派防风安全外套" identifier="adventists_Wind_proof" aliases="adventistsuniform" subcategory="the_adventists" category="Equipment" tags="smallitem,clothing" fireproof="true" cargocontaineridentifier="metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="降临派防风安全外套" identifier="adventists_Wind_proof" aliases="adventistsuniform" subcategory="the_adventists" category="Equipment" tags="smallitem,clothing" fireproof="true" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <RequiredItem identifier="organicfiber" amount="1" />
     </Deconstruct>
@@ -954,7 +1027,7 @@
     </Wearable>
   </Item>
   <!--雇佣兵-->
-  <Item name="雇佣兵作战服" identifier="pmc_uniform" aliases="securityuniform" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="雇佣兵作战服" identifier="pmc_uniform" aliases="securityuniform" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <RequiredItem identifier="ballisticfiber" amount="1" />
       <RequiredItem identifier="organicfiber" amount="1" />
@@ -989,7 +1062,7 @@
       <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
     </ItemContainer>
   </Item>
-  <Item name="雇佣兵作战服" identifier="pmc_uniform1" aliases="securityuniform" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="雇佣兵作战服" identifier="pmc_uniform1" aliases="securityuniform" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <RequiredItem identifier="ballisticfiber" amount="1" />
       <RequiredItem identifier="organicfiber" amount="1" />
@@ -1028,7 +1101,7 @@
       <Price locationtype="military" minavailable="0" maxavailable="3" />
     </Price>
   </Item>
-  <Item name="雇佣兵作战服" identifier="pmc_uniform2" aliases="securityuniform" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
+  <Item name="雇佣兵作战服" identifier="pmc_uniform2" aliases="securityuniform" subcategory="tsmmissions" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
     <Deconstruct time="10">
       <RequiredItem identifier="ballisticfiber" amount="1" />
       <RequiredItem identifier="organicfiber" amount="1" />

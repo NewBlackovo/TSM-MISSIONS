@@ -17,7 +17,7 @@
     </Fabricate>
     <Holdable slots="Any,LeftHand" controlpose="true" holdpos="20,-50" handle1="-800,200" holdangle="65" msg="ItemMsgPickUpSelect" />
     <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
-    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect">
+    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect" tsmcomponent="transmog">
       <sprite name="Lerentin Head" texture="%ModDir%/npc/lerentine/Lerentine_heads.png" limb="Head" depth="0.15" inheritdepth="false" inheritlimbdepth="true" inheritsourcerect="false" sourcerect="0,5,121,120" canbehiddenbyotherwearables="true" hidelimb="true" origin="0.541,0.526" inheritorigin="false" inheritscale="false" Scale="0.25" hideotherwearables="false" />
       <sprite name="Lerentine Torso" texture="%ModDir%/npc/lerentine/lerentine_body_bd.png" limb="Torso" depth="0.16" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="false" Scale="0.45" inheritlimbdepth="true" inheritorigin="true" />
       <sprite name="Lerentine Right Hand" texture="%ModDir%/npc/lerentine/lerentine_body_bd.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />

@@ -3101,7 +3101,7 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <Item name="预兆头盔" identifier="fkj_yehuo_helmet_yuzhao" subcategory="tsm_separatists" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
+  <Item name="预兆头盔" identifier="fkj_yehuo_helmet_yuzhao" hideinmenus="true" subcategory="tsm_separatists" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
     <Deconstruct time="10">
       <Item identifier="aluminium" />
       <Item identifier="rubber" />
@@ -3123,7 +3123,7 @@
       <StatValue stattype="movementspeed" value="-0.03" />
     </Wearable>
   </Item>
-  <Item name="先知头盔" identifier="fkj_yehuo_helmet_xianzhi" subcategory="tsm_separatists" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
+  <Item name="先知头盔" identifier="fkj_yehuo_helmet_xianzhi" hideinmenus="true" subcategory="tsm_separatists" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
     <Deconstruct time="10">
       <Item identifier="aluminium" />
       <Item identifier="rubber" />

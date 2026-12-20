@@ -178,12 +178,6 @@
   <!--test:航道封锁-->
   <tsm.warming1.1>This channel has been blocked by T.S.M. Please return immediately or we will expel you by force!</tsm.warming1.1>
   <tsm.warming1.2>Last warning! Please return to your flight immediately!</tsm.warming1.2>
-  <!--test:站点入侵-->
-  <tsm.outpost_invasions.1>You see a man sneaking around, so you go up to see what he's up to.</tsm.outpost_invasions.1>
-  <tsm.outpost_invasions.cancel>Ignore him and walk away.</tsm.outpost_invasions.cancel>
-  <tsm.outpost_invasions.1.1>What are you doing?” You're putting your hand on his shoulder as you talk.</tsm.outpost_invasions.1.1>
-  <tsm.outpost_invasions.1.2>“Don't run!” You hadn't taken two steps in pursuit when the station began to sound an alarm</tsm.outpost_invasions.1.2>
-  <tsm.outpost_invasions.1.3>T.S.M:\n has detected an invasion by unknown forces and has now activated the T-71 defense protocols, with the entire site in lockdown. All citizens are requested to remain calm and proceed immediately to the nearest safe haven. The Sunset Combat Department will be launching a full-scale cleanup operation against the invaders, so please refrain from acting without authorization and wait patiently for the situation to recover.</tsm.outpost_invasions.1.3>
   <!--test:任务事件-->
   <tsm_fire_water_1>You feel extraordinarily hot outside the submarine, and before long you're sweating profusely, reaching out to touch the outer shell only to be scalded and retract your hand...looks like there's something out there that's making the water boil? \n I guess I'll have to put on my wetsuit soon</tsm_fire_water_1>
   <!--test:角色-->
@@ -417,6 +411,8 @@
   <!--杂物-->
   <entityname.tsm_pq>Paint</entityname.tsm_pq>
   <entitydescription.tsm_pq>The large industrial equipment at the site is capable of manufacturing it, and you can use it to apply your favorite paint job to firearms.</entitydescription.tsm_pq>
+  <entityname.tsm_item_cnc>CNC aluminum alloy</entityname.tsm_item_cnc>
+  <entitydescription.tsm_item_cnc>7075 high-strength aluminum has strength approaching that of mild steel. Commonly known as aviation aluminum, it is often used for machining firearm receivers and modifying major components.</entitydescription.tsm_item_cnc>
   <entityname.tsm_lm_weaponbox>Coalition Weaponbox</entityname.tsm_lm_weaponbox>
   <entitydescription.tsm_lm_weaponbox>It contains some general-purpose parts and disposable tools, which can be used to manufacture and modify the standard weapons of the coalition.</entitydescription.tsm_lm_weaponbox>
   <entityname.tsm_yh_weaponbox>Separatists Weaponbox</entityname.tsm_yh_weaponbox>
@@ -457,6 +453,8 @@
   <entitydescription.tsm_triton_bag>Seal the tritium core for use in crafting items related to the Tritium Bullet at the workbench. This packaging cannot completely prevent the leakage of the tritium core inside. It needs to be placed inside the TeraSynergy Matrix Anomalous Object Containment Box to avoid being burned.</entitydescription.tsm_triton_bag>
   <entityname.tsm_jdfxq>Near-Earth Vehicle</entityname.tsm_jdfxq>
   <entitydescription.tsm_jdfxq>As everyone knows, Europa's gravity is far lower than Earth's—so why not try flying? That's what Lin Heyin thought while repairing the towering submarine hull, and thus this simple handheld flyer was born. Find a spot with enough overhead clearance, blast a stream of chilled air downward, and you're airborne. Flip open the tail cap to load welding fuel tanks, pyro-welding tanks, or flamethrower tanks to refuel. But even after patenting the thing, not a single unit sold—nobody wanted to lift off only to slam into a steel wall and end up paralyzed.</entitydescription.tsm_jdfxq>
+  <entityname.tsm_fsmy>Launch Authorization Key</entityname.tsm_fsmy>
+  <entitydescription.tsm_fsmy>A military key reader used to input encrypted keys into military systems, enabling launch authorization and security protocols. Obtained from the Military Supply Terminal.</entitydescription.tsm_fsmy>
   <!--耳机-->
   <entityname.tsm_fkj_headset>Separatists Active Headset</entityname.tsm_fkj_headset>
   <entitydescription.tsm_fkj_headset>A standard communication system for Separatists special forces. It extends communication range while reducing overall weight.\nA channel filter can be inserted to listen on multiple channels at once; enter channel numbers separated by commas.</entitydescription.tsm_fkj_headset>
@@ -517,12 +515,14 @@
   <entitydescription.tsm_medicalkits>The standard medical kit produced by TeraSynergy Matrix contains enough medical instruments to handle most common situations on the battlefield, used for treating physical injuries, burns, and bleeding. This kind of medical kit is not expensive, and it is non-refundable and non-exchangeable once sold.\n\n[Side Effects] Shortly after use: -50% Repair Speed, -35 Weapons Skill, -30% Movement Speed, -15 Medical Skill (about 20 seconds). Stronger and lasts about 35 seconds if the use fails.</entitydescription.tsm_medicalkits>
   <entityname.tsm_medicalkits_s>Enhanced Medical Kit</entityname.tsm_medicalkits_s>
   <entitydescription.tsm_medicalkits_s>The enhanced medical kit produced by TeraSynergy Matrix contains sufficient medical supplies to perform a battlefield surgery, used for treating physical injuries, burns, and bleeding. This kind of medical kit is expensive, but it is worth the price.\n\n[Side Effects] Shortly after use: -30% Repair Speed, -25 Weapons Skill, -15% Movement Speed (about 25 seconds). Stronger and lasts about 35 seconds if the use fails.</entitydescription.tsm_medicalkits_s>
-  <entityname.tsm_anger>Enhanced injection</entityname.tsm_anger>
-  <entitydescription.tsm_anger>When used in conjunction with the Operator Assistance System, it can enhance a person's combat capabilities.</entitydescription.tsm_anger>
   <entityname.tsm_ynby>Yunnan Baiyao</entityname.tsm_ynby>
   <entitydescription.tsm_ynby>Confidential formula. Promotes blood circulation, dissipates blood stasis, reduces swelling, and alleviates pain. For bruises, sprains, and traumatic injuries. Spray onto the affected area to effectively relieve blunt force trauma. Do not use on open bleeding soft tissue wounds!</entitydescription.tsm_ynby>
   <entityname.tsm_analgesic>Painkiller</entityname.tsm_analgesic>
   <entitydescription.tsm_analgesic>A bottle of potent fast-release painkillers, used to prevent the negative effects caused by limb injuries. Not intended for emergency treatment. One bottle, five courses of treatment. Addictive.</entitydescription.tsm_analgesic>
+  <entityname.tsm_leg>Cyber Leg</entityname.tsm_leg>
+  <entitydescription.tsm_leg>Provides no attribute bonuses, but does not obscure clothing or equipment</entitydescription.tsm_leg>
+  <entityname.tsm_Forearm>Cyber Arm</entityname.tsm_Forearm>
+  <entitydescription.tsm_Forearm>Provides no attribute bonuses, but does not obscure clothing or equipment</entitydescription.tsm_Forearm>.
   <!--补给-->
   <entityname.tsm_pgcflare>Guardian Landing Pod Indicator</entityname.tsm_pgcflare>
   <entitydescription.tsm_pgcflare>'Remember the feeling of distress, call T.S.M'\n\nUsage: Throw it out and wait patiently. (Exists only in one round)</entitydescription.tsm_pgcflare>
@@ -657,8 +657,6 @@
   <entitydescription.tsm_gendarmerie_uniforms>The gendarmerie uniform of T.S.M, mainly maintains troop discipline and ensures the execution of orders</entitydescription.tsm_gendarmerie_uniforms>
   <entityname.tsm_gendarmerie_hat>T.S.M Gendarmerie Hat</entityname.tsm_gendarmerie_hat>
   <entitydescription.tsm_gendarmerie_hat>Violations of rules and discipline will be severely punished without leniency.</entitydescription.tsm_gendarmerie_hat>
-  <entityname.rz_prototype>RongZhuang Prototype</entityname.rz_prototype>
-  <entitydescription.rz_prototype>Due to various reasons and the increasingly severe situation, the TSM headquarters urgently needed a heavy fire support platform capable of entering the interior of a submarine. Thus, the prototype of the heavy fire support platform named "RongZhuang" was born.</entitydescription.rz_prototype>
   <entityname.tsm_gtp_suit>Gravitational Traction Protective Suit</entityname.tsm_gtp_suit>
   <entitydescription.tsm_gtp_suit>Effectively resists the gravitational suppression produced by anti-gravity traction laser beams and can dive up to a maximum depth of 7,000 meters.</entitydescription.tsm_gtp_suit>
   <entityname.tsm_map_suit>Military Advanced Protective Suit</entityname.tsm_map_suit>
@@ -750,6 +748,13 @@
   <entitydescription.fkj_rpd_mag>Holds 100 rounds of 7.62*39 ammunition.</entitydescription.fkj_rpd_mag>
   <entityname.fkj_rpd_cjmag>RPD AP Drum Magazine (7.62*39)</entityname.fkj_rpd_cjmag>
   <entitydescription.fkj_rpd_cjmag>Holds 100 rounds of 7.62*39 armor-piercing ammunition.</entitydescription.fkj_rpd_cjmag>
+  <entityname.fkj_yehuo_fg_uniform>Wildfire - Prophet's Honor Guard Combat Uniform</entityname.fkj_yehuo_fg_uniform>
+  <entitydescription.fkj_yehuo_fg_uniform>Wildfire lurks in the coldest, darkest corners, always ready to slip into the enemy's unhealed wounds. You may find a Coalition ID card in your pocket—it may have belonged to someone once, or to the person you used to be.</entitydescription.fkj_yehuo_fg_uniform>
+  <entityname.fkj_xz_helmet>Wildfire - Prophet's Honor Guard Adjutant Mask</entityname.fkj_xz_helmet>
+  <entitydescription.fkj_xz_helmet>A mask already tainted by the Plague. Its wearer sees their comrades display their most vicious side in possible futures, and is dragged into endless anxiety and a craving for slaughter. How the Adjutant suppresses such mental torment is unknown. He is one of the Prophet's right-hand men and Wendigo's teacher. The mask made him forget his own name, leaving only the callsign "Omen". The notch in his cheek is clearly visible—a mark left by his fight with Beowulf. The "Chimera" quad-tube night-vision goggles mounted on it are advanced Coalition technology thought long lost—how did they end up in Wildfire's hands?
+    "I have seen the future. On the day the Prophet dies, Wendigo will shed a single tear."</entitydescription.fkj_xz_helmet>
+  <entityname.fkj_yehuo_fg_vest>Wildfire - Prophet's Honor Guard Adjutant Bulletproof Vest</entityname.fkj_yehuo_fg_vest>
+  <entitydescription.fkj_yehuo_fg_vest> A heavy officer's full-coverage bulletproof chest rig with shoulder pads. Its accompanying leg exoskeleton greatly reduces the burden of the wearer's equipment weight. “The wide scarf once draped over the helpless shoulders of young Darcia—now it has become the wearer's own burial shroud.”</entitydescription.fkj_yehuo_fg_vest>
   <!--装备：降临派-->
   <entityname.adventists_uniform>Adventists' High Priest Robe</entityname.adventists_uniform>
   <entitydescription.adventists_uniform>A robe often worn by Adventists' leaders and chiefs, symbolizing their status. Surprisingly warm even under the cold ice.</entitydescription.adventists_uniform>
@@ -1096,8 +1101,6 @@
   <talentname.tsm_lightningwizard>Anti-Stab Armor</talentname.tsm_lightningwizard>
   <talentdescription.tsm_lightningwizard>When taking ranged damage, it will stun the attacker.</talentdescription.tsm_lightningwizard>
   <talentname.tsm_ai_stun>Strong Reaction</talentname.tsm_ai_stun>
-  <talentname.tsm_operator_revolt>Riotous Advance</talentname.tsm_operator_revolt>
-  <talentdescription.tsm_operator_revolt>When wearing Riotous Advance Protection Suits，and in possession of Electric baton and Round riot shield，increase ‖color:0,150,0,255‖40% of your stun and physical damage resistance、20% of your movementspeed and 200% of your attackspeed‖color:end‖ with a decrease of ‖color:0,200,0,255‖30% of your damage‖color:end‖</talentdescription.tsm_operator_revolt>
   <talentname.tsm_gunskill_mastery>Firearms Proficiency</talentname.tsm_gunskill_mastery>
   <talentdescription.tsm_gunskill_mastery>When you possess the talent, killing a certain number of creatures with weapons from different factions can grant you certain bonuses. Submachine guns belong to ‖color:245,215,15,255‖TSM‖color:end‖ weapons, pistols to ‖color:245,215,15,255‖Coalition‖color:end‖ weapons, and revolvers to ‖color:245,215,15,255‖Separatist‖color:end‖ weapons, ‖color:245,215,15,255‖the count is not reset upon death‖color:end‖.
   When you kill creatures with ‖color:245,215,15,255‖Coalition‖color:end‖ weapons:
@@ -1360,6 +1363,7 @@
   <takeit>take out ammunition</takeit>
   <kgsn>Toggle Sonar</kgsn>
   <kg>Toggle</kg>
+  <ED>Emergency Destruction</ED>
   <red>red</red>
   <green>green</green>
   <blue>blue</blue>

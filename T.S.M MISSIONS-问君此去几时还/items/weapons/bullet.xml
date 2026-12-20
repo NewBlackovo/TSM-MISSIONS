@@ -38,8 +38,7 @@
     <PreferredContainer primary="secarmcab" secondary="armcab" />
     <PreferredContainer primary="handcannon" amount="6" spawnprobability="1.0" />
     <PreferredContainer secondary="wrecksecarmcab" minamount="1" maxamount="6" spawnprobability="0.02" />
-    <Price baseprice="50" sold="false">
-    </Price>
+    <Price baseprice="50" sold="false"></Price>
     <Fabricate suitablefabricators="fabricator,tsm_fabricator,tsm_fabricator_ammo" requiredtime="10" requiresrecipe="false" amount="6">
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
@@ -71,8 +70,7 @@
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <InventoryIcon texture="%ModDir%/items/weapons/其他/pistols.png" sourcerect="909,126,81,81" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/其他/pistols.png" sourcerect="771,157,96,30" depth="0.55" origin="0.5,0.5" />
-    <Price baseprice="166" sold="false">
-    </Price>
+    <Price baseprice="166" sold="false"></Price>
     <!--Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="5" amount="3">
         <RequiredSkill identifier="weapons" level="50" />
         <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
@@ -106,8 +104,7 @@
     <PreferredContainer primary="secarmcab" secondary="armcab" />
     <PreferredContainer primary="handcannon" amount="6" spawnprobability="1.0" />
     <PreferredContainer secondary="wrecksecarmcab" minamount="1" maxamount="6" spawnprobability="0.02" />
-    <Price baseprice="100" sold="false">
-    </Price>
+    <Price baseprice="100" sold="false"></Price>
     <!--Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="20" requiresrecipe="false" amount="6">
         <RequiredSkill identifier="weapons" level="45" />
         <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
@@ -138,8 +135,7 @@
   </Item>
   <Item name="手炮子弹.357" identifier="tsm_handcannonround_357" category="Weapon" subcategory="other" maxstacksize="32" maxstacksizecharacterinventory="12" interactthroughwalls="true" cargocontaineridentifier="metalcrate" allowasextracargo="true" Scale="0.2" tags="smallitem,handcannonammo,handheldammo,pistolammoitem" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" secondary="armcab" />
-    <Price baseprice="72" sold="false">
-    </Price>
+    <Price baseprice="72" sold="false"></Price>
     <!--Fabricate suitablefabricators="tsm_fabricator,tsm_fabricator_ammo" requiredtime="20" requiresrecipe="false" amount="6">
         <RequiredSkill identifier="weapons" level="45" />
         <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" />
@@ -9091,11 +9087,11 @@
     </Holdable>
     <Price baseprice="112">
       <Price storeidentifier="merchantoutpost" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="3" />
-      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="2" />
-      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantcity" multiplier="1.3" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantresearch" minavailable="0" maxavailable="0" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" minavailable="0" maxavailable="0" />
       <Price storeidentifier="merchantmine" minavailable="0" maxavailable="0" />
-      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantarmory" multiplier="0.9" minavailable="0" maxavailable="0" />
     </Price>
   </Item>
   <Item name="手枪弹匣（9mm）" identifier="tsm_9_mag" scale="0.28" category="weapon" subcategory="other" maxstacksize="12" maxstacksizecharacterinventory="12" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,tsm_9_mag,tsm_9_mag_18,handheldammo,magazine,9mmpistolammo,handheldammo,pistols_9mm_zd" impactsoundtag="impact_metal_light" health="18">
@@ -10458,14 +10454,8 @@
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-
   <!-- 东风 -->
   <Item name="东风" identifier="tsm_df42g" category="Weapon" subcategory="other" tags="railgunequipment,railgunammo,nuclearexplosive" showcontentsintooltip="true" sonarsize="5" scale="0.3" impactsoundtag="impact_metal_heavy" cargocontaineridentifier="explosivecrate" OffsetOnSelectedMultiplier="2">
-    <PreferredContainer primary="railgunammoloader,railgunammocontainer" mincondition="1" />
-    <Price baseprice="9999" sold="false">
-      <Price storeidentifier="merchantmilitary" sold="true" multiplier="1.5" minavailable="1" minleveldifficulty="60" />
-      <Price storeidentifier="merchantarmory" sold="true" multiplier="1.5" minavailable="1" minleveldifficulty="60" />
-    </Price>
     <Deconstruct time="20">
       <Item identifier="nuclearshell" />
       <Item identifier="tsm_df42g_core" />
@@ -10479,15 +10469,16 @@
     </Fabricate>
     <InventoryIcon texture="%ModDir%/items/weapons/df42g/shell_icon.png" sourcerect="0,0,83,81" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/df42g/shell.png" sourcerect="0,0,386,55" depth="0.55" origin="0.5,0.5" />
-    <Body width="380" height="50" density="15" />
+    <Body width="380" height="50" density="10" />
     <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect" />
     <aitarget sightrange="1000" soundrange="10000" fadeouttime="25" sonarlabel="DF-42G" />
-    <Projectile characterusable="false" launchimpulse="1000.0" maxtargetstohit="1" damagedoors="true" sticktocharacters="true">
+    <Projectile characterusable="false" launchimpulse="1000.0" maxtargetstohit="2" damagedoors="true" sticktocharacters="true">
       <Attack structuredamage="150" itemdamage="100" severlimbsprobability="5" penetration="0.7" targetforce="1500">
-        <Affliction identifier="explosiondamage" strength="200" />
-        <Affliction identifier="lacerations" strength="100" />
+        <Affliction identifier="explosiondamage" strength="500" />
+        <Affliction identifier="lacerations" strength="300" />
+        <Affliction identifier="tsm_stop_monster" strength="20" multiplyafflictionsbymaxvitality="true"/>
         <Affliction identifier="bleeding" strength="100" />
-        <Affliction identifier="stun" strength="20" />
+        <Affliction identifier="stun" strength="10" multiplyafflictionsbymaxvitality="true"/>
       </Attack>
       <!-- 发射后点亮红色信标（声呐可见红点） -->
       <StatusEffect type="OnActive" target="This" targetitemcomponent="LightComponent" IsOn="true" setvalue="true" />
@@ -10496,7 +10487,7 @@
       </StatusEffect>
       <!-- 第一段：光辐射，命中后立即生效 -->
       <StatusEffect type="OnImpact" target="This" disabledeltatime="true">
-        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="60000" />
+        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="60000" Volume="2"/>
         <!-- 玩家视野闪白（缩短到 0.25 秒，避免遮住蓝色光效） -->
         <Explosion range="8000" structuredamage="0" itemdamage="0" force="0" smoke="false" sparks="false" flashrange="12000" flashduration="3.0" screencolor="255,255,255,255" screencolorrange="8000" screencolorduration="0.25" applyfireeffects="false" />
         <!-- 潜艇晃动 -->
@@ -10515,22 +10506,26 @@
           <Affliction identifier="emp" strength="10" multiplybymaxvitality="true" />
         </Explosion>
         <!-- 全图 30 烧伤 + 40 视野破坏 -->
-        <Explosion range="10000" force="0" structuredamage="0" itemdamage="0" smoke="false" sparks="false" shockwave="false" flames="false" flash="false" applyfireeffects="false" ignorecover="true">
+        <Explosion range="10000" force="0" structuredamage="0" itemdamage="0" smoke="false" sparks="false" shockwave="false" ignoreCover="true" flames="false" flash="false" applyfireeffects="false" ignorecover="true">
           <Affliction identifier="burn" strength="30" />
           <Affliction identifier="drunk" strength="40" />
+          <Affliction identifier="tsm_burneyes_debuff" strength="40" />
         </Explosion>
       </StatusEffect>
+      <!--吸啊吸啊吸啊！！！-->
+      <TriggerComponent triggeredby="Character" force="100000" radius="200" distancebasedforce="true" />
       <!-- 第一段收束：冲击波倒放聚拢，衔接第二段爆发 -->
       <StatusEffect type="OnImpact" target="This" delay="3.5" disabledeltatime="true">
         <ParticleEmitter particle="tsm_df_revshock" particleamount="3" velocitymin="0" velocitymax="0" scalemin="1" scalemax="1.3" />
       </StatusEffect>
       <!-- 第二段：爆心 -->
       <StatusEffect type="OnImpact" target="This" Condition="-200.0" delay="5" disabledeltatime="true">
-        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="100000" />
-        <Explosion range="1800" structuredamage="1800" itemdamage="1800" ballastfloradamage="1800" force="100" severlimbsprobability="5" debris="true" decal="explosion" decalsize="1.5" camerashake="1500" camerashakerange="80000" flashrange="40000" flashduration="10.0" screencolor="255,255,255,255" screencolorrange="10000" screencolorduration="0.25" penetration="0.95">
+        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="100000" Volume="2"/>
+        <Explosion range="1800" structuredamage="1800" itemdamage="1800" ballastfloradamage="1800" force="100" ignoreCover="true" severlimbsprobability="5" debris="true" decal="explosion" decalsize="1.5" camerashake="1500" camerashakerange="80000" flashrange="40000" flashduration="10.0" screencolor="255,255,255,255" screencolorrange="10000" screencolorduration="0.25" penetration="0.95">
           <Affliction identifier="explosiondamage" strength="3000" />
           <Affliction identifier="explosiondamage" strength="1500" probability="0.2" dividebylimbcount="false" />
           <Affliction identifier="burn" strength="2500" />
+          <Affliction identifier="triton_7L" strength="200" />
           <Affliction identifier="burn" strength="1200" probability="0.2" dividebylimbcount="false" />
           <Affliction identifier="radiationsickness" strength="300" />
           <Affliction identifier="radiationsickness" strength="150" probability="0.2" dividebylimbcount="false" />
@@ -10540,15 +10535,15 @@
         <ParticleEmitter particle="tsm_df_ring_expand" particleamount="3" velocitymin="25" velocitymax="40" />
         <!-- 超大范围压力波 -->
         <Explosion range="10000" structuredamage="6000" itemdamage="12000" ballastfloradamage="12000" force="500" severlimbsprobability="10" debris="true" decal="explosion" decalsize="1.0" camerashake="1500" camerashakerange="80000" flashrange="40000" flashduration="10.0" screencolor="255,255,255,255" screencolorrange="10000" screencolorduration="0.25" penetration="0.9">
-          <Affliction identifier="explosiondamage" strength="1000" />
-          <Affliction identifier="explosiondamage" strength="500" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="explosiondamage" strength="500" />
+          <Affliction identifier="explosiondamage" strength="500" probability="0.2" />
           <Affliction identifier="burn" strength="800" />
           <Affliction identifier="burn" strength="400" probability="0.2" dividebylimbcount="false" />
           <Affliction identifier="radiationsickness" strength="250" />
-          <Affliction identifier="radiationsickness" strength="125" probability="0.2" dividebylimbcount="false" />
+          <Affliction identifier="radiationsickness" strength="125" probability="0.2" />
           <Affliction identifier="stun" strength="25" />
         </Explosion>
-        <!-- 温压弹冲击波特效 -->
+        <!-- 冲击波特效 -->
         <ParticleEmitter particle="tsm_explosion_df" anglemin="0" anglemax="360" particleamount="4" velocitymin="0" velocitymax="0" scalemin="26" scalemax="32" />
         <ParticleEmitter particle="tsm_explosion_glow" anglemin="0" anglemax="360" particleamount="3" velocitymin="0" velocitymax="0" scalemin="22" scalemax="28" />
         <!-- 超大范围 EMP -->
@@ -10575,7 +10570,6 @@
     <!-- 发射后声呐可见的红色信标灯 -->
     <LightComponent characterusable="false" LightColor="255,40,40,255" range="300" blinkfrequency="0" IsOn="false" castshadows="false" />
   </Item>
-
   <!-- 火光持续发光 -->
   <Item name="DF-42G爆心火光" identifier="tsm_df42g_fire" scale="0.5" tags="" sonarsize="30" hideinmenus="true">
     <aitarget sightrange="1000" soundrange="1000" sonardisruption="15" static="true" />
@@ -10591,7 +10585,6 @@
     </ItemComponent>
     <LightComponent lightcolor="255,45,20,255" range="25000" castshadows="false" IsOn="true" />
   </Item>
-
   <!-- 残余辐射（残留量被控制得较小） -->
   <Item name="DF-42G残余辐射" identifier="tsm_df42g_aftereffect" scale="0.5" tags="" sonarsize="30" hideinmenus="true">
     <aitarget sightrange="1000" soundrange="1000" sonardisruption="10" static="true" />
@@ -10608,7 +10601,6 @@
       </StatusEffect>
     </ItemComponent>
   </Item>
-
   <!-- 第一段放电体：持续约 4 秒放出蓝色能量泡与放电环 -->
   <Item name="DF-42G放电" identifier="tsm_df42g_discharge" scale="0.5" tags="" sonarsize="20" hideinmenus="true">
     <aitarget sightrange="1000" soundrange="1000" sonardisruption="5" static="true" />
@@ -10625,5 +10617,4 @@
     </ItemComponent>
     <LightComponent lightcolor="70,160,255,255" range="2200" castshadows="false" IsOn="true" flicker="0.6" flickerspeed="6" />
   </Item>
-
 </Items>

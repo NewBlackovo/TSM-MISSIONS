@@ -44,7 +44,6 @@
   <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡12.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
   <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡13.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
   <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡14.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
-  <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡15.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
   <sound File="%ModDir%/Characters/eyi/wendigo/yehuo/游荡16.ogg" State="Idle" Range="1000" Volume="1" Tags="" />
   <inventory arrowslot="9" slots="Card, Headset, Head, InnerClothes, OuterClothes, LeftHand, RightHand, Bag, Any, Any, Any, Any, Any, Any, Any, Any, Any, HealthInterface" commonness="1" accessiblewhenalive="False">
     <Item identifier="tsm_fkj_pkp_ai" slot="LeftHand+RightHand" />

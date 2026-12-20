@@ -12,7 +12,7 @@
     </Fabricate>
     <Holdable slots="Any,LeftHand" controlpose="true" holdpos="20,-50" handle1="-800,200" holdangle="65" msg="ItemMsgPickUpSelect" />
     <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
-    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect">
+    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect" tsmcomponent="transmog">
       <sprite name="yan Head" texture="%ModDir%/npc/yan/heads.png" limb="Head" depth="0.15" hidelimb="true" inheritdepth="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.3" inheritorigin="false" inheritsourcerect="false" sourcerect="22,0,291,279" origin="0.7,0.35" />
       <sprite name="yan Torso" texture="%ModDir%/npc/yan/yan.png" limb="Torso" depth="0.16" depthlimb="Jaw" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="yan Right Hand" texture="%ModDir%/npc/yan/yan.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />

@@ -189,4 +189,18 @@
     <LocationType from="AnyOutpost" to="AnyOutpost" />
     <message header="missionheader0.tsmcargo_hydrocarbons" text="missionmessage0.tsmcargo_hydrocarbons" />
   </CargoMission>
+  <NestMission name="穿云鲸" identifier="tsmmission47" tags="tsm_origin,tsm_origin_2" type="Nest" spawntype="cave" reward="8000" itemspawnradius="800" approachitemsradius="800" monsterspawnradius="4000" nestobjectradius="1500" nestobjectamount="20" difficulty="3" commonness="100">
+    <Items>
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+      <Item identifier="tsm_cyj_egg" />
+    </Items>
+    <monster character="Skypiercingdolphin" min="3" max="4" />
+    <monster character="Skypiercingdolphin" min="5" max="6" multiplayeronly="true" />
+    <Reputation identifier="location" amount="2" />
+    <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="1598,906,363,344" color="255,255,255" />
+    <LocationType from="AnyOutpost" to="AnyOutpost" />
+  </NestMission>
 </Missions>

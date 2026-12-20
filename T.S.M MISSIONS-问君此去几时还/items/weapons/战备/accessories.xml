@@ -456,7 +456,6 @@
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <!--OKP-7 红点瞄具（反抗军侧装燕尾槽专用，参数跟随PSO，加成跟随红点）-->
   <Item name="OKP-7 红点瞄具" identifier="tsm_sight_okp7" subcategory="accessories" category="Equipment" Tags="smallitem,tsm_sight_ak" cargocontaineridentifier="tsm_metalcrate" Scale="0.15" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="2027,949,216,134" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="2282,950,161,147" depth="0.535" origin="0.5,0.5" />
@@ -493,7 +492,7 @@
     <Body width="109" height="47" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
       <TSMWeaponAttachment>
-        <Rule key="tsm_sight_c79" selectedempty="true" zoomfactor="0.65" zoomcap="400" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.15" crosshairpointerscale="0.281" crosshairpointer="373,3338,313,311" crosshairpointeranchor="155,156">
+        <Rule key="tsm_sight_c79" selectedempty="true" zoomfactor="0.65" zoomcap="420" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.15" crosshairpointerscale="0.281" crosshairpointer="373,3338,313,311" crosshairpointeranchor="155,156">
           <Stat type="RangedSpreadReduction" value="0.4" />
           <Stat type="rangedattackspeed" value="-0.1" />
           <Stat type="MovementSpeed" value="-0.12" />
@@ -552,13 +551,13 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
   <Item name="ACOG 4倍瞄具" identifier="tsm_sight_acog" subcategory="accessories" category="Equipment" Tags="smallitem,sighting,tsm_sight_high,qmk152" cargocontaineridentifier="tsm_metalcrate" Scale="0.24" impactsoundtag="impact_metal_light">
-    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="641,83,88,54" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="641,80,88,57" depth="0.535" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="639,88,93,50" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="639,88,93,50" depth="0.535" origin="0.5,0.5" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="88" height="57" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
       <TSMWeaponAttachment>
-        <Rule key="tsm_sight_acog" selectedempty="true" zoomfactor="0.6" zoomcap="390" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.15" crosshair="734,1839,205,110" crosshairanchor="103,6" crosshairpointer="366,1679,313,325" crosshairpointeranchor="168,188">
+        <Rule key="tsm_sight_acog" selectedempty="true" zoomfactor="0.6" zoomcap="395" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.375" crosshairpointerscale="0.15" crosshair="734,1839,205,110" crosshairanchor="103,6" crosshairpointer="366,1679,313,325" crosshairpointeranchor="168,188">
           <Stat type="RangedSpreadReduction" value="0.3" />
           <Stat type="rangedattackspeed" value="-0.05" />
           <Stat type="MovementSpeed" value="-0.06" />
@@ -717,6 +716,57 @@
     </Deconstruct>
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="Vudu“巫毒”LPVO速瞄" identifier="tsm_sight_vudu" subcategory="accessories" category="Equipment" Tags="smallitem,sighting" cargocontaineridentifier="tsm_metalcrate" Scale="0.12" impactsoundtag="impact_metal_light">
+    <PreferredContainer secondary="wrecksecarmcab" minamount="1" maxamount="1" spawnprobability="0.05" />
+    <PreferredContainer secondary="wreckarmcab" minamount="1" maxamount="1" spawnprobability="0.05" />
+    <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="314,2039,282,102" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="0,2039,270,76" depth="0.535" origin="0.5,0.5" />
+    <Body width="270" height="76" density="10" />
+    <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
+      <TSMWeaponAttachment>
+        <Rule key="tsm_sight_vudu_crosshair" selectedempty="true" zoomfactor="0.65" zoomcap="420" wheelzoommin="1" wheelzoommax="2" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.2" crosshairpointerscale="0.28" crosshairpointer="387,5847,267,268" crosshairpointeranchor="124,142">
+          <Stat type="RangedSpreadReduction" value="0.25" />
+          <Stat type="rangedattackspeed" value="0.05" />
+          <Stat type="MovementSpeed" value="-0.1" />
+        </Rule>
+      </TSMWeaponAttachment>
+    </Holdable>
+    <AiTarget sightrange="3000" />
+  </Item>
+  <Item name="Vortex沃泰克斯LPVO" identifier="tsm_sight_vortex" subcategory="accessories" category="Equipment" Tags="smallitem,sighting" cargocontaineridentifier="tsm_metalcrate" Scale="0.12" impactsoundtag="impact_metal_light">
+    <PreferredContainer secondary="wrecksecarmcab" minamount="1" maxamount="1" spawnprobability="0.05" />
+    <PreferredContainer secondary="wreckarmcab" minamount="1" maxamount="1" spawnprobability="0.05" />
+    <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="314,1944,255,95" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="1,1945,246,72" depth="0.535" origin="0.5,0.5" />
+    <Body width="246" height="72" density="10" />
+    <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
+      <TSMWeaponAttachment>
+        <Rule key="tsm_sight_vortex_crosshair" selectedempty="true" zoomfactor="0.65" zoomcap="420" wheelzoommin="1" wheelzoommax="2" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.2" crosshairpointerscale="0.28" crosshairpointer="384,5487,273,274" crosshairpointeranchor="128,145">
+          <Stat type="RangedSpreadReduction" value="0.25" />
+          <Stat type="rangedattackspeed" value="0.05" />
+          <Stat type="MovementSpeed" value="-0.1" />
+        </Rule>
+      </TSMWeaponAttachment>
+    </Holdable>
+    <AiTarget sightrange="3000" />
+  </Item>
+  <Item name="1—4倍棱镜瞄准镜" identifier="tsm_sight_elcan" subcategory="accessories" category="Equipment" Tags="smallitem,sighting" cargocontaineridentifier="tsm_metalcrate" Scale="0.072" impactsoundtag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="9,2151,291,145" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="9,2151,291,145" depth="0.535" origin="0.5,0.5" />
+    <Body width="291" height="145" density="10" />
+    <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
+      <TSMWeaponAttachment>
+        <Rule key="tsm_sight_elcan_crosshair" selectedempty="true" zoomfactor="0.6" zoomcap="395" wheelzoommin="1" wheelzoommax="2" crosshairtexture="%ModDir%/items/weapons/sight_crosshairs.png" crosshairscale="0.2" crosshairpointerscale="0.28" crosshairpointer="387,6205,267,268" crosshairpointeranchor="125,142">
+          <Stat type="RangedSpreadReduction" value="0.3" />
+          <Stat type="rangedattackspeed" value="-0.05" />
+          <Stat type="MovementSpeed" value="-0.1" />
+        </Rule>
+      </TSMWeaponAttachment>
+    </Holdable>
+    <AiTarget sightrange="3000" />
   </Item>
   <!--枪口配件-->
   <Item name="射手导气箍" identifier="tsm_advanced_barrel" subcategory="accessories" category="Equipment" Tags="smallitem" cargocontaineridentifier="tsm_metalcrate" Scale="0.05" impactsoundtag="impact_metal_light">
@@ -1152,13 +1202,19 @@
       <StatusEffect type="OnActive" targettype="Contained" Condition="-0.2">
         <RequiredItem items="mobilebattery" type="Contained" />
       </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2">
+        <Conditional TargetContainer="true" TargetGrandParent="true" IsAiming="true" />
+      </StatusEffect>
       <LightComponent LightColor="200,200,200,255" Flicker="0.02" range="1200" powerconsumption="10" IsOn="true">
         <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.5" size="4.0,3.0" />
         <IsActive targetcontaineditem="true" condition="gt 1.0" />
+        <IsActive HasStatusTag="tsm_flashlight_aim" />
       </LightComponent>
       <LightComponent LightColor="200,200,200,255" range="1200" powerconsumption="10" IsOn="true" flicker="0.8" flickerspeed="1.0" pulsefrequency="0.1" pulseamount="0.5">
         <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.5" size="4.0,3.0" />
         <IsActive targetcontaineditem="true" condition="lte 1.0" />
+        <IsActive HasStatusTag="tsm_flashlight_aim" />
       </LightComponent>
     </Holdable>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
@@ -1197,13 +1253,19 @@
       <StatusEffect type="OnActive" targettype="Contained" Condition="-0.1">
         <RequiredItem items="mobilebattery" type="Contained" />
       </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2">
+        <Conditional TargetContainer="true" TargetGrandParent="true" IsAiming="true" />
+      </StatusEffect>
       <LightComponent LightColor="150,150,150,255" Flicker="0.02" range="1200" powerconsumption="10" IsOn="true">
         <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.5" size="2.5,4.0" />
         <IsActive targetcontaineditem="true" condition="gt 1.0" />
+        <IsActive HasStatusTag="tsm_flashlight_aim" />
       </LightComponent>
       <LightComponent LightColor="150,150,150,255" range="1200" powerconsumption="10" IsOn="true" flicker="0.8" flickerspeed="1.0" pulsefrequency="0.1" pulseamount="0.5">
         <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.5" size="2.5,4.0" />
         <IsActive targetcontaineditem="true" condition="lte 1.0" />
+        <IsActive HasStatusTag="tsm_flashlight_aim" />
       </LightComponent>
     </Holdable>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">

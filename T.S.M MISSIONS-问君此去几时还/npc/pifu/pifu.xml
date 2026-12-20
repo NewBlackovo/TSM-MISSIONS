@@ -11,7 +11,7 @@
     </Fabricate>
     <Holdable slots="Any,LeftHand" controlpose="true" holdpos="20,-50" handle1="-800,200" holdangle="65" msg="ItemMsgPickUpSelect" />
     <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
-    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect">
+    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect" tsmcomponent="transmog">
       <sprite name="pifu Head" texture="%ModDir%/npc/pifu/head.png" limb="Head" hidelimb="true" depth="0.15" inheritdepth="false" inheritlimbdepth="true" inheritscale="true" canbehiddenbyotherwearables="true" ignorelimbscale="true" scale="0.5" inheritsourcerect="false" sourcerect="72,12,109,140" origin="0.55,0.45" />
       <sprite name="pifu Torso" texture="%ModDir%/npc/pifu/pifu.png" limb="Torso" depth="0.16" inheritdepth="false" inheritlimbdepth="true" inheritsourcerect="true" depthlimb="Jaw" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" />
       <sprite name="pifu Right Hand" texture="%ModDir%/npc/pifu/pifu.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />

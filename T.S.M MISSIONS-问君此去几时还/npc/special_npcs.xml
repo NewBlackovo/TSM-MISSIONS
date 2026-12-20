@@ -99,9 +99,9 @@
       </Character>
       <ItemSet commonness="1">
         <Item identifier="tsm_lerentine" equip="true" />
-        <Item identifier="tsm_pgc_uniform" equip="true" />
+        <Item identifier="tsm_common_uniform" equip="true" />
         <Item identifier="tsm_heavy_vest" equip="true" />
-        <Item identifier="tsm_lerentine_zhong" equip="true" />
+        <Item identifier="tsm_zhong" equip="true" />
         <Item identifier="tsm_handcannonround" amount="6">
           <Item identifier="tsm_handcannonround" />
         </Item>
@@ -537,13 +537,12 @@
         <Item identifier="tsm_nujiang_uniform" equip="true" />
         <Item identifier="tsm_heavy_vest" equip="true" />
         <Item identifier="tsm_helmet_outpost_combat" equip="true" />
-        <Item identifier="fkj_aa12_mag_sabot">
-          <Item identifier="tsm_fire_gun_nujiang" equip="true" />
-        </Item>
         <Item identifier="tsm_fkj_aa12" equip="true">
-          <Item identifier="fkj_aa12_mag_sabot" amount="2" />
-          <Item identifier="fkj_aa12_mag" amount="3" />
+          <Item identifier="tsm_shotgun_sabot_mag" />
         </Item>
+        <Item identifier="tsm_shotgun_sabot_mag" amount="2" />
+        <Item identifier="tsm_shotgun_mag" amount="3" />
+        <Item identifier="tsm_fire_gun_nujiang" equip="true" />
       </ItemSet>
     </npc>
     <npc identifier="tsm_gendarmerie" tags="securitynpc" job="tsm_outpostsecurityofficer" spawnpointtags="admin" behavior="Active" healthmultiplier="2" healthmultiplierinmultiplayer="2" aimspeed="30" aimaccuracy="1" reportrange="10000" skillmultiplier="5">

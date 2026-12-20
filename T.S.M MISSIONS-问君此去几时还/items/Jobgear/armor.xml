@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item name="63式携行具" identifier="tsm_63_gear" subcategory="tsm" category="Equipment" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
     <PreferredContainer primary="secarmcab" amount="1" notcampaign="true" />
@@ -442,6 +442,40 @@
       <sprite name="yehuo Left Thigh" texture="%ModDir%/items/Jobgear/fkj_yehuo_vest.png" limb="LeftThigh" hidelimb="false" inherittexturescale="false" inheritorigin="false" inheritsourcerect="false" sourcerect="13,229,77,120" origin="0.5,0.5" scale="0.4" />
       <sprite name="yehuo Right Leg" texture="%ModDir%/items/Jobgear/fkj_yehuo_vest.png" limb="RightLeg" hidelimb="false" inherittexturescale="false" inheritorigin="false" inheritsourcerect="false" sourcerect="434,230,50,109" origin="0.49,0.5" scale="0.4" />
       <sprite name="yehuo Left Leg" texture="%ModDir%/items/Jobgear/fkj_yehuo_vest.png" limb="LeftLeg" hidelimb="false" inherittexturescale="false" inheritorigin="false" inheritsourcerect="false" sourcerect="434,230,50,109" origin="0.49,0.5" scale="0.4" />
+      <sprite name="yehuo elite Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="false" />
+      <StatValue stattype="movementspeed" value="-0.1" />
+    </Wearable>
+    <ItemContainer capacity="4">
+      <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
+    </ItemContainer>
+  </Item>
+  <Item name="野火副官防弹衣" identifier="fkj_yehuo_fg_vest" subcategory="tsm_separatists" category="Equipment" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Deconstruct time="20">
+      <Item identifier="ballisticfiber" amount="2" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/items/Jobgear/yehuo_fg_vest_female.png" sourcerect="555,19,49,67" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/Jobgear/yehuo_fg_vest_female.png" sourcerect="542,211,74,45" depth="0.51" origin="0.5,0.5" />
+    <Body width="120" height="35" density="25" />
+    <Wearable slots="Any,OuterClothes" msg="ItemMsgPickUpSelect">
+      <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.2" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.1" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.5" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.4" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="tsm_bl" armorsector="0.0,360.0" damagemultiplier="0.4" damagesound="LimbArmor" deflectprojectiles="true" />
+      <SkillModifier skillidentifier="medical" skillvalue="-5" />
+      <SkillModifier skillidentifier="mechanical" skillvalue="-10" />
+      <SkillModifier skillidentifier="electrical" skillvalue="-10" />
+      <sprite name="yehuo Torso" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
+      <sprite name="yehuo Cape" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_male.png" limb="Torso" depthlimb="Jaw" inheritlimbdepth="false" depth="0.03" hidelimb="false" inherittexturescale="true" inheritorigin="false" origin="0.57,0.435" inheritsourcerect="false" sourcerect="397,69,115,186" scale="1.1" />
+      <sprite name="yehuo Right Lower Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
+      <sprite name="yehuo Left Lower Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
+      <sprite name="yehuo Right Upper Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
+      <sprite name="yehuo Left Upper Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
+      <sprite name="yehuo Right Thigh" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
+      <sprite name="yehuo Left Thigh" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftThigh"  hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="yehuo Right Leg" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightLeg" depthlimb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
+      <sprite name="yehuo Left Leg" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftLeg" depthlimb="LeftThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
       <sprite name="yehuo elite Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="false" />
       <StatValue stattype="movementspeed" value="-0.1" />
     </Wearable>

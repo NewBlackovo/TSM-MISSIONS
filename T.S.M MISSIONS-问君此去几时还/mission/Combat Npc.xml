@@ -1814,7 +1814,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
-        <Item identifier="fkj_yehuo_helmet_yuzhao" equip="true" />
+        <Item identifier="fkj_xz_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
@@ -1828,7 +1828,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
-        <Item identifier="fkj_yehuo_helmet_yuzhao" equip="true" />
+        <Item identifier="fkj_xz_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
@@ -1842,7 +1842,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
-        <Item identifier="fkj_yehuo_helmet_xianzhi" equip="true" />
+        <Item identifier="fkj_yehuo_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
@@ -1859,7 +1859,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
-        <Item identifier="fkj_yehuo_helmet_yuzhao" equip="true" />
+        <Item identifier="fkj_xz_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
@@ -1873,7 +1873,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
-        <Item identifier="fkj_yehuo_helmet_xianzhi" equip="true" />
+        <Item identifier="fkj_yehuo_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>
@@ -1887,7 +1887,7 @@
         <Item identifier="fkj_yehuo_uniform" equip="true" />
         <Item identifier="fkj_vest_yehuo" equip="true" />
         <Item identifier="tsm_kaishan_knife" equip="true" />
-        <Item identifier="fkj_yehuo_helmet_xianzhi" equip="true" />
+        <Item identifier="fkj_yehuo_helmet" equip="true" />
         <Item identifier="tsm_jinjie_box">
           <Item identifier="tsm_medicalkits_s" />
         </Item>

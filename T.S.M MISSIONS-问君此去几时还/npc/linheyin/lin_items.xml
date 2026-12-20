@@ -10,7 +10,7 @@
     </Fabricate>
     <Holdable slots="Any,LeftHand" controlpose="true" holdpos="20,-50" handle1="-800,200" holdangle="65" msg="ItemMsgPickUpSelect" />
     <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
-    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect">
+    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect" tsmcomponent="transmog">
       <sprite name="lin Head" texture="%ModDir%/npc/linheyin/lin_head.png" limb="Head" depth="0.15" inheritdepth="false" inheritlimbdepth="true" inheritsourcerect="false" sourcerect="833,165,234,281" canbehiddenbyotherwearables="true" hidelimb="true" origin="0.65,0.35" inheritorigin="false" inheritscale="false" Scale="0.14" hideotherwearables="false" />
       <sprite name="lin Torso" texture="%ModDir%/npc/linheyin/lin.png" limb="Torso" depth="0.16" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="false" Scale="0.45" inheritlimbdepth="true" inheritorigin="true" origin="0.11,0.37" sourcerect="0,0,679,457" />
       <sprite name="lin Right Hand" texture="%ModDir%/npc/linheyin/lin.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
@@ -190,7 +190,7 @@
       <Item identifier="organicfiber" />
     </Deconstruct>
     <InventoryIcon name="lin uniform Icon" texture="insulatedsuit.png" sourcerect="189,19,58,120" origin="0.5,0.5" />
-    <Sprite name="lin uniform" texture="%ModDir%/npc/lerentine/Lerentine_heads.png" sourcerect="468,183,89,38" depth="0.55" origin="0.5,0.5" />
+    <Sprite name="lin uniform" texture="%ModDir%/npc/linheyin/insulatedsuit.png" sourcerect="189,19,58,120" depth="0.55" origin="0.5,0.5" />
     <Body width="100" height="50" density="15" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="lin Torso" texture="insulatedsuit.png" limb="Torso" depthlimb="Jaw" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />

@@ -22,6 +22,20 @@ $files=@{
  'TSMQuartermaster/Terminal.xml'=@('tsmqm_terminal')
  'items/fogveil/FogVeil.xml'=@('tsm_radiation_zone')
 }
+$withCards=Test-Path -LiteralPath "$modRoot/CSharp/Shared/TsmTransmogWearable.cs"
+if ($withCards) {
+    $files += @{
+        'npc/chris/chris_items.xml'=@('tsm_chris')
+        'npc/hxl/hxl_items.xml'=@('tsm_hxl')
+        'npc/lerentine/lerentine_items.xml'=@('tsm_lerentine')
+        'npc/linheyin/lin_items.xml'=@('tsm_lin')
+        'npc/mark/mark_items.xml'=@('tsm_mark')
+        'npc/pifu/pifu.xml'=@('tsm_pifu')
+        'npc/suger/suger_items.xml'=@('tsm_suger')
+        'npc/yan/yan_items.xml'=@('tsm_yan')
+        'npc/youmu/youmu_items.xml'=@('tsm_youmu')
+    }
+}
 foreach($rel in $files.Keys){
     $native=(Get-NativeType ItemFile).GetConstructors($instance)[0].Invoke(@($package,$pathType::FromRaw($package,"$mod/$rel")))
     foreach($entry in ([Xml.Linq.XElement]::Load("$modRoot/$rel")).Elements()){
@@ -40,6 +54,8 @@ if (!$count -or $count -ne $source) {throw "Offers $count, expected $source"}
 Write-Output "Offers $count"
 $baseline=@{}
 $expected=@{tsm_rz_3a='TsmScalingWearable';tsm_rap_suit='TsmScalingWearable'; set_videoscreen='VideoScreenComponent';tsmqm_terminal='TSMTerminal';tsm_radiation_zone='FogZoneComponent'}
+$cards='tsm_chris','tsm_hxl','tsm_lerentine','tsm_lin','tsm_mark','tsm_pifu','tsm_suger','tsm_yan','tsm_youmu'
+if ($withCards) { foreach ($key in $cards) { $expected[$key]='TsmTransmogWearable' } }
 foreach ($enabled in $false,$true,$false,$true,$false) {
     if ($enabled) {
         $bridge=[Activator]::CreateInstance($patch.GetType('TSM.Runtime.TsmPlugin',$true))
@@ -95,6 +111,8 @@ foreach ($enabled in $false,$true,$false,$true,$false) {
             if ($enabled -and [math]::Abs($wear.ScaleMultiplier - $factor) -gt 0.0001) {throw "Scale $key"}
         }
     }
+    if ($enabled -and $withCards) { . "$PSScriptRoot/cards.ps1" }
     if($enabled){$bridge.Dispose(); $bridge.Dispose(); if ($hostState.Failures) {throw "Shutdown failed: $($hostState.Failures)"}}
 }
+if ($cardLayoutFixture) { $cardLayoutFixture.UnpatchSelf() }
 'PASS'

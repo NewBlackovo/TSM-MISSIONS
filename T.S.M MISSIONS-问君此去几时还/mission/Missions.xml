@@ -165,20 +165,6 @@
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="1598,1275,363,344" color="255,255,255" />
     <LocationType from="AnyOutpost" to="AnyOutpost" />
   </NestMission>
-  <NestMission name="穿云鲸" identifier="tsmmission47" tags="tsm_mission,tsm_mission_1" type="Nest" spawntype="cave" reward="13000" itemspawnradius="800" approachitemsradius="800" monsterspawnradius="4000" nestobjectradius="1500" nestobjectamount="20" difficulty="3" commonness="100">
-    <Items>
-      <Item identifier="tsm_cyj_egg" />
-      <Item identifier="tsm_cyj_egg" />
-      <Item identifier="tsm_cyj_egg" />
-      <Item identifier="tsm_cyj_egg" />
-      <Item identifier="tsm_cyj_egg" />
-    </Items>
-    <monster character="Skypiercingdolphin" min="3" max="4" />
-    <monster character="Skypiercingdolphin" min="5" max="6" multiplayeronly="true" />
-    <Reputation identifier="location" amount="2" />
-    <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="1598,906,363,344" color="255,255,255" />
-    <LocationType from="AnyOutpost" to="AnyOutpost" />
-  </NestMission>
   <!--移植-->
   <MonsterMission name="地震" identifier="tsmmission41" tags="tsm_mission,tsm_mission_1" type="Monster" commonness="100" reward="15000" sonarlabel="震源之中" maxsonarmarkerdistance="10000" successmessage="关于翻天覆地的变动已经临头了。" spawntype="Abyss" difficulty="6">
     <monster character="欧罗巴之心" min="1" max="1" />

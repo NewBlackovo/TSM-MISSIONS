@@ -100,10 +100,11 @@ function New-TestItem([string]$Key) {
     $makeItem.Invoke(@($prefabs[$Key],[Microsoft.Xna.Framework.Vector2]::Zero,$null,[uint16]0,$true))
 }
 # Headless character with native hand and storage slots. No world, network or save is opened.
-function New-TestActor {
+function New-TestActor([switch]$WithCard) {
     $ct=Get-NativeType Character
     $actor=[Runtime.CompilerServices.RuntimeHelpers]::GetUninitializedObject($ct)
     $x=[Xml.Linq.XElement]::Parse('<inventory slots="RightHand,LeftHand,Any,Any,Any,Any" accessiblewhenalive="true" accessiblebyowner="true"/>')
+    if ($WithCard) { $x.SetAttributeValue("slots","RightHand,LeftHand,Card,Any,Any,Any") }
     $xml=(Get-NativeType ContentXElement).GetConstructors($instance)[0].Invoke(@($package,$x))
     $ci=(Get-NativeType CharacterInventory).GetConstructors($instance)[0].Invoke(@($xml,$actor,$false))
     $ct.GetField('<Inventory>k__BackingField',$instance).SetValue($actor,$ci)

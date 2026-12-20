@@ -90,8 +90,7 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <Containable items="tsm_mag" itempos="-2,-8.5" setactive="true" excludeditems="tsm_weightless_traction_laser_beam">
-      </Containable>
+      <Containable items="tsm_mag" itempos="-2,-8.5" setactive="true" excludeditems="tsm_weightless_traction_laser_beam"></Containable>
       <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="flashlight" hide="false" itempos="25,7.5" setactive="true" />
@@ -552,6 +551,18 @@
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
           <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
         </Containable>
+        <Containable items="tsm_sight_vudu" hide="false" itempos="-13,13" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vortex" hide="false" itempos="-15,13" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_elcan" hide="false" itempos="-13.5,14" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="435" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
@@ -725,6 +736,18 @@
         </Containable>
         <Containable items="tsm_sight_c79" hide="false" itempos="-13,16" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="410" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vudu" hide="false" itempos="-12,15.5" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="410" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vortex" hide="false" itempos="-13,15.5" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="410" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_elcan" hide="false" itempos="-13,16" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="435" setvalue="true" interval="1" />
           <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
         </Containable>
       </SubContainer>
@@ -922,6 +945,18 @@
         </Containable>
         <Containable items="tsm_sight_c79" hide="false" itempos="-2,17" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vudu" hide="false" itempos="-1,16" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vortex" hide="false" itempos="-2.5,16" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_elcan" hide="false" itempos="-3,17" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="435" setvalue="true" interval="1" />
           <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
         </Containable>
       </SubContainer>
@@ -1463,6 +1498,18 @@
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="425" setvalue="true" interval="1" />
           <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
         </Containable>
+        <Containable items="tsm_sight_vudu" hide="false" itempos="-9,12" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vortex" hide="false" itempos="-9,12" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_elcan" hide="false" itempos="-8.5,13" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="435" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
@@ -1834,6 +1881,18 @@
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
           <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
         </Containable>
+        <Containable items="tsm_sight_vudu" hide="false" itempos="-30,14.5" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vortex" hide="false" itempos="-29,14" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_elcan" hide="false" itempos="-28,15" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="435" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="1191,967,100,106" origin="0.45,0.5" />
@@ -2006,6 +2065,18 @@
         </Containable>
         <Containable items="tsm_sight_c79" hide="false" itempos="-33,15" setactive="true">
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vudu" hide="false" itempos="-35,14.5" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vortex" hide="false" itempos="-33,14.5" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="460" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_elcan" hide="false" itempos="-32.5,15" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="435" setvalue="true" interval="1" />
           <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
         </Containable>
       </SubContainer>

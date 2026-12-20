@@ -12,7 +12,7 @@
     </Fabricate>
     <Holdable slots="Any,LeftHand" controlpose="true" holdpos="20,-50" handle1="-800,200" holdangle="65" msg="ItemMsgPickUpSelect" />
     <IdCard slots="Card,Any" msg="ItemMsgPickUpSelect" />
-    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect">
+    <Wearable slots="Any,Card" msg="ItemMsgPickUpSelect" tsmcomponent="transmog">
       <sprite name="chris Head" texture="%ModDir%/npc/chris/heads.png" limb="Head" depth="0.15" hidelimb="true" inheritdepth="false" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.4" inheritsourcerect="false" sourcerect="4,0,148,145" origin="0.5,0.5" />
       <sprite name="chris Torso" texture="%ModDir%/npc/chris/chris.png" limb="Torso" depth="0.16" depthlimb="Jaw" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="chris Right Hand" texture="%ModDir%/npc/chris/chris.png" limb="RightHand" depth="0.115" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />

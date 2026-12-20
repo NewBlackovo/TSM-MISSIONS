@@ -17,6 +17,7 @@
         <TSMTerminalOffer id="reputation_medical" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="medical" name="医疗补给" nameen="Medical" payment="reputation" rewards="tsm_wz_yl_flare" minreputation="25" reputationcost="5" campaignlimit="12" />
         <TSMTerminalOffer id="reputation_ammo" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="ammo" name="弹药补给" nameen="Ammunition" payment="reputation" rewards="tsm_ammunition_resupply" minreputation="25" reputationcost="5" campaignlimit="12" />
         <TSMTerminalOffer id="reputation_tritium" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="补给箱" subcategorynameen="Supply packs" product="tritium" name="氚核心包" nameen="Tritium" payment="reputation" rewards="tsm_triton_bag" minreputation="50" reputationcost="4" campaignlimit="0" />
+        <TSMTerminalOffer id="reputation_fsmy" catalog="tsm" category="supplies" subcategory="packs" subcategoryname="制作材料" subcategorynameen="Supply packs" product="key" name="发射密钥" nameen="launch key" payment="reputation" rewards="tsm_fsmy" minreputation="50" reputationcost="5" campaignlimit="0" />
         <TSMTerminalOffer id="tsmqm_vip_grant" category="services" subcategory="personnel" subcategoryname="人员招募" subcategorynameen="Recruitment" name="蚍蜉护卫" nameen="Pifu bodyguard" payment="vip" minreputation="59" campaignlimit="1" />
       </TSMOffers>
     </ItemComponent>

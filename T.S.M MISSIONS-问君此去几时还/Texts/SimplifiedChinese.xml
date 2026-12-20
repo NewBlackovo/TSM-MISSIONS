@@ -173,7 +173,7 @@
   <tsm.d1>现在本部发放的许可证是以往的几倍。但是也没办法，现在战争开始了，各处情况都很危急，希望能够早日结束战争。</tsm.d1>
   <tsm.d2>抱歉，你并没有官方配发的许可证，下次再开这种玩笑，你将会被逮捕。</tsm.d2>
   <tsm.bg1>请您出示本部发放的许可证</tsm.bg1>
-  <tsm.bg>奇迹之海变革弹许可证兑换氚核心包</tsm.bg>
+  <tsm.bg>奇迹之海变革弹许可证兑换氚核心罐</tsm.bg>
   <tsm.ammo_resupply>5000马克兑换弹药补给</tsm.ammo_resupply>
   <tsm.ammo_resupply_next>记得在安全的地方使用，我们看到信号后给你投放补给，目前是两个联盟弹药箱+两个反抗军弹药+两个奇迹之海弹药箱</tsm.ammo_resupply_next>
   <tsm.bg2>先生，经过验证，许可证是真的，这里是你需要的核心包，请您妥善保管。</tsm.bg2>
@@ -436,6 +436,8 @@
   <!--杂物-->
   <entityname.tsm_pq>喷漆</entityname.tsm_pq>
   <entitydescription.tsm_pq>站点的大型工业设备才能制造，用于制作枪械涂装</entitydescription.tsm_pq>
+  <entityname.tsm_item_cnc>CNC铝合金</entityname.tsm_item_cnc>
+  <entitydescription.tsm_item_cnc>7075高强铝，强度接近软钢，也就是常说的航铝，常用于枪械机匣加工和主要部件改装</entitydescription.tsm_item_cnc>
   <entityname.tsm_lm_weaponbox>联盟武器零件箱</entityname.tsm_lm_weaponbox>
   <entitydescription.tsm_lm_weaponbox>里面是一些通用零件与一次性工具，可以用来制造与改装联盟制式武器</entitydescription.tsm_lm_weaponbox>
   <entityname.tsm_yh_weaponbox>反抗军武器零件箱</entityname.tsm_yh_weaponbox>
@@ -474,6 +476,8 @@
   <entitydescription.tsm_zc_4></entitydescription.tsm_zc_4>
   <entityname.tsm_triton_bag>奇迹之海氚核心密封器</entityname.tsm_triton_bag>
   <entitydescription.tsm_triton_bag>封存氚核心，用以在加工台制作与变革弹相关的物品。这种包装并不能完全避免内部氚核心的泄露，还需要装进奇迹之海异常事物收容箱内，才能避免被灼烧。</entitydescription.tsm_triton_bag>
+  <entityname.tsm_fsmy>发射许可密钥</entityname.tsm_fsmy>
+  <entitydescription.tsm_fsmy>军用密钥读取器，用于将加密密钥录入军用系统，实现发射授权与安全协议。在军需终端获得</entitydescription.tsm_fsmy>
   <entityname.tsm_jdfxq>近地飞行器</entityname.tsm_jdfxq>
   <entitydescription.tsm_jdfxq>众所周知，木卫二的重力比地球低得多，那为什么不尝试着飞起来呢？林荷音在修理高大的潜艇外壳时候就这么想着，于是就有了这款简易手持飞行器，找个能悬空的地方向下喷射低温气流就能让你起飞，打开尾盖可以填装焊接油箱，燃素焊接油箱，火焰喷射器油箱，就能重新装填燃料。但即使是这玩意申请了专利版权也没有卖出去一份，没人想飞起来撞在钢筋铁壁上让自己瘫痪</entitydescription.tsm_jdfxq>
   <!--耳机-->
@@ -505,12 +509,14 @@
   <entitydescription.tsm_medicalkits>奇迹之海生产的标准医疗包，其内部装有的医疗器械足矣让你在战场上应对大多数常见情况，用于治疗物理伤害、烧伤、流血。这种医疗包造价并不高昂，一旦售出不退不换。\n\n【负面效果】使用后短时间：-50%维修速度、-35武器操作、-30%移动速度、-15医疗等级（约20秒）；使用失败时副作用加重并持续约35秒。</entitydescription.tsm_medicalkits>
   <entityname.tsm_medicalkits_s>增强型医疗包</entityname.tsm_medicalkits_s>
   <entitydescription.tsm_medicalkits_s>奇迹之海生产的增强医疗包，其内部装有的医疗物资足矣让你进行一场战地手术，用于治疗物理伤害、烧伤、流血。这种医疗包造价高昂，但物有所值。\n\n【负面效果】使用后短时间：-30%维修速度、-25武器操作、-15%移动速度（约25秒）；使用失败时副作用加重并持续约35秒。</entitydescription.tsm_medicalkits_s>
-  <entityname.tsm_anger>增强针剂</entityname.tsm_anger>
-  <entitydescription.tsm_anger>搭配操作者辅助系统使用，可以增强人的作战能力。</entitydescription.tsm_anger>
   <entityname.tsm_ynby>云南白药</entityname.tsm_ynby>
   <entitydescription.tsm_ynby>保密配方，活血散瘀，消肿止痛，跌打损伤。喷涂至磕碰部位，可有效缓解钝器伤，不可用于开放性出血软组织！</entitydescription.tsm_ynby>
   <entityname.tsm_analgesic>止痛药</entityname.tsm_analgesic>
   <entitydescription.tsm_analgesic>一瓶强效快释止痛药，用于防范因肢体受伤而造成的负面影响，不应用于急救。一瓶，五个疗程，有成瘾性</entitydescription.tsm_analgesic>
+  <entityname.tsm_leg>赛博腿</entityname.tsm_leg>
+  <entitydescription.tsm_leg>无任何属性增益，但是不会遮挡衣服装备</entitydescription.tsm_leg>
+  <entityname.tsm_Forearm>赛博臂</entityname.tsm_Forearm>
+  <entitydescription.tsm_Forearm>无任何属性增益，但是不会遮挡衣服装备</entitydescription.tsm_Forearm>
   <!--补给-->
   <entityname.tsm_pgcflare>护卫登陆舱指示器</entityname.tsm_pgcflare>
   <entitydescription.tsm_pgcflare>'记住求助的感觉，呼叫奇迹之海'\n\n使用方式：扔出去，耐心等待即可。(只存在一巡回)</entitydescription.tsm_pgcflare>
@@ -585,7 +591,7 @@
   <entitydescription.tsm_nujiang_vest></entitydescription.tsm_nujiang_vest>
   <entityname.tsm_nujiang_uniform>奇迹之海'怒江'作战服</entityname.tsm_nujiang_uniform>
   <entitydescription.tsm_nujiang_uniform>该作战服的防护效能处于优异水准，可其外观设计长期受到使用者诟病：版型风格虽可解读为 “实用导向”，实际呈现效果与民用水电作业工装高度趋同。因此，站点突袭中队执行任务时，常能听到队员间的调侃：“这趟出门，怕不是又要去给哪个站点通下水道？”</entitydescription.tsm_nujiang_uniform>
-  <entityname.tsm_fast_helmet>奇迹之海突击头盔</entityname.tsm_fast_helmet>
+  <entityname.tsm_fast_helmet>奇迹之海高切模块化防弹头盔</entityname.tsm_fast_helmet>
   <entitydescription.tsm_fast_helmet>模块化设计，放入各种头盔配件来获得更多的战术选择\n第一格可放入物品：头盔用防弹面罩、头盔用热成像/夜视仪/显示屏/头盔用防弹面罩（阿尔金）\n第二格可放入物品:头盔用护颚/头盔用潜水面罩/奇迹之海头盔用潜水面罩\n第三格可放入物品：头盔用识别仪\n按alt+g可快捷启用头盔功能 </entitydescription.tsm_fast_helmet>
   <entityname.tsm_niaochao_uniform>鸟巢中队作战服</entityname.tsm_niaochao_uniform>
   <entitydescription.tsm_niaochao_uniform>先进作战部下属精锐中队“鸟巢”的专属作战服，独特的蓝白条纹迷彩是它的辨识点，该作战服为适应大规模，高烈度战斗，将部分携行具的特点和作战服结合，增设作战服的携行口袋，方便队员放置弹匣或应急药物</entitydescription.tsm_niaochao_uniform>
@@ -648,7 +654,7 @@
   <entitydescription.lm_fast_helmet>制式头盔，被大量分发给基层士兵，大量的挂点使其拥有丰富的改造选项</entitydescription.lm_fast_helmet>
   <entityname.lm_heavy_helmet>联盟重型战斗头盔</entityname.lm_heavy_helmet>
   <entitydescription.lm_heavy_helmet>加装防弹面罩和护颚，获得更好的防护</entitydescription.lm_heavy_helmet>
-  <entityname.lm_fast_helmet_headset>联盟突击头盔</entityname.lm_fast_helmet_headset>
+  <entityname.lm_fast_helmet_headset>联盟高切模块化防弹头盔</entityname.lm_fast_helmet_headset>
   <entitydescription.lm_fast_helmet_headset>安装有一副无线电耳机，让军官与同僚的声音可以更快地传递到士兵耳中，搭配模块化设计，放入各种头盔配件来获得更多的战术选择\n第一格可放入物品：头盔用防弹面罩、头盔用热成像/夜视仪/显示屏/头盔用防弹面罩（阿尔金）\n第二格可放入物品:头盔用护颚/头盔用潜水面罩\n第三格可放入物品：头盔用识别仪\n按alt+g可快捷启用头盔功能</entitydescription.lm_fast_helmet_headset>
   <entityname.lm_fast_helmet_faceshield>联盟突击头盔（防弹面罩）</entityname.lm_fast_helmet_faceshield>
   <entitydescription.lm_fast_helmet_faceshield>一大块透明的防弹面罩被安装在上面，使原本最为危险的面部也有了一定的防护</entitydescription.lm_fast_helmet_faceshield>
@@ -705,8 +711,16 @@
   <entitydescription.fkj_heavy_vest>厚重的防弹衣，给穿戴者满满的安全感，穿上它，你就是潜艇巷战里最厚的肉盾！(反抗军建议您不要真的去当肉盾，记得带个盾牌)</entitydescription.fkj_heavy_vest>
   <entityname.fkj_vest_yehuo>野火反抗军防弹衣</entityname.fkj_vest_yehuo>
   <entitydescription.fkj_vest_yehuo>反抗军精英中的精英才能拥有的防弹衣，新型材料的大量使用与优秀的束带结构让这件防弹衣拥有相当高的防弹性能与出血抗性，就连联盟的新型子弹都能抵挡一二</entitydescription.fkj_vest_yehuo>
-  <entityname.fkj_fast_helmet_headset>反抗军突击头盔</entityname.fkj_fast_helmet_headset>
-  <entitydescription.fkj_fast_helmet_headset>安装有一副无线电耳机，让军官与同僚的声音可以更快地传递到士兵耳中，搭配模块化设计，放入各种头盔配件来获得更多的战术选择\n第一格可放入物品：头盔用防弹面罩、头盔用热成像/夜视仪/显示屏/头盔用防弹面罩（阿尔金）\n第二格可放入物品:头盔用护颚/头盔用潜水面罩\n第三格可放入物品：头盔用识别仪\n按alt+g可快捷启用头盔功能 </entitydescription.fkj_fast_helmet_headset>
+  <entityname.fkj_fast_helmet_headset>反抗军高切模块化防弹头盔</entityname.fkj_fast_helmet_headset>
+  <entitydescription.fkj_fast_helmet_headset>模块化设计，放入各种头盔配件来获得更多的战术选择\n第一格可放入物品：头盔用防弹面罩、头盔用热成像/夜视仪/显示屏/头盔用防弹面罩（阿尔金）\n第二格可放入物品:头盔用护颚/头盔用潜水面罩\n第三格可放入物品：头盔用识别仪\n按alt+g可快捷启用头盔功能 </entitydescription.fkj_fast_helmet_headset>
+  <entityname.fkj_yehuo_fg_uniform>野火-先知亲卫队作战服</entityname.fkj_yehuo_fg_uniform>
+  <entitydescription.fkj_yehuo_fg_uniform>野火盘踞于最寒冷的黑暗角落，随时渗透进敌人的尚未愈合的伤口。你可能在兜里摸到一枚联盟的身份牌，它或许属于过谁，或者是曾经的自己</entitydescription.fkj_yehuo_fg_uniform>
+  <entityname.fkj_xz_helmet>野火-先知亲卫队副官面具</entityname.fkj_xz_helmet>
+  <entitydescription.fkj_xz_helmet>已经被恶疫污染的面具，佩戴者将看到同伴在可能发生的未来中展现最恶毒一面，并陷入无尽的焦虑与对杀戮的渴求，不知副官是如何压制住这样的精神折磨。他是先知的左膀右臂之一，也是温迪戈的老师，面具让他忘记自己的名字，只有“预兆”作为代号，面颊的豁口清晰可见，那是他曾经与贝奥武夫交手时留下的记号。搭载的“奇美拉”四目夜视仪是联盟失落的先进技术，是怎么落到野火手上的？
+    “我看到未来，先知死的那天，温迪戈留了一滴泪”</entitydescription.fkj_xz_helmet>
+  <entityname.fkj_yehuo_fg_vest>野火-先知亲卫队副官防弹衣</entityname.fkj_yehuo_fg_vest>
+  <entitydescription.fkj_yehuo_fg_vest>厚重的军官全防防弹胸挂，含有肩甲，配套的腿部外骨骼能大幅减少佩戴者的装备重量压力，宽大的围巾曾披上过幼年达西娅无助的肩膀，现在却成了自己的裹尸布</entitydescription.fkj_yehuo_fg_vest>
+
   <!--装备：降临派-->
   <entityname.adventists_uniform>降临派教袍</entityname.adventists_uniform>
   <entitydescription.adventists_uniform>降临派头目、重装经常穿的教袍、他们身份的象征、在寒冷的冰面下，穿着还挺暖和</entitydescription.adventists_uniform>
@@ -1401,28 +1415,16 @@
   <entityname.tsm_channel_filter>频道过滤器</entityname.tsm_channel_filter>
   <entitydescription.tsm_channel_filter>插入耳机以启用多频道监听，输入多个频道号并用逗号隔开（默认聊天频道为0）</entitydescription.tsm_channel_filter>
   <tsm_channel_filter.channels>频道</tsm_channel_filter.channels>
-  <!-- 2026-11-17 localization fill-in -->
-  <afflictionname.tsm_anger>愤怒</afflictionname.tsm_anger>
-  <afflictiondescription.tsm_anger>实验性注射\n\n研发单位：九州研究所\n\n强化类型：\n陆地/水中移动速度 +20%\n最大生命值 +20%\n近战攻击速度 +20%\n近战攻击伤害 +15%\n\n权限等级：Ⅱ</afflictiondescription.tsm_anger>
   <charactername.TSMnpc_8>黑市商人</charactername.TSMnpc_8>
   <charactername.tsmnpc_lin>林荷音</charactername.tsmnpc_lin>
-  <entityname.rz_prototype>戎装原型机</entityname.rz_prototype>
-  <entitydescription.rz_prototype>由于种种原因与日益严峻的局势，奇迹之海总部急需一款能够进入潜艇内部的火力支援平台。于是，代号“戎装”的重型火力支援平台原型机应运而生。</entitydescription.rz_prototype>
   <entityname.tsm_lerentine_zhong>‖color:221,106,29,255‖冢‖color:end‖</entityname.tsm_lerentine_zhong>
   <entitydescription.tsm_lerentine_zhong>‖color:221,106,29,255‖生时影不随形，死时魂不入梦‖color:end‖</entitydescription.tsm_lerentine_zhong>
   <entityname.tsm_blastshield_big>大型方盾</entityname.tsm_blastshield_big>
   <entityname.tsm_blastshield_small>小型圆盾</entityname.tsm_blastshield_small>
   <kg>切换</kg>
+  <ED>紧急销毁</ED>
   <npctitle.doctors>？？？</npctitle.doctors>
-  <talentname.tsm_operator_revolt>暴乱挺进</talentname.tsm_operator_revolt>
-  <talentdescription.tsm_operator_revolt>穿戴“暴乱挺进”防护服并同时持有电棍与圆形防暴盾时，‖color:0,150,0,255‖眩晕与物理伤害抗性提升40%、移动速度提升20%、攻击速度提升200%‖color:end‖，但‖color:0,200,0,255‖伤害降低30%‖color:end‖</talentdescription.tsm_operator_revolt>
   <talentdescription.tsm_combat_sunset>不屈</talentdescription.tsm_combat_sunset>
-  <tsm.outpost_invasions.1>你看到一个男人鬼鬼祟祟，于是上前想看看他到底在干什么。</tsm.outpost_invasions.1>
-  <tsm.outpost_invasions.1.1>“你在干什么？”你一边说，一边把手搭上了他的肩膀。</tsm.outpost_invasions.1.1>
-  <tsm.outpost_invasions.1.2>“别跑！”你追出去没两步，站点突然响起了警报。</tsm.outpost_invasions.1.2>
-  <tsm.outpost_invasions.1.3>奇迹之海：\n检测到未知势力入侵，现已启动 T-71 防御协议，全站进入封锁状态。请全体市民保持冷静，立即前往最近的安全屋避难。落日战斗部将对入侵者展开全面清剿，请勿擅自行动，耐心等待局势恢复。</tsm.outpost_invasions.1.3>
-  <tsm.outpost_invasions.cancel>无视他，转身离开。</tsm.outpost_invasions.cancel>
-  <!-- 2026-11-20 tsm_rap_overlay -->
   <afflictionname.tsm_rap_overlay>暴乱挺进者战术投影</afflictionname.tsm_rap_overlay>
   <afflictiondescription.tsm_rap_overlay>暴乱挺进者装甲内置的战术投影，穿上后视野中会显示作战投影界面。</afflictiondescription.tsm_rap_overlay>
 </infotexts>

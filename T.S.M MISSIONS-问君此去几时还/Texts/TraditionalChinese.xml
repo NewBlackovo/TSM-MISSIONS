@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <infotexts language="Traditional Chinese" nowhitespace="true" translatedname="中文(繁體)">
   <faction.tsm>奇蹟之海</faction.tsm>
   <faction.tsm.description>奇蹟之海公司逐漸演變為一個重要的陣營勢力。憑藉其廣泛的影響力和資源，公司的角色不僅限於商業運營，還擴展到深海世界中的政治和軍事領域，形成了一個強大的陣營，對深海探險和區域安全產生了深遠的影響。</faction.tsm.description>
@@ -403,6 +403,8 @@
   <!--雜物-->
   <entityname.tsm_pq>噴漆</entityname.tsm_pq>
   <entitydescription.tsm_pq>站點的大型工業設備才能製造，用於製作槍械塗裝</entitydescription.tsm_pq>
+  <entityname.tsm_item_cnc>CNC鋁合金</entityname.tsm_item_cnc>
+  <entitydescription.tsm_item_cnc>7075高強鋁，強度接近軟鋼，也就是常說的航鋁，常用於槍械機匣加工和主要部件改裝。</entitydescription.tsm_item_cnc>
   <entityname.tsm_lm_weaponbox>聯盟武器零件箱</entityname.tsm_lm_weaponbox>
   <entitydescription.tsm_lm_weaponbox>裡面是一些通用零件與一次性工具，可以用來製造與改裝聯盟制式武器</entitydescription.tsm_lm_weaponbox>
   <entityname.tsm_yh_weaponbox>反抗軍武器零件箱</entityname.tsm_yh_weaponbox>
@@ -442,6 +444,8 @@
   <entitydescription.tsm_triton_bag>封存氚核心，用以在加工台製作與變革彈相關的物品。這種包裝並不能完全避免內部氚核心的洩露，還需要裝進奇蹟之海異常事物收容箱內，才能避免被灼燒。</entitydescription.tsm_triton_bag>
   <entityname.tsm_jdfxq>近地飛行器</entityname.tsm_jdfxq>
   <entitydescription.tsm_jdfxq>眾所周知，木衛二的重力比地球低得多，那為什麼不嘗試著飛起來呢？林荷音在修理高大的潛艇外殼時候就這麼想著，於是就有了這款簡易手持飛行器，找個能懸空的地方向下噴射低溫氣流就能讓你起飛，打開尾蓋可以填裝焊接油箱、燃素焊接油箱、火焰噴射器油箱，就能重新裝填燃料。但即使是這玩意申請了專利版權也沒有賣出去一份，沒人想飛起來撞在鋼筋鐵壁上讓自己癱瘓。</entitydescription.tsm_jdfxq>
+  <entityname.tsm_fsmy>發射許可金鑰</entityname.tsm_fsmy>
+  <entitydescription.tsm_fsmy>軍用金鑰讀取器，用於將加密金鑰輸入軍用系統，實現發射授權與安全協議。在軍需終端獲得。</entitydescription.tsm_fsmy>
   <!--耳机-->
   <entityname.tsm_fkj_headset>反抗軍有源耳機</entityname.tsm_fkj_headset>
   <entitydescription.tsm_fkj_headset>反抗軍特種部隊常見的通訊系統，提升通訊距離同時減輕整體重量\n可插入頻道過濾器以同時監聽多個頻道，輸入頻道號並用逗號隔開。</entitydescription.tsm_fkj_headset>
@@ -471,12 +475,14 @@
   <entitydescription.tsm_medicalkits>奇蹟之海生產的標準醫療包，其內部裝有的醫療器械足矣讓你在戰場上應對大多數常見情況，用於治療物理傷害、燒傷、流血。這種醫療包造價並不高昂，一旦售出不退不換。\n\n【負面效果】使用後短時間：-50%維修速度、-35武器操作、-30%移動速度、-15醫療等級（約20秒）；使用失敗時副作用加重並持續約35秒。</entitydescription.tsm_medicalkits>
   <entityname.tsm_medicalkits_s>增強型醫療包</entityname.tsm_medicalkits_s>
   <entitydescription.tsm_medicalkits_s>奇蹟之海生產的增強醫療包，其內部裝有的醫療物資足矣讓你進行一場戰地手術，用於治療物理傷害、燒傷、流血。這種醫療包造價高昂，但物有所值。\n\n【負面效果】使用後短時間：-30%維修速度、-25武器操作、-15%移動速度（約25秒）；使用失敗時副作用加重並持續約35秒。</entitydescription.tsm_medicalkits_s>
-  <entityname.tsm_anger>增強針劑</entityname.tsm_anger>
-  <entitydescription.tsm_anger>搭配操作者輔助系統使用，可以增強人的作戰能力。</entitydescription.tsm_anger>
   <entityname.tsm_ynby>雲南白藥</entityname.tsm_ynby>
   <entitydescription.tsm_ynby>保密配方，活血散瘀，消腫止痛，跌打損傷。噴塗至磕碰部位，可有效緩解鈍器傷，不可用於開放性出血軟組織！</entitydescription.tsm_ynby>
   <entityname.tsm_analgesic>止痛藥</entityname.tsm_analgesic>
   <entitydescription.tsm_analgesic>一瓶強效快釋止痛藥，用於防範因肢體受傷而造成的負面影響，不應用於急救。一瓶，五個療程，有成癮性。</entitydescription.tsm_analgesic>
+  <entityname.tsm_leg>賽博腿</entityname.tsm_leg>
+  <entitydescription.tsm_leg>無任何屬性增益，但不會遮擋衣服裝備</entitydescription.tsm_leg>
+  <entityname.tsm_Forearm>賽博臂</entityname.tsm_Forearm>
+  <entitydescription.tsm_Forearm>無任何屬性增益，但不會遮擋衣服裝備</entitydescription.tsm_Forearm>。
   <!--補給-->
   <!--裝備：其他-->
   <entityname.tsm_suecide_vest>自殺式背心</entityname.tsm_suecide_vest>
@@ -671,6 +677,13 @@
   <entitydescription.fkj_vest_yehuo>反抗軍精銳中的精銳才能擁有的防彈衣，新型材料的大量使用與優秀的束帶結構讓這件防彈衣擁有相當高的防彈性能與出血抗性，就連聯盟的新型子彈都能抵擋一二</entitydescription.fkj_vest_yehuo>
   <entityname.fkj_fast_helmet_headset>反抗軍突擊通訊頭盔</entityname.fkj_fast_helmet_headset>
   <entitydescription.fkj_fast_helmet_headset>安裝有一副無線電耳機，讓軍官與同僚的聲音可以更快地傳遞到士兵耳中，搭配模組化設計，放入各種頭盔配件來獲得更多的戰術選擇\n第一格可放入物品：頭盔用防彈面罩、頭盔用熱成像/夜視儀/顯示屏/頭盔用防彈面罩（阿爾金）\n第二格可放入物品:頭盔用護顎/頭盔用潛水面罩\n第三格可放入物品：頭盔用識別儀\n按alt+g可快捷啟用頭盔功能 </entitydescription.fkj_fast_helmet_headset>
+  <entityname.fkj_yehuo_fg_uniform>野火－先知親衛隊作戰服</entityname.fkj_yehuo_fg_uniform>
+  <entitydescription.fkj_yehuo_fg_uniform>野火盤踞於最寒冷的黑暗角落，隨時滲透進敵人尚未癒合的傷口。你可能在口袋裡摸到一枚聯盟的身分牌，它或許曾屬於某個人，又或者是曾經的自己。</entitydescription.fkj_yehuo_fg_uniform>
+  <entityname.fkj_xz_helmet>野火－先知親衛隊副官面具</entityname.fkj_xz_helmet>
+  <entitydescription.fkj_xz_helmet>已被惡疫污染的面具。佩戴者將看到同伴在可能發生的未來中展現最惡毒的一面，並陷入無盡的焦慮與對殺戮的渴求，不知副官是如何壓制住這樣的精神折磨。他是先知的左膀右臂之一，也是溫迪戈的老師。面具讓他忘記自己的名字，只有「預兆」作為代號。面頰上的豁口清晰可見，那是他曾與貝奧武夫交手時留下的記號。搭載的「奇美拉」四目夜視儀是聯盟失落的先進技術，是怎麼落到野火手上的？
+    「我看到未來，先知死的那天，溫迪戈留了一滴淚。」</entitydescription.fkj_xz_helmet>
+  <entityname.fkj_yehuo_fg_vest>野火－先知親衛隊副官防彈衣</entityname.fkj_yehuo_fg_vest>
+  <entitydescription.fkj_yehuo_fg_vest>厚重的軍官全防防彈胸掛，含有肩甲，配套的腿部外骨骼能大幅減少佩戴者的裝備重量壓力。寬大的圍巾曾披上過幼年達西婭無助的肩膀，現在卻成了自己的裹屍布。</entitydescription.fkj_yehuo_fg_vest>
   <!--裝備：降臨派-->
   <entityname.adventists_uniform>降臨派教袍</entityname.adventists_uniform>
   <entitydescription.adventists_uniform>降臨派頭目、重裝經常穿的教袍、他們身份的象徵、在寒冷的冰面下，穿著還挺暖和</entitydescription.adventists_uniform>
@@ -1149,8 +1162,6 @@
   <talentname.tsm_lightningwizard>反刺護甲</talentname.tsm_lightningwizard>
   <talentdescription.tsm_lightningwizard>受到遠程傷害時，暈眩攻擊者。</talentdescription.tsm_lightningwizard>
   <talentname.tsm_ai_stun>強力反應</talentname.tsm_ai_stun>
-  <talentname.tsm_operator_revolt>暴動挺進</talentname.tsm_operator_revolt>
-  <talentdescription.tsm_operator_revolt>裝備暴動挺進防護服、手持電棍與圓形防爆盾時，獲得‖color:0,150,0,255‖40%眩暈與物理抗性、20%移速、200%近戰攻速‖color:end‖並減少‖color:0,200,0,255‖30%承受傷害‖color:end‖</talentdescription.tsm_operator_revolt>
   <talentname.tsm_gunskill_mastery>槍械專精</talentname.tsm_gunskill_mastery>
   <talentdescription.tsm_gunskill_mastery>持有此天賦時，使用不同陣營武器擊殺生物可累計加成。衝鋒槍歸屬奇蹟之海、手槍歸屬聯盟、手砲歸屬反抗軍，‖color:245,215,15,255‖死亡不累計重置‖color:end‖
 
@@ -1410,13 +1421,14 @@
   <subcategory.the_adventists>降臨派</subcategory.the_adventists>
   <subcategory.tsm_separatists>反抗軍</subcategory.tsm_separatists>
   <subcategory.tsm_coalition>聯盟</subcategory.tsm_coalition>
-    <tos>關閉感測器</tos>
+  <tos>關閉感測器</tos>
   <dm>拆除地雷</dm>
   <tsm_on>啟用功能</tsm_on>
   <tsm_gun_up>撩槍射擊</tsm_gun_up>
   <renou>測試人偶</renou>
   <takeit>取出彈藥</takeit>
   <kgsn>開關聲納</kgsn>
+  <ED>Emergency Destruction</ED>
   <kg>開關</kg>
   <!--訊息-->
   <itemmsgreactorfuelrequired>缺少燃料棒</itemmsgreactorfuelrequired>
@@ -1941,27 +1953,27 @@
   <entitydescription.tsm_jgzsq>可以放入槍械內，可以減少一定程度對隊友的傷害,手持時可切換顏色
     在陸地上-70%對隊友傷害
     在水裡-30%對隊友傷害</entitydescription.tsm_jgzsq>
-  <entityname.tsm_grip_reload>裝填握把</entityname.tsm_grip_reload>
+  <entityname.tsm_grip_reload>SI理線阻手握把</entityname.tsm_grip_reload>
   <entitydescription.tsm_grip_reload>讓人手保持一個半握半托的手勢，換彈時可以讓人更方便按下釋放鍵
     加快換彈速度
     -10%散布
     -10%移動速度</entitydescription.tsm_grip_reload>
-  <entityname.tsm_grip_straight_light>直握把戰術燈</entityname.tsm_grip_straight_light>
+  <entityname.tsm_grip_straight_light>M900L戰術燈直握把</entityname.tsm_grip_straight_light>
   <entitydescription.tsm_grip_straight_light>減少手臂受擊晃動並提供照明
     -15% 移動速度</entitydescription.tsm_grip_straight_light>
-  <entityname.tsm_grip_straight>直握把</entityname.tsm_grip_straight>
+  <entityname.tsm_grip_straight>TD長垂直握把</entityname.tsm_grip_straight>
   <entitydescription.tsm_grip_straight>減少手臂受擊晃動
     -15% 移動速度</entitydescription.tsm_grip_straight>
-  <entityname.tsm_grip_cqr>CQR阻手握把</entityname.tsm_grip_cqr>
+  <entityname.tsm_grip_cqr>CQR一代框架式握把</entityname.tsm_grip_cqr>
   <entitydescription.tsm_grip_cqr>提升穩定性
     -40% 散佈
     -20% 移動速度</entitydescription.tsm_grip_cqr>
-  <entityname.tsm_grip_triangle>三角握把</entityname.tsm_grip_triangle>
+  <entityname.tsm_grip_triangle>PTK斜三角握把</entityname.tsm_grip_triangle>
   <entitydescription.tsm_grip_triangle>提供一定穩定性
     -25% 散佈
     -10% 移動速度
     +100% 水流抗性</entitydescription.tsm_grip_triangle>
-  <entityname.tsm_grip_thumb>拇指握把</entityname.tsm_grip_thumb>
+  <entityname.tsm_grip_thumb>BCM截短戰鬥握把</entityname.tsm_grip_thumb>
   <entitydescription.tsm_grip_thumb>腿部中彈不影響移速
     -10% 散佈
     +10% 移動速度</entitydescription.tsm_grip_thumb>
@@ -2091,6 +2103,27 @@
     -7% 移動速度</entitydescription.tsm_sight_qmk152>
   <entityname.tsm_gun_grenade_lm>M203榴彈下掛</entityname.tsm_gun_grenade_lm>
   <entitydescription.tsm_gun_grenade_lm>M4 / M16系列專用套件，安裝後可發射榴彈</entitydescription.tsm_gun_grenade_lm>
+  <entityname.tsm_sight_vudu>Vudu“巫毒”LPVO速瞄</entityname.tsm_sight_vudu>
+  <entitydescription.tsm_sight_vudu>先進光學瞄具1–6×24無極變倍，視野清晰
+大幅增加持槍視野偏移
+減少25%散佈
++5%攻擊速度
+-10%移動速度
+滾動滑鼠滾輪可放大縮小視野</entitydescription.tsm_sight_vudu>
+  <entityname.tsm_sight_vortex>Vortex沃泰克斯LPVO速瞄</entityname.tsm_sight_vortex>
+  <entitydescription.tsm_sight_vortex>先進光學瞄具1–6×24無極變倍，視野清晰
+大幅增加持槍視野偏移
+減少25%散佈
++5%攻擊速度
+-10%移動速度
+滾動滑鼠滾輪可放大縮小視野</entitydescription.tsm_sight_vortex>
+  <entityname.tsm_sight_elcan>1—4倍稜鏡瞄準鏡</entityname.tsm_sight_elcan>
+  <entitydescription.tsm_sight_elcan>聯盟前線部隊常見的制式elcan可變倍率瞄準鏡，俗稱“火車頭”
+小幅增加持槍視野偏移
+減少30%散佈
+-5%攻擊速度
+-10%移動速度
+滾動滑鼠滾輪可放大縮小視野</entitydescription.tsm_sight_elcan>
   <entityname.tsm_renou>測試人偶召喚</entityname.tsm_renou>
   <entitydescription.tsm_renou>召喚傷害測試人偶，基礎血量300（隨伺服倍率放大），僅可在玩家潛艦生成
     頭盔：-80%傷害、-90%出血
@@ -4246,8 +4279,6 @@
   <character.adventists_heavy>降臨派重裝首領</character.adventists_heavy>
   <charactername.TSMnpc_8>黑市商人</charactername.TSMnpc_8>
   <charactername.tsmnpc_lin>林荷音</charactername.tsmnpc_lin>
-  <entityname.rz_prototype>戎裝原型機</entityname.rz_prototype>
-  <entitydescription.rz_prototype>由於種種原因與日益嚴峻的局勢，奇蹟之海總部急需一款能夠進入潛艇內部的火力支援平台。於是，代號「戎裝」的重型火力支援平台原型機應運而生。</entitydescription.rz_prototype>
   <entityname.tsm_12_dt>12號口徑APDS實心彈丸</entityname.tsm_12_dt>
   <entitydescription.tsm_12_dt>單發大質量高硬度碳化鎢彈丸，出膛後高速旋轉。別說是防彈衣，連潛艇外殼都擋不住這枚恐怖的彈丸。若能回收彈丸，可在工作台上回收再利用。</entitydescription.tsm_12_dt>
   <entityname.tsm_191_skins_zgws1>QBZ191皮膚：81192</entityname.tsm_191_skins_zgws1>
@@ -4297,11 +4328,6 @@
   <missionsuccess.tsmmission53>亡者安魂曲</missionsuccess.tsmmission53>
   <npctitle.doctors>？？？</npctitle.doctors>
   <subcategory.tsm_containers>奇蹟之海快拆容器</subcategory.tsm_containers>
-  <tsm.outpost_invasions.1>你看到一個男人鬼鬼祟祟，於是上前想看看他到底在幹什麼。</tsm.outpost_invasions.1>
-  <tsm.outpost_invasions.1.1>「你在幹什麼？」你一邊說，一邊把手搭上了他的肩膀。</tsm.outpost_invasions.1.1>
-  <tsm.outpost_invasions.1.2>「別跑！」你追出去沒兩步，站點突然響起了警報。</tsm.outpost_invasions.1.2>
-  <tsm.outpost_invasions.1.3>奇蹟之海：\n檢測到未知勢力入侵，現已啟動 T-71 防禦協議，全站進入封鎖狀態。請全體市民保持冷靜，立即前往最近的安全屋避難。落日戰鬥部將對入侵者展開全面清剿，請勿擅自行動，耐心等待局勢恢復。</tsm.outpost_invasions.1.3>
-  <tsm.outpost_invasions.cancel>無視他，轉身離開。</tsm.outpost_invasions.cancel>
   <tsm_combat_adventists_event_tsm.1>奇蹟之海2號站點突襲小隊：已到達指定位置，開始突擊。\n\n降臨派首領：不知死活的傢伙，竟敢送上門來。把我們的改造機器開出來！</tsm_combat_adventists_event_tsm.1>
   <tsm_escort_lm>情況有變，所有人放下武器投降。這艘船我們要徵用，作為軍事用途。</tsm_escort_lm>
   <tsm_escort_lm>軍事徵用，放下武器。</tsm_escort_lm>
@@ -4348,7 +4374,6 @@
   <entityname.tsm_df42g_core>高濃縮鈾核單元</entityname.tsm_df42g_core>
   <entitydescription.tsm_df42g_core>一罐在屏蔽裝置內的高濃縮武器級核原料，這種材料及其生產技術受到歐羅巴公約和奇蹟之海進出口管制的嚴格約束。即使已經層層封裝約束了輻射，但存放不當仍然有損壞洩露的風險，如洩露可啟動緊急冷凍程序銷毀
 我們曾以為，理解自然，就是不斷向它索取答案。直到深入原子內部，觸碰到那股沉睡了億萬年的力量，自此人類文明打開了一扇從未有過的門。當知識讓我們擁有了前所未有的力量，文明需要學習的便不再只是如何創造，更是如何克制</entitydescription.tsm_df42g_core>
-
-<entityname.tsm_df42g_core_frozen>冰凍的高濃縮鈾核單元</entityname.tsm_df42g_core_frozen>
-<entitydescription.tsm_df42g_core_frozen>被緊急冷凍程序凍結的高濃縮鈾核單元，輻射已經停止，現在只是一塊無害的冰塊。</entitydescription.tsm_df42g_core_frozen>
+  <entityname.tsm_df42g_core_frozen>冰凍的高濃縮鈾核單元</entityname.tsm_df42g_core_frozen>
+  <entitydescription.tsm_df42g_core_frozen>被緊急冷凍程序凍結的高濃縮鈾核單元，輻射已經停止，現在只是一塊無害的冰塊。</entitydescription.tsm_df42g_core_frozen>
 </infotexts>

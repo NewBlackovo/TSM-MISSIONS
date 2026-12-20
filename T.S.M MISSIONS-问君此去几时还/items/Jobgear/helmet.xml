@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--奇迹之海-->
   <Item name="65式军帽" identifier="tsm_65_hat" subcategory="tsm" category="Equipment" hideinmenus="true" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" scale="0.38">
@@ -186,7 +186,7 @@
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem identifier="aluminium" amount="2" />
     </Fabricate>
-    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/tsm_helmet.png" sourcerect="643,145,281,212" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/tsm_helmet.png" sourcerect="643,145,278,235" depth="0.58" origin="0.5,0.5" />
     <Body width="281" height="212" density="17" />
     <Wearable slots="Any,Head" armorvalue="30.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -381,7 +381,7 @@
     <StatusHUD drawhudwhenequipped="false" overlaycolor="0,0,0,0" range="0" thermalgoggles="false" showdeadcharacters="false" showtexts="false" />
   </Item>
   <Item name="奇迹之海突击头盔" identifier="tsm_fast_helmet" subcategory="TSM" variantof="lm_fast_helmet">
-    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/tsm_helmet.png" sourcerect="143,145,217,198" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/tsm_helmet.png" sourcerect="143,145,214,234" depth="0.58" origin="0.5,0.5" />
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
       <RequiredItem identifier="tsm_plastic" amount="1" />
       <RequiredItem identifier="iron" amount="1" />
@@ -390,7 +390,7 @@
       <RequiredItem identifier="aluminium" amount="3" />
     </Fabricate>
     <Wearable>
-      <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/tsm_helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.27" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="0,0,500,500" origin="0.51,0.535" />
+      <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/tsm_helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.23" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="0,0,500,500" origin="0.51,0.535" />
     </Wearable>
   </Item>
   <Item name="奇迹之海冥府作战头盔" identifier="lm_mingfu_helmet" subcategory="TSM" variantof="lm_fast_helmet" scale="0.17">
@@ -476,6 +476,49 @@
       <sprite name="beret hat Wearable" texture="%ModDir%/items/Jobgear/helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.6" hidelimb="false" sourcerect="1889,274,85,47" origin="0.52,1.3" />
     </Wearable>
   </Item>
+  <Item name="奇迹之海战车作战头盔" identifier="tsm_zc_helmet" subcategory="TSM" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
+    <Deconstruct time="10">
+      <Item identifier="titaniumaluminiumalloy" />
+      <Item identifier="titaniumaluminiumalloy" />
+    </Deconstruct>
+    <Sprite name="zc Helmet icon" texture="%ModDir%/items/Jobgear/helmet.png" sourcerect="479,1788,246,192" depth="0.58" origin="0.5,0.5" />
+    <Body width="246" height="192" density="21" />
+    <Holdable slots="RightHand" controlpose="true" holdpos="0,-30" handle1="-10,10" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Use" />
+    <Wearable slots="Any,Head" armorvalue="40.0" msg="ItemMsgPickUpSelect">
+      <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.3" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.17" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.15" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="tsm_bl" armorsector="0.0,360.0" damagemultiplier="0.55" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.3" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
+      <sprite name="zc Helmet" texture="%ModDir%/items/Jobgear/helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.3" hidelimb="TRUE" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="479,1788,246,192" origin="0.40,0.58">
+        <LightComponent LightColor="150,150,150,150" range="1600" castshadows="false" powerconsumption="infinity" IsOn="true" flicker="0.1" flickerspeed="0.3" pulsefrequency="0.1" pulseamount="0.1" />
+      </sprite>
+      <StatusEffect type="OnWearing" target="Contained,Character" interval="0.1" Condition="-0.015" disabledeltatime="true">
+        <Affliction identifier="tsm_nightvision" amount="60" />
+        <Conditional targetcontainer="true" targetitemcomponent="LightComponent" IsOn="true" />
+        <RequiredItem items="mobilebattery" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="This,Character" voltage="1.0" interval="0.1" setvalue="true" comparison="and">
+        <Conditional IsLocalPlayer="true" tsm_nightvision="gt 0" />
+      </StatusEffect>
+      <StatValue stattype="movementspeed" value="-0.02" />
+    </Wearable>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="">
+      <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="128,448,64,64" origin="0.5,0.5" />
+      <Containable items="mobilebattery" />
+    </ItemContainer>
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.083,0.04" anchor="BottomLeft" relativeoffset="0.0043,0.4" style="ItemUI" />
+      <TickBox text="nightvision">
+        <StatusEffect type="OnUse" targettype="This" IsOn="true" HudTint="50,255,50,30" interval="0.1" />
+        <StatusEffect type="OnSecondaryUse" targettype="This" IsOn="false" HudTint="0,0,0,0" interval="0.1" />
+      </TickBox>
+    </CustomInterface>
+  </Item>
+
   <!--联盟-->
   <Item name="联盟快速反应头盔" identifier="lm_rapidreaction_helmet" subcategory="tsm_coalition" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.35">
     <Upgrade gameversion="0.18.0.0" scale="0.3" />
@@ -531,7 +574,7 @@
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem identifier="aluminium" amount="2" />
     </Fabricate>
-    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/lm_helmet.png" sourcerect="642,156,265,209" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/lm_helmet.png" sourcerect="642,156,265,233" depth="0.58" origin="0.5,0.5" />
     <Body width="265" height="209" density="17" />
     <Wearable slots="Any,Head" armorvalue="30.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.7" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -569,7 +612,7 @@
       <RequiredItem identifier="plastic" amount="1" />
       <RequiredItem identifier="aluminium" amount="3" />
     </Fabricate>
-    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/lm_helmet.png" sourcerect="1132,126,349,193" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/lm_helmet.png" sourcerect="1132,126,349,263" depth="0.58" origin="0.5,0.5" />
     <Body width="349" height="193" density="16" />
     <Wearable slots="Any,Head" armorvalue="25.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.7" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -733,13 +776,13 @@
     </ItemContainer-->
     <Upgrade gameversion="0.18.0.0" />
   </Item>
-  <Item name="联盟串扰小队头盔" identifier="lm_crosstalk_helmet" subcategory="tsm_coalition" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.2">
+  <Item name="联盟串扰小队头盔" identifier="lm_crosstalk_helmet" subcategory="tsm_coalition" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio,tsm_crosstalk_interface" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.2">
     <Deconstruct time="10">
       <Item identifier="titaniumaluminiumalloy" />
     </Deconstruct>
-    <Sprite name="crosstalk Helmet icon" texture="%ModDir%/items/Jobgear/helmet.png" sourcerect="1548,313,170,240" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="crosstalk Helmet icon" texture="%ModDir%/items/Jobgear/lm_ct_helmet_0.png" sourcerect="79,76,242,248" depth="0.58" origin="0.5,0.5" />
     <Body width="170" height="240" density="15" />
-    <Wearable slots="Any,Head" armorvalue="40.0" msg="ItemMsgPickUpSelect">
+    <Wearable slots="Any,Head" armorvalue="40.0" msg="ItemMsgPickUpSelect" variants="1">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -747,11 +790,22 @@
       <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
-      <sprite name="crosstalk Helmet" texture="%ModDir%/items/Jobgear/helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.4" hidelimb="true" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="1548,313,170,240" origin="0.53,0.4">
+      <sprite name="crosstalk Helmet" texture="%ModDir%/items/Jobgear/lm_ct_helmet_[VARIANT].png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.4" hidelimb="true" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="79,76,242,248" origin="0.426,0.419">
         <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true" ObstructVision="true" />
       </sprite>
       <StatValue stattype="movementspeed" value="-0.01" />
+      <StatusEffect type="OnWearing" target="This" interval="0.15">
+        <LuaHook name="tsm_crosstalk_helmet_update" />
+      </StatusEffect>
     </Wearable>
+    <StatusHUD range="3000" showdeadcharacters="false" showtexts="false" drawhudwhenequipped="false" thermalgoggles="true" overlaycolor="176,0,0,120" />
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
+      <Containable items="mobilebattery" />
+    </ItemContainer>
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.083,0.07" anchor="BottomLeft" relativeoffset="0.0043,0.4" style="ItemUI" />
+      <TickBox text="thermalgoggles" />
+    </CustomInterface>
   </Item>
   <Item name="联盟突击头盔" identifier="lm_fast_helmet" subcategory="tsm_coalition" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio,tsm_hashelmetinterface" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
     <Deconstruct time="10">
@@ -765,7 +819,7 @@
       <RequiredItem identifier="steel" amount="1" />
       <RequiredItem identifier="aluminium" amount="3" />
     </Fabricate>
-    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/lm_helmet.png" sourcerect="143,156,214,187" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/lm_helmet.png" sourcerect="143,156,214,233" depth="0.58" origin="0.5,0.5" />
     <Body width="212" height="121" density="14" />
     <StatusHUD overlaycolor="0,176,0,150" range="1500" thermalgoggles="false" showtexts="false" showdeadcharacters="false" drawhudwhenequipped="false" />
     <Wearable slots="Any,Head" armorvalue="25.0" msg="ItemMsgPickUpSelect">
@@ -776,7 +830,7 @@
       <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.3" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
       <StatValue stattype="movementspeed" value="-0.01" />
-      <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/lm_helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.27" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="0,0,500,500" origin="0.53,0.56">
+      <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/lm_helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.23" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="0,0,500,500" origin="0.53,0.56">
         <LightComponent LightColor="166,200,166,150" range="1600" castshadows="false" powerconsumption="infinity" IsOn="true" flicker="0.1" flickerspeed="0.3" pulsefrequency="0.1" pulseamount="0.1" />
       </sprite>
       <StatusEffect type="OnWearing" target="Character" interval="0.5">
@@ -896,7 +950,7 @@
       <RequiredItem identifier="iron" amount="2" />
       <RequiredItem identifier="plastic" amount="2" />
     </Fabricate>
-    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/fkj_helmet.png" sourcerect="139,658,219,239" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/fkj_helmet.png" sourcerect="139,158,219,222" depth="0.58" origin="0.5,0.5" />
     <Body width="219" height="239" density="15" />
     <Wearable slots="Any,Head" armorvalue="25.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -921,7 +975,7 @@
       <RequiredItem identifier="plastic" amount="2" />
       <RequiredItem identifier="aluminium" amount="2" />
     </Fabricate>
-    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/fkj_helmet.png" sourcerect="1633,158,320,150" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/fkj_helmet.png" sourcerect="1633,158,345,222" depth="0.58" origin="0.5,0.5" />
     <Body width="348" height="173" density="16" />
     <Wearable slots="Any,Head" armorvalue="25.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.7" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -970,7 +1024,7 @@
       <RequiredItem identifier="rubber" amount="4" />
       <RequiredItem identifier="aluminium" amount="5" />
     </Fabricate>
-    <Sprite name="Anonymous Helmet icon" texture="%ModDir%/items/Jobgear/fkj_helmet.png" sourcerect="639,158,232,157" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="Anonymous Helmet icon" texture="%ModDir%/items/Jobgear/fkj_helmet.png" sourcerect="639,158,232,222" depth="0.58" origin="0.5,0.5" />
     <Body width="232" height="157" density="17" />
     <Wearable slots="Any,Head" armorvalue="30.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -1075,7 +1129,7 @@
     </ItemContainer-->
   </Item>
   <Item name="反抗军突击通讯头盔" identifier="fkj_fast_helmet" subcategory="tsm_separatists" variantof="lm_fast_helmet">
-    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/fkj_helmet.png" sourcerect="139,156,218,199" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/fkj_helmet.png" sourcerect="139,158,219,222" depth="0.58" origin="0.5,0.5" />
     <Fabricate suitablefabricators="fabricator" requiredtime="20">
       <RequiredItem identifier="tsm_plastic" amount="1" />
       <RequiredItem identifier="iron" amount="1" />
@@ -1084,8 +1138,41 @@
       <RequiredItem identifier="aluminium" amount="3" />
     </Fabricate>
     <Wearable>
-      <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/fkj_helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.27" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="0,0,500,500" origin="0.52,0.545" />
+      <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/fkj_helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.23" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="0,0,500,500" origin="0.52,0.545" />
     </Wearable>
+  </Item>
+  <Item name="先知头盔" identifier="fkj_xz_helmet" subcategory="tsm_separatists" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,tsm_crosstalk_interface" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
+    <Deconstruct time="10">
+      <Item identifier="aluminium" />
+      <Item identifier="rubber" />
+      <Item identifier="titaniumaluminiumalloy" />
+    </Deconstruct>
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/yehuo_fg_helmet_0.png" sourcerect="63,70,282,259" depth="0.58" origin="0.5,0.5" />
+    <Body width="232" height="239" density="22" />
+    <Wearable slots="Any,Head" armorvalue="30.0" msg="ItemMsgPickUpSelect" variants="1">
+      <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.15" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.15" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="tsm_bl" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
+      <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/yehuo_fg_helmet_[VARIANT].png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.3" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="63,70,282,259" origin="0.42,0.52">
+        <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true" ObstructVision="true" />
+      </sprite>
+      <StatValue stattype="movementspeed" value="-0.03" />
+      <StatusEffect type="OnWearing" target="This" interval="0.15">
+        <LuaHook name="tsm_crosstalk_helmet_update" />
+      </StatusEffect>
+    </Wearable>
+    <StatusHUD range="3000" showdeadcharacters="false" showtexts="false" drawhudwhenequipped="false" thermalgoggles="true" overlaycolor="176,0,0,120" />
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
+      <Containable items="mobilebattery" />
+    </ItemContainer>
+    <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.083,0.07" anchor="BottomLeft" relativeoffset="0.0043,0.4" style="ItemUI" />
+      <TickBox text="thermalgoggles" />
+    </CustomInterface>
   </Item>
   <!--其他-->
   <Item name="奔尼帽" identifier="tsm_boonie_hat" subcategory="tsm" category="Equipment" hideinmenus="true" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" scale="0.13">
@@ -1103,13 +1190,9 @@
       <SkillModifier skillidentifier="helm" skillvalue="20" />
       <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.9" />
       <StatValue stattype="movementspeed" value="0.15" />
-      <StatusEffect type="OnWearing" target="Character" comparison="or" setvalue="true" disabledeltatime="true">
-        <Conditional tsm_aftermath_fast="gt 0" />
-        <Conditional tsm_aftermath_slow="gt 0" />
-        <Affliction identifier="tsm_boonie_buff" strength="5" />
-      </StatusEffect>
       <StatusEffect type="OnWearing" target="This,Character" setvalue="true" disabledeltatime="true">
         <Affliction identifier="tsm_barrel_silencers_buff" strength="5" />
+        <Affliction identifier="tsm_boonie_buff" strength="5" />
       </StatusEffect>
     </Wearable>
   </Item>

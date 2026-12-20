@@ -11,6 +11,7 @@ using TSM.FogVeil;
 using TSM.Quartermaster;
 using ScaleSuit = TsmScalingWearable.Components.TsmScalingWearable;
 using Tsmspace.Items;
+using TsmTransmog.Components;
 
 namespace TSM.Runtime
 {
@@ -22,7 +23,7 @@ namespace TSM.Runtime
         static readonly HashSet<string> Failed = new();
         private sealed record Binding(string Role, string Legacy, Func<Item, ContentXElement, ItemComponent> Create)
         {
-            public string Slot => Role == "scale" ? "Wearable" : "ItemComponent";
+            public string Slot => Role == "scale" || Role == "transmog" ? "Wearable" : "ItemComponent";
             public bool Matches(ContentXElement xml) =>
                 xml.NameAsIdentifier() == Slot && xml.GetAttributeString("tsmcomponent", "") == Role;
             public bool FormerName(ContentXElement xml) =>
@@ -30,11 +31,21 @@ namespace TSM.Runtime
         }
 
         static readonly Binding Suit = new("scale", "TsmScalingWearable", (item, xml) => new ScaleSuit(item, xml));
+        static readonly Binding Transmog = new("transmog", "TsmTransmogWearable", (item, xml) => new TsmTransmogWearable(item, xml));
         static readonly Binding Terminal = new("shop", "TSMTerminal", (item, xml) => new TSMTerminal(item, xml));
         static readonly Dictionary<Identifier, Binding> Prefabs = new()
         {
             ["tsm_rap_suit".ToIdentifier()] = Suit,
             ["tsm_rz_3a".ToIdentifier()] = Suit,
+            ["tsm_chris".ToIdentifier()] = Transmog,
+            ["tsm_hxl".ToIdentifier()] = Transmog,
+            ["tsm_lerentine".ToIdentifier()] = Transmog,
+            ["tsm_lin".ToIdentifier()] = Transmog,
+            ["tsm_mark".ToIdentifier()] = Transmog,
+            ["tsm_pifu".ToIdentifier()] = Transmog,
+            ["tsm_suger".ToIdentifier()] = Transmog,
+            ["tsm_yan".ToIdentifier()] = Transmog,
+            ["tsm_youmu".ToIdentifier()] = Transmog,
             ["tsmqm_terminal".ToIdentifier()] = Terminal,
             ["tsm_radiation_zone".ToIdentifier()] = new("fog", "TSMFogZone", (item, xml) => new FogZoneComponent(item, xml)),
             ["set_videoscreen".ToIdentifier()] = new("video", "VideoScreenComponent", (item, xml) => new VideoScreenComponent(item, xml))
@@ -54,6 +65,20 @@ namespace TSM.Runtime
             if (load == null) throw new MissingMethodException("TSM: ItemComponent.Load signature changed");
             harmony.Patch(load, prefix: new HarmonyMethod(typeof(TsmComponents), nameof(BeforeLoad)));
             active = true;
+#if CLIENT
+            TsmTransmogState.Enabled = false;
+            try
+            {
+                var recreate = AccessTools.Method(typeof(Limb), nameof(Limb.RecreateSprites));
+                if (recreate == null) throw new MissingMethodException("Limb.RecreateSprites");
+                harmony.Patch(recreate, prefix: new HarmonyMethod(typeof(TsmTransmogState), nameof(TsmTransmogState.BeforeRecreate)));
+                TsmTransmogState.Enabled = true;
+            }
+            catch (Exception e)
+            {
+                LuaCsLogger.LogError($"[TSM幻化] 无法监听外观重建，回退到原生穿戴。{e}");
+            }
+#endif
             // Keep the component factory available even if a later game update
             // changes the optional legacy save reader.
             try
@@ -118,6 +143,9 @@ namespace TSM.Runtime
             try
             {
                 if (!binding.Matches(__0) && !binding.FormerName(__0)) return true;
+#if CLIENT
+                if (binding == Transmog && !TsmTransmogState.Enabled) return true;
+#endif
                 __result = binding.Create(__1, __0);
                 return false;
             }
@@ -132,6 +160,10 @@ namespace TSM.Runtime
         public void Dispose()
         {
             active = false;
+#if CLIENT
+            TsmTransmogState.Enabled = false;
+            TsmTransmogState.RestoreAll();
+#endif
             ScreenSync.Stop();
             harmony?.UnpatchSelf();
             harmony = null;

@@ -279,6 +279,18 @@
           <StatusEffect type="OnContaining" target="This" cameraaimoffset="405" setvalue="true" interval="1" />
           <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
         </Containable>
+        <Containable items="tsm_sight_vudu" hide="false" itempos="0,14" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="410" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_vortex" hide="false" itempos="-2,14.5" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="410" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_elcan" hide="false" itempos="0,15" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="400" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />

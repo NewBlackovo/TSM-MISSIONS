@@ -182,6 +182,12 @@
       <Item identifier="plastic" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="10">
+      <RequiredItem identifier="tsm_item_cnc" amount="2" />
+      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem identifier="tsm_plastic" />
+      <RequiredItem tag="advmunition_tip" description="fabricationdescription.advmunition_tip" amount="3" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="10">
       <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
       <RequiredItem identifier="aluminium" amount="2" />
       <RequiredItem identifier="tsm_plastic" />
@@ -215,6 +221,12 @@
       <Item identifier="plastic" />
       <Item identifier="aluminium" />
     </Deconstruct>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="10">
+      <RequiredItem identifier="tsm_item_cnc" amount="2" />
+      <RequiredItem identifier="tin" amount="2" />
+      <RequiredItem identifier="tsm_plastic" />
+      <RequiredItem tag="advmunition_tip" description="fabricationdescription.advmunition_tip" amount="3" />
+    </Fabricate>
     <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="10">
       <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
       <RequiredItem identifier="tin" amount="2" />
@@ -918,27 +930,6 @@
     <Body width="58" height="26" density="12" />
     <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
-  <Item name="爆裂" identifier="bl" resizehorizontal="true" resizevertical="true" minscale="0.01" scale="1" Size="92,92">
-    <sprite texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="898,548,92,92" color="70,10,10,200" origin="0,0" />
-  </Item>
-  <Item name="变革" identifier="triton7l" resizehorizontal="true" resizevertical="true" minscale="0.01" scale="1" Size="133,130">
-    <sprite texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="314,559,133,130" color="255,255,255,255" origin="0,0" />
-  </Item>
-  <Item name="氚中毒" identifier="triton9c" resizehorizontal="true" resizevertical="true" minscale="0.01" scale="1" Size="133,130">
-    <sprite texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="461,563,133,130" color="255,255,255,255" origin="0,0" />
-  </Item>
-  <Item name="氚灼烧" identifier="tritonburn" resizehorizontal="true" resizevertical="true" minscale="0.01" scale="1" Size="131,132">
-    <sprite texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="144,693,131,132" color="255,255,255,255" origin="0,0" />
-  </Item>
-  <Item name="碎甲" identifier="armorbreak" resizehorizontal="true" resizevertical="true" minscale="0.01" scale="1" Size="123,122">
-    <sprite texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="11,427,123,122" color="255,255,255,255" origin="0,0" />
-  </Item>
-  <Item name="重力压制" identifier="gravitysupression" resizehorizontal="true" resizevertical="true" minscale="0.01" scale="1" Size="131,132">
-    <sprite texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="7,832,131,132" color="255,255,255,255" origin="0,0" />
-  </Item>
-  <Item name="重力牵引" identifier="gravitysupression1" resizehorizontal="true" resizevertical="true" minscale="0.01" scale="1" Size="131,132">
-    <sprite texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="7,693,131,132" color="255,255,255,255" origin="0,0" />
-  </Item>
   <Item name="难度选择器" identifier="tsm_difficult_choose" category="Misc" Tags="smallitem" cargocontaineridentifier="metalcrate" Scale="0.5" impactsoundtag="impact_metal_light" hideinmenus="true" health="100" isshootable="true" requireaimtouse="true">
     <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sourcerect="128,960,64,64" origin="0.5,0.5" />
     <Sprite texture="Content/Items/Tools/tools.png" sourcerect="231,102,25,54" depth="0.55" origin="0.5,0.5" />
@@ -1357,20 +1348,15 @@
     </Repairable>
   </Item>
   <!-- 高浓缩铀核单元（屏蔽装置内的武器级核原料） -->
-  <Item name="" identifier="tsm_df42g_core" category="Misc" subcategory="tsmmissions" tags="largeitem,advmunition_core" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_heavy" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymonsters="true" damagedbymeleeweapons="true" damagedbyrepairtools="true">
-    <Price baseprice="1500" sold="false">
-      <Price storeidentifier="merchantmilitary" sold="true" multiplier="1.2" minavailable="1" minleveldifficulty="45" />
-      <Price storeidentifier="merchantarmory" sold="true" multiplier="1.2" minavailable="1" minleveldifficulty="45" />
-    </Price>
+  <Item name="" identifier="tsm_df42g_core" category="Misc" subcategory="tsmmissions" tags="largeitem,advmunition_core" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_heavy" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymonsters="true" damagedbymeleeweapons="true" damagedbyrepairtools="true">
     <Deconstruct time="15">
-      <Item identifier="tsm_identifier" />
       <Item identifier="fuelrod" amount="4" />
       <Item identifier="fulguriumfuelrod" />
       <Item identifier="lithium" amount="2" />
     </Deconstruct>
     <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="45">
       <RequiredSkill identifier="electrical" level="50" />
-      <RequiredItem identifier="tsm_identifier" />
+      <RequiredItem identifier="tsm_fsmy" />
       <RequiredItem identifier="fuelrod" amount="4" />
       <RequiredItem identifier="fulguriumfuelrod" />
       <RequiredItem identifier="lead" amount="5" />
@@ -1381,7 +1367,9 @@
     <BrokenSprite texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="99,602,210,274" depth="0.55" origin="0.5,0.5" maxcondition="50" />
     <BrokenSprite texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="97,310,206,270" depth="0.55" origin="0.5,0.5" maxcondition="0" />
     <Body width="210" height="270" density="25" />
-    <Holdable slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" handle2="30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="RightHand,LeftHand" holdpos="0,-80" handle1="-15,150" aimable="false" msg="ItemMsgPickUpSelect" >
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.65" setvalue="true" />
+    </Holdable>
     <LightComponent lightcolor="80,255,120,255" range="250" castshadows="false" IsOn="true" />
     <ItemComponent>
       <StatusEffect type="OnBroken" target="This,NearbyCharacters" range="800" AllowWhenBroken="true">
@@ -1395,8 +1383,9 @@
         <Remove />
       </StatusEffect>
     </ItemComponent>
-    <CustomInterface canbeselected="true" drawhudwhenequipped="true">
-      <Button text="紧急销毁">
+    <CustomInterface allowuioverlap="true" canbeselected="false" drawhudwhenequipped="true">
+      <GuiFrame anchor="CenterRight" pivot="CenterRight" relativeoffset="-0.02,0.15" relativesize="0.09,0.15" style="ItemUI" />
+      <Button text="ED">
         <StatusEffect type="OnUse" target="This" disabledeltatime="true" AllowWhenBroken="true">
           <SpawnItem identifier="tsm_df42g_core_frozen" spawnposition="This" />
           <Remove />
@@ -1404,12 +1393,50 @@
       </Button>
     </CustomInterface>
   </Item>
-
   <!-- 冰冻的高浓缩铀核单元（紧急销毁后的无害冰块） -->
-  <Item name="" identifier="tsm_df42g_core_frozen" category="Misc" tags="largeitem" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_heavy">
+  <Item name="" identifier="tsm_df42g_core_frozen" category="Misc" tags="largeitem" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_heavy">
     <InventoryIcon texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="419,309,210,274" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="419,309,210,274" depth="0.55" origin="0.5,0.5" />
     <Body width="210" height="270" density="25" />
-    <Holdable slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" handle2="30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect" />
+    <Holdable slots="RightHand,LeftHand" holdpos="0,-80" handle1="-15,150" aimable="false" msg="ItemMsgPickUpSelect" >
+      <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.85" setvalue="true" />
+    </Holdable>
+    <Deconstruct time="5"/>
+  </Item>
+  <!--发射密钥-->
+  <Item name="发射许可密钥" identifier="tsm_fsmy" category="Misc" subcategory="TSM" Tags="smallitem" maxstacksize="6" canbepicked="true" scale="0.1" impactsoundtag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="0,1020,100,166" />
+    <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="0,1020,100,166" depth="0.55" origin="0.5,0.5" />
+    <Body width="100" height="166" density="10" />
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"/>
+  </Item>
+  <Item name="CNC铝合金" identifier="tsm_item_cnc" category="Material" subcategory="TSM" Tags="smallitem" maxstacksize="8" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_light">
+    <PreferredContainer primary="storagecab" />
+    <PreferredContainer secondary="wreckstorage,abandonedstoragecab" minamount="0" maxamount="2" spawnprobability="0.1" />
+    <Price baseprice="253">
+      <Price storeidentifier="merchantoutpost" multiplier="1.3" maxavailable="1" />
+      <Price storeidentifier="merchantcity" multiplier="1.25" maxavailable="2" />
+      <Price storeidentifier="merchantresearch" maxavailable="3" />
+      <Price storeidentifier="merchantmilitary" multiplier="0.9" maxavailable="1" />
+      <Price storeidentifier="merchantmine" multiplier="0.9" maxavailable="2" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="5">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem identifier="magnesium" amount="1" />
+      <RequiredItem identifier="silicon" amount="1" />
+      <RequiredItem tag="advmunition_jacket" description="fabricationdescription.advmunition_jacket" />
+    </Fabricate>
+    <Deconstruct time="5" chooserandom="true" amount="2">
+      <Item identifier="aluminium" commonness="0.1" />
+      <Item identifier="copper" commonness="0.1" />
+      <Item identifier="silicon" commonness="0.1" />
+      <Item identifier="magnesium" commonness="0.1" />
+      <Item identifier="zinc" commonness="0.1" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="769,785,62,30" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="769,785,62,30" depth="0.55" origin="0.5,0.5" />
+    <Body width="62" height="30" density="18" />
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
 </Items>
