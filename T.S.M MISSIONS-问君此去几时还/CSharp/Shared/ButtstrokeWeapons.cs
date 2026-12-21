@@ -48,7 +48,9 @@ namespace TSM.WeaponAttachments
                 "tsm_fkj_ak103_l", "tsm_fkj_ak105_l", "tsm_fkj_an94", "tsm_fkj_am17", "tsm_fkj_jq430",
                 "tsm_fkj_561a", "tsm_fkj_a545", "tsm_holiday_g11", "tsm_holiday_192", "tsm_holiday_type56",
                 "tsm_81", "tsm_ots11", "tsm_m1",
-                "tsm_thbq_ai_drum", "tsm_zc_physicorium", "tsm_fy_burn", "tsm_fkj_akm_ai",
+                // AI 换弹种的 variantof 物品拥有独立 ID。仅列出普通步枪，共影及其燃素版仍属射手步枪。
+                "tsm_thbq_ai_drum", "tsm_thbq_ai_sulphuriteshard", "tsm_thbq_ai_fulgurium",
+                "tsm_zc_physicorium", "tsm_zc_burn", "tsm_fy_burn", "tsm_fy_physicorium", "tsm_fkj_akm_ai",
                 "tsm_fkj_ak103_ai", "tsm_fkj_ak105_ai", "tsm_lm_czbren3_ai", "tsm_lm_g36c_ai", "tsm_lm_scarh_ai");
             return map;
         }

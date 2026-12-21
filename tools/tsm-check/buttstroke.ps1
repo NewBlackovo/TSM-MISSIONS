@@ -21,11 +21,23 @@ if ($Side -eq 'Client') {
     $null=$harmony.Patch((Get-NativeType CharacterInventory).GetMethod('InitProjSpecific',$instance),[HarmonyLib.HarmonyMethod]::new([BashLayoutOffline].GetMethod('Skip')))
 }
 $registry=$weapons.GetField('Classes',$static).GetValue($null)
+$classify=$weapons.GetMethod('Classify',$static)
 $files=@{}
+$variants=@{}
 foreach($record in ([xml][IO.File]::ReadAllText("$mod/filelist.xml")).contentpackage.Item) {
     $path=$record.file.Replace('%ModDir%', $mod)
     foreach($node in ([Xml.Linq.XElement]::Load($path)).Descendants('Item')) {
         if ($null -ne $node.Element('RangedWeapon')) { $files[$node.Attribute('identifier').Value]=$node }
+        if ($node.Attribute('variantof')) { $variants[$node.Attribute('identifier').Value]=$node.Attribute('variantof').Value }
+    }
+}
+# Ammunition-only variants inherit the parent grip but keep their own item ID.
+foreach($id in $variants.Keys) {
+    $parent=$variants[$id]
+    if (!$files.ContainsKey($parent)) {continue}
+    $files[$id]=$files[$parent]
+    if ($classify.Invoke($null,@($id)) -ne $classify.Invoke($null,@($parent))) {
+        throw "AI variant '$id' must have the same eligibility as '$parent'"
     }
 }
 $vanilla='revolver','machinepistol','handcannon','rifle','assaultrifle','shotgun','autoshotgun','shotgununique'
@@ -46,15 +58,18 @@ function New-BashItem([string]$id) {
 }
 $cases=@{
     'Pistol'=@('tsm_glock18_pistols','tsm_m500','tsm_usp45_pistols')
-    'Rifle'=@('tsm_lm_m4','tsm_fkj_akm','tsm_thbq','tsm_fkj_akm_ai')
-    'Shotgun'=@('tsm_m1014','tsm_fkj_aa12','tsmmissions_hxl_ju')
-    'None'=@('tsm_lm_m110','tsm_lm_hk417','tsm_lm_mk14ebr','tsm_qbu_191','tsm_gybq','tsm_gybq_ap',
+    'Rifle'=@('tsm_lm_m4','tsm_fkj_akm','tsm_thbq','tsm_fkj_akm_ai','tsm_fkj_ak103_ai','tsm_fkj_ak105_ai',
+        'tsm_lm_czbren3_ai','tsm_lm_g36c_ai','tsm_lm_scarh_ai','tsm_thbq_ai_drum','tsm_thbq_ai_sulphuriteshard',
+        'tsm_thbq_ai_fulgurium','tsm_zc_physicorium','tsm_zc_burn','tsm_fy_burn','tsm_fy_physicorium')
+    'Shotgun'=@('tsm_m1014','tsm_fkj_aa12','tsmmissions_hxl_ju','tsm_qbs_hand')
+    'None'=@('tsm_lm_m110','tsm_lm_hk417','tsm_lm_mk14ebr','tsm_qbu_191','tsm_gybq','tsm_gybq_ap','tsm_gybq_incendium',
+        'tsm_79_smg_drum','tsm_qjy_201_ap','tsm_qjb_201_ap','tsm_lm_minigun_ai','tsm_fire_gun_ai','tsm_mg42_ai','tsm_fkj_pkp_ai',
         'tsm_fkj_svd','tsm_lm_awm','tsm_fkj_vss','tsm_fkj_svd_ai','tsm_p90','tsm_fkj_uzi','tsm_fkj_rpk16',
         'tsm_lm_m249','tsm_rpg','tsm_m32_launcher','tsm_qlu11','tsm_fire_gun','tsm_kep','tsm_lin_tool')
 }
 foreach ($kind in $cases.Keys) {
     foreach($id in $cases[$kind]) {
-        if ([string]$weapons.GetMethod('Classify',$static).Invoke($null,@($id)) -ne $kind) {throw "wrong class $id"}
+        if ([string]$classify.Invoke($null,@($id)) -ne $kind) {throw "wrong class $id"}
         $actor=New-TestActor
         $gun=New-BashItem $id
         Set-TestSlot $actor 0 $gun
@@ -63,18 +78,68 @@ foreach ($kind in $cases.Keys) {
     }
 }
 foreach($id in 'unknown_weapon','smg','smgunique','stungun','grenadelauncher','tsm_lm_lockbox','tsm_ammobox','tsm_fkj_tac9','tsm_lm_97') {
-    if ([string]$weapons.GetMethod('Classify',$static).Invoke($null,@($id)) -ne 'None') {throw "unexpected permit $id"}
+    if ([string]$classify.Invoke($null,@($id)) -ne 'None') {throw "unexpected permit $id"}
 }
 "PASS $Side checked $($registry.Count) IDs and hand selection"
+
+# Real AICharacter / HumanAIController, no combat target. The bot must pass the
+# same weapon gate as a player and must not spend a cooldown on a rejected hit.
+$ct=Get-NativeType Character
+$canBash=$bash.GetMethod('CanBash',$static)
+$think=$bash.GetMethod('UpdateAI',$static)
+$perform=$bash.GetMethod('Perform',$static)
+$ready=$bash.GetMethod('IsReady',$static)
+$states=$bash.GetField('aiStates',$static).GetValue($null)
+function New-BashBot {
+    $bot=New-TestActor -Bot
+    $controller=[Runtime.CompilerServices.RuntimeHelpers]::GetUninitializedObject((Get-NativeType HumanoidAnimController))
+    [GC]::SuppressFinalize($controller)
+    $ct.GetField('AnimController',$instance).SetValue($bot,$controller)
+    $bot
+}
+$botChecks=0
+foreach ($kind in $cases.Keys) {
+    foreach ($id in $cases[$kind]) {
+        $bot=New-BashBot
+        $item=New-BashItem $id
+        Set-TestSlot $bot 0 $item
+        if ($canBash.Invoke($null,@($bot)) -ne ($kind -ne 'None')) {throw "AI eligibility $id"}
+        $think.Invoke($null,@($bot))
+        $state=$null
+        if (!$states.TryGetValue($bot,[ref]$state) -or $state.NextThink -le 0) {throw "AI did not run $id"}
+        if ($kind -eq 'None') {
+            # Direct dispatch also checks eligibility before spending a cooldown.
+            $perform.Invoke($null,@($bot,$null))
+        }
+        if (!$ready.Invoke($null,@($bot))) {throw "AI consumed cooldown $id"}
+        $botChecks++
+    }
+}
+"PASS $Side AI eligibility, idle update and rejected attacks ($botChecks weapons)"
+# Simulate a weapon swap while the AI is waiting to strike.
+$bot=New-BashBot
+Set-TestSlot $bot 0 (New-BashItem 'tsm_thbq_ai_fulgurium')
+$think.Invoke($null,@($bot))
+$state=$null
+if (!$states.TryGetValue($bot,[ref]$state)) {throw 'Missing AI reaction state'}
+$state.ReadyAt=1
+$state.NextThink=0
+$replacement=New-TestActor
+Set-TestSlot $replacement 0 (New-BashItem 'tsm_gybq_incendium')
+$ct.GetField('<Inventory>k__BackingField',$instance).SetValue($bot,$replacement.Inventory)
+$think.Invoke($null,@($bot))
+if ($state.ReadyAt -ne 0 -or $canBash.Invoke($null,@($bot))) {throw 'AI did not cancel pending strike'}
+$perform.Invoke($null,@($bot,$null))
+if (!$ready.Invoke($null,@($bot))) {throw 'AI spent cooldown after switching to a marksman rifle'}
+"PASS $Side interrupted AI attack after weapon swap"
 if ($Side -eq 'Server') {return}
 $poses=$patch.GetType('TSM.WeaponAttachments.ButtstrokePoses',$true)
 $path="$mod/Config/Buttstroke.xml"
 $poses.GetMethod('Load',$static).Invoke($null,@($path))
 $an=Get-NativeType AnimController
-$ct=Get-NativeType Character
 $harmony.PatchAll($poses.GetNestedType('ButtstrokeHoldPatch',$static))
-function New-PoseActor {
-    $actor=New-TestActor
+function New-PoseActor([switch]$Bot) {
+    $actor=New-TestActor -Bot:$Bot
     $controller=[Runtime.CompilerServices.RuntimeHelpers]::GetUninitializedObject((Get-NativeType HumanoidAnimController))
     [GC]::SuppressFinalize($controller)
     $field=$an.GetField("queuedHoldParams",$instance)
@@ -104,8 +169,8 @@ function Get-PoseState {
 function Start-Bash {
     $poses.GetMethod('Start',$static).Invoke($null,@($actor))
 }
-function Test-BashPose([string]$Id,[bool]$Aim) {
-    $actor=New-PoseActor
+function Test-BashPose([string]$Id,[bool]$Aim,[switch]$Bot) {
+    $actor=New-PoseActor -Bot:$Bot
     $gun=New-BashItem $Id
     $hold=$gun.GetComponent[Barotrauma.Items.Components.Holdable]()
     Set-TestSlot $actor 0 $gun
@@ -136,7 +201,20 @@ function Test-BashPose([string]$Id,[bool]$Aim) {
 foreach ($id in 'tsm_lm_m4','tsm_m1014','tsm_glock18_pistols') {
     Test-BashPose $id $false
     Test-BashPose $id $true
+    Test-BashPose $id $false -Bot
+    Test-BashPose $id $true -Bot
 }
+Test-BashPose 'tsm_fkj_akm_ai' $false -Bot
+Test-BashPose 'tsm_zc_burn' $true -Bot
+Test-BashPose 'tsm_qbs_hand' $true -Bot
+foreach ($id in $cases.None) {
+    $actor=New-PoseActor -Bot
+    $gun=New-BashItem $id
+    Set-TestSlot $actor 0 $gun
+    Start-Bash
+    if ($poses.GetField('active',$static).GetValue($null).Count) {throw "AI played a forbidden pose $id"}
+}
+"PASS AI pistol and long gun poses, no poses for excluded weapons"
 "PASS actual HoldItem patch, aimed/idle, pistol absolute, common long gun offsets, return to rest"
 $inputXml=[IO.File]::ReadAllText($path)
 $special='<Pose group="longgun" weapons="tsm_lm_m4" crouching="true" aiming="false" inwater="false" mode="offset" duration="0.30"><Frame time="0.1" holdpos="9,3" handle1="6,0" handle2="0,8"/></Pose>'

@@ -100,9 +100,16 @@ function New-TestItem([string]$Key) {
     $makeItem.Invoke(@($prefabs[$Key],[Microsoft.Xna.Framework.Vector2]::Zero,$null,[uint16]0,$true))
 }
 # Headless character with native hand and storage slots. No world, network or save is opened.
-function New-TestActor([switch]$WithCard) {
+function New-TestActor([switch]$WithCard, [switch]$Bot) {
     $ct=Get-NativeType Character
-    $actor=[Runtime.CompilerServices.RuntimeHelpers]::GetUninitializedObject($ct)
+    $actorType=if ($Bot) {Get-NativeType AICharacter} else {$ct}
+    $actor=[Runtime.CompilerServices.RuntimeHelpers]::GetUninitializedObject($actorType)
+    if ($Bot) {
+        $ai=[Runtime.CompilerServices.RuntimeHelpers]::GetUninitializedObject((Get-NativeType HumanAIController))
+        $ai.Enabled=$true
+        $actorType.GetField('aiController',$instance).SetValue($actor,$ai)
+        if (!$actor.IsBot -or $actor.IsPlayer) {throw 'Expected an active human AI'}
+    }
     $x=[Xml.Linq.XElement]::Parse('<inventory slots="RightHand,LeftHand,Any,Any,Any,Any" accessiblewhenalive="true" accessiblebyowner="true"/>')
     if ($WithCard) { $x.SetAttributeValue("slots","RightHand,LeftHand,Card,Any,Any,Any") }
     $xml=(Get-NativeType ContentXElement).GetConstructors($instance)[0].Invoke(@($package,$x))
