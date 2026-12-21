@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Buttstroke>
+  <!--
+    枪托砸击 / 肘击姿势。改完保存，游戏按 F3 输入 tsmbash reload，本机下次出手就能看到。
+    手枪改第一段。普通步枪和霰弹枪共用第二段。这里只改动作，不改变命中、眩晕和冷却。
+
+    每一行 Frame 代表一个姿势，time 是从按键起算的秒数。复制一行并改时间就能加姿势。
+    时间从小到大，必须在 0 和 duration 之间。开始和结束自动使用原持握姿势，不用写首尾两帧。
+    holdpos / holdangle  平时的持枪位置和角度。aimpos / aimangle  瞄准时的位置和角度。
+    handle1 / handle2    主手和副手在枪上的握点，单位同物品的 Holdable。单手枪通常不用改副手。
+    位置写成 "X,Y"，X 向前为正，Y 向上为正。角度用度，朝左时游戏自动镜像。
+    mode="absolute"  直接填枪械 XML 里的持握数值。mode="offset"  填相对原持握姿势的增减量。
+    每行没填的项使用原持握值，不沿用上一行。想停留就复制同一姿势，改成稍晚的时间。
+  -->
+
+  <!-- ① 手枪。收回持枪手、抬肘、向前短击、收回。改中间一行可以调整出手幅度。 -->
+  <Pose group="pistol" mode="absolute" duration="0.28">
+    <Frame time="0.06" holdpos="24,2"  holdangle="-10" aimpos="24,4"  aimangle="12" />
+    <Frame time="0.12" holdpos="49,12" holdangle="25"  aimpos="50,14" aimangle="34" />
+    <Frame time="0.16" holdpos="45,10" holdangle="18"  aimpos="46,12" aimangle="28" />
+  </Pose>
+
+  <!-- ② 普通步枪和霰弹枪。保留原来的后撤、前顶、短停和收回。 -->
+  <Pose group="longgun" mode="offset" duration="0.30">
+    <Frame time="0.06" holdpos="-6,4" holdangle="12" aimpos="-6,4" aimangle="12" />
+    <Frame time="0.12" holdpos="26,2" holdangle="28" aimpos="26,2" aimangle="28" />
+    <Frame time="0.17" holdpos="22,2" holdangle="26" aimpos="22,2" aimangle="26" />
+  </Pose>
+
+  <!--
+    ③ 添加条件。把下面整段 Pose 复制到对应默认段上方，放在注释外面即可生效。
+    从上往下取第一段满足条件的姿势。按键时选定，动作中途不换段。
+    weapons 是物品 identifier，多个用英文逗号分隔。只在已允许肘击的武器内选择。
+    aiming 是否瞄准，crouching 是否蹲下，inwater 是否在水中。true 是，false 否，不填不限。
+    多个条件必须同时满足。下面只针对蹲下、没有瞄准且不在水里的 M4 和 HK416。
+
+    <Pose group="longgun" weapons="tsm_lm_m4,tsm_lm_hk416" crouching="true" aiming="false" inwater="false" mode="absolute" duration="0.32">
+      <Frame time="0.07" holdpos="35,-6" holdangle="-22" handle1="-65,-20" handle2="28,5" />
+      <Frame time="0.14" holdpos="79,2"  holdangle="-8"  handle1="-65,-20" handle2="45,8" />
+      <Frame time="0.20" holdpos="70,1"  holdangle="-12" handle1="-65,-20" handle2="39,6" />
+    </Pose>
+  -->
+</Buttstroke>

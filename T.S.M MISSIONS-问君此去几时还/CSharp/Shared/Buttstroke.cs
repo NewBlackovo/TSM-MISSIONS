@@ -10,15 +10,12 @@ using Barotrauma.LuaCs;
 using Barotrauma.Networking;
 using HarmonyLib;
 using Microsoft.Xna.Framework;
-#if CLIENT
-using Microsoft.Xna.Framework.Input;
-#endif
 
 namespace TSM.WeaponAttachments
 {
     /// <summary>
-    /// 枪托击打：手里拿着枪时按快捷键（默认 F，可用控制台命令 tsmbash 改键），用枪托打面前最近的敌人。
-    /// 命中：眩晕 0.15 秒 + 推力 20（与子弹 XML 里写 targetforce="20" 等效），不造成伤害。
+    /// 枪托砸击 / 肘击：手持名单内的手枪、普通步枪或霰弹枪时按快捷键（默认 F，可用控制台命令 tsmbash 改键），用枪托打面前最近的敌人。
+    /// 命中：眩晕 0.5 秒 + 推力 40，不造成伤害。
     ///
     /// 连击限制：从第一下算起 ComboWindow 秒内，砸满 3~5 下（每轮随机）就进入 LongCooldown 秒长冷却；
     ///          窗口到时还没砸满则计数清零。每下之间仍有 Cooldown 秒的短间隔。
@@ -90,7 +87,9 @@ namespace TSM.WeaponAttachments
             }
             foreach (Item item in character.HeldItems)
             {
-                if (item != null && !item.Removed && item.GetComponent<RangedWeapon>() != null)
+                if (item != null && !item.Removed &&
+                    ButtstrokeWeapons.Classify(item.Prefab.Identifier.Value) != ButtstrokeWeapons.Kind.None &&
+                    item.GetComponent<RangedWeapon>() != null && item.GetComponent<Holdable>() != null)
                 {
                     return item;
                 }
@@ -366,7 +365,7 @@ namespace TSM.WeaponAttachments
                 return;
             }
             // 联机：本地先播出手动作（不等网络往返），命中与否由服务端判定后广播
-            StartJab(controlled);
+            ButtstrokePoses.Start(controlled);
             var net = LuaCsSetup.Instance.NetworkingService;
             net?.SendToServer(net.Start(RequestMessage), DeliveryMethod.Reliable);
         }
@@ -407,92 +406,10 @@ namespace TSM.WeaponAttachments
 
         private static void PlayEffect(Character attacker, bool hit, Vector2 hitPos, bool isLocalPrediction)
         {
-            if (!isLocalPrediction) { StartJab(attacker); }
+            if (!isLocalPrediction) { ButtstrokePoses.Start(attacker); }
             if (hit) { SoundPlayer.PlayDamageSound("LimbBlunt", 25f, hitPos); }
         }
 
-        // ---- 出手动作（只改本机画面，不影响判定）----
-        // 不翻转枪身：后撤半拍、枪口微抬 → 整枪向前顶出（枪托随之前顶）→ 短暂停顿 → 收回。
-        // 每个关键帧 = (时间秒, 向前偏移, 向上偏移, 枪身旋转角度)，偏移单位像素，角度单位度（正数 = 枪口抬起，引擎会按朝向自动镜像）。
-        // 角度保持在几十度以内：超过 90 度枪就会转到人物背后。
-        // 想更用力就加大"向前偏移"；想更收敛就把角度和偏移一起调小。
-        private static readonly (float Time, float Forward, float Up, float Angle)[] JabKeys =
-        {
-          (0.00f,   0f, 0f,  0f),  // 原始持枪姿势
-             (0.06f,  -6f, 4f, 12f),  // 蓄力：略后撤，枪口微抬
-             (0.12f,  26f, 2f, 28f),  // 顶出：整枪向前，枪口上扬让枪托下沿前顶
-             (0.17f,  22f, 2f, 26f),  // 停顿一下，打击感
-             (0.30f,   0f, 0f,  0f),  // 收回
-        };
-        private static float JabDuration => JabKeys[^1].Time;
-
-        private sealed class Jab
-        {
-            public Holdable Holdable;
-            public Vector2 AimPos, HoldPos;
-            public float AimAngle, HoldAngle;
-            public float Time;
-        }
-        private static readonly List<Jab> jabs = new();
-
-        private static void StartJab(Character attacker)
-        {
-            Holdable holdable = HeldGun(attacker)?.GetComponent<Holdable>();
-            if (holdable == null || jabs.Any(j => j.Holdable == holdable)) { return; }
-            jabs.Add(new Jab
-            {
-                Holdable = holdable,
-                AimPos = holdable.AimPos, HoldPos = holdable.HoldPos,
-                AimAngle = holdable.AimAngle, HoldAngle = holdable.HoldAngle
-            });
-        }
-
-        private static (Vector2 offset, float angle) SamplePose(float time)
-        {
-            for (int k = 1; k < JabKeys.Length; k++)
-            {
-                var a = JabKeys[k - 1];
-                var b = JabKeys[k];
-                if (time > b.Time) { continue; }
-                float t = b.Time > a.Time ? (time - a.Time) / (b.Time - a.Time) : 1f;
-                t = t * t * (3f - 2f * t); // smoothstep，起止更柔和
-                return (new Vector2(MathHelper.Lerp(a.Forward, b.Forward, t), MathHelper.Lerp(a.Up, b.Up, t)),
-                        MathHelper.Lerp(a.Angle, b.Angle, t));
-            }
-            return (Vector2.Zero, 0f);
-        }
-
-        private static void ApplyPose(Jab jab, Vector2 offset, float angle)
-        {
-            jab.Holdable.AimPos = jab.AimPos + offset;
-            jab.Holdable.HoldPos = jab.HoldPos + offset;
-            jab.Holdable.AimAngle = jab.AimAngle + angle;
-            jab.Holdable.HoldAngle = jab.HoldAngle + angle;
-        }
-
-        public static void UpdateJabs(float deltaTime)
-        {
-            for (int i = jabs.Count - 1; i >= 0; i--)
-            {
-                Jab jab = jabs[i];
-                if (jab.Holdable?.Item == null || jab.Holdable.Item.Removed) { jabs.RemoveAt(i); continue; }
-                jab.Time += deltaTime;
-                bool done = jab.Time >= JabDuration;
-                var (offset, angle) = done ? (Vector2.Zero, 0f) : SamplePose(jab.Time);
-                ApplyPose(jab, offset, angle);
-                if (done) { jabs.RemoveAt(i); }
-            }
-        }
-
-        public static void RestoreAllJabs()
-        {
-            foreach (Jab jab in jabs)
-            {
-                if (jab.Holdable?.Item == null || jab.Holdable.Item.Removed) { continue; }
-                ApplyPose(jab, Vector2.Zero, 0f);
-            }
-            jabs.Clear();
-        }
 #endif
     }
 
@@ -506,18 +423,14 @@ namespace TSM.WeaponAttachments
     [HarmonyPatch(typeof(GameScreen), nameof(GameScreen.Update), new[] { typeof(double) })]
     internal static class ButtstrokeJabPatch
     {
-        static void Postfix(double deltaTime) => Buttstroke.UpdateJabs((float)deltaTime);
+        static void Postfix(double deltaTime) => ButtstrokePoses.Update((float)deltaTime);
     }
 
-    /// <summary>
-    /// 巡回结束时立刻还原进行中的枪托动作。持枪位置/角度会写进存档，
-    /// 如果正好在砸的那一下结束巡回，枪会以歪着的姿势被保存到下一巡回。
-    /// 用前缀，保证在游戏保存角色背包之前执行。
-    /// </summary>
+    // 跨回合清空动画引用。持握属性始终由游戏管理。
     [HarmonyPatch(typeof(GameSession), nameof(GameSession.EndRound))]
     internal static class ButtstrokeRoundEndPatch
     {
-        static void Prefix() => Buttstroke.RestoreAllJabs();
+        static void Prefix() => ButtstrokePoses.Clear();
     }
 #endif
 
@@ -533,6 +446,23 @@ namespace TSM.WeaponAttachments
     {
 #if CLIENT
         private DebugConsole.Command command;
+        internal Func<IPluginManagementService> PluginService { get; set; }
+
+        private void LoadPoses()
+        {
+            try
+            {
+                var service = PluginService?.Invoke();
+                if (service == null || !service.TryGetPackageForPlugin<global::TSM.Runtime.TsmPlugin>(out var package))
+                    throw new InvalidOperationException("无法定位 TSM 模组目录");
+                ButtstrokePoses.Load(Path.Combine(package.Dir, "Config", "Buttstroke.xml"));
+                DebugConsole.NewMessage("[TSM肘击] 姿势已加载，下次出手生效。", Color.LightGreen);
+            }
+            catch (Exception ex)
+            {
+                DebugConsole.NewMessage($"[TSM肘击] 姿势加载失败，当前配置未替换。{ex.Message}", Color.Orange);
+            }
+        }
 #endif
 
         public void Initialize()
@@ -557,11 +487,12 @@ namespace TSM.WeaponAttachments
             });
 #else
             net?.Receive(Buttstroke.EffectMessage, msg => { if (listening) Buttstroke.ReceiveEffect(msg); });
+            LoadPoses();
             global::Barotrauma.TSM.TsmKeybinds.Load();
             if (!DebugConsole.Commands.Any(c => c.Names.Contains("tsmbash".ToIdentifier())))
             {
                 command = new DebugConsole.Command("tsmbash",
-                    "枪托击打按键：tsmbash 查看当前键；tsmbash F / tsmbash MouseButton4 改键；tsmbash off 关闭。只改本机，自动保存。",
+                    "tsmbash reload 重新读取肘击姿势，tsmbash 查看当前键，tsmbash F / tsmbash MouseButton4 改键；tsmbash off 关闭。只改本机，自动保存。",
                     OnCommand, null, false);
                 command.OnClientExecute = OnCommand;
                 command.RelayToServer = false;
@@ -572,11 +503,16 @@ namespace TSM.WeaponAttachments
         }
 
 #if CLIENT
-        private static void OnCommand(string[] args)
+        private void OnCommand(string[] args)
         {
+            if (args.Length == 1 && string.Equals(args[0], "reload", StringComparison.OrdinalIgnoreCase))
+            {
+                LoadPoses();
+                return;
+            }
             if (args.Length == 0)
             {
-                DebugConsole.NewMessage($"[TSM枪托] 当前按键：{Buttstroke.KeyName}。用法：tsmbash F / tsmbash MouseButton4 / tsmbash off", Color.LightGreen);
+                DebugConsole.NewMessage($"[TSM枪托] 当前按键：{Buttstroke.KeyName}。用法：tsmbash F / tsmbash MouseButton4 / tsmbash off / tsmbash reload 重载姿势", Color.LightGreen);
                 return;
             }
             if (Buttstroke.TrySetKey(args[0], save: true))
@@ -595,7 +531,7 @@ namespace TSM.WeaponAttachments
             listening = false;
 #if CLIENT
             TsmKeybindMenu.Dispose();
-            Buttstroke.RestoreAllJabs();
+            ButtstrokePoses.Unload();
             if (command != null) { DebugConsole.Commands.Remove(command); command = null; }
 #endif
             Buttstroke.Reset();

@@ -23,7 +23,12 @@ namespace TSM.Runtime
             host.Add(() => new global::Barotrauma.TSM.MuzzleSmoke());
             RegisterLegacyFeed();
             host.Add(() => new WeaponAttachments.WeaponAttachmentsPlugin());
-            host.Add(() => new WeaponAttachments.ButtstrokePlugin());
+            host.Add(() => new WeaponAttachments.ButtstrokePlugin
+            {
+#if CLIENT
+                PluginService = () => PluginService
+#endif
+            });
             host.Add(() => new global::WeaponMaster.WeaponMasterPlugin());
 #if CLIENT
             host.Add(() => new Cloth.ClothPlugin { PluginService = () => PluginService });
