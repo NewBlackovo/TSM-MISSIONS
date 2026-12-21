@@ -33,7 +33,8 @@ namespace TSM.WeaponAttachments
                         break;
                     }
                 }
-                else if (scope != "Tsm.rap" && scope != "Tsm.prone") continue;
+                else if (scope != "Tsm.rap" && scope != "Tsm.prone" &&
+                         scope != "TSM.WreckAmmo" && scope != "TSM.TalentIcons") continue;
                 if (!groupsToPatch.TryGetValue(scope, out var groupTypes))
                     groupsToPatch[scope] = groupTypes = new List<Type>();
                 groupTypes.Add(type);

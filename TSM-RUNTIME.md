@@ -2,6 +2,16 @@
 
 [工坊更新日志](CHANGELOG-1.1.343.md) 对比 Steam 创意工坊 [2852411866](https://steamcommunity.com/sharedfiles/filedetails/?id=2852411866) 的 1.1.341。核对日期为 2026 年 12 月 20 日。Steam 清单号为 `7504422745315316963`，与本机订阅文件一致。仓库上一次提交为 1.1.342（`8cbc3d5`），工坊用户收到的变化覆盖两个版本。
 
+## 1.1.343 后续开发　沉船装弹与医疗面板
+
+**沉船装弹**　游戏 1.15.40.0 的 `WreckAI.LoadAllTurrets` 会调用 `SubmarineTurretAI.LoadTurret`，从装弹器能容纳且通过禁用表筛选的物品里随机挑选弹药。`tsm_df42g` 有 `railgunammo` 标签，原版 `ThalamusAI.xml` 的禁用表按 ID 匹配，未包含它。桌面 1.1.343 的 18 个潜艇文件和原版 12 个沉船文件均未发现预放的东风。弹体也没有普通沉船的 `PreferredContainer` 条目。未复现无丘脑、无炮塔 AI 的普通沉船单独生成东风。
+
+共享端 `CSharp/Shared/WreckAmmo.cs` 只在丘脑或沉船 AI 自动装填时，给原筛选条件追加排除 `tsm_df42g`。不修改原版禁用表、轨道炮标签、配方或存档。玩家手装和已有弹槽保持原样。若在没有丘脑的船上仍发现东风，请记录潜艇文件、容器 ID、地图种子和已启用模组，区分预置物品与回合生成。
+
+**状态图标**　“弱点分析”来自 `tsm_weaknessanalysis` 施加的 `weaknessanalysis`，使用 `soldier_icon.png` 中 373×373 的区域。游戏绘制肢体图标时先减去半幅宽高，默认居中原点会再偏移半幅。`job/TalentAffliction.xml` 中 18 处明确指定 `origin="0,0"`。`tsm_unyielding_down` 已有正确原点。客户端 `CSharp/Client/TalentIcons.cs` 仅在医疗面板绘制 TSM 两张士兵图集的大图标时，将长边归一到原版 128 像素的规格，再沿用界面缩放。共覆盖 19 条定义，保留原有可见阈值、颜色、效果和天赋树贴图。
+
+**加载和复测**　`WeaponAttachments.cs` 将两项修复分组注册，互不依赖。更新含 C# 的补丁后重启服务器和客户端。用 `compile.ps1` 输出的程序集，在两个独立 PowerShell 进程中分别执行 `tools/tsm-check/wreck-icons.ps1` 的 `-Side Client` 和 `-Side Server`，参数与下文的 `buttstroke.ps1` 相同。测试加载原版丘脑配置，使用真实装填函数和只保留标签与容纳规则的测试物品。依次验证未修复时选中东风、修复后无合法弹时留空、普通弹可装入、已装的东风保留。客户端还检查 19 条状态的三档缩放和原版出血图标，用离屏绘制测量“弱点分析”。以 (128,128) 为中心、缩放 0.25 时，修复前可见像素范围为两轴 35–127，修复后为 112–143。此测试未启动完整战役或多人房间。
+
 ## 1.1.343 后续开发　枪托砸击与肘击
 
 **编辑动作**　打开 [Config/Buttstroke.xml](T.S.M%20MISSIONS-问君此去几时还/Config/Buttstroke.xml)。默认按 F 出手。手枪编辑 `pistol` 段，普通步枪和霰弹枪都编辑 `longgun` 段。游戏内按 F3 输入 `tsmbash reload` 可以重读本机的 XML。首装或更新 C# 时，客户端和服务器都要更新后重启。
