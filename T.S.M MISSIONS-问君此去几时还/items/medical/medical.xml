@@ -370,45 +370,45 @@
     <SkillRequirementHint identifier="weapons" level="30" />
     <SkillRequirementHint identifier="medical" level="35" />
   </Tourniquet>
-  <Item name="仿生脚" identifier="tsm_leg" scale="0.45" category="Equipment" tags="smallitem,prosthetic" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+  <Item name="仿生腿" identifier="tsm_leg" scale="0.45" category="Equipment" tags="smallitem,prosthetic" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="medcab" secondary="medcontainer,engcab,outpostcrewcabinet" />
     <PreferredContainer secondary="abandonedmedcab,piratemedcab,wreckmedcab,outpostmedcab,researchcontainer" spawnprobability="0.02" />
-    <Price baseprice="1000">
+    <Price baseprice="800">
       <Price storeidentifier="merchantmedical" minavailable="2" />
-      <Price storeidentifier="merchantcity" minavailable="4" />
+      <Price storeidentifier="merchantcity" minavailable="2" />
     </Price>
-    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sheetelementsize="64,64" sheetindex="9,3" />
-    <Sprite name="Basic Prosthetic Leg" texture="Content/Items/Tools/tools.png" depth="0.6" sourcerect="456,250,50,128" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/items/medical/medical.png" sourcerect="366,414,53,120" />
+    <Sprite name="Basic Prosthetic Leg" texture="%ModDir%/items/medical/medical.png" depth="0.6" sourcerect="366,414,53,120" origin="0.5,0.5" />
     <Body radius="51" height="121" density="10" />
     <Wearable limbtype="RightLeg" prostheticsLimbTypes="RightLeg,RightFoot" slots="Any,RightLegProsthetic" msg="ItemMsgPickUpSelect">
-      <sprite name="Basic Prosthetic Wearable Leg" texture="Content/Items/Tools/tools.png" limb="RightLeg" hidelimb="true" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="1.1" rotation="0" hideotherwearables="false" sourcerect="456,250,28,98" origin="0.4,0.6" depth="0.6" />
-      <sprite name="Basic Prosthetic Wearable Foot" texture="Content/Items/Tools/tools.png" limb="RightFoot" sound="footstep_armor_heavy" hidelimb="true" hideotherwearables="false" sourcerect="456,348,50,30" origin="0.4,0.4" scale="0.5" />
+      <sprite name="jia Leg" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" hidelimb="false" hideotherwearables="false" limb="RightLeg" />
+      <sprite name="jia Foot" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" hidelimb="false" hideotherwearables="false" limb="RightFoot" />
       <Sound file="Content/Items/Jobgear/OTHER_prostheticsInstall.ogg" range="500" type="OnEquippedAsProsthetic" />
     </Wearable>
     <Wearable limbtype="LeftLeg" prostheticsLimbTypes="LeftLeg,LeftFoot" slots="Any,LeftLegProsthetic" msg="ItemMsgPickUpSelect">
-      <sprite name="Basic Prosthetic Wearable Leg" texture="Content/Items/Tools/tools.png" limb="LeftLeg" hidelimb="true" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="1.1" rotation="0" hideotherwearables="false" sourcerect="456,250,28,98" origin="0.4,0.6" depth="0.6" />
-      <sprite name="Basic Prosthetic Wearable Foot" texture="Content/Items/Tools/tools.png" limb="LeftFoot" sound="footstep_armor_heavy" hidelimb="true" hideotherwearables="false" sourcerect="456,348,50,30" origin="0.4,0.4" scale="0.5" />
+      <sprite name="jia Leg" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" hidelimb="false" hideotherwearables="false" limb="LeftLeg" />
+      <sprite name="jia Foot" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" hidelimb="false" hideotherwearables="false" limb="LeftFoot" />
       <Sound file="Content/Items/Jobgear/OTHER_prostheticsInstall.ogg" range="500" type="OnEquippedAsProsthetic" />
     </Wearable>
   </Item>
-  <Item name="仿生手臂" identifier="tsm_Forearm" scale="0.55" category="Equipment" tags="smallitem,prosthetic" description="" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
+  <Item name="仿生臂" identifier="tsm_Forearm" scale="0.55" category="Equipment" tags="smallitem,prosthetic" cargocontaineridentifier="metalcrate" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="medcab" secondary="medcontainer,engcab,outpostcrewcabinet" />
     <PreferredContainer secondary="abandonedmedcab,piratemedcab,wreckmedcab,outpostmedcab,researchcontainer" spawnprobability="0.02" />
     <Price baseprice="1000">
       <Price storeidentifier="merchantmedical" minavailable="2" />
       <Price storeidentifier="merchantcity" minavailable="4" />
     </Price>
-    <InventoryIcon texture="Content/Items/InventoryIconAtlas2.png" sheetelementsize="64,64" sheetindex="8,3" />
-    <Sprite name="Basic Prosthetic Arm" texture="Content/Items/Tools/tools.png" sourcerect="209,262,27,88" depth="0.6" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/items/medical/medical.png" sourcerect="434,415,25,86"/>
+    <Sprite name="Basic Prosthetic Arm" texture="%ModDir%/items/medical/medical.png" sourcerect="434,415,25,86" depth="0.6" origin="0.5,0.5" />
     <Body radius="8" height="60" density="15" />
     <Wearable limbtype="RightForearm" prostheticsLimbTypes="RightForearm,RightHand" slots="Any,RightHandProsthetic" msg="ItemMsgPickUpSelect">
-      <sprite name="Basic Prosthetic Wearable Forearm" texture="Content/Items/Tools/tools.png" sourcerect="209,262,19,64" limb="RightForearm" hidelimb="true" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="1.1" hideotherwearables="false" hidewearablesoftype="Item" origin="0.5,0.3" />
-      <sprite name="Basic Prosthetic Wearable Hand" texture="Content/Items/Tools/tools.png" sourcerect="210,326,26,24" limb="RightHand" hidelimb="true" hideotherwearables="false" scale="0.6" origin="0.4, 0.3" depthLimb="RightForearm" />
+      <sprite name="Basic Prosthetic Wearable Forearm" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" limb="RightForearm" hidelimb="false" hideotherwearables="false" />
+      <sprite name="Basic Prosthetic Wearable Hand" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" limb="RightHand" hidelimb="false" hideotherwearables="false" />
       <Sound file="Content/Items/Jobgear/OTHER_prostheticsInstall.ogg" range="500" type="OnEquippedAsProsthetic" />
     </Wearable>
     <Wearable limbtype="LeftForearm" prostheticsLimbTypes="LeftForearm,LeftHand" slots="Any,LeftHandProsthetic" msg="ItemMsgPickUpSelect">
-      <sprite name="Basic Prosthetic Wearable Forearm" texture="Content/Items/Tools/tools.png" sourcerect="209,262,19,64" limb="LeftForearm" hidelimb="true" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="1.1" hideotherwearables="false" hidewearablesoftype="Item" origin="0.5,0.3" />
-      <sprite name="Basic Prosthetic Wearable Hand" texture="Content/Items/Tools/tools.png" sourcerect="210,326,26,24" limb="LeftHand" hidelimb="true" hideotherwearables="false" scale="0.6" origin="0.4, 0.3" depthLimb="LeftForearm"/>
+      <sprite name="jia Forearm" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" limb="LeftForearm" hidelimb="false" hideotherwearables="false"  />
+      <sprite name="jia Hand" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" limb="LeftHand" hidelimb="false" hideotherwearables="false" />
       <Sound file="Content/Items/Jobgear/OTHER_prostheticsInstall.ogg" range="500" type="OnEquippedAsProsthetic" />
     </Wearable>
   </Item>

@@ -497,14 +497,16 @@
     -5% Movement Speed</entitydescription.tsm_gun_silencers>
   <entityname.tsm_gun_silencers_zz>homemade suppressor</entityname.tsm_gun_silencers_zz>
   <entitydescription.tsm_gun_silencers_zz>A makeshift suppressor made from an empty welding oil can, possibly the work of some assassin. It can conceal the sound of gunfire just like a regular suppressor. However, intense firing may cause it to melt, and there's a risk it might even explode.</entitydescription.tsm_gun_silencers_zz>
-  <entityname.tsm_flashlight>High-Power Flashlight</entityname.tsm_flashlight>
-  <entitydescription.tsm_flashlight>Provides a longer illumination range</entitydescription.tsm_flashlight>
-  <entityname.tsm_flashlight_t>Tactical Flashlight</entityname.tsm_flashlight_t>
-  <entitydescription.tsm_flashlight_t>Offers a wider illumination range</entitydescription.tsm_flashlight_t>
-  <entityname.tsm_jgzsq>Laser Designator</entityname.tsm_jgzsq>
-  <entitydescription.tsm_jgzsq>Insert into a gun to provide friendly force identification, which will not harm allies but will fail underwater,Hold to cycle colors
-    -5% Rate of Fire
-    -10% Damage</entitydescription.tsm_jgzsq>
+  <entityname.tsm_flashlight_x300u>X300U Compact Underbarrel Tactical Weapon Light</entityname.tsm_flashlight_x300u>
+  <entitydescription.tsm_flashlight_x300u>‖color:253,250,5,255‖Fits pistols and long guns‖color:end‖ \n‖color:253,250,5,255‖Vanilla flashlight brightness, button activation‖color:end‖ \n‖color:253,250,5,255‖Slow battery drain‖color:end‖ \nDual-purpose underbarrel weapon light for pistols and long guns, 650 lumens, lightweight, low power draw, long runtime</entitydescription.tsm_flashlight_x300u>
+  <entityname.tsm_flashlight_m600>M600 Rail-Mounted Tactical Weapon Light</entityname.tsm_flashlight_m600>
+  <entitydescription.tsm_flashlight_m600>‖color:253,250,5,255‖Fits long guns and helmets‖color:end‖ \n‖color:253,250,5,255‖Hold right-click to turn on; Underwater Scooter brightness‖color:end‖ \nSureFire M600 tactical reconnaissance light, 1000 lumens, mounts on weapon rails or modular helmet rails. When mounted on a weapon rail, it includes a remote pressure switch, allowing quick remote activation while aiming. Can be secured to weapon or helmet rails via the mounting ring.</entitydescription.tsm_flashlight_m600>
+  <entityname.tsm_flashlight_sol>Baldr SOL Rail-Mounted High-Output Weapon Light</entityname.tsm_flashlight_sol>
+  <entitydescription.tsm_flashlight_sol>‖color:253,250,5,255‖Fits long guns and helmets‖color:end‖ \n‖color:253,250,5,255‖Highest brightness; button/window controls the switch‖color:end‖ \nValhalla Tactical 1600-lumen high-output rail light; can be secured to weapon or helmet rails via the mounting ring.</entitydescription.tsm_flashlight_sol>
+  <entityname.tsm_jgzsq_blkside>PEQ-15 Laser Aiming Device (BLK Side Rail)</entityname.tsm_jgzsq_blkside>
+  <entitydescription.tsm_jgzsq_blkside>Mounts to the side or top Picatinny rail of most weapons. Requires batteries to operate. Reduces friendly fire damage. Laser color can be switched when handheld.\n‖color:253,250,5,255‖On land: -70% friendly fire damage‖color:end‖\n‖color:253,250,5,255‖In water: -30% friendly fire damage‖color:end‖</entitydescription.tsm_jgzsq_blkside>
+  <entityname.tsm_jgzsq_fdeside>PEQ-15 Laser Aiming Device (FDE Side Rail)</entityname.tsm_jgzsq_fdeside>
+  <entitydescription.tsm_jgzsq_fdeside>Mounts to the side or top Picatinny rail of most weapons. Requires batteries to operate. Reduces friendly fire damage. Laser color can be switched when handheld.\n‖color:253,250,5,255‖On land: -70% friendly fire damage‖color:end‖\n‖color:253,250,5,255‖In water: -30% friendly fire damage‖color:end‖</entitydescription.tsm_jgzsq_fdeside>
   <entityname.tsm_thermalgoggles>TSM Thermal Imaging Chip</entityname.tsm_thermalgoggles>
   <entitydescription.tsm_thermalgoggles>A chip installed in TSM helmets to unlock thermal imaging capabilities</entitydescription.tsm_thermalgoggles>
   <entityname.tsm_healthscanner>TSM Health Scanner Chip</entityname.tsm_healthscanner>
@@ -657,6 +659,8 @@ Slightly increases weapon sway when holding the weapon
 -5% Attack Speed
 -10% Movement Speed
 Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
+  <entityname.tsm_cheekrest>Bullpup Universal Cheek Rest</entityname.tsm_cheekrest>
+  <entitydescription.tsm_cheekrest>Mounted on bullpup weapons; negates weapon sway caused by arm injury.</entitydescription.tsm_cheekrest>
   <entityname.tsm_renou>Test Dummy Summoning</entityname.tsm_renou>
   <entitydescription.tsm_renou>Summon a dummy for damage testing purposes. The dummy has a base health of 300,only in player submarine
     Dummy Helmet: -80% Damage, -90% Bleeding

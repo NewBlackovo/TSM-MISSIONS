@@ -42,24 +42,6 @@
       </StatusEffect>
     </ItemComponent>
   </Item>
-  <Item name="Armin Transformation x Pieck Squad Death" identifier="tsm_music2" subcategory="tsmmissions" category="Misc" Tags="smallitem,tsm_audio" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft" scale="0.2">
-    <Price baseprice="5">
-      <Price storeidentifier="merchantoutpost" minavailable="1" />
-      <Price storeidentifier="merchantcity" minavailable="1" />
-      <Price storeidentifier="merchantresearch" multiplier="1" />
-      <Price storeidentifier="merchantmilitary" multiplier="1" />
-      <Price storeidentifier="merchantmine" multiplier="1" />
-    </Price>
-    <Sprite texture="%ModDir%/soundplayer/soundplayer.png" sourcerect="40,2,72,41" depth="0.6" origin="0.5,0.5" />
-    <Body width="128" height="128" density="10" />
-    <Holdable slots="Any,RightHand,LeftHand" holdpos="5,-55" holdangle="0" handle1="0,1" msg="ItemMsgPickUpSelect" />
-    <ItemComponent characterusable="false">
-      <StatusEffect type="Always" target="This" interval="0.5" duration="0.6">
-        <Conditional hastag="eq tsm_soundplayer" targetcontainer="true" />
-        <sound file="%ModDir%/Characters/震中/Armin Transformation x Pieck Squad Death.ogg" range="1000" loop="true" volume="1" stream="true" />
-      </StatusEffect>
-    </ItemComponent>
-  </Item>
   <Item name="Vanquish" identifier="tsm_music3" subcategory="tsmmissions" category="Misc" Tags="smallitem,tsm_audio" cargocontaineridentifier="metalcrate" impactsoundtag="impact_soft" scale="0.2">
     <Sprite texture="%ModDir%/soundplayer/soundplayer.png" sourcerect="40,2,72,41" depth="0.6" origin="0.5,0.5" />
     <Body width="128" height="128" density="10" />

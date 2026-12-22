@@ -434,6 +434,12 @@
   <entityname.tsm_helmet_diving>头盔用潜水面罩</entityname.tsm_helmet_diving>
   <entitydescription.tsm_helmet_diving>可放置于突击头盔，用于提供氧气，也可以直接戴在头上</entitydescription.tsm_helmet_diving>
   <!--杂物-->
+  <entityname.lm_sjtj>联盟武器升级套件包</entityname.lm_sjtj>
+  <entitydescription.lm_sjtj>升级套件，可以为联盟部分枪械进行现代化改装，联盟声望大于85后，在联盟站点军火商处购买</entitydescription.lm_sjtj>
+  <entityname.fkj_sjtj>反抗军武器升级套件包</entityname.fkj_sjtj>
+  <entitydescription.fkj_sjtj>升级套件，可以为反抗军部分枪械进行现代化改装，反抗军声望大于85后，在反抗军站点军火商处购买</entitydescription.fkj_sjtj>
+  <entityname.tsm_sjtj>奇迹之海武器升级套件包</entityname.tsm_sjtj>
+  <entitydescription.tsm_sjtj>升级套件，可以为奇迹之海部分枪械进行现代化改装，奇迹之海声望大于85后，在奇迹之海站点军火商处购买</entitydescription.tsm_sjtj>
   <entityname.tsm_pq>喷漆</entityname.tsm_pq>
   <entitydescription.tsm_pq>站点的大型工业设备才能制造，用于制作枪械涂装</entitydescription.tsm_pq>
   <entityname.tsm_item_cnc>CNC铝合金</entityname.tsm_item_cnc>
@@ -513,10 +519,10 @@
   <entitydescription.tsm_ynby>保密配方，活血散瘀，消肿止痛，跌打损伤。喷涂至磕碰部位，可有效缓解钝器伤，不可用于开放性出血软组织！</entitydescription.tsm_ynby>
   <entityname.tsm_analgesic>止痛药</entityname.tsm_analgesic>
   <entitydescription.tsm_analgesic>一瓶强效快释止痛药，用于防范因肢体受伤而造成的负面影响，不应用于急救。一瓶，五个疗程，有成瘾性</entitydescription.tsm_analgesic>
-  <entityname.tsm_leg>赛博腿</entityname.tsm_leg>
-  <entitydescription.tsm_leg>无任何属性增益，但是不会遮挡衣服装备</entitydescription.tsm_leg>
-  <entityname.tsm_Forearm>赛博臂</entityname.tsm_Forearm>
-  <entitydescription.tsm_Forearm>无任何属性增益，但是不会遮挡衣服装备</entitydescription.tsm_Forearm>
+  <entityname.tsm_leg>仿生腿</entityname.tsm_leg>
+  <entitydescription.tsm_leg>无任何属性增益，与原装别无二致</entitydescription.tsm_leg>
+  <entityname.tsm_Forearm>仿生臂</entityname.tsm_Forearm>
+  <entitydescription.tsm_Forearm>无任何属性增益，与原装别无二致</entitydescription.tsm_Forearm>
   <!--补给-->
   <entityname.tsm_pgcflare>护卫登陆舱指示器</entityname.tsm_pgcflare>
   <entitydescription.tsm_pgcflare>'记住求助的感觉，呼叫奇迹之海'\n\n使用方式：扔出去，耐心等待即可。(只存在一巡回)</entitydescription.tsm_pgcflare>
@@ -1404,7 +1410,6 @@
   <loadingscreentip>无论是联盟、反抗军还是奇迹之海的部队，他们在见到第一个敌人之后都会呼叫增援，请务必小心。--------奇迹之海</loadingscreentip>
   <loadingscreentip>贝奥武夫中队是联盟最为精锐的镇暴与反恐部队。随着战争的持续升级，这支部队的职责已远超传统防暴任务，逐步被赋予了更高的权限。如今，他们不仅是战场上的平乱者，更肩负起法官、警察与行刑者的多重角色，成为联盟手中真正集审判与执行于一体的权威力量。--------奇迹之海</loadingscreentip>
   <loadingscreentip>占领军是联盟的王牌部队，以强大的重火力、全面的支援能力和厚重的装甲闻名于世。他们是正面战场上最难对付的劲旅，无论攻防都展现出压倒性的战斗力。--------奇迹之海</loadingscreentip>
-  <loadingscreentip>EMBI公司全称木卫二魔法生物科技公司，主要研制生物兵器--------奇迹之海</loadingscreentip>
   <loadingscreentip>按alt+f可快捷启用撩枪射击功能  按alt+g可快捷启用头盔功能--------奇迹之海</loadingscreentip>
   <!-- 便携护具维修包 / CAT 战斗止血带 -->
   <entityname.tsm_portable_armor_repair_kit>便携护具维修包</entityname.tsm_portable_armor_repair_kit>

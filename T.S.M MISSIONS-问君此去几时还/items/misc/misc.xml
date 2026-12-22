@@ -1348,7 +1348,7 @@
     </Repairable>
   </Item>
   <!-- 高浓缩铀核单元（屏蔽装置内的武器级核原料） -->
-  <Item name="" identifier="tsm_df42g_core" category="Misc" subcategory="tsmmissions" tags="largeitem,advmunition_core" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_heavy" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymonsters="true" damagedbymeleeweapons="true" damagedbyrepairtools="true">
+  <Item name="" identifier="tsm_df42g_core" category="Material" subcategory="tsmmissions" tags="largeitem,advmunition_core" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_heavy" damagedbyexplosions="true" damagedbyprojectiles="true" damagedbymonsters="true" damagedbymeleeweapons="true" damagedbyrepairtools="true">
     <Deconstruct time="15">
       <Item identifier="fuelrod" amount="4" />
       <Item identifier="fulguriumfuelrod" />
@@ -1394,7 +1394,7 @@
     </CustomInterface>
   </Item>
   <!-- 冰冻的高浓缩铀核单元（紧急销毁后的无害冰块） -->
-  <Item name="" identifier="tsm_df42g_core_frozen" category="Misc" tags="largeitem" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_heavy">
+  <Item name="" identifier="tsm_df42g_core_frozen" category="Material" tags="largeitem" maxstacksize="1" cargocontaineridentifier="metalcrate" scale="0.2" impactsoundtag="impact_metal_heavy">
     <InventoryIcon texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="419,309,210,274" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/df42g/core.png" sourcerect="419,309,210,274" depth="0.55" origin="0.5,0.5" />
     <Body width="210" height="270" density="25" />
@@ -1404,7 +1404,7 @@
     <Deconstruct time="5"/>
   </Item>
   <!--发射密钥-->
-  <Item name="发射许可密钥" identifier="tsm_fsmy" category="Misc" subcategory="TSM" Tags="smallitem" maxstacksize="6" canbepicked="true" scale="0.1" impactsoundtag="impact_metal_light">
+  <Item name="发射许可密钥" identifier="tsm_fsmy" category="Material" subcategory="TSM" Tags="smallitem" maxstacksize="6" canbepicked="true" scale="0.1" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="0,1020,100,166" />
     <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="0,1020,100,166" depth="0.55" origin="0.5,0.5" />
     <Body width="100" height="166" density="10" />
@@ -1439,4 +1439,38 @@
     <Body width="62" height="30" density="18" />
     <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
   </Item>
+  <!--武器升级套件包-->
+  <!--Item name="联盟武器升级套件包" identifier="lm_sjtj" category="Material" subcategory="TSM" Tags="smallitem" maxstacksize="4" canbepicked="true" scale="0.2" impactsoundtag="impact_metal_light">
+    <Price baseprice="1000" sold="false">
+      <Price storeidentifier="merchantarmory" requiredfaction="coalition" sold="true">
+        <Reputation faction="coalition" min="85" />
+      </Price>
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="484,1044,164,145" />
+    <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="689,1070,111,51" depth="0.55" origin="0.5,0.5" />
+    <Body width="111" height="51" density="10" />
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"/>
+  </Item>
+  <Item name="反抗军升级套件包" identifier="fkj_sjtj" category="Material" subcategory="TSM" Tags="smallitem" maxstacksize="4" canbepicked="true" scale="0.2" impactsoundtag="impact_metal_light">
+    <Price baseprice="1000" sold="false">
+      <Price storeidentifier="merchantarmory" requiredfaction="separatists" sold="true">
+        <Reputation faction="separatists" min="85" />
+      </Price>
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="116,1044,165,147" />
+    <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="689,1070,111,51" depth="0.55" origin="0.5,0.5" />
+    <Body width="111" height="51" density="10" />
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"/>
+  </Item>
+  <Item name="奇迹之海武器升级套件包" identifier="tsm_sjtj" category="Material" subcategory="TSM" Tags="smallitem" maxstacksize="4" canbepicked="true" scale="0.2" impactsoundtag="impact_metal_light">
+    <Price baseprice="1000" sold="false">
+      <Price storeidentifier="merchantarmory" requiredfaction="tsm" sold="true">
+        <Reputation faction="tsm" min="85" />
+      </Price>
+    </Price>
+    <InventoryIcon texture="%ModDir%/items/misc/misc.png" sourcerect="298,1045,162,144" />
+    <Sprite texture="%ModDir%/items/misc/misc.png" sourcerect="689,1070,111,51" depth="0.55" origin="0.5,0.5" />
+    <Body width="111" height="51" density="10" />
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"/>
+  </Item-->
 </Items>

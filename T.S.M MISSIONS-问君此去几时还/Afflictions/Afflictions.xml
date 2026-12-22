@@ -365,7 +365,7 @@
         <ReduceAffliction identifier="tsm_unyielding_down" strength="100" />
       </StatusEffect>
     </PeriodicEffect>
-    <icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="411,1196,381,380" color="255,255,255,255" origin="0,0" />
+    <icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="137,399,127,126" color="255,255,255,255" origin="0,0" />
   </Affliction>
   <!-- 破釜沉舟触发标记：永久、无图标，供不屈判断第一次倒地是否已触发破釜沉舟 -->
   <Affliction identifier="tsm_implacable_triggered" type="none" limbspecific="false" showiconthreshold="1000" showinhealthscannerthreshold="1000" maxstrength="1" treatmentthreshold="1000">

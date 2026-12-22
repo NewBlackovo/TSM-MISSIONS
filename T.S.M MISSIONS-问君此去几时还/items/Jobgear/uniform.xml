@@ -91,7 +91,7 @@
     </Deconstruct>
     <InventoryIcon name="tsm_gendarmerie Icon" texture="tsm_gendarmerie_female.png" sourcerect="183,79,89,56" origin="0.5,0.5" />
     <Sprite name="tsm_gendarmerie" texture="tsm_gendarmerie_male.png" sourcerect="179,72,89,56" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="tsm_gendarmerie Torso" texture="tsm_gendarmerie_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="false" inheritsourcerect="false" sourcerect="480,0,256,256" origin="0.40,0.42" />
       <sprite name="tsm_gendarmerie Right Hand" texture="tsm_gendarmerie_[GENDER].png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -118,7 +118,7 @@
   <Item name="奇迹之海宪兵纠察帽" identifier="tsm_gendarmerie_hat" subcategory="tsmmissions" category="Equipment" hideinmenus="true" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" scale="0.38">
     <Deconstruct time="10" />
     <Sprite name="Ceremonial hat" texture="helmet.png" depth="0.6" sourcerect="1873,162,100,60" origin="0.5,0.5" />
-    <Body width="75" height="50" density="30" />
+    <Body width="75" height="50" density="12" />
     <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect">
       <sprite name="Ceremonial hat Wearable" texture="helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.67" hidelimb="false" sourcerect="1873,162,100,60" origin="0.49,1.1" />
       <SkillModifier skillidentifier="helm" skillvalue="15" />
@@ -128,7 +128,7 @@
   <Item name="海军大幅帽" identifier="Extra_hat_male_tsm" subcategory="tsmmissions" category="Equipment" hideinmenus="true" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" description="最后的良心，秩序的天平" scale="0.38">
     <Deconstruct time="10" />
     <Sprite name="Ceremonial hat" texture="%ModDir%/npc/suger/suger_head.png" depth="0.6" sourcerect="470,22,100,60" origin="0.5,0.5" />
-    <Body width="75" height="50" density="30" />
+    <Body width="75" height="50" density="12" />
     <Wearable limbtype="Head" slots="Any,Head" msg="ItemMsgPickUpSelect">
       <sprite name="Ceremonial hat Wearable" texture="%ModDir%/npc/suger/suger_head.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.67" hidelimb="false" sourcerect="470,22,100,60" origin="0.49,1.1" />
       <SkillModifier skillidentifier="helm" skillvalue="10" />
@@ -306,7 +306,7 @@
     </Fabricate>
     <InventoryIcon name="sundawn Icon" texture="%ModDir%/items/Jobgear/sundawn_uniform.png" sourcerect="423,27,82,174" origin="0.5,0.5" />
     <Sprite name="sundawn" texture="%ModDir%/items/Jobgear/stormyseas_female.png" sourcerect="423,8,89,49" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="sundawn Torso" texture="%ModDir%/items/Jobgear/sundawn_uniform.png" limb="Torso" depthlimb="Jaw" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,0,0" origin="0.5,0.5" />
       <sprite name="sundawn Right Hand" texture="%ModDir%/items/Jobgear/sundawn_uniform.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" sourcerect="0,0,0,0" origin="0.5,0.5" />
@@ -472,7 +472,7 @@
     </Price>
     <InventoryIcon name="kep uniform Icon" texture="%ModDir%/items/Jobgear/三神丘作战服_male.png" sourcerect="668,144,109,104" origin="0.5,0.5" />
     <Sprite name="kep uniform" texture="%ModDir%/items/Jobgear/三神丘作战服_female.png" sourcerect="679,93,117,46" depth="0.55" origin="0.5,0.5" />
-    <Body width="100" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="100" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="kep Uniform Torso" texture="%ModDir%/items/Jobgear/三神丘作战服_[gender].png" limb="Torso" depthlimb="Jaw" hideotherwearables="false" hidelimb="true" inherittexturescale="false" inheritorigin="true" inheritsourcerect="true" scale="0.525" />
       <sprite name="kep Uniform Right Hand" texture="%ModDir%/items/Jobgear/三神丘作战服_[gender].png" limb="RightHand" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -703,7 +703,7 @@
     </Deconstruct>
     <InventoryIcon name="stormy seas Icon" texture="%ModDir%/items/Jobgear/stormyseas_female.png" sourcerect="423,8,89,49" origin="0.5,0.5" />
     <Sprite name="stormy seas" texture="%ModDir%/items/Jobgear/stormyseas_female.png" sourcerect="423,8,89,49" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="stormy seas Torso" texture="%ModDir%/items/Jobgear/stormyseas_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="stormy seas Right Hand" texture="%ModDir%/items/Jobgear/stormyseas_[GENDER].png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -738,7 +738,7 @@
     </Deconstruct>
     <InventoryIcon name="occupation Icon" texture="%ModDir%/items/Jobgear/occupation_female.png" sourcerect="409,0,99,89" origin="0.5,0.5" />
     <Sprite name="occupation" texture="%ModDir%/items/Jobgear/stormyseas_female.png" sourcerect="423,8,89,49" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="occupation Torso" texture="%ModDir%/items/Jobgear/occupation_[GENDER].png" limb="Torso" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="occupation Right Hand" texture="%ModDir%/items/Jobgear/stormyseas_[GENDER].png" limb="RightHand" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="false" sourcerect="0,0,1,1" />
@@ -822,7 +822,7 @@
     </Deconstruct>
     <InventoryIcon name="Anonymous Icon" texture="%ModDir%/items/Jobgear/Anonymous_female.png" sourcerect="423,0,90,57" origin="0.5,0.5" />
     <Sprite name="Anonymous" texture="%ModDir%/items/Jobgear/Anonymous_female.png" sourcerect="422,0,90,57" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="Anonymous Torso" texture="%ModDir%/items/Jobgear/Anonymous_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="Anonymous Right Hand" texture="%ModDir%/items/Jobgear/Anonymous_[GENDER].png" limb="RightHand" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -862,7 +862,7 @@
     </Deconstruct>
     <InventoryIcon name="abyssrambler Icon" texture="%ModDir%/items/Jobgear/abyssrambler_uniform_female.png" sourcerect="423,8,89,49" origin="0.5,0.5" />
     <Sprite name="abyssrambler" texture="%ModDir%/items/Jobgear/abyssrambler_uniform_male.png" sourcerect="423,8,89,49" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="abyss rambler Torso" texture="%ModDir%/items/Jobgear/abyssrambler_uniform_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="false" origin="0.49,0.47" inheritsourcerect="false" sourcerect="159,0,113,192" />
       <sprite name="abyssrambler Right Hand" texture="%ModDir%/items/Jobgear/abyssrambler_uniform_[GENDER].png" limb="RightHand" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -902,7 +902,7 @@
     </Deconstruct>
     <InventoryIcon name="ye huo Icon" texture="%ModDir%/items/Jobgear/yehuo_uniform_female.png" sourcerect="423,8,89,49" origin="0.5,0.5" />
     <Sprite name="ye huo" texture="%ModDir%/items/Jobgear/yehuo_uniform_female.png" sourcerect="423,8,89,49" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="ye huo Torso" texture="%ModDir%/items/Jobgear/yehuo_uniform_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="ye huo Right Hand" texture="%ModDir%/items/Jobgear/yehuo_uniform_[GENDER].png" limb="RightHand" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -939,8 +939,8 @@
       <RequiredItem identifier="organicfiber" />
     </Deconstruct>
     <InventoryIcon name="ye huo Icon" texture="%ModDir%/items/Jobgear/yehuo_fg_male.png" sourcerect="464,0,67,85" origin="0.5,0.5" />
-    <Sprite name="ye huo" texture="%ModDir%/items/Jobgear/yehuo_uniform_female.png" sourcerect="423,8,89,49" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Sprite name="ye huo" texture="%ModDir%/items/Jobgear/yehuo_fg_male.png" sourcerect="506,201,108,54" depth="0.6" origin="0.5,0.5" />
+    <Body width="108" height="54" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="ye huo Torso" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="ye huo Right Hand" texture="%ModDir%/items/Jobgear/yehuo_fg_[GENDER].png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -974,7 +974,7 @@
   <!--降临派-->
   <Item name="降临派首领教袍" identifier="adventists_uniform" aliases="adventistsuniform" subcategory="the_adventists" category="Equipment" cargocontaineridentifier="metalcrate" tags="smallitem,clothing" scale="0.5" impactsoundtag="impact_soft">
     <Sprite name="adventists" texture="Content/Items/Jobgear/MiscJobGear.png" sourcerect="904,294,118,59" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Deconstruct time="10">
       <Item identifier="organicfiber" />
     </Deconstruct>
@@ -1002,7 +1002,7 @@
     </Deconstruct>
     <InventoryIcon name="the_adventists_combat Icon" texture="%ModDir%/items/Jobgear/the_adventists_combat_female.png" sourcerect="423,8,89,49" origin="0.5,0.5" />
     <Sprite name="the_adventists_combat" texture="%ModDir%/items/Jobgear/the_adventists_combat_female.png" sourcerect="423,8,89,49" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="the_adventists_combat Torso" texture="the_adventists_combat_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="the_adventists_combat Right Hand" texture="the_adventists_combat_[GENDER].png" limb="RightHand" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -1034,7 +1034,7 @@
     </Deconstruct>
     <InventoryIcon name="Anonymous Icon" texture="%ModDir%/items/Jobgear/pmc.png" sourcerect="163,0,99,184" origin="0.5,0.5" />
     <Sprite name="Anonymous" texture="Content/Items/Jobgear/MiscJobGear.png" sourcerect="904,294,118,59" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="pmc head" texture="%ModDir%/items/Jobgear/pmc.png" limb="Head" hidelimb="false" inheritorigin="false" inherittexturescale="false" scale="0.32" origin="0.48,-0.05" inheritsourcerect="false" sourcerect="607,48,95,63" />
       <sprite name="pmc Torso" texture="%ModDir%/items/Jobgear/pmc.png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -1069,7 +1069,7 @@
     </Deconstruct>
     <InventoryIcon name="Anonymous Icon" texture="%ModDir%/items/Jobgear/pmc_uniform1_male.png" sourcerect="174,24,87,142" origin="0.5,0.5" />
     <Sprite name="Anonymous" texture="Content/Items/Jobgear/MiscJobGear.png" sourcerect="904,294,118,59" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="pmc Torso" texture="%ModDir%/items/Jobgear/pmc_uniform1_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="pmc Right Hand" texture="%ModDir%/items/Jobgear/pmc_uniform1_[GENDER].png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -1108,7 +1108,7 @@
     </Deconstruct>
     <InventoryIcon name="Anonymous Icon" texture="%ModDir%/items/Jobgear/pmc_uniform2.png" sourcerect="173,20,99,169" origin="0.5,0.5" />
     <Sprite name="Anonymous" texture="Content/Items/Jobgear/MiscJobGear.png" sourcerect="904,294,118,59" depth="0.6" origin="0.5,0.5" />
-    <Body width="180" height="50" density="30" friction="0.8" restitution="0.01" />
+    <Body width="180" height="50" density="12" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
       <sprite name="pmc Torso" texture="%ModDir%/items/Jobgear/pmc_uniform2.png" limb="Torso" depthlimb="Jaw" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="pmc Right Hand" texture="%ModDir%/items/Jobgear/pmc_uniform2.png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />

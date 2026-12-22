@@ -409,6 +409,12 @@
   <entityname.tsm_hengberley_star>Hengberley Star</entityname.tsm_hengberley_star>
   <entitydescription.tsm_hengberley_star>Indigo overlaps with dark emerald veins; the crystal surface ripples with the cold rainbow unique to the abyss. The algal traces tangled at its base are the silent palm lines of the deep sea. A brush of the fingertip feels like touching the tide floor unthawed for millennia—trapped in its frigid crystal core is the lingering echo of slumbering ocean currents.</entitydescription.tsm_hengberley_star>
   <!--杂物-->
+  <entityname.lm_sjtj>Coalition Weapon Upgrade Kit</entityname.lm_sjtj>
+  <entitydescription.lm_sjtj>An upgrade kit that can modernize certain firearms used by the coalition. Available from the arms dealer at coalition stations once coalition reputation is above 85.</entitydescription.lm_sjtj>
+  <entityname.fkj_sjtj>Separatists Weapon Upgrade Kit</entityname.fkj_sjtj>
+  <entitydescription.fkj_sjtj>An upgrade kit that can modernize certain firearms used by the separatists. Available from the arms dealer at separatists stations once separatists reputation is above 85.</entitydescription.fkj_sjtj>
+  <entityname.tsm_sjtj>TSM Weapon Upgrade Kit</entityname.tsm_sjtj>
+  <entitydescription.tsm_sjtj>An upgrade kit that can modernize certain firearms used by TSM. Available from the arms dealer at TSM stations once TSM reputation is above 85.</entitydescription.tsm_sjtj>
   <entityname.tsm_pq>Paint</entityname.tsm_pq>
   <entitydescription.tsm_pq>The large industrial equipment at the site is capable of manufacturing it, and you can use it to apply your favorite paint job to firearms.</entitydescription.tsm_pq>
   <entityname.tsm_item_cnc>CNC aluminum alloy</entityname.tsm_item_cnc>
@@ -519,10 +525,10 @@
   <entitydescription.tsm_ynby>Confidential formula. Promotes blood circulation, dissipates blood stasis, reduces swelling, and alleviates pain. For bruises, sprains, and traumatic injuries. Spray onto the affected area to effectively relieve blunt force trauma. Do not use on open bleeding soft tissue wounds!</entitydescription.tsm_ynby>
   <entityname.tsm_analgesic>Painkiller</entityname.tsm_analgesic>
   <entitydescription.tsm_analgesic>A bottle of potent fast-release painkillers, used to prevent the negative effects caused by limb injuries. Not intended for emergency treatment. One bottle, five courses of treatment. Addictive.</entitydescription.tsm_analgesic>
-  <entityname.tsm_leg>Cyber Leg</entityname.tsm_leg>
-  <entitydescription.tsm_leg>Provides no attribute bonuses, but does not obscure clothing or equipment</entitydescription.tsm_leg>
-  <entityname.tsm_Forearm>Cyber Arm</entityname.tsm_Forearm>
-  <entitydescription.tsm_Forearm>Provides no attribute bonuses, but does not obscure clothing or equipment</entitydescription.tsm_Forearm>.
+  <entityname.tsm_leg>Bionic Leg</entityname.tsm_leg>
+  <entitydescription.tsm_leg>Provides no attribute bonuses; otherwise identical to the original.</entitydescription.tsm_leg>
+  <entityname.tsm_Forearm>Bionic Arm</entityname.tsm_Forearm>
+  <entitydescription.tsm_Forearm>Provides no attribute bonuses; otherwise identical to the original.</entitydescription.tsm_Forearm>
   <!--补给-->
   <entityname.tsm_pgcflare>Guardian Landing Pod Indicator</entityname.tsm_pgcflare>
   <entitydescription.tsm_pgcflare>'Remember the feeling of distress, call T.S.M'\n\nUsage: Throw it out and wait patiently. (Exists only in one round)</entitydescription.tsm_pgcflare>
@@ -1401,10 +1407,7 @@
   <loadingscreentip>Whether it is the Coalition, separatists, or TSM forces, they will call for reinforcements after encountering their first enemy. Be sure to be cautious.—TSM</loadingscreentip>
   <loadingscreentip>The Beowulf Squadron is the Coalition's most elite riot control and counter-terrorism unit. As the war continues to escalate, the responsibilities of this unit have far exceeded traditional riot control tasks and have been granted higher authority. Now, they are not only the pacifiers on the battlefield but also play the roles of judges, police, and executioners, becoming the Coalition's truly authoritative force that integrates trial and execution.—TSM</loadingscreentip>
   <loadingscreentip>The occupying forces are the Coalition's ace troops, known for their powerful heavy firepower, comprehensive support capabilities, and thick armor. They are the most formidable force on the conventional battlefield, showing overwhelming combat effectiveness in both offense and defense.—TSM</loadingscreentip>
-  <loadingscreentip>EMBI, short for Europa Magic Biotechnology Company, mainly develops biological weapons—TSM</loadingscreentip>
   <loadingscreentip>Press Alt 1 F for quick activation of overhead shooting.    Press Alt 1 G for quick activation of helmet function.--------TSM</loadingscreentip>
-  <loadingscreentip>The Thunder and The Inferno could directly damage targets within submarines, challenging the EMBI proving grounds or the Triplet without preparation is suicide! Try to lead the targets away with flares, to buy time for repair or damage------suger security officer biology lecture-9</loadingscreentip>
-  <loadingscreentip>The Thunder and The Inferno could directly damage targets within submarines, challenging the EMBI proving grounds or the Triplet without preparation is suicide! Try to lead the targets away with flares, to buy time for repair or damage------suger security officer biology lecture-9</loadingscreentip>
   <!--Channel Filter-->
   <entityname.tsm_channel_filter>Channel Filter</entityname.tsm_channel_filter>
   <entitydescription.tsm_channel_filter>Insert into a headset to enable multi-channel listening. Enter multiple channel numbers separated by commas (the default chat channel is 0).</entitydescription.tsm_channel_filter>

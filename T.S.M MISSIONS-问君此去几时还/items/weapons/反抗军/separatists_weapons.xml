@@ -3859,6 +3859,13 @@
         <Containable items="flashlight" hide="false" itempos="25,3" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-24,9.5" depth="0.56" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_groza_skins_saw" hide="false" setactive="true" itempos="14,2">
           <StatusEffect type="OnInserted" target="This" setvalue="true" condition="50" />

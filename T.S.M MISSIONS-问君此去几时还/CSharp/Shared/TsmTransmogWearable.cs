@@ -8,7 +8,10 @@ using Barotrauma;
 using Barotrauma.Items.Components;
 using Barotrauma.LuaCs;
 using Microsoft.Xna.Framework;
+#if CLIENT
+// 本文件放在 Shared，服务端也会编译；服务端 LuaCs 不引用 MonoGame.Graphics。
 using Microsoft.Xna.Framework.Graphics;
+#endif
 
 namespace TsmTransmog.Components
 {

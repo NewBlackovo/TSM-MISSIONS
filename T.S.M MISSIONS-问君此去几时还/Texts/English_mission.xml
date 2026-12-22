@@ -73,35 +73,49 @@
   <missionsonarlabel.tsmmission17>Crawler</missionsonarlabel.tsmmission17>
   <!--EMBI实验体-->
   <!-- tsmmission21 -->
-  <missionname.tsmmission21>EMBI Test Subject</missionname.tsmmission21>
-  <missiondescription.tsmmission21>The EMBI transport carrying Experiment 001 went down in this passage. Some of the subjects survived and are now roaming these waters. The subjects are extremely aggressive, so the passage has been sealed off, and the authorities are in urgent need of someone to deal with the problem.</missiondescription.tsmmission21>
-  <missionsuccess.tsmmission21>This mission must be kept strictly confidential.</missionsuccess.tsmmission21>
-  <missionheader0.tsmmission21>Containment Failure</missionheader0.tsmmission21>
-  <missionmessage0.tsmmission21>Shh! Keep quiet!</missionmessage0.tsmmission21>
+  <missionname.tsmmission21>Nuclear Mutagen Sample</missionname.tsmmission21>
+  <missiondescription.tsmmission21>Not long ago, the Miracle Sea Advanced Operations Department test-detonated a thermonuclear bomb of a certain type in this region. I'm sure you saw it on the news. But we have now run into some unexpected trouble: a group of migrating Giant Spinelings was exposed to radioactive contamination and developed DNA mutations. They attacked our research vessel, causing mass casualties. We cannot allow the adverse consequences of nuclear weapons to produce any diplomatic repercussions or negative public opinion. This is our bottom line, and it was our original intention.
+    The incident cannot be allowed to escalate any further. We must understand the effects of radioactive contamination on native life, and it will take time to deploy Sunset. So if you can eliminate these mutated Giant Spinelings as quickly as possible, so much the better. Be careful: the decay of the radioactive contamination has greatly strengthened the Spinelings' bone spikes. Your hull cannot withstand that kind of penetration, so we recommend using offense as defense and ending this quickly.</missiondescription.tsmmission21>
+  <missionsuccess.tsmmission21>The nuclear mutagen sample has been recovered. Awaiting the next experiment.</missionsuccess.tsmmission21>
+  <missionfailure.tsmmission21>Reassess\nThe truly awe-inspiring thing has never been how much energy we can release, but that humanity, having gained the power to change the world, knows where the limits of that power must lie. Sunset Mountain will take over the mission, and research into applied nuclear technology may be suspended for a time. We hope our enemies feel the same way.</missionfailure.tsmmission21>
+  <missionheader0.tsmmission21>“Now I am become Death, the destroyer of worlds”</missionheader0.tsmmission21>
+  <missionmessage0.tsmmission21>From the first time humans used a wooden club to defeat invaders to Einstein writing E=mc^2 on a blackboard, the pace of technological progress has far surpassed the universe's expectations. The wooden club thrown by an ape-man has not yet landed, and yet in midair it has already become a ten-thousand-ton warship. As we embrace the beauty of technology, we should also fear the revelation it brings.</missionmessage0.tsmmission21>
   <missionsonarlabel.tsmmission21>Subject No. 1</missionsonarlabel.tsmmission21>
   <!-- tsmmission21_easy -->
-  <missionname.tsmmission21_easy>EMBI Test Subject</missionname.tsmmission21_easy>
-  <missiondescription.tsmmission21_easy>The EMBI transport carrying Experiment 001 went down in this passage. Some of the subjects survived and are now roaming these waters. The subjects are extremely aggressive, so the passage has been sealed off, and the authorities are in urgent need of someone to deal with the problem.</missiondescription.tsmmission21_easy>
-  <missionsuccess.tsmmission21_easy>This mission must be kept strictly confidential.</missionsuccess.tsmmission21_easy>
-  <missionheader0.tsmmission21_easy>Containment Failure</missionheader0.tsmmission21_easy>
-  <missionmessage0.tsmmission21_easy>Shh! Keep quiet!</missionmessage0.tsmmission21_easy>
+  <missionname.tsmmission21_easy>Nuclear Mutagen Sample</missionname.tsmmission21_easy>
+  <missiondescription.tsmmission21_easy>Not long ago, the Miracle Sea Advanced Operations Department test-detonated a thermonuclear bomb of a certain type in this region. I'm sure you saw it on the news. But we have now run into some unexpected trouble: a group of migrating Giant Spinelings was exposed to radioactive contamination and developed DNA mutations. They attacked our research vessel, causing mass casualties. We cannot allow the adverse consequences of nuclear weapons to produce any diplomatic repercussions or negative public opinion. This is our bottom line, and it was our original intention.
+    The incident cannot be allowed to escalate any further. We must understand the effects of radioactive contamination on native life, and it will take time to deploy Sunset. So if you can eliminate these mutated Giant Spinelings as quickly as possible, so much the better. Be careful: the decay of the radioactive contamination has greatly strengthened the Spinelings' bone spikes. Your hull cannot withstand that kind of penetration, so we recommend using offense as defense and ending this quickly.</missiondescription.tsmmission21_easy>
+  <missionsuccess.tsmmission21_easy>The nuclear mutagen sample has been recovered. Awaiting the next experiment.</missionsuccess.tsmmission21_easy>
+  <missionfailure.tsmmission21_easy>Reassess\nThe truly awe-inspiring thing has never been how much energy we can release, but that humanity, having gained the power to change the world, knows where the limits of that power must lie. Sunset Mountain will take over the mission, and research into applied nuclear technology may be suspended for a time. We hope our enemies feel the same way.</missionfailure.tsmmission21_easy>
+  <missionheader0.tsmmission21_easy>“Now I am become Death, the destroyer of worlds”</missionheader0.tsmmission21_easy>
+  <missionmessage0.tsmmission21_easy>From the first time humans used a wooden club to defeat invaders to Einstein writing E=mc^2 on a blackboard, the pace of technological progress has far surpassed the universe's expectations. The wooden club thrown by an ape-man has not yet landed, and yet in midair it has already become a ten-thousand-ton warship. As we embrace the beauty of technology, we should also fear the revelation it brings.</missionmessage0.tsmmission21_easy>
   <missionsonarlabel.tsmmission21_easy>Subject No. 1</missionsonarlabel.tsmmission21_easy>
   <!-- tsmmission23 -->
-  <missionname.tsmmission23>Trial ground of EMBI(1)</missionname.tsmmission23>
-  <missiondescription.tsmmission23>The EMBI lanched a challenge，their new subject is ready to use，currently recruiting crews who have the courage to fight them，they will record the data will engaging.You will be paid a lot if came back in one piece.</missiondescription.tsmmission23>
-  <missionsuccess.tsmmission23>The gods are mourning! Let me hear... who is wailing——</missionsuccess.tsmmission23>
-  <missionfailure.tsmmission23>You failed...eventually</missionfailure.tsmmission23>
-  <missionheader0.tsmmission23>Dirge of Death</missionheader0.tsmmission23>
-  <missionmessage0.tsmmission23>Dirge of Death has rang, but it's the praise of the connection to another world.</missionmessage0.tsmmission23>
-  <missionsonarlabel.tsmmission23>THE THREE KING</missionsonarlabel.tsmmission23>
+  <missionname.tsmmission23>Side Mission [Major Event Retrospective: Operation Piezoelectric (Part One) · The Three Kings Take the Throne]</missionname.tsmmission23>
+  <missiondescription.tsmmission23>“Hot springs wrote the first draft, toxins provided flesh and blood, and lightning pulled down the barrier—and thus Europa's primordial ocean life was born.” This was the “Trinity” hypothesis Dr. Lin Han proposed while studying the Thunder Dragon. He was forever invoking myths and legends by way of illustration, trying to explain to people how Europa's marine life came to be. But who bestowed this “Trinity”? Lin Han kept trying to probe the Creator's motives, only to be shattered in the end. The aftereffects of the Battle of Operation Piezoelectric still wound the descendants of Europa's people to this day. Perhaps the answer is unknowable; perhaps life itself is the miracle.</missiondescription.tsmmission23>
+  <missionsuccess.tsmmission23>The old gods are disenchanted; science is eternal; the children will remember your victory forever.</missionsuccess.tsmmission23>
+  <missionfailure.tsmmission23>The Kingdom of Heaven Descends\nLin Han always imagined a possibility: that the civilization of the ruins had also once sought the answer to life from the “Three Kings.”
+    At a certain moment in the course of the research, it was as if two archaeologists from different civilizations, separated by centuries, saw the fingerprints each had left on the same artifact. Two pairs of equally curious eyes, across the long ages, gazed together at that crack leading into the abyss, trying to glimpse its master.
+    And the only answer the abyss gave was destruction.</missionfailure.tsmmission23>
+  <missionheader0.tsmmission23>Wildflowers bloom on the grassland that witnessed the death of the gods</missionheader0.tsmmission23>
+  <missionmessage0.tsmmission23>After the “Three Kings” fell, the Earth Wailer fled deep into a volcano in the Hydrothermal Wastes, where it has slumbered ever since. The Plaguebringer became a malformed tumor and burst open into a cloud of toxic mist. The Thunder Dragon exhausted its last reserves of energy, collapsed with a thunderous crash, and was captured and contained.
+    After joint deliberation among the delegations, the Thunder Dragon's broken body was handed over to the Coalition's dedicated research team, led by xenobiologist Dr. Lin Han. No one imagined that this work would come to entangle him for his entire life—and torment him for just as long.
+    The archives filled with hypotheses and papers, yet all the questions on the web converged on one unsolvable point at its center. Over time, people lost interest in the research, the higher-ups stopped asking, and more and more funding was withdrawn—until civil war broke out in Europa... Dr. Lin Han's research on the Three Kings was cut off from funding entirely. This, too, pushed him to his final extreme.
+    He would speak directly to the gods and demand an answer for their suffocating, silent arrogance... (To be continued)</missionmessage0.tsmmission23>
+  <missionsonarlabel.tsmmission23>New Three Kings</missionsonarlabel.tsmmission23>
   <!-- tsmmission23_easy -->
-  <missionname.tsmmission23_easy>Trial ground of EMBI(1)</missionname.tsmmission23_easy>
-  <missiondescription.tsmmission23_easy>The EMBI lanched a challenge，their new subject is ready to use，currently recruiting crews who have the courage to fight them，they will record the data will engaging.You will be paid a lot if came back in one piece.</missiondescription.tsmmission23_easy>
-  <missionsuccess.tsmmission23_easy>The gods are mourning! Let me hear... who is wailing——</missionsuccess.tsmmission23_easy>
-  <missionfailure.tsmmission23_easy>You failed...eventually</missionfailure.tsmmission23_easy>
-  <missionheader0.tsmmission23_easy>Dirge of Death</missionheader0.tsmmission23_easy>
-  <missionmessage0.tsmmission23_easy>Dirge of Death has rang, but it's the praise of the connection to another world.</missionmessage0.tsmmission23_easy>
-  <missionsonarlabel.tsmmission23_easy>THE THREE KING</missionsonarlabel.tsmmission23_easy>
+  <missionname.tsmmission23_easy>Side Mission [Major Event Retrospective: Operation Piezoelectric (Part One) · The Three Kings Take the Throne]</missionname.tsmmission23_easy>
+  <missiondescription.tsmmission23_easy>“Hot springs wrote the first draft, toxins provided flesh and blood, and lightning pulled down the barrier—and thus Europa's primordial ocean life was born.” This was the “Trinity” hypothesis Dr. Lin Han proposed while studying the Thunder Dragon. He was forever invoking myths and legends by way of illustration, trying to explain to people how Europa's marine life came to be. But who bestowed this “Trinity”? Lin Han kept trying to probe the Creator's motives, only to be shattered in the end. The aftereffects of the Battle of Operation Piezoelectric still wound the descendants of Europa's people to this day. Perhaps the answer is unknowable; perhaps life itself is the miracle.</missiondescription.tsmmission23_easy>
+  <missionsuccess.tsmmission23_easy>The old gods are disenchanted; science is eternal; the children will remember your victory forever.</missionsuccess.tsmmission23_easy>
+  <missionfailure.tsmmission23_easy>The Kingdom of Heaven Descends\nLin Han always imagined a possibility: that the civilization of the ruins had also once sought the answer to life from the “Three Kings.”
+    At a certain moment in the course of the research, it was as if two archaeologists from different civilizations, separated by centuries, saw the fingerprints each had left on the same artifact. Two pairs of equally curious eyes, across the long ages, gazed together at that crack leading into the abyss, trying to glimpse its master.
+    And the only answer the abyss gave was destruction.</missionfailure.tsmmission23_easy>
+  <missionheader0.tsmmission23_easy>Wildflowers bloom on the grassland that witnessed the death of the gods</missionheader0.tsmmission23_easy>
+  <missionmessage0.tsmmission23_easy>After the “Three Kings” fell, the Earth Wailer fled deep into a volcano in the Hydrothermal Wastes, where it has slumbered ever since. The Plaguebringer became a malformed tumor and burst open into a cloud of toxic mist. The Thunder Dragon exhausted its last reserves of energy, collapsed with a thunderous crash, and was captured and contained.
+    After joint deliberation among the delegations, the Thunder Dragon's broken body was handed over to the Coalition's dedicated research team, led by xenobiologist Dr. Lin Han. No one imagined that this work would come to entangle him for his entire life—and torment him for just as long.
+    The archives filled with hypotheses and papers, yet all the questions on the web converged on one unsolvable point at its center. Over time, people lost interest in the research, the higher-ups stopped asking, and more and more funding was withdrawn—until civil war broke out in Europa... Dr. Lin Han's research on the Three Kings was cut off from funding entirely. This, too, pushed him to his final extreme.
+    He would speak directly to the gods and demand an answer for their suffocating, silent arrogance... (To be continued)</missionmessage0.tsmmission23_easy>
+  <missionsonarlabel.tsmmission23_easy>New Three Kings</missionsonarlabel.tsmmission23_easy>
   <!-- tsmmission24 -->
   <missionname.tsmmission24>Hell in Abyss</missionname.tsmmission24>
   <missiondescription.tsmmission24>EMBI alternated T044Y subject basd on the data collected last time，currently recruiting crews who have the courage to fight them，don't konw if you're intersted.</missiondescription.tsmmission24>
@@ -300,19 +314,17 @@
   <missionsonarlabel.tsmmission40_easy>Unknown</missionsonarlabel.tsmmission40_easy>
   <!--移植-->
   <!-- tsmmission41 -->
-  <missionname.tsmmission41>Earthquake</missionname.tsmmission41>
-  <missiondescription.tsmmission41>Intense pulse interference detected. Severe tremors plague this channel. Captains, steer clear. The T.S.M will resolve this.</missiondescription.tsmmission41>
-  <missionsuccess.tsmmission41>A cataclysmic upheaval has begun.</missionsuccess.tsmmission41>
-  <missionheader0.tsmmission41>Judgment</missionheader0.tsmmission41>
-  <missionmessage0.tsmmission41>I surrender time to the abyss, letting it churn beneath my steed. I dig my grave within my own eyes.</missionmessage0.tsmmission41>
-  <missionsonarlabel.tsmmission41>Epicenter</missionsonarlabel.tsmmission41>
-  <!-- tsmmission41_easy -->
-  <missionname.tsmmission41_easy>Earthquake</missionname.tsmmission41_easy>
-  <missiondescription.tsmmission41_easy>Intense pulse interference detected. Severe tremors plague this channel. Captains, steer clear. The T.S.M will resolve this.</missiondescription.tsmmission41_easy>
-  <missionsuccess.tsmmission41_easy>A cataclysmic upheaval has begun.</missionsuccess.tsmmission41_easy>
-  <missionheader0.tsmmission41_easy>Judgment</missionheader0.tsmmission41_easy>
-  <missionmessage0.tsmmission41_easy>I surrender time to the abyss, letting it churn beneath my steed. I dig my grave within my own eyes.</missionmessage0.tsmmission41_easy>
-  <missionsonarlabel.tsmmission41_easy>Epicenter</missionsonarlabel.tsmmission41_easy>
+  <missionname.tsm_epicenter_investigation>Earthquake</missionname.tsm_epicenter_investigation>
+  <tsm_epicenter_investigation.description>The earthquake has destabilized the seabed and triggered landslides, and the outpost is in imminent danger; the disturbance churns up sediment, sonar readings become unreliable, and the currents shift abruptly… The media reports a natural geological disaster, but things are far from simple. Since Jupiter fell, the ancient lords have reawakened in the deepest reaches of Europa. We do not know why they are migrating upward, where they are going, or what they intend to do, but every move they make is a disaster for the shipping lanes.
+    The high command rejected a nuclear strike. Europa's creatures have lived in radiation for thousands of years; no one can guarantee that radiation would not trigger an even more dangerous mutation. So we will keep watching and hold fire unless necessary. Conventional turrets are all but useless against it, so you may withdraw at any time if you wish. Your mission is to remain silent and get as close to the epicenter as possible; we will collect geological data from your submarine in real time.</tsm_epicenter_investigation.description>
+  <tsm_epicenter_investigation.arrival.header>At the Epicenter</tsm_epicenter_investigation.arrival.header>
+  <tsm_epicenter_investigation.arrival.text>You have found the source of the quakes: the creature known as the Epicenter. Stay silent, get within 150 m and see it with your own eyes to complete the epicenter observation. Once observed, you may withdraw or choose to fight.</tsm_epicenter_investigation.arrival.text>
+  <tsm_epicenter_investigation.observed.header>Observation Complete</tsm_epicenter_investigation.observed.header>
+  <tsm_epicenter_investigation.observed.text>You have entered within 150 m and confirmed the Epicenter visually. Geological data is being transmitted in real time. You may withdraw now, or continue the fight.</tsm_epicenter_investigation.observed.text>
+  <tsm_epicenter_investigation.win.header>I Give the Stone Back to the Stone, and Let Victory Be Victory</tsm_epicenter_investigation.win.header>
+  <tsm_epicenter_investigation.win.text>Now that we have the power to stop the disaster, why stand by and do nothing? “Man will conquer nature” is a truth proven again and again.</tsm_epicenter_investigation.win.text>
+  <tsm_epicenter_investigation.flee.header>Mission Complete</tsm_epicenter_investigation.flee.header>
+  <tsm_epicenter_investigation.flee.text>The geological data has been successfully collected. Continuing to fight would only cause stronger earthquakes. Perhaps it has already become part of Europa; tearing out a load-bearing wall would only make the whole building collapse.</tsm_epicenter_investigation.flee.text>
   <!-- tsmmission42 -->
   <missionname.tsmmission42>Leviathan Tide</missionname.tsmmission42>
   <missiondescription.tsmmission42>On Earth, there were whalers. On Europa, we have similar hunters—but their prey is no ordinary whale. Sailor, head to the target zone and eliminate all cetacean lifeforms.</missiondescription.tsmmission42>
@@ -794,6 +806,8 @@
   <entitydescription.tsm_t037a_missionitem>Mission item—Dr. Lin Han’s device, which he attempted to use for communicating with T037.</entitydescription.tsm_t037a_missionitem>
   <entityname.tsm_experimental_003>Sleeping Test Subject</entityname.tsm_experimental_003>
   <entitydescription.tsm_experimental_003>It will awaken once the paralytic agent is exhausted</entitydescription.tsm_experimental_003>
+  <entityname.tsm_epicturnshell>Epicenter Carapace</entityname.tsm_epicturnshell>
+  <entitydescription.tsm_epicturnshell>A carapace shed from the Epicenter. It is indestructible and extremely heavy, requiring some effort to hold.</entitydescription.tsm_epicturnshell>
   <entityname.mvdxe>Witch's Jaw</entityname.mvdxe>
   <entitydescription.mvdxe>A proof of your victory over her.</entitydescription.mvdxe>
   <entityname.lldyj>T037's Eye</entityname.lldyj>

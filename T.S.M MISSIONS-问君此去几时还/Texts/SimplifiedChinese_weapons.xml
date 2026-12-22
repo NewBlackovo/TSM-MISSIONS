@@ -358,12 +358,16 @@
   <entityname.tsm_operatorassistancesystems>操作者辅助系统(OAS)</entityname.tsm_operatorassistancesystems>
   <entitydescription.tsm_operatorassistancesystems>操作者 暴乱者 始作俑者\n\n操作者辅助系统，可以在危机时刻提供必要的治疗，同时也提供通讯功能\n可插入频道过滤器以同时监听多个频道，输入频道号并用逗号隔开。</entitydescription.tsm_operatorassistancesystems>
   <!--配件-->
-  <entityname.tsm_flashlight>强光手电筒</entityname.tsm_flashlight>
-  <entitydescription.tsm_flashlight>更远的照明距离</entitydescription.tsm_flashlight>
-  <entityname.tsm_flashlight_t>战术手电筒</entityname.tsm_flashlight_t>
-  <entitydescription.tsm_flashlight_t>更大的照明范围</entitydescription.tsm_flashlight_t>
-  <entityname.tsm_jgzsq>激光指示器</entityname.tsm_jgzsq>
-  <entitydescription.tsm_jgzsq>可以放入枪械内，可以减少一定程度对队友的伤害，手持时可以切换颜色\n在陆地上-70%对队友伤害\n在水里-30%对队友伤害</entitydescription.tsm_jgzsq>
+  <entityname.tsm_flashlight_x300u>X300U小型下挂战术手电枪灯</entityname.tsm_flashlight_x300u>
+  <entitydescription.tsm_flashlight_x300u>‖color:253,250,5,255‖可装手枪、长枪‖color:end‖ \n‖color:253,250,5,255‖原版手电亮度，按钮开启‖color:end‖ \n‖color:253,250,5,255‖耗电慢‖color:end‖ \n手枪长枪两用下挂枪灯，650流明亮度，重量轻巧，功耗低续航久</entitydescription.tsm_flashlight_x300u>
+  <entityname.tsm_flashlight_m600>M600导轨战术手电枪灯</entityname.tsm_flashlight_m600>
+  <entitydescription.tsm_flashlight_m600>‖color:253,250,5,255‖可装长枪、头盔‖color:end‖ \n‖color:253,250,5,255‖长按右键点亮，水推亮度‖color:end‖ \nSureFire神火M600战术侦查手电，1000流明亮度，安装在枪导轨或模块化头盔导轨。安装在枪导轨上时带远程鼠尾压力开关，可以举枪同时快速远程点亮。通过底座环可固定在武器或头盔的导轨上</entitydescription.tsm_flashlight_m600>
+  <entityname.tsm_flashlight_sol>Baldr SOL 导轨强光手电枪灯</entityname.tsm_flashlight_sol>
+  <entitydescription.tsm_flashlight_sol>‖color:253,250,5,255‖可装长枪、头盔‖color:end‖ \n‖color:253,250,5,255‖亮度最高，按钮窗口控制开关‖color:end‖ \nValhalla Tactical 瓦哈纳战术1600流明高亮导轨灯，通过底座环可固定在武器或头盔的导轨上</entitydescription.tsm_flashlight_sol>
+  <entityname.tsm_jgzsq_blkside>PEQ-15激光指示器（黑色侧导轨）</entityname.tsm_jgzsq_blkside>
+  <entitydescription.tsm_jgzsq_blkside>可安装在大部分武器的皮轨的侧面或顶部，需要电池才能工作，可减少一定程度对队友造成的伤害，手持时可切换激光颜色\n‖color:253,250,5,255‖在陆地上-70%对队友伤害‖color:end‖\n‖color:253,250,5,255‖在水里-30%对队友伤害‖color:end‖</entitydescription.tsm_jgzsq_blkside>
+  <entityname.tsm_jgzsq_fdeside>PEQ-15激光指示器（沙色侧导轨）</entityname.tsm_jgzsq_fdeside>
+  <entitydescription.tsm_jgzsq_fdeside>可安装在大部分武器的皮轨的侧面或顶部，需要电池才能工作，可减少一定程度对队友造成的伤害，手持时可切换激光颜色\n‖color:253,250,5,255‖在陆地上-70%对队友伤害‖color:end‖\n‖color:253,250,5,255‖在水里-30%对队友伤害‖color:end‖</entitydescription.tsm_jgzsq_fdeside>
   <entityname.tsm_grip_reload>SI理线阻手握把</entityname.tsm_grip_reload>
   <entitydescription.tsm_grip_reload>让人手保持一个半握半托的手势，换弹时可以让人更方便按下释放键\n加快换弹速度\n减少10%散布\n-10%移动速度</entitydescription.tsm_grip_reload>
   <entityname.tsm_grip_straight_light>M900L战术灯直握把</entityname.tsm_grip_straight_light>
@@ -467,6 +471,8 @@
     -5%攻击速度
     -10%移动速度
     滚动鼠标滚轮可放大缩小视野</entitydescription.tsm_sight_elcan>
+  <entityname.tsm_cheekrest>无托步枪通用托腮板</entityname.tsm_cheekrest>
+  <entitydescription.tsm_cheekrest>安装在无托武器上，免疫手臂受伤造成的持枪晃动</entitydescription.tsm_cheekrest>
   <entityname.tsm_renou>测试人偶召唤</entityname.tsm_renou>
   <entitydescription.tsm_renou>召唤一个用以测试伤害的人偶，人偶基础血量为300（血量会随着服务器倍率增加），只能在玩家潜艇上召唤
     人偶头盔-80%伤害、-90%出血
@@ -685,7 +691,7 @@
     诱饵型炮射导弹，发射后会在150m左右的位置停止，并持续发出声波信号吸引生物靠近，请注意爆炸范围内的强emp效果</entitydescription.tsm_snoar_shell>
   <entityname.tsm_embi_shell>命运之拳</entityname.tsm_embi_shell>
   <entitydescription.tsm_embi_shell>轨道炮弹药
-    由EMBI研发制造的特殊弹道修正型炮射核弹，这种弹药可以在一定范围内修正弹道</entitydescription.tsm_embi_shell>
+    由TSM研发制造的特殊弹道修正型炮射轨道炮，这种弹药可以在一定范围内修正弹道</entitydescription.tsm_embi_shell>
   <entityname.tsm_zc>‖color:143,109,212,255‖战车突击步枪‖color:end‖</entityname.tsm_zc>
   <entitydescription.tsm_zc>再好的设计也无力应对磕了药的子弹，想打准，就去练。但是它的消音器确实不错。使用‖color:0,200,0,255‖奇迹之海弹药‖color:end‖。
     ‖color:255,255,255,255‖倍率：1.25

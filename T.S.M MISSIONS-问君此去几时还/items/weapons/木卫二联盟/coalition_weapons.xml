@@ -109,7 +109,11 @@
         <Containable items="flashlight" hide="false" itempos="25,-3" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-38,6.75" depth="0.56" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_l85a2_skins" hide="false" setactive="true" />
       </SubContainer>
     </ItemContainer>
@@ -344,7 +348,11 @@
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
+        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-20.5,5.5" depth="0.56" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_famas_skins" hide="false" setactive="true" />
       </SubContainer>
     </ItemContainer>
@@ -513,6 +521,10 @@
           <StatusEffect type="OnContaining" target="This" barrelpos="380,18" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="270,18" setvalue="true" disabledeltatime="true" />
         </Containable>
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-32,4.5" depth="0.56" setactive="true" />
       </SubContainer>
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="1500" fadeouttime="6" />
@@ -744,6 +756,13 @@
         <Containable items="tsm_gun_silencers_zz" hide="false" itempos="51,4.5" containedspritedepth="0.51" setactive="true">
           <StatusEffect type="OnContaining" target="This" barrelpos="255,17" setvalue="true" disabledeltatime="true" />
           <StatusEffect type="OnRemoved" target="This" barrelpos="170,17" setvalue="true" disabledeltatime="true" />
+        </Containable>
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-30.5,10.5" depth="0.56" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
         </Containable>
       </SubContainer>
     </ItemContainer>
@@ -1003,7 +1022,11 @@
         <Containable items="reload_speed" hide="false" itempos="-17,-4.65" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
+        <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-34.6,8" depth="0.56" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="7" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_vhs2_skins" hide="false" setactive="true" />
       </SubContainer>
     </ItemContainer>
@@ -1224,7 +1247,14 @@
         <Containable items="reload_speed" hide="false" itempos="-21.5,-3" depth="0.56" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
+        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-25.5,12" depth="0.56" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_mdr_skins" itempos="0,0" hide="false" setactive="true" />
       </SubContainer>
     </ItemContainer>
@@ -1450,7 +1480,17 @@
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="1340,972,140,132" origin="0.5,0.5" />
-        <Containable items="reload_speed" hide="false" itempos="-28.5,-4" depth="0.56" setactive="true" />
+        <Containable items="reload_speed" hide="false" itempos="-28.5,-4" depth="0.56" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-32,10" depth="0.56" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
       </SubContainer>
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="1000" fadeouttime="6" />
@@ -5676,6 +5716,10 @@
         <Containable items="tsm_grip_rk1" hide="false" itempos="15,-7" setactive="true" />
         <Containable items="tsm_grip_thumb" hide="false" itempos="20,-6" rotation="2" setactive="true" />
         <Containable items="grip" hide="false" itempos="25,-10" depth="0.56" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-56.5,10" depth="0.56" setactive="true" />
       </SubContainer>
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="2500" fadeouttime="5" />

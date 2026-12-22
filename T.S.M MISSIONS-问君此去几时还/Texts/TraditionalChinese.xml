@@ -401,6 +401,12 @@
   <entityname.tsm_helmet_diving>頭盔用潛水面罩</entityname.tsm_helmet_diving>
   <entitydescription.tsm_helmet_diving>可放置於通訊頭盔，用於提供氧氣，也可以直接戴在頭上</entitydescription.tsm_helmet_diving>
   <!--雜物-->
+  <entityname.lm_sjtj>聯盟武器升級套件包</entityname.lm_sjtj>
+  <entitydescription.lm_sjtj>升級套件，可以為聯盟部分槍械進行現代化改裝，聯盟聲望大於85後，在聯盟站點軍火商處購買</entitydescription.lm_sjtj>
+  <entityname.fkj_sjtj>反抗軍武器升級套件包</entityname.fkj_sjtj>
+  <entitydescription.fkj_sjtj>升級套件，可以為反抗軍部分槍械進行現代化改裝，反抗軍聲望大於85後，在反抗軍站點軍火商處購買</entitydescription.fkj_sjtj>
+  <entityname.tsm_sjtj>TSM武器升級套件包</entityname.tsm_sjtj>
+  <entitydescription.tsm_sjtj>升級套件，可以為TSM部分槍械進行現代化改裝，TSM聲望大於85後，在TSM站點軍火商處購買</entitydescription.tsm_sjtj>
   <entityname.tsm_pq>噴漆</entityname.tsm_pq>
   <entitydescription.tsm_pq>站點的大型工業設備才能製造，用於製作槍械塗裝</entitydescription.tsm_pq>
   <entityname.tsm_item_cnc>CNC鋁合金</entityname.tsm_item_cnc>
@@ -479,10 +485,10 @@
   <entitydescription.tsm_ynby>保密配方，活血散瘀，消腫止痛，跌打損傷。噴塗至磕碰部位，可有效緩解鈍器傷，不可用於開放性出血軟組織！</entitydescription.tsm_ynby>
   <entityname.tsm_analgesic>止痛藥</entityname.tsm_analgesic>
   <entitydescription.tsm_analgesic>一瓶強效快釋止痛藥，用於防範因肢體受傷而造成的負面影響，不應用於急救。一瓶，五個療程，有成癮性。</entitydescription.tsm_analgesic>
-  <entityname.tsm_leg>賽博腿</entityname.tsm_leg>
-  <entitydescription.tsm_leg>無任何屬性增益，但不會遮擋衣服裝備</entitydescription.tsm_leg>
-  <entityname.tsm_Forearm>賽博臂</entityname.tsm_Forearm>
-  <entitydescription.tsm_Forearm>無任何屬性增益，但不會遮擋衣服裝備</entitydescription.tsm_Forearm>。
+  <entityname.tsm_leg>仿生腿</entityname.tsm_leg>
+  <entitydescription.tsm_leg>無任何屬性增益，與原裝別無二致</entitydescription.tsm_leg>
+  <entityname.tsm_Forearm>仿生臂</entityname.tsm_Forearm>
+  <entitydescription.tsm_Forearm>無任何屬性增益，與原裝別無二致</entitydescription.tsm_Forearm>
   <!--補給-->
   <!--裝備：其他-->
   <entityname.tsm_suecide_vest>自殺式背心</entityname.tsm_suecide_vest>
@@ -1457,7 +1463,6 @@
   <loadingscreentip>聯盟、反抗軍、奇蹟之海的部隊遇敵後皆會呼叫援軍，務必謹慎——奇蹟之海</loadingscreentip>
   <loadingscreentip>貝奧武夫中隊是聯盟最精銳的鎮暴反恐部隊。隨著戰事激化，職權遠超一般維安，兼具法官、警務、行刑者身分，成為聯盟集審判與執行於一身的權力利刃——奇蹟之海</loadingscreentip>
   <loadingscreentip>佔領軍為聯盟王牌部隊，以重火力、完整支援與厚實裝甲聞名，是正面戰場最難抗衡的勁敵，攻防皆具壓倒性戰力——奇蹟之海</loadingscreentip>
-  <loadingscreentip>EMBI 全名歐羅巴魔法生物科技公司，專門研發生物兵器——奇蹟之海</loadingscreentip>
   <loadingscreentip>按下 Alt+F 可快速開啟撩槍射擊，按下 Alt+G 可快速切換頭盔功能——奇蹟之海</loadingscreentip>
   <!--塗裝-->
   <entityname.tsm_zc_skins_o>戰車塗裝：九州</entityname.tsm_zc_skins_o>
@@ -1945,14 +1950,16 @@
 
     操作者輔助系統，可以在危機時刻提供必要的治療，同時也提供通訊功能\n可插入頻道過濾器以同時監聽多個頻道，輸入頻道號並用逗號隔開。</entitydescription.tsm_operatorassistancesystems>
   <!--配件-->
-  <entityname.tsm_flashlight>強光手電筒</entityname.tsm_flashlight>
-  <entitydescription.tsm_flashlight>更遠的照明距離</entitydescription.tsm_flashlight>
-  <entityname.tsm_flashlight_t>戰術手電筒</entityname.tsm_flashlight_t>
-  <entitydescription.tsm_flashlight_t>更大的照明範圍</entitydescription.tsm_flashlight_t>
-  <entityname.tsm_jgzsq>鐳射指示器</entityname.tsm_jgzsq>
-  <entitydescription.tsm_jgzsq>可以放入槍械內，可以減少一定程度對隊友的傷害,手持時可切換顏色
-    在陸地上-70%對隊友傷害
-    在水裡-30%對隊友傷害</entitydescription.tsm_jgzsq>
+  <entityname.tsm_flashlight_x300u>X300U小型下掛戰術手電槍燈</entityname.tsm_flashlight_x300u>
+  <entitydescription.tsm_flashlight_x300u>‖color:253,250,5,255‖可裝手槍、長槍‖color:end‖ \n‖color:253,250,5,255‖原版手電亮度，按鈕開啟‖color:end‖ \n‖color:253,250,5,255‖耗電慢‖color:end‖ \n手槍長槍兩用下掛槍燈，650流明亮度，重量輕巧，功耗低續航久</entitydescription.tsm_flashlight_x300u>
+  <entityname.tsm_flashlight_m600>M600導軌戰術手電槍燈</entityname.tsm_flashlight_m600>
+  <entitydescription.tsm_flashlight_m600>‖color:253,250,5,255‖可裝長槍、頭盔‖color:end‖ \n‖color:253,250,5,255‖長按右鍵點亮，水下推進器亮度‖color:end‖ \nSureFire神火M600戰術偵查手電，1000流明亮度，安裝在槍導軌或模組化頭盔導軌。安裝在槍導軌上時帶遠程鼠尾壓力開關，可以舉槍同時快速遠程點亮。通過底座環可固定在武器或頭盔的導軌上</entitydescription.tsm_flashlight_m600>
+  <entityname.tsm_flashlight_sol>Baldr SOL 導軌強光手電槍燈</entityname.tsm_flashlight_sol>
+  <entitydescription.tsm_flashlight_sol>‖color:253,250,5,255‖可裝長槍、頭盔‖color:end‖ \n‖color:253,250,5,255‖亮度最高，按鈕窗口控制開關‖color:end‖ \nValhalla Tactical 瓦哈納戰術1600流明高亮導軌燈，通過底座環可固定在武器或頭盔的導軌上</entitydescription.tsm_flashlight_sol>
+  <entityname.tsm_jgzsq_blkside>PEQ-15雷射指示器（黑色側導軌）</entityname.tsm_jgzsq_blkside>
+  <entitydescription.tsm_jgzsq_blkside>可安裝在大部分武器的皮軌側面或頂部，需要電池才能運作，可減少一定程度對隊友造成的傷害，手持時可切換雷射顏色\n‖color:253,250,5,255‖在陸地上-70%對隊友傷害‖color:end‖\n‖color:253,250,5,255‖在水中-30%對隊友傷害‖color:end‖</entitydescription.tsm_jgzsq_blkside>
+  <entityname.tsm_jgzsq_fdeside>PEQ-15雷射指示器（沙色側導軌）</entityname.tsm_jgzsq_fdeside>
+  <entitydescription.tsm_jgzsq_fdeside>可安裝在大部分武器的皮軌側面或頂部，需要電池才能運作，可減少一定程度對隊友造成的傷害，手持時可切換雷射顏色\n‖color:253,250,5,255‖在陸地上-70%對隊友傷害‖color:end‖\n‖color:253,250,5,255‖在水中-30%對隊友傷害‖color:end‖</entitydescription.tsm_jgzsq_fdeside>
   <entityname.tsm_grip_reload>SI理線阻手握把</entityname.tsm_grip_reload>
   <entitydescription.tsm_grip_reload>讓人手保持一個半握半托的手勢，換彈時可以讓人更方便按下釋放鍵
     加快換彈速度
@@ -2124,6 +2131,8 @@
 -5%攻擊速度
 -10%移動速度
 滾動滑鼠滾輪可放大縮小視野</entitydescription.tsm_sight_elcan>
+  <entityname.tsm_cheekrest>無托步槍通用托腮板</entityname.tsm_cheekrest>
+  <entitydescription.tsm_cheekrest>安裝在無托武器上，免疫手臂受傷造成的持槍晃動</entitydescription.tsm_cheekrest>
   <entityname.tsm_renou>測試人偶召喚</entityname.tsm_renou>
   <entitydescription.tsm_renou>召喚傷害測試人偶，基礎血量300（隨伺服倍率放大），僅可在玩家潛艦生成
     頭盔：-80%傷害、-90%出血
@@ -3465,36 +3474,51 @@
   <missionheader0.tsmmission17></missionheader0.tsmmission17>
   <missionmessage0.tsmmission17></missionmessage0.tsmmission17>
   <missionsonarlabel.tsmmission17></missionsonarlabel.tsmmission17>
-  <!--EMBI實驗體-->
+
   <!-- tsmmission21 -->
-  <missionname.tsmmission21>魔法生物科技公司實驗體</missionname.tsmmission21>
-  <missiondescription.tsmmission21>EMBI公司運輸的實驗體001在此航道失事，部分實驗體存活下來，在航道內遊蕩。實驗體攻擊性極高，航道現已封閉，亟待有關部門前來解決。</missiondescription.tsmmission21>
-  <missionsuccess.tsmmission21>本次任務務必保密。</missionsuccess.tsmmission21>
-  <missionheader0.tsmmission21>收容失效</missionheader0.tsmmission21>
-  <missionmessage0.tsmmission21>噓！請噤聲！</missionmessage0.tsmmission21>
+  <missionname.tsmmission21>核誘變樣本</missionname.tsmmission21>
+  <missiondescription.tsmmission21>前段時間奇蹟之海先進作戰部在該地區試爆了某型熱核彈，想必你在新聞上也知道了；但目前出現了一些意料之外的麻煩，一批遷徙的大型棘刺遭到了放射性污染，出現了DNA突變，襲擊了我們的科研船隻，造成大規模傷亡。我們不能讓核武造成的不良後果產生任何外交影響和負面輿情，這是我們的底線，也是我們的初衷。
+    事件不能再升級了，我們要弄清楚放射性污染對本土生物的影響，調遣日暮山還需要時間，所以如果你能盡快消滅這些突變的大型棘刺，那就再好不過。要小心，放射性污染衰變大幅度強化了棘刺的骨刺，你們的船殼無法防禦這樣的穿深，建議以攻為守，速戰速決</missiondescription.tsmmission21>
+  <missionsuccess.tsmmission21>核誘變樣本已回收，等待下一次實驗</missionsuccess.tsmmission21>
+  <missionfailure.tsmmission21>重新衡量\n真正令人敬畏的，從來不是我們能釋放多大的能量，而是人類擁有改變世界的力量後，清楚力量的邊界該止於何處。日暮山會繼續接手任務，核技術應用研究或許將會暫停一段時間，希望我們的敵人也會這麼想</missionfailure.tsmmission21>
+  <missionheader0.tsmmission21>“現在我成了死神，世界的毀滅者”</missionheader0.tsmmission21>
+  <missionmessage0.tsmmission21>從人類第一次用木棒打敗入侵者，再到愛因斯坦在黑板上寫下E=mc^2，技術的進步速度遠超宇宙的預料，人猿擲出的木棒還未落地，在半空中已經變成萬噸巨艦。我們擁抱技術的美好的同時，也應恐懼它帶來的啟示</missionmessage0.tsmmission21>
   <missionsonarlabel.tsmmission21>實驗體1號</missionsonarlabel.tsmmission21>
+
   <!-- tsmmission21_easy -->
-  <missionname.tsmmission21_easy>魔法生物科技公司實驗體</missionname.tsmmission21_easy>
-  <missiondescription.tsmmission21_easy>EMBI公司運輸的實驗體001在此航道失事，部分實驗體存活下來，在航道內遊蕩。實驗體攻擊性極高，航道現已封閉，亟待有關部門前來解決。</missiondescription.tsmmission21_easy>
-  <missionsuccess.tsmmission21_easy>本次任務務必保密。</missionsuccess.tsmmission21_easy>
-  <missionheader0.tsmmission21_easy>收容失效</missionheader0.tsmmission21_easy>
-  <missionmessage0.tsmmission21_easy>噓！請噤聲！</missionmessage0.tsmmission21_easy>
+  <missionname.tsmmission21_easy>核誘變樣本</missionname.tsmmission21_easy>
+  <missiondescription.tsmmission21_easy>前段時間奇蹟之海先進作戰部在該地區試爆了某型熱核彈，想必你在新聞上也知道了；但目前出現了一些意料之外的麻煩，一批遷徙的大型棘刺遭到了放射性污染，出現了DNA突變，襲擊了我們的科研船隻，造成大規模傷亡。我們不能讓核武造成的不良後果產生任何外交影響和負面輿情，這是我們的底線，也是我們的初衷。
+    事件不能再升級了，我們要弄清楚放射性污染對本土生物的影響，調遣日暮山還需要時間，所以如果你能盡快消滅這些突變的大型棘刺，那就再好不過。要小心，放射性污染衰變大幅度強化了棘刺的骨刺，你們的船殼無法防禦這樣的穿深，建議以攻為守，速戰速決</missiondescription.tsmmission21_easy>
+  <missionsuccess.tsmmission21_easy>核誘變樣本已回收，等待下一次實驗</missionsuccess.tsmmission21_easy>
+  <missionfailure.tsmmission21_easy>重新衡量\n真正令人敬畏的，從來不是我們能釋放多大的能量，而是人類擁有改變世界的力量後，清楚力量的邊界該止於何處。日暮山會繼續接手任務，核技術應用研究或許將會暫停一段時間，希望我們的敵人也會這麼想</missionfailure.tsmmission21_easy>
+  <missionheader0.tsmmission21_easy>“現在我成了死神，世界的毀滅者”</missionheader0.tsmmission21_easy>
+  <missionmessage0.tsmmission21_easy>從人類第一次用木棒打敗入侵者，再到愛因斯坦在黑板上寫下E=mc^2，技術的進步速度遠超宇宙的預料，人猿擲出的木棒還未落地，在半空中已經變成萬噸巨艦。我們擁抱技術的美好的同時，也應恐懼它帶來的啟示</missionmessage0.tsmmission21_easy>
   <missionsonarlabel.tsmmission21_easy>實驗體1號</missionsonarlabel.tsmmission21_easy>
   <!-- tsmmission23 -->
-  <missionname.tsmmission23>EMBI試煉場(1)</missionname.tsmmission23>
-  <missiondescription.tsmmission23>木衛二魔法生物科技公司發布挑戰，全新實驗體已投入測試，招募不畏生死的船員前來試驗其強度，並記錄戰鬥數據。若能活著歸來，將給予豐厚酬金。</missiondescription.tsmmission23>
-  <missionsuccess.tsmmission23>「神明哀鳴……讓我聽聽，是誰在悲號——」</missionsuccess.tsmmission23>
-  <missionfailure.tsmmission23>你最終……未能完成實驗……</missionfailure.tsmmission23>
-  <missionheader0.tsmmission23>死亡喪鐘</missionheader0.tsmmission23>
-  <missionmessage0.tsmmission23>喪鐘已鳴，那是另一個世界之門開啟的禮讚。</missionmessage0.tsmmission23>
+  <missionname.tsmmission23>支線【大事件回顧：壓電行動（其一）·三王登基】</missionname.tsmmission23>
+  <missiondescription.tsmmission23>“熱泉書寫草稿，毒素提供血肉，閃電拉下欄杆，自此歐羅巴的原始海洋生命誕生了。”這是林翰博士在研究雷龍時提出的“三位一體”假設；他總喜歡不斷引用各種神話典故做形容，意圖向人們解釋歐羅巴海洋生物是如何誕生。而“三位一體”又由誰降下？林翰不斷試圖窺探造物主的動機，卻落了個粉身碎骨。壓電行動之戰的後遺症，至今仍創傷著歐羅巴人的後代，或許答案無解，或許生命本身就是奇蹟</missiondescription.tsmmission23>
+  <missionsuccess.tsmmission23>舊神祛魅，科學永生，孩子們永遠紀念你的勝利。</missionsuccess.tsmmission23>
+  <missionfailure.tsmmission23>天國降臨\n林翰總在想像一種可能：遺跡文明也曾試圖從“三王”身上，求索生命的答案。
+    在研究進展的某個瞬間，就像是兩位來自不同文明、相隔數個世紀的考古學家，在同一件文物上，看見彼此留下的指紋。兩雙同樣好奇的眼睛，隔著漫長的歲月，一同望向那道通往深淵的裂縫，試圖窺見它的主人。
+    而深淵給出的回答，只有毀滅</missionfailure.tsmmission23>
+  <missionheader0.tsmmission23>目擊眾神死亡的草原上野花一片</missionheader0.tsmmission23>
+  <missionmessage0.tsmmission23>“三王”倒下後；大地鬼哭遁入熱液廢土的火山深處沉睡至今，荒疫化作畸形的毒瘤爆開成一片毒霧，雷龍耗盡最後的能量，轟然倒下後被捕獲收容。
+    經過各代表團共同商議，雷龍的殘軀被交給聯盟專項科研團隊，由異星生物學家林翰博士主持研究。沒有人想到，這項工作最終會糾纏他一生，也折磨他一生。
+    假說與論文堆滿檔案館，但蛛網上所有的疑問、全部匯聚到中心的無解。久而久之，人們對這項研究失去興趣，高層也不再過問，越來越多的資金被撤走，直到歐羅巴內戰打響…林翰博士對三王的研究徹底斷了經費。這也將他推向了最後極端。
+    他要直接與神明對話，質問它們那令人窒息的、沉默的傲慢…（未完待續）</missionmessage0.tsmmission23>
   <missionsonarlabel.tsmmission23>新三王</missionsonarlabel.tsmmission23>
   <!-- tsmmission23_easy -->
-  <missionname.tsmmission23_easy>EMBI試煉場(1)</missionname.tsmmission23_easy>
-  <missiondescription.tsmmission23_easy>木衛二魔法生物科技公司發布挑戰，全新實驗體已投入測試，招募不畏生死的船員前來試驗其強度，並記錄戰鬥數據。若能活著歸來，將給予豐厚酬金。</missiondescription.tsmmission23_easy>
-  <missionsuccess.tsmmission23_easy>「神明哀鳴……讓我聽聽，是誰在悲號——」</missionsuccess.tsmmission23_easy>
-  <missionfailure.tsmmission23_easy>你最終……未能完成實驗……</missionfailure.tsmmission23_easy>
-  <missionheader0.tsmmission23_easy>死亡喪鐘</missionheader0.tsmmission23_easy>
-  <missionmessage0.tsmmission23_easy>喪鐘已鳴，那是另一個世界之門開啟的禮讚。</missionmessage0.tsmmission23_easy>
+  <missionname.tsmmission23_easy>支線【大事件回顧：壓電行動（其一）·三王登基】</missionname.tsmmission23_easy>
+  <missiondescription.tsmmission23_easy>“熱泉書寫草稿，毒素提供血肉，閃電拉下欄杆，自此歐羅巴的原始海洋生命誕生了。”這是林翰博士在研究雷龍時提出的“三位一體”假設；他總喜歡不斷引用各種神話典故做形容，意圖向人們解釋歐羅巴海洋生物是如何誕生。而“三位一體”又由誰降下？林翰不斷試圖窺探造物主的動機，卻落了個粉身碎骨。壓電行動之戰的後遺症，至今仍創傷著歐羅巴人的後代，或許答案無解，或許生命本身就是奇蹟</missiondescription.tsmmission23_easy>
+  <missionsuccess.tsmmission23_easy>舊神祛魅，科學永生，孩子們永遠紀念你的勝利。</missionsuccess.tsmmission23_easy>
+  <missionfailure.tsmmission23_easy>天國降臨\n林翰總在想像一種可能：遺跡文明也曾試圖從“三王”身上，求索生命的答案。
+    在研究進展的某個瞬間，就像是兩位來自不同文明、相隔數個世紀的考古學家，在同一件文物上，看見彼此留下的指紋。兩雙同樣好奇的眼睛，隔著漫長的歲月，一同望向那道通往深淵的裂縫，試圖窺見它的主人。
+    而深淵給出的回答，只有毀滅</missionfailure.tsmmission23_easy>
+  <missionheader0.tsmmission23_easy>目擊眾神死亡的草原上野花一片</missionheader0.tsmmission23_easy>
+  <missionmessage0.tsmmission23_easy>“三王”倒下後；大地鬼哭遁入熱液廢土的火山深處沉睡至今，荒疫化作畸形的毒瘤爆開成一片毒霧，雷龍耗盡最後的能量，轟然倒下後被捕獲收容。
+    經過各代表團共同商議，雷龍的殘軀被交給聯盟專項科研團隊，由異星生物學家林翰博士主持研究。沒有人想到，這項工作最終會糾纏他一生，也折磨他一生。
+    假說與論文堆滿檔案館，但蛛網上所有的疑問、全部匯聚到中心的無解。久而久之，人們對這項研究失去興趣，高層也不再過問，越來越多的資金被撤走，直到歐羅巴內戰打響…林翰博士對三王的研究徹底斷了經費。這也將他推向了最後極端。
+    他要直接與神明對話，質問它們那令人窒息的、沉默的傲慢…（未完待續）</missionmessage0.tsmmission23_easy>
   <missionsonarlabel.tsmmission23_easy>新三王</missionsonarlabel.tsmmission23_easy>
   <!-- tsmmission24 -->
   <missionname.tsmmission24>深淵煉獄</missionname.tsmmission24>
@@ -3694,19 +3718,17 @@
   <missionsonarlabel.tsmmission40_easy>未知</missionsonarlabel.tsmmission40_easy>
   <!--移植-->
   <!-- tsmmission41 -->
-  <missionname.tsmmission41>地震</missionname.tsmmission41>
-  <missiondescription.tsmmission41>該地區檢測到極強脈衝干擾，航道內出現劇烈震動，還請過往的船長暫時遠離這條航道，奇蹟之海將著手解決.</missiondescription.tsmmission41>
-  <missionsuccess.tsmmission41>關於翻天覆地的變動已經臨頭了。</missionsuccess.tsmmission41>
-  <missionheader0.tsmmission41>審判</missionheader0.tsmmission41>
-  <missionmessage0.tsmmission41>我把歲月交給深淵，任它在我的坐騎下起起伏伏，我在雙眼裡挖掘我的墳墓。</missionmessage0.tsmmission41>
-  <missionsonarlabel.tsmmission41>震中</missionsonarlabel.tsmmission41>
-  <!-- tsmmission41_easy -->
-  <missionname.tsmmission41_easy>地震</missionname.tsmmission41_easy>
-  <missiondescription.tsmmission41_easy>該地區檢測到極強脈衝干擾，航道內出現劇烈震動，還請過往的船長暫時遠離這條航道，奇蹟之海將著手解決.</missiondescription.tsmmission41_easy>
-  <missionsuccess.tsmmission41_easy>關於翻天覆地的變動已經臨頭了。</missionsuccess.tsmmission41_easy>
-  <missionheader0.tsmmission41_easy>審判</missionheader0.tsmmission41_easy>
-  <missionmessage0.tsmmission41_easy>我把歲月交給深淵，任它在我的坐騎下起起伏伏，我在雙眼裡挖掘我的墳墓。</missionmessage0.tsmmission41_easy>
-  <missionsonarlabel.tsmmission41_easy>震中</missionsonarlabel.tsmmission41_easy>
+  <missionname.tsm_epicenter_investigation>地震</missionname.tsm_epicenter_investigation>
+  <tsm_epicenter_investigation.description>地震導致海床失穩滑坡，前哨站危在旦夕；水體擾動捲起泥沙，聲吶失準，洋流突變…媒體對外報導只是自然地震災害，但事情遠沒有那麼簡單。自從朱庇特倒下後，在歐羅巴最深處，遠古的領主重新復甦，我們不知道它向上遷徙的目的是什麼，要去哪裡，要幹什麼，但它每一次移動對航道都是一場災難。
+    高層會議否決了核打擊方案，木衛二生物幾千年以來都生活在輻射之中，誰都不敢保證核輻射會不會將它們引起更具危險的突變，所以我們決定保持觀察，非必要不開火，常規砲塔對其效果是以卵擊石，所以如果你想的話，可以隨時撤退。你們的任務是保持靜默，然後盡可能靠近震源中心，我們會透過你的潛艇即時獲取地質資料</tsm_epicenter_investigation.description>
+  <tsm_epicenter_investigation.arrival.header>抵達震源</tsm_epicenter_investigation.arrival.header>
+  <tsm_epicenter_investigation.arrival.text>你們找到了地震的源頭——名為「震中」的生物。保持靜默，進入 150 米內並親眼看到它，才算完成震中觀測；觀測完成後可以撤離，也可以選擇討伐。</tsm_epicenter_investigation.arrival.text>
+  <tsm_epicenter_investigation.observed.header>觀測完成</tsm_epicenter_investigation.observed.header>
+  <tsm_epicenter_investigation.observed.text>已進入 150 米內並目視確認「震中」。地質資料已即時回傳，現在可以撤離，也可以繼續交戰。</tsm_epicenter_investigation.observed.text>
+  <tsm_epicenter_investigation.win.header>我把石頭還給石頭，讓勝利的勝利</tsm_epicenter_investigation.win.header>
+  <tsm_epicenter_investigation.win.text>如今我們有了阻止災難的能力，為什麼要坐視不管呢？「人定勝天」這是經過反覆驗證的事實</tsm_epicenter_investigation.win.text>
+  <tsm_epicenter_investigation.flee.header>任務完成</tsm_epicenter_investigation.flee.header>
+  <tsm_epicenter_investigation.flee.text>地質資料已經成功收集完畢，繼續交戰只會帶來更強烈的地震；或許它已經是組成歐羅巴的一部分，拆除承重牆只會讓大廈崩塌</tsm_epicenter_investigation.flee.text>
   <!-- tsmmission42 -->
   <missionname.tsmmission42>巨鯨潮</missionname.tsmmission42>
   <missiondescription.tsmmission42>你知道嗎，在地球有一種職業叫作捕鯨人，在歐羅巴也有這種職業，但此鯨非彼鯨，好了水手，前往目標區域，清除所有鯨類的生物。</missiondescription.tsmmission42>
@@ -4178,6 +4200,8 @@
   <entityname.tsm_experimental_003>沉睡的實驗體</entityname.tsm_experimental_003>
   <entitydescription.tsm_experimental_003>麻痺劑一但用完就會甦醒</entitydescription.tsm_experimental_003>
   <!--怪物掉落-->
+  <entityname.tsm_epicturnshell>震中甲殼</entityname.tsm_epicturnshell>
+  <entitydescription.tsm_epicturnshell>從震中身上脫落的甲殼，具有堅不可摧的特性，十分沉重，拿在手裡需要費些力氣</entitydescription.tsm_epicturnshell>
   <entityname.mvdxe>魔女的下顎</entityname.mvdxe>
   <entitydescription.mvdxe>拉普拉斯的魔女掉落的下顎，作為你擊敗她的憑證，極其強韌的材料，做武器的不二之選</entitydescription.mvdxe>
   <entityname.lldyj>雷龍的眼睛</entityname.lldyj>
@@ -4272,7 +4296,6 @@
   <entityname.tsm_channel_filter>頻道過濾器</entityname.tsm_channel_filter>
   <entitydescription.tsm_channel_filter>插入耳機以啟用多頻道監聽，輸入多個頻道號並用逗號隔開（預設聊天頻道為0）</entitydescription.tsm_channel_filter>
   <tsm_channel_filter.channels>頻道</tsm_channel_filter.channels>
-  <!-- 2026-11-17 localization fill-in -->
   <afflictionname.tsm_anger>憤怒</afflictionname.tsm_anger>
   <afflictiondescription.tsm_anger>實驗性注射\n\n研發單位：九州研究所\n\n強化類型：\n陸地/水中移動速度 +20%\n最大生命值 +20%\n近戰攻擊速度 +20%\n近戰攻擊傷害 +15%\n\n權限等級：Ⅱ</afflictiondescription.tsm_anger>
   <character.adventists>降臨派武裝士兵</character.adventists>

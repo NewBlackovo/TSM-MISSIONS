@@ -841,4 +841,43 @@
       <Item identifier="ballisticfiber" amount="1" />
     </Deconstruct>
   </Item>
+  <Item name="‘战车’中队外骨骼" identifier="tsm_zc_exo" subcategory="TSM" category="Equipment" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
+    <Deconstruct time="10">
+      <Item identifier="ballisticfiber" />
+      <Item identifier="titaniumaluminiumalloy" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="weapons" level="30" />
+      <RequiredItem identifier="tsm_general_vest" amount="1" />
+      <RequiredItem identifier="titaniumaluminiumalloy" amount="2" />
+      <RequiredItem identifier="tsm_tungsten" amount="2" />
+      <RequiredItem identifier="organicfiber" amount="2" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" sourcerect="507,3,108,76" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" sourcerect="548,211,60,45" depth="0.5" origin="0.5,0.5" />
+    <Body width="110" height="50" density="10" />
+    <Wearable slots="OuterClothes,Any" msg="itemmsgequipselect" canbeselected="false" canbepicked="true" pickkey="Select">
+      <sprite name="zhanche Armor Torso" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Armor Right Lower Arm" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="RightArm" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="false" inheritsourcerect="true" origin="0.07,0.22"/>
+      <sprite name="zhanche Armor Right Upper Arm" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="RightForearm" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Armor Left Lower Arm" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="LeftArm" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Armor LEft Upper Arm" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="LeftForearm" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Armor Right Leg" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="RightLeg" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Armor Left Leg" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="LeftLeg" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Armor Right Thigh" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="RightThigh" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Armor Left Thigh" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="LeftThigh" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Armor Left Shoe" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="LeftFoot" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="zhanche Armor Right Shoe" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="RightFoot" hidelimb="false" depthlimb="RightThigh" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="Hide Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" hideotherwearables="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <damagemodifier afflictionidentifiers="lacerations,gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictionidentifiers="bitewounds,blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.25" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="LimbArmor" deflectprojectiles="true" />
+      <damagemodifier afflictiontypes="burn" armorsector="0.0,360.0" damagemultiplier="0.65" />
+      <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.65" deflectprojectiles="true" />
+      <StatValue stattype="movementspeed" value="-0.08" />
+    </Wearable>
+    <ItemContainer capacity="4">
+      <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
+    </ItemContainer>
+  </Item>
 </Items>
