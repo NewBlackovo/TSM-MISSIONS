@@ -1348,7 +1348,13 @@
       </StatusEffect>
     </Projectile>
   </Item>
-  <!--温迪戈武器-->
+  <!-- 温迪戈的红黑长柄刃。双手握持，伤害统一由角色的 attack 结算。 -->
+  <Item name="温迪戈长柄刃" identifier="tsm_wendigo_glaive" category="Weapon" subcategory="tsmmissions" tags="largeitem" scale="0.42" hideinmenus="true" impactsoundtag="impact_metal_heavy">
+    <Sprite texture="%ModDir%/Characters/monsteritem.png" sourcerect="0,1320,596,70" origin="0.5,0.5" depth="0.55" />
+    <InventoryIcon texture="%ModDir%/Characters/monsteritem.png" sourcerect="150,1450,85,85" origin="0.5,0.5" />
+    <Body width="578" height="22" density="12" />
+    <Holdable slots="RightHand+LeftHand" holdpos="27,-23" holdangle="18" handle1="-90,0" handle2="-12,0" aimable="false" usehandrotationforholdangle="false" msg="ItemMsgPickUpSelect" />
+  </Item>
   <!--白化脊刺-->
   <Item name="白化脊刺" identifier="AlbinismSpineling" subcategory="tsmmissions" tags="smallitem" category="Weapon" scale="0.5" hideinmenus="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="2">

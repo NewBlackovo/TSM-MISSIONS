@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WendigoMoves>
+  <!-- time 为出手后的秒数。pos 是以肩为原点的武器中心，单位像素，向前、向上为正。
+       angle 是长刃相对身体的角度，正数抬刃，负数下压。lean 为上身前倾角度。
+       起点和终点自动回到待机。hit 到 end 才能命中，recovery 是整个动作时长。
+       reach 为 AI 起手距离，minDistance 是跃劈需要的最短距离。单位均为像素。
+       limb 与骨骼攻击一一对应。命中窗口不能超过骨骼里对应 attack 的 Duration。
+       leap 只在地面起跳，speed 和 lift 是水平与向上初速。radius 是砸击波及半径。 -->
+  <!-- 蓄力直刺 -->
+  <Move name="thrust" limb="3" reach="178" hit="0.27" end="0.38" recovery="0.65">
+    <Frame time="0.125" pos="12.5,-17.4" angle="7" lean="-8" />
+    <Frame time="0.185" pos="20.6,-15" angle="6" lean="0" />
+    <Frame time="0.28" pos="47.2,-6.4" angle="10" lean="17" />
+    <Frame time="0.345" pos="46.5,-9.4" angle="7" lean="17" />
+    <Frame time="0.45" pos="31.7,-17.7" angle="5" lean="9" />
+    <Frame time="0.55" pos="27,-16.1" angle="12" lean="1" />
+  </Move>
+  <!-- 横挥 -->
+  <Move name="sweep" limb="5" reach="148" hit="0.35" end="0.47" recovery="0.82">
+    <Frame time="0.085" pos="15.3,5.2" angle="46" lean="-6" />
+    <Frame time="0.15" pos="13.2,19" angle="68" lean="-12" />
+    <Frame time="0.215" pos="29.1,18.3" angle="56" lean="-6" />
+    <Frame time="0.312" pos="48.3,-7.1" angle="9" lean="13" />
+    <Frame time="0.415" pos="37.7,-26.1" angle="-14" lean="21" />
+    <Frame time="0.52" pos="26.8,-27.5" angle="-13" lean="16" />
+    <Frame time="0.665" pos="24.7,-21" angle="3" lean="5" />
+  </Move>
+  <!-- 前跃劈斩 -->
+  <Move name="leap" limb="14" reach="340" hit="0.58" end="0.81" recovery="1.18" takeoff="0.19" speed="3.6" lift="2.75" minDistance="168">
+    <Frame time="0.12" pos="20.4,-26.3" angle="-8" lean="19" />
+    <Frame time="0.195" pos="29.3,-7.5" angle="21" lean="11" />
+    <Frame time="0.27" pos="30.5,18.4" angle="59" lean="-8" />
+    <Frame time="0.335" pos="30.2,22" angle="68" lean="-12" />
+    <Frame time="0.385" pos="36,20.1" angle="58" lean="-9" />
+    <Frame time="0.483" pos="47.3,-8.1" angle="9" lean="11" />
+    <Frame time="0.6" pos="30.1,-36" angle="-32" lean="27" />
+    <Frame time="0.715" pos="24.7,-35.2" angle="-27" lean="23" />
+    <Frame time="0.92" pos="23.7,-25.3" angle="-5" lean="12" />
+    <Frame time="1.08" pos="29.7,-14.9" angle="14" lean="3" />
+  </Move>
+  <!-- 范围砸击 -->
+  <Move name="slam" limb="13" reach="141" hit="0.68" end="0.80" recovery="1.34" radius="145">
+    <Frame time="0.135" pos="16.7,-19.7" angle="5" lean="10" />
+    <Frame time="0.235" pos="20.6,4.8" angle="43" lean="-3" />
+    <Frame time="0.37" pos="18.3,25.7" angle="85" lean="-17" />
+    <Frame time="0.425" pos="19.3,27.7" angle="85" lean="-15" />
+    <Frame time="0.495" pos="32.6,24" angle="64" lean="-5" />
+    <Frame time="0.57" pos="47.5,-9.4" angle="7" lean="18" />
+    <Frame time="0.65" pos="34.3,-28.5" angle="-21" lean="29" />
+    <Frame time="0.755" pos="30.3,-29.5" angle="-21" lean="26" />
+    <Frame time="0.905" pos="25.1,-28.2" angle="-11" lean="18" />
+    <Frame time="1.14" pos="24.6,-19" angle="6" lean="6" />
+  </Move>
+  <!-- 反手上挑 -->
+  <Move name="rising" limb="2" reach="106" hit="0.285" end="0.405" recovery="0.78">
+    <Frame time="0.08" pos="22.1,-29.1" angle="-17" lean="13" />
+    <Frame time="0.14" pos="22.7,-32.9" angle="-30" lean="20" />
+    <Frame time="0.203" pos="38.9,-26.7" angle="-18" lean="14" />
+    <Frame time="0.29" pos="47.3,0.5" angle="21" lean="0" />
+    <Frame time="0.415" pos="28,22.3" angle="65" lean="-16" />
+    <Frame time="0.48" pos="27,20.3" angle="65" lean="-14" />
+    <Frame time="0.59" pos="32.7,10.7" angle="45" lean="-5" />
+    <Frame time="0.705" pos="31.3,-9.5" angle="21" lean="1" />
+  </Move>
+</WendigoMoves>

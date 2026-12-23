@@ -16,6 +16,7 @@ namespace TSM.Runtime
         {
             host.Add(() => new TsmComponents());
             host.Add(() => new EyiCombat());
+            host.Add(() => new WendigoCombat { PluginService = () => PluginService });
             host.Add(() => new FogVeil.FogVeilPlugin());
             host.Add(() => new Quartermaster.Requisition());
             host.Add(() => new global::Barotrauma.TSM.AbandonedOutpostReinforcementsPlugin());

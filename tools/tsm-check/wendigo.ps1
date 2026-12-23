@@ -1,0 +1,282 @@
+# Dot-sourced by gait.ps1 in an isolated world. No connection, logging or karma services.
+(Get-TestType Screen)::SelectNull()
+$es=Get-TestType EntitySpawner
+(Get-TestType Entity)::Spawner=$es::new()
+$spawn=(Get-TestType Entity)::Spawner
+$rel="Characters/monsteritem.xml"
+$ipt=Get-TestType ItemPrefab
+$nf=(Get-TestType ItemFile).GetConstructors($instance)[0].Invoke(@($package,$pathType::FromRaw($package,"$src/$rel")))
+$entry=([xml.linq.xelement]::Load("$src/$rel")).Elements().Where({$_.Attribute('identifier').Value -eq "tsm_wendigo_glaive"})[0]
+$xml=(Get-TestType ContentXElement).GetConstructors($instance)[0].Invoke(@($package,$entry.psobject.BaseObject))
+$pref=$ipt.GetConstructors($instance)[0].Invoke(@($xml,$nf))
+$ipt::Prefabs.Add($pref,$false)
+$time=(Get-TestType Timing).GetField('TotalTime',$static)
+function New-Wendigo {
+ $char=$make.Invoke($null,@('wendigo',[Microsoft.Xna.Framework.Vector2]::new(0,1000),'tsm-measure',$null,[uint16]0,$false,$true,$false,$null,$true,$true,$false))
+ $spawn.Update($false)
+ $right=$char.Inventory.GetItemInLimbSlot('RightHand')
+ if(!$right -or $right -ne $char.Inventory.GetItemInLimbSlot('LeftHand') -or
+    $right.Prefab -ne $pref -or $char.HeldItems.Count -ne 1){throw 'Expected a single two-handed blade'}
+ $char
+}
+
+foreach($lib in 'MonoMod.Utils','MonoMod.Backports','MonoMod.Core','MonoMod.ILHelpers','MonoMod.Iced','0Harmony'){
+ if(Test-Path "$game/$lib.dll"){$null=[Reflection.Assembly]::LoadFrom("$game/$lib.dll")}
+}
+$null=[Reflection.Assembly]::LoadFrom("$LuaCs/Windows/Server/LuaCsForBarotraumaPluginServer.dll")
+Add-Type 'public static class OfflineCombatFixture { public static bool Skip() => false; }'
+$fixture=[HarmonyLib.Harmony]::new('tsm.offline.combat')
+$skip=[HarmonyLib.HarmonyMethod]::new([OfflineCombatFixture].GetMethod('Skip'))
+$null=$fixture.Patch($ct.GetMethod('OnAttackedProjSpecific',$instance),$skip)
+$null=$fixture.Patch((Get-TestType Networking.GameServer).GetMethod('CharacterLogName',$static),$skip)
+
+$patch=[Reflection.Assembly]::LoadFrom("$Assemblies/Server.dll")
+$wc=$patch.GetType('TSM.Runtime.WendigoCombat',$true)
+$plugin=[Activator]::CreateInstance($wc)
+$plugin.PreInitPatching()
+$wc.GetMethod('Load',$static).Invoke($null,@("$src/Config/WendigoMoves.xml"))
+$rag=Get-TestType Ragdoll
+$dt=[single](1/60)
+$world.Gravity=[Microsoft.Xna.Framework.Vector2]::new(0,-9.81)
+$moves=([xml.linq.xelement]::Load("$src/Config/WendigoMoves.xml")).Elements('Move')
+function New-Warrior([float]$baseX){
+ $time.SetValue($null,[double]0)
+ $actor=New-Wendigo
+ $time.SetValue($null,[double]0.2)
+ $rig=$actor.AnimController
+ $rig.ForceSelectAnimationType=[Barotrauma.AnimationType]::Walk
+ $rig.TargetMovement=[Microsoft.Xna.Framework.Vector2]::Zero
+ $rag.GetField('onGround',$instance).SetValue($rig,$true)
+ $rag.GetField('inWater',$instance).SetValue($rig,$false)
+ $rig.Collider.FarseerBody.IgnoreGravity=$true
+ $rig.Collider.Enabled=$true
+ $rig.Collider.FarseerBody.Awake=$true
+ $rig.Collider.FarseerBody.FixedRotation=$true
+ $rig.SetPosition([Microsoft.Xna.Framework.Vector2]::new($baseX,10),$false,$true,$true,$false)
+ $actor
+}
+
+function Set-Offset($victim,$origin,[float]$offset){
+ $victim.Enabled=$true
+ $victim.AnimController.SetPosition(($victim.SimPosition+($origin-$victim.AnimController.MainLimb.SimPosition)+[Microsoft.Xna.Framework.Vector2]::new($offset,0)),$false,$true,$true,$false)
+}
+function Get-Choices($char,$target){
+ $method=$char.AIController.GetType().GetMethod('IsValidAttack',$instance)
+ $ctx=$ct.GetMethod('GetAttackContexts',$instance).Invoke($char,@())
+ foreach($idx in 3,5,14,13,2){
+   if($method.Invoke($char.AIController,@($char.AnimController.Limbs[$idx],$ctx,$target))){$idx}
+ }
+}
+$baseX=0
+foreach($id in 3,5,14,13,2){
+ $baseX+=20
+ $actor=New-Warrior $baseX
+ $a=$actor.AnimController
+ $move=@($moves | Where-Object {[int]$_.Attribute('limb').Value -eq $id})[0]
+ $atk=$a.Limbs[$id]
+ $strike=$atk.GetType().GetMethod('UpdateAttack',$instance)
+ $target=New-Body human
+ if($id -eq 3){
+  foreach($d in .65,1.24,1.55,2.8){
+   Set-Offset $target $actor.SimPosition $d
+   $choices=(Get-Choices $actor $target) -join ','
+   $expected=@{.65='3,5,13,2';1.24='3,5,13';1.55='3';2.8='14'}
+   if($choices -ne $expected[$d]){throw "Unexpected AI choices at $d ($choices)"}
+  }
+ }
+ Set-Offset $target $atk.SimPosition .55
+ $center=$target.AnimController.MainLimb.SimPosition
+ $near=New-Body human
+ $far=New-Body human
+ $ally=New-Warrior ($baseX+1)
+ Set-Offset $near $center .75
+ Set-Offset $far $center 2
+ Set-Offset $ally $center .85
+ $before=@($target.Vitality,$near.Vitality,$far.Vitality,$ally.Vitality)
+ $aa=[object[]]@($dt,$center,$target,$null,[single]-1,$target.AnimController.MainLimb)
+ $hitCount=0
+ for($f=0;$f -le 90;$f++){
+   if ($f -gt 0 -and !$atk.attack.IsRunning){break}
+   if ($strike.Invoke($atk,$aa)){
+     $hitCount++
+     $seconds=($f+1)*$dt
+     if($seconds -lt [float]$move.Attribute('hit').Value -or $seconds -gt [float]$move.Attribute('end').Value -or
+        $aa[3].Damage -le 0){ throw "Bad hit window or damage on $id" }
+     "id=$id hit $f damage=$($aa[3].Damage)"
+   }
+ }
+ if ($hitCount -ne 1 -or $before[0] -le $target.Vitality -or $before[2] -ne $far.Vitality -or $before[3] -ne $ally.Vitality){
+   throw "Wrong recipients for $id"
+ }
+ $expectedNear=if($id -eq 13){$target.Vitality}else{$before[1]}
+ if([math]::Abs($near.Vitality-$expectedNear) -gt .001){throw "Bad splash damage for $id"}
+ foreach($obj in $actor,$target,$near,$far,$ally){$obj.Remove()}
+}
+
+$actor=New-Warrior 140
+$target=New-Body human
+Set-Offset $target $actor.SimPosition .6
+$a=$actor.AnimController
+$rag.GetField('inWater',$instance).SetValue($a,$true)
+$water=(Get-Choices $actor $target) -join ','
+"water=$water"
+if($water -ne '3,5'){throw 'Unexpected water choices'}
+$rag.GetField('inWater',$instance).SetValue($a,$false)
+$weapon=$actor.Inventory.GetItemInLimbSlot('RightHand')
+$atk=$a.Limbs[3]
+$aa=[object[]]@($dt,$target.AnimController.MainLimb.SimPosition,$target,$null,[single]-1,$target.AnimController.MainLimb)
+for($f=0;$f -lt 35;$f++){
+ if($f -eq 8){$actor.Inventory.RemoveItem($weapon)}
+ if($strike.Invoke($atk,$aa)){throw 'Disarmed attack hit'}
+}
+if((Get-Choices $actor $target) -or $target.Vitality -ne 100){ throw 'Disarm failed' }
+"disarm ok"
+$actor.Remove()
+$target.Remove()
+
+
+# Exercise complete attacks, including missed swings and the return to idle.
+# A 60 Hz physical sample is not a render frame. Wrap rotations across +/- pi.
+function Test-WendigoMotion([int]$limbId, [int]$facing, [switch]$Running) {
+    $actor = New-Warrior 240
+    $rig = $actor.AnimController
+    if ($facing -lt 0) {
+        $rig.Flip()
+        $rig.TargetDir = [Barotrauma.Direction]::Left
+    }
+    if ($Running) { $rig.ForceSelectAnimationType = [Barotrauma.AnimationType]::Run }
+    $blade = $actor.Inventory.GetItemInLimbSlot('RightHand')
+    $hold = $blade.GetComponent[Barotrauma.Items.Components.Holdable]()
+    $part = $rig.Limbs[$limbId]
+    $strike = $part.GetType().GetMethod('UpdateAttack', $instance)
+    $reset = $rig.GetType().GetMethod('ResetPullJoints', $instance)
+    $origin = $rig.Collider.SimPosition
+    $peak = [double[]]::new(16)
+    $previous = [double[]]::new(16)
+    $gap = 0.0
+    $height = 0.0
+    $state = $wc.GetField('active', $static).GetValue($null)
+    $motion = $null
+    try {
+        for ($tick = -90; $tick -le 98; $tick++) {
+            if ($Running) { $rig.TargetMovement = [Microsoft.Xna.Framework.Vector2]::new(2.5 * $facing, 0) }
+            $air = $limbId -eq 14 -and $rig.Collider.SimPosition.Y -gt $origin.Y + .002
+            $rag.GetField('onGround', $instance).SetValue($rig, !$air)
+            $rig.Collider.FarseerBody.IgnoreGravity = !$air
+            if (!$air) { $rig.Collider.LinearVelocity = [Microsoft.Xna.Framework.Vector2]::Zero }
+            if ($tick -eq 0) {
+                $pos = $part.SimPosition + [Microsoft.Xna.Framework.Vector2]::new(1.1 * $facing, 0)
+                $arguments = [object[]]@($dt, $pos, $null, $null, [single]-1, $null)
+            }
+            if ($tick -eq 0 -or ($tick -gt 0 -and $part.attack.IsRunning)) {
+                if ($strike.Invoke($part, $arguments)) { throw 'An empty attack hit a target' }
+            }
+            $null = $reset.Invoke($rig, (,$null))
+            $hold.Update($dt, $null)
+            $rig.UpdateAnimations($dt)
+            $world.Step($dt)
+            $rig.UpdateAnimationsAfterPhysicsStep()
+            if ($tick -lt -1) { continue }
+            if ($rig.Dir -ne $facing) { throw "Wrong direction on move $limbId" }
+            if ($tick -eq 1 -and !$state.TryGetValue($actor, [ref]$motion)) { throw 'Missing active pose' }
+            $height = [math]::Max($height, [double]($rig.Collider.SimPosition.Y - $origin.Y))
+            $angle = [double]$blade.body.Rotation
+            for ($j = 0; $j -lt 16; $j++) {
+                $now = if ($j -eq 15) { $angle } else { [double]$rig.Limbs[$j].Rotation }
+                if (![double]::IsFinite($now)) { throw "Nonfinite angle $limbId/$j" }
+                $delta = [math]::Abs([math]::IEEERemainder($now - $previous[$j], 2 * [math]::PI))
+                if ($tick -ge 0) { $peak[$j] = [math]::Max($peak[$j], $delta * 180 / [math]::PI) }
+                $previous[$j] = $now
+            }
+            foreach ($id in 3,5) {
+                $offset = $rig.Limbs[$id].PullJointWorldAnchorA - $blade.SimPosition
+                $errorPx = 100 * [math]::Abs($offset.Y * [math]::Cos($angle) - $offset.X * [math]::Sin($angle))
+                $gap = [math]::Max($gap, $errorPx)
+            }
+        }
+        if ($state.TryGetValue($actor, [ref]$motion)) { throw "Pose left active after move $limbId" }
+        $hand = [math]::Max($peak[3], $peak[5])
+        $foot = [math]::Max($peak[8], $peak[11])
+        $arm = ($peak[2,4,13,14] | Measure-Object -Maximum).Maximum
+        $dx = $facing * ($rig.Collider.SimPosition.X - $origin.X)
+        "Motion $limbId dir $facing run=$Running  hand={0:F2} arm={1:F2} head={2:F2} foot={3:F2} blade={4:F2} gap={5:F2}" -f $hand,$arm,$peak[1],$foot,$peak[15],$gap
+        if ($hand -gt 23 -or $arm -gt 20 -or $peak[1] -gt 14 -or $foot -gt 32 -or $peak[15] -gt 19 -or $gap -gt 8) {
+            throw "Pose discontinuity on move $limbId facing $facing"
+        }
+        if (!$Running -and $limbId -eq 14 -and ($dx -lt 1.9 -or $dx -gt 2.3 -or $height -lt .3 -or $height -gt .5)) {
+            throw "Invalid leap trajectory $dx, $height"
+        }
+    } finally {
+        $actor.Remove()
+    }
+}
+foreach ($limbId in 3,5,14,13,2) {
+    foreach ($facing in 1,-1) {
+        Test-WendigoMotion $limbId $facing
+        Test-WendigoMotion $limbId $facing -Running
+    }
+}
+
+# Suppress only the outgoing target event in the offline server. Run native AI and physics at 60 Hz.
+Add-Type @"
+using System;
+using System.Reflection;
+public static class OfflineNetworkFixture {
+ public static void SkipPacket(object __instance,object __2,object __4) {
+  var t=__instance.GetType();
+  var flags=BindingFlags.Instance|BindingFlags.Public|BindingFlags.NonPublic;
+  t.GetField("lastDamageTarget",flags).SetValue(__instance,__2);
+  t.GetField("lastAttackLimb",flags).SetValue(__instance,t.GetProperty("AttackLimb",flags).GetValue(__instance));
+  t.GetField("lastTargetLimb",flags).SetValue(__instance,__4);
+ }
+}
+"@
+$aiType=Get-TestType EnemyAIController
+$null=$fixture.Patch($aiType.GetMethod('UpdateLimbAttack',$instance),[HarmonyLib.HarmonyMethod]::new([OfflineNetworkFixture].GetMethod('SkipPacket')))
+$update=$aiType.GetMethod('UpdateAttack',$instance)
+$baseX=0
+foreach($dist in 2.9,3.39,2.1,1.71,1.64,1.46,1.21,.94,.67){
+ $baseX+=20
+ $actor=New-Warrior $baseX
+ $target=New-Body human
+ foreach($body in $target.AnimController.Limbs){$body.body.FarseerBody.IgnoreGravity=$true}
+ $a=$actor.AnimController
+ $weapon=$actor.Inventory.GetItemInLimbSlot('RightHand')
+ $hold=$weapon.GetComponent[Barotrauma.Items.Components.Holdable]()
+ $ai=$actor.AIController
+ $ai.SelectTarget($target.AiTarget)
+ $human=[Barotrauma.Identifier]::new('human')
+ $field=$aiType.GetField("currentTargetingParams",$instance)
+ $par=@($ai.AIParams.GetTargets($human))[0]
+ $field.SetValue($ai,$par)
+ $ai.State='Attack'
+ $reset=$a.GetType().GetMethod('ResetPullJoints',$instance)
+ $maxY=10
+ for($f=-70;$f -le 85;$f++){
+  $air=$a.Collider.SimPosition.Y -gt 10.002
+  $rag.GetField('onGround',$instance).SetValue($a,!$air)
+  $a.Collider.FarseerBody.IgnoreGravity=!$air
+  if(!$air){$a.Collider.LinearVelocity=[Microsoft.Xna.Framework.Vector2]::Zero}
+  if($f -ge 0){
+   Set-Offset $target ([Microsoft.Xna.Framework.Vector2]::new($baseX,10)) $dist
+   $target.AnimController.Collider.LinearVelocity=[Microsoft.Xna.Framework.Vector2]::Zero
+   $null=$update.Invoke($ai,@($dt))
+   if ($target.Vitality -lt 100){"AI hit $dist frame=$f attack=$($ai.AttackLimb.type) height=$($maxY-10)";break}
+  }
+  $null=$reset.Invoke($a,(,$null))
+  $hold.Update($dt,$null)
+  $a.UpdateAnimations($dt)
+  $world.Step($dt)
+  $a.UpdateAnimationsAfterPhysicsStep()
+  $maxY=[math]::Max($maxY,[double]$a.Collider.SimPosition.Y)
+ }
+ if($target.Vitality -ge 100){throw "AI failed to hit at $dist"}
+ if($dist -ge 1.68 -and ($maxY -lt 10.2 -or $a.Collider.SimPosition.X -lt $baseX+1)){
+   throw "Leap failed at $dist"
+ }
+ $actor.Remove()
+ $target.Remove()
+}
+$plugin.Dispose()
+$fixture.UnpatchSelf()
+'Wendigo tests passed'
