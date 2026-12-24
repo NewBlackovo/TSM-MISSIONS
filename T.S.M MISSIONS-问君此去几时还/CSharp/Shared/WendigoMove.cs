@@ -12,7 +12,7 @@ namespace TSM.Runtime
     internal sealed class WendigoMove
     {
         // These limb IDs are also the keys in the game's native attack event.
-        internal const int Thrust = 3, Sweep = 5, Leap = 14, Slam = 13, Rising = 2;
+        internal const int Thrust = 3, Sweep = 5, Leap = 14, Slam = 13, Rising = 2, Charge = 4;
         internal const string BladeId = "tsm_wendigo_glaive";
 
         internal readonly int Limb;
@@ -54,7 +54,7 @@ namespace TSM.Runtime
                 string type = id switch
                 {
                     Thrust => "RightHand", Sweep => "LeftHand", Leap => "RightForearm",
-                    Slam => "LeftForearm", Rising => "RightArm",
+                    Slam => "LeftForearm", Rising => "RightArm", Charge => "LeftArm",
                     _ => throw new FormatException($"温迪戈未知攻击肢体 {id}")
                 };
                 var limb = rag.Elements("limb").SingleOrDefault(x => (int?)x.Attribute("ID") == id);
@@ -64,7 +64,7 @@ namespace TSM.Runtime
                 if (parsed.ContainsKey(id)) throw new FormatException($"重复的温迪戈招式 {id}");
                 parsed.Add(id, new WendigoMove(id, node, attack, idle));
             }
-            if (parsed.Count != 5) throw new FormatException("温迪戈需要五个攻击动作");
+            if (parsed.Count != 6) throw new FormatException("温迪戈需要六个攻击动作");
             return parsed;
         }
 
@@ -76,14 +76,14 @@ namespace TSM.Runtime
             Hit = Read(node, "hit", .05f, limit);
             End = Read(node, "end", Hit + .025f, limit);
             Duration = Read(node, "recovery", limit, 3);
-            if (id == Leap)
+            if (id == Leap || id == Charge)
             {
                 Takeoff = Read(node, "takeoff", 0, Hit);
-                Speed = Read(node, "speed", 0, 7);
-                Lift = Read(node, "lift", 0, 5);
+                Speed = Read(node, "speed", 0, 14);
                 MinDistance = Read(node, "minDistance", 100, Reach);
             }
-            if (id == Slam) Radius = Read(node, "radius", 1, 300);
+            if (id == Leap) Lift = Read(node, "lift", 0, 5);
+            Radius = Read(node, "radius", 1, 300);
 
             var keys = new List<Frame> { idle };
             foreach (var key in node.Elements("Frame"))

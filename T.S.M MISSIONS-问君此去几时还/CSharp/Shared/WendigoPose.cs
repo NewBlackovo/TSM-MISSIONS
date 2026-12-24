@@ -23,6 +23,7 @@ namespace TSM.Runtime
         private WendigoMove.Frame frame;
         private Vector2 rear, front;
         private bool launched;
+        private bool braking;
 
         internal WendigoPose(AnimController rig, Item weapon, Limb attacker, WendigoMove move)
         {
@@ -50,12 +51,17 @@ namespace TSM.Runtime
         internal bool Advance(AnimController rig, float dt, bool authority)
         {
             Time += dt;
-            if (Expired || rig.MainLimb?.body?.Enabled != true) return false;
+            if (Expired || rig.MainLimb?.body?.Enabled != true)
+            {
+                AbortCharge(rig, authority);
+                return false;
+            }
             frame = Move.Sample(Time);
             if (!rig.InWater)
                 rig.MainLimb.body.SmoothRotate(-Dir * frame.Lean, 215f);
             if (shoulder != null && rear != front) GuideHands(rig);
             if (Move.Limb == WendigoMove.Leap) UpdateJump(rig, dt, authority);
+            else if (Move.Limb == WendigoMove.Charge) UpdateCharge(rig, authority, dt);
             return true;
         }
 
@@ -69,6 +75,62 @@ namespace TSM.Runtime
             }
             // Clients follow the replicated collider, including its real landing time.
             if (!rig.OnGround && restY < 0) GuideLegs(rig, dt);
+        }
+
+        private void UpdateCharge(AnimController rig, bool authority, float dt)
+        {
+            if (!authority || !rig.Collider.Enabled || Time < Move.Takeoff) return;
+            if (!launched)
+            {
+                if (!rig.OnGround || rig.InWater) return;
+                launched = true;
+            }
+            const float rampTime = .075f;
+            if (Time >= Move.End + rampTime)
+            {
+                HaltCharge(rig);
+                return;
+            }
+            float ramp = Math.Clamp((Time - Move.Takeoff + dt) / rampTime, 0f, 1f);
+            if (Time > Move.End) ramp *= Math.Clamp(1f - (Time - Move.End) / rampTime, 0f, 1f);
+            float speed = Dir * Move.Speed * ramp;
+            // Hold every connected part at the dash speed. Each body is corrected from its own
+            // velocity: using the collider's change here would accelerate limbs that already move.
+            DriveCharge(rig.Collider, speed);
+            foreach (var part in rig.Limbs)
+            {
+                if (!part.Removed && !part.IsSevered && part.body?.Enabled == true)
+                    DriveCharge(part.body, speed);
+            }
+        }
+
+        private void DriveCharge(PhysicsBody body, float speed)
+        {
+            float change = speed - body.LinearVelocity.X;
+            if (Math.Abs(change) >= .01f)
+                body.ApplyLinearImpulse(new Vector2(change * body.Mass, 0f), 16f);
+        }
+
+        internal void AbortCharge(AnimController rig, bool authority)
+        {
+            if (!authority || Move.Limb != WendigoMove.Charge) return;
+            HaltCharge(rig);
+        }
+
+        private void HaltCharge(AnimController rig)
+        {
+            if (braking || !launched) return;
+            braking = true;
+            if (rig?.Collider?.Enabled != true) return;
+            Halt(rig.Collider);
+            foreach (var part in rig.Limbs)
+                if (!part.Removed && part.body?.Enabled == true) Halt(part.body);
+
+            static void Halt(PhysicsBody body)
+            {
+                var v = body.LinearVelocity;
+                if (v.X != 0f) body.LinearVelocity = new Vector2(0f, v.Y);
+            }
         }
 
         private void Launch(AnimController rig)

@@ -1,6 +1,8 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
+using System.Linq;
+using System.Reflection;
 using System.Runtime.CompilerServices;
 using Barotrauma;
 using Barotrauma.LuaCs;
@@ -19,6 +21,20 @@ namespace TSM.Runtime
         private static ConditionalWeakTable<Character, WendigoPose> active = new();
         private static bool Authority => GameMain.NetworkMember == null || !GameMain.NetworkMember.IsClient;
 
+        private static bool IsCharging(Character c) =>
+            c != null && active.TryGetValue(c, out var pose) &&
+            pose.Move.Limb == WendigoMove.Charge && !pose.Expired;
+
+        // Stun gates both AICharacter.Update and Character.AllowInput, so clearing it after the
+        // fact still leaves a frozen tick. Swallow the write while the charge is committed instead.
+        private static bool BlockChargeStun(Character __instance, float newStun) =>
+            !(newStun > 0f && Authority && IsCharging(__instance));
+
+        private static bool BlockChargeStunAffliction(CharacterHealth __instance, Affliction newAffliction) =>
+            !(newAffliction != null && newAffliction.Strength > 0f &&
+              newAffliction.Prefab.AfflictionType == AfflictionPrefab.StunType &&
+              Authority && IsCharging(__instance.Character));
+
         public void Initialize() { }
         public void PreInitPatching()
         {
@@ -33,6 +49,13 @@ namespace TSM.Runtime
             harmony.Patch(AccessTools.DeclaredMethod(typeof(AnimController), "DoHoldItem"),
                 prefix: new HarmonyMethod(typeof(WendigoCombat), nameof(Grip)),
                 postfix: new HarmonyMethod(typeof(WendigoCombat), nameof(FitHands)));
+            harmony.Patch(AccessTools.DeclaredMethod(typeof(Character), "SetStun"),
+                prefix: new HarmonyMethod(typeof(WendigoCombat), nameof(BlockChargeStun)));
+            var affliction = typeof(CharacterHealth).GetMethods(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic)
+                .SingleOrDefault(m => m.Name == "AddLimbAffliction" && m.GetParameters().Length == 5);
+            if (affliction == null) throw new MissingMethodException("CharacterHealth.AddLimbAffliction(5)");
+            harmony.Patch(affliction,
+                prefix: new HarmonyMethod(typeof(WendigoCombat), nameof(BlockChargeStunAffliction)));
         }
         public void OnLoadCompleted()
         {
@@ -92,11 +115,18 @@ namespace TSM.Runtime
             float distance = Vector2.Distance(target.WorldPosition, c.WorldPosition);
             var rig = c.AnimController;
             var arm = rig.GetLimb(LimbType.RightForearm);
+            var chargeArm = rig.GetLimb(LimbType.LeftArm);
             var leap = moves[WendigoMove.Leap];
+            var charge = moves[WendigoMove.Charge];
             bool jump = distance >= leap.MinDistance && distance <= leap.Reach && rig.OnGround && !rig.InWater &&
                 arm != null && !arm.IsSevered && arm.attack?.CoolDownTimer <= 0 &&
                 Math.Abs(target.WorldPosition.Y - c.WorldPosition.Y) < 125;
-            __result = distance <= move.Reach && (move.Limb == WendigoMove.Leap ? jump : !jump);
+            bool rush = !jump && distance >= charge.MinDistance && distance <= charge.Reach &&
+                rig.OnGround && !rig.InWater && chargeArm != null && !chargeArm.IsSevered &&
+                chargeArm.attack?.CoolDownTimer <= 0 &&
+                Math.Abs(target.WorldPosition.Y - c.WorldPosition.Y) < 125;
+            __result = distance <= move.Reach &&
+                (move.Limb == WendigoMove.Leap ? jump : move.Limb == WendigoMove.Charge ? rush : !jump && !rush);
         }
 
         private static void Before(Limb __instance, float __0, ref float __4, out Vector2? __state)
@@ -109,6 +139,8 @@ namespace TSM.Runtime
             var weapon = Blade(c);
             if (weapon == null || !moves.TryGetValue(__instance.Params.ID, out var move))
             {
+                if (active.TryGetValue(c, out var lost) && lost.Move.Limb == WendigoMove.Charge)
+                    lost.AbortCharge(rig, Authority);
                 active.Remove(c);
                 __4 = float.MaxValue;
                 return;
@@ -139,7 +171,7 @@ namespace TSM.Runtime
             if (!__result || !Authority || !active.TryGetValue(c, out var pose) ||
                 pose.Hit || pose.Attacker != __instance) return;
             pose.Hit = true;
-            if (pose.Move.Limb == WendigoMove.Slam && __2 is Character primary)
+            if (__2 is Character primary)
                 Splash(c, primary, pose.Attacker, pose.Move.Radius * .01f);
         }
 
@@ -157,7 +189,7 @@ namespace TSM.Runtime
                     Vector2.DistanceSquared(limb.SimPosition, center.SimPosition) > radius * radius ||
                     Submarine.CheckVisibility(center.SimPosition, limb.SimPosition) != null ||
                     Submarine.CheckVisibility(attacker.SimPosition, limb.SimPosition) != null) continue;
-                attacker.attack.DoDamageToLimb(c, limb, center.WorldPosition, 1f, false, attacker.body, attacker);
+                attacker.attack.DoDamageToLimb(c, limb, attacker.WorldPosition, 1f, false, attacker.body, attacker);
             }
         }
 
@@ -165,7 +197,12 @@ namespace TSM.Runtime
         {
             var c = __instance.Character;
             if (c == null || c.SpeciesName != "wendigo" || !active.TryGetValue(c, out var pose)) return;
-            if (!CanContinue(c, pose) || !pose.Advance(__instance, __0, Authority)) active.Remove(c);
+            if (!CanContinue(c, pose))
+            {
+                pose.AbortCharge(__instance, Authority);
+                active.Remove(c);
+            }
+            else if (!pose.Advance(__instance, __0, Authority)) active.Remove(c);
         }
 
         private static void Grip(AnimController __instance, Item item, ref Vector2 itemPos, ref Vector2[] handlePos,
