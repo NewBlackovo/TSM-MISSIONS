@@ -21,7 +21,6 @@ namespace TSM.Runtime
             host.Add(() => new global::Barotrauma.TSM.AbandonedOutpostReinforcementsPlugin());
             host.Add(() => new global::Barotrauma.TSM.OutpostModuleOverlapPlugin());
             host.Add(() => new global::Barotrauma.TSM.MuzzleSmoke());
-            RegisterLegacyFeed();
             host.Add(() => new WeaponAttachments.WeaponAttachmentsPlugin());
             host.Add(() => new WeaponAttachments.ButtstrokePlugin
             {
@@ -36,9 +35,6 @@ namespace TSM.Runtime
             host.Add(() => new global::Barotrauma.TSM.TrialReloadMotion());
 #endif
         }
-
-        // Only the older magazine definitions ship this compatibility module.
-        partial void RegisterLegacyFeed();
 
         public void PreInitPatching() => host.Prepare();
         public void Initialize() => host.Initialize();
