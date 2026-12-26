@@ -77,7 +77,11 @@
       <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
       <Containable items="tsm_58ammo_mag" hide="false" itempos="-39,-7" depth="0.56" setactive="true"></Containable>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-54.5,2.75" depth="0.56" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_88_skins" hide="false" />
       </SubContainer>
     </ItemContainer>

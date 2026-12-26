@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--握把类-->
-  <Item name="直握把" identifier="tsm_grip_straight" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.25" impactsoundtag="impact_metal_light">
+  <Item name="长垂直握把" identifier="tsm_grip_straight" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.25" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="798,9,31,48" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="798,9,31,48" depth="0.56" origin="0.5,0.5" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -33,7 +33,7 @@
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="cqr阻手握把" identifier="tsm_grip_cqr" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.25" impactsoundtag="impact_metal_light">
+  <Item name="CQR框架式握把" identifier="tsm_grip_cqr" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.25" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="399,6,94,51" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="399,6,100,51" depth="0.56" origin="0.5,0.5" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -67,7 +67,7 @@
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="三角握把" identifier="tsm_grip_triangle" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.08" impactsoundtag="impact_metal_light">
+  <Item name="斜三角握把" identifier="tsm_grip_triangle" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.08" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="0,1597,275,142" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="0,1597,275,152" depth="0.56" origin="0.5,0.5" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -102,7 +102,7 @@
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="拇指握把" identifier="tsm_grip_thumb" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.07" impactsoundtag="impact_metal_light">
+  <Item name="截短战斗握把" identifier="tsm_grip_thumb" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.07" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="324,1596,103,131" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="324,1596,103,131" depth="0.56" origin="0.5,0.5" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -134,7 +134,7 @@
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="斜握把" identifier="tsm_grip_light" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.25" impactsoundtag="impact_metal_light">
+  <Item name="Shift倾斜握把" identifier="tsm_grip_light" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.25" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="1040,420,58,52" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="1040,420,58,52" depth="0.56" origin="0.5,0.5" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -200,7 +200,7 @@
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="装填握把" identifier="tsm_grip_reload" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_reload" cargocontaineridentifier="tsm_metalcrate" Scale="0.08" impactsoundtag="impact_metal_light">
+  <Item name="理线阻手握把" identifier="tsm_grip_reload" subcategory="accessories" category="Equipment" Tags="smallitem,grip,tsm_grip_reload" cargocontaineridentifier="tsm_metalcrate" Scale="0.08" impactsoundtag="impact_metal_light">
     <PreferredContainer secondary="wrecksecarmcab" minamount="1" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer secondary="wreckarmcab" minamount="1" maxamount="1" spawnprobability="0.05" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -223,7 +223,7 @@
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="战术手电握把" identifier="tsm_grip_straight_light" subcategory="accessories" category="Equipment" Tags="smallitem,tool,provocative,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.15" impactsoundtag="impact_metal_light">
+  <Item name="战术灯直握把" identifier="tsm_grip_straight_light" subcategory="accessories" category="Equipment" Tags="smallitem,tool,provocative,grip,tsm_grip_mounts" cargocontaineridentifier="tsm_metalcrate" Scale="0.15" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="1959,230,137,105" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="1956,249,140,100" depth="0.56" origin="0.5,0.5" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -756,6 +756,11 @@
   <Item name="1—4倍棱镜瞄准镜" identifier="tsm_sight_elcan" subcategory="accessories" category="Equipment" Tags="smallitem,sighting" cargocontaineridentifier="tsm_metalcrate" Scale="0.072" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="9,2151,291,145" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="9,2151,291,145" depth="0.535" origin="0.5,0.5" />
+    <Price baseprice="455" buyingpricemultiplier="1.2" minleveldifficulty="0">
+      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="2" />
+      <Price locationtype="research" multiplier="1.25" maxavailable="3" />
+      <Price locationtype="military" multiplier="1.10" minavailable="0" maxavailable="1" />
+    </Price>
     <Body width="291" height="145" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
       <TSMWeaponAttachment>
@@ -1075,9 +1080,45 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
   <!--其他-->
-  <Item name="弹匣井快速装填阔口" identifier="tsm_reload_speed" subcategory="accessories" category="Equipment" Tags="smallitem,reload_speed,tsm_reload_speed" cargocontaineridentifier="tsm_metalcrate" Scale="0.25" impactsoundtag="impact_metal_light">
-    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="62,259,55,23" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="62,259,55,23" depth="0.52" origin="0.5,0.5" />
+  <Item name="弹匣井快速装填阔口（黑色）" identifier="tsm_reload_speed_blk" subcategory="accessories" category="Equipment" Tags="smallitem,reload_speed,tsm_reload_speed" cargocontaineridentifier="tsm_metalcrate" Scale="0.095" impactsoundtag="impact_metal_light" hideconditionbar="true">
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="292,345,143,54" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="292,345,143,54" depth="0.52" origin="0.5,0.5"></Sprite>
+    <BrokenSprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="290,428,147,26" depth="0.52" origin="0.5,0.5" maxcondition="90"></BrokenSprite>
+    <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
+    <Body width="55" height="22" density="10" />
+    <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
+      <TSMWeaponAttachment>
+        <Rule key="tsm_reload_speed_buff" selectedempty="true">
+          <Stat type="RangedSpreadReduction" value="-0.05" />
+          <Stat type="MovementSpeed" value="-0.03" />
+        </Rule>
+      </TSMWeaponAttachment>
+    </Holdable>
+    <Price baseprice="363" buyingpricemultiplier="1.2" minleveldifficulty="0">
+      <Price locationtype="city" multiplier="1.35" minavailable="1" maxavailable="2" />
+      <Price locationtype="research" multiplier="1.25" maxavailable="3" />
+      <Price locationtype="military" multiplier="1.10" minavailable="0" maxavailable="1" />
+    </Price>
+    <Fabricate suitablefabricators="tsm_fabricator,fabricator" requiredtime="5" requiresrecipe="false">
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="tsm_tungsten" amount="1" />
+      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="2" />
+      <RequiredItem identifier="tsm_item_box" amount="1" />
+      <RequiredItem identifier="tsm_plastic" amount="1" />
+    </Fabricate>
+    <Deconstruct time="5">
+      <Item identifier="steel" />
+      <Item identifier="iron" />
+      <Item identifier="copper" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <AiTarget sightrange="3000" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="弹匣井快速装填阔口（沙色）" identifier="tsm_reload_speed_fde" subcategory="accessories" category="Equipment" Tags="smallitem,reload_speed,tsm_reload_speed" cargocontaineridentifier="tsm_metalcrate" Scale="0.095" impactsoundtag="impact_metal_light" hideconditionbar="true">
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="292,281,143,54" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="292,281,143,54" depth="0.52" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="290,474,148,28" depth="0.52" origin="0.5,0.5" maxcondition="90" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <Body width="55" height="22" density="10" />
     <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
@@ -1163,8 +1204,7 @@
     </Price>
     <Fabricate suitablefabricators="tsm_fabricator,fabricator" requiredtime="5" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="20" />
-      <RequiredItem identifier="steel" amount="1" />
-      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="1" />
+      <RequiredItem identifier="organicfiber" amount="2" />
       <RequiredItem identifier="tsm_plastic" amount="1" />
       <RequiredItem identifier="tsm_item_box" amount="1" />
     </Fabricate>
@@ -1174,60 +1214,27 @@
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <!--照明-->
-  <Item name="强光手电筒" identifier="tsm_flashlight" subcategory="TSM" category="Equipment" Tags="smallitem,tool,provocative,flashlight,tsm_gun_grenade" cargocontaineridentifier="tsm_metalcrate" Scale="0.2" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="divingcab" minamount="1" maxamount="2" spawnprobability="1" notcampaign="true" />
-    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,wrecksupplycab,beaconsupplycab" amount="1" spawnprobability="0.05" />
-    <PreferredContainer secondary="outpostcrewcabinet" amount="1" spawnprobability="0.1" />
-    <PreferredContainer primary="storagecab" />
-    <Price baseprice="113" minavailable="1">
-      <Price storeidentifier="merchantoutpost" />
-      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
-      <Price storeidentifier="merchantresearch" multiplier="1.25" />
-      <Price storeidentifier="merchantmilitary" multiplier="1.25" />
-      <Price storeidentifier="merchantmine" />
-    </Price>
-    <Deconstruct time="5">
-      <Item identifier="aluminium" />
-    </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="10">
-      <RequiredSkill identifier="mechanical" level="25" />
-      <RequiredItem identifier="aluminium" amount="2" />
-      <RequiredItem tag="lightcomponent" />
+  <Item name="无托步枪通用托腮板" identifier="tsm_cheekrest" subcategory="accessories" category="Equipment" Tags="smallitem" cargocontaineridentifier="tsm_metalcrate" Scale="0.065" impactsoundtag="impact_metal_light" hideconditionbar="true">
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="828,1814,287,118" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="828,1814,287,118" depth="0.54" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="760,1965,407,63" depth="0.54" origin="0.5,0.5" maxcondition="90" />
+    <Fabricate suitablefabricators="tsm_fabricator,fabricator" requiredtime="5" requiresrecipe="false">
+      <RequiredSkill identifier="weapons" level="20" />
+      <RequiredItem identifier="tsm_item_cnc" amount="1" />
+      <RequiredItem tag="munition_propulsion" description="fabricationdescription.munition_propulsion" amount="1" />
+      <RequiredItem identifier="tsm_plastic" amount="2" />
     </Fabricate>
-    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="14,1137,90,23" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="14,1137,90,23" depth="0.53" origin="0.5,0.5" />
-    <Body width="90" height="23" density="15" />
-    <Holdable slots="Any,RightHand,LeftHand,Head" holdpos="30,30" aimpos="30,30" handle1="10,-10" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnActive" targettype="Contained" Condition="-0.2">
-        <RequiredItem items="mobilebattery" type="Contained" />
-      </StatusEffect>
-      <StatusEffect type="OnSecondaryUse" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2" />
-      <StatusEffect type="OnActive" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2">
-        <Conditional TargetContainer="true" TargetGrandParent="true" IsAiming="true" />
-      </StatusEffect>
-      <LightComponent LightColor="200,200,200,255" Flicker="0.02" range="1200" powerconsumption="10" IsOn="true">
-        <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.5" size="4.0,3.0" />
-        <IsActive targetcontaineditem="true" condition="gt 1.0" />
-        <IsActive HasStatusTag="tsm_flashlight_aim" />
-      </LightComponent>
-      <LightComponent LightColor="200,200,200,255" range="1200" powerconsumption="10" IsOn="true" flicker="0.8" flickerspeed="1.0" pulsefrequency="0.1" pulseamount="0.5">
-        <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.5" size="4.0,3.0" />
-        <IsActive targetcontaineditem="true" condition="lte 1.0" />
-        <IsActive HasStatusTag="tsm_flashlight_aim" />
-      </LightComponent>
+    <Body width="287" height="118" density="15" />
+    <Holdable slots="Any,RightHand,LeftHand" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
+      <TSMWeaponAttachment>
+        <Rule key="tsm_cheekrest_armwobble" selectedempty="true" armwobbleimmune="true" />
+      </TSMWeaponAttachment>
     </Holdable>
-    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
-      <Containable items="mobilebattery">
-        <StatusEffect type="OnContaining" targettype="This" Voltage="1.0" setvalue="true" />
-      </Containable>
-    </ItemContainer>
     <AiTarget sightrange="3000" />
-    <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="战术手电筒" identifier="tsm_flashlight_t" subcategory="TSM" category="Equipment" Tags="smallitem,tool,provocative,flashlight,tsm_gun_grenade" cargocontaineridentifier="tsm_metalcrate" Scale="0.05" impactsoundtag="impact_metal_light">
-    <PreferredContainer primary="divingcab" minamount="1" maxamount="2" spawnprobability="1" notcampaign="true" />
-    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,wrecksupplycab,beaconsupplycab" amount="1" spawnprobability="0.05" />
+  <!--照明-->
+  <Item name="小型下挂战术手电枪灯" identifier="tsm_flashlight_x300u" subcategory="TSM" category="Equipment" Tags="smallitem,tool,provocative,flashlight,tsm_gun_grenade" cargocontaineridentifier="tsm_metalcrate" Scale="0.185" impactsoundtag="impact_metal_light" hideconditionbar="true">
+    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,wrecksupplycab,beaconsupplycab" amount="1" spawnprobability="0.03" />
     <PreferredContainer secondary="outpostcrewcabinet" amount="1" spawnprobability="0.1" />
     <PreferredContainer primary="storagecab" />
     <Price baseprice="113" minavailable="1">
@@ -1246,24 +1253,25 @@
       <RequiredItem identifier="aluminium" amount="1" />
       <RequiredItem tag="lightcomponent" amount="2" />
     </Fabricate>
-    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="28,1200,383,136" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="28,1200,383,136" depth="0.53" origin="0.5,0.5" />
-    <Body width="383" height="136" density="15" />
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="530,1124,81,33" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="530,1124,81,33" depth="0.53" origin="0.5,0.5" />
+    <BrokenSprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="627,1127,94,31" depth="0.53" origin="0.5,0.5" maxcondition="90"></BrokenSprite>
+    <Body width="81" height="33" density="15" />
     <Holdable slots="Any,RightHand,LeftHand,Head" holdpos="30,30" aimpos="30,30" handle1="10,-10" msg="ItemMsgPickUpSelect">
-      <StatusEffect type="OnActive" targettype="Contained" Condition="-0.1">
+      <StatusEffect type="OnSecondaryUse" targettype="Contained" Condition="-0.1">
         <RequiredItem items="mobilebattery" type="Contained" />
       </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2" />
       <StatusEffect type="OnActive" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2">
         <Conditional TargetContainer="true" TargetGrandParent="true" IsAiming="true" />
       </StatusEffect>
-      <LightComponent LightColor="150,150,150,255" Flicker="0.02" range="1200" powerconsumption="10" IsOn="true">
-        <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.5" size="2.5,4.0" />
+      <LightComponent LightColor="200,200,200,255" Flicker="0.02" range="500" powerconsumption="10" IsOn="true">
+        <LightTexture texture="Content/Lights/lightcone.png" origin="-0.01, 0.5" size="1.0,1.0" />
         <IsActive targetcontaineditem="true" condition="gt 1.0" />
         <IsActive HasStatusTag="tsm_flashlight_aim" />
       </LightComponent>
-      <LightComponent LightColor="150,150,150,255" range="1200" powerconsumption="10" IsOn="true" flicker="0.8" flickerspeed="1.0" pulsefrequency="0.1" pulseamount="0.5">
-        <LightTexture texture="Content/Lights/lightcone.png" origin="0.01, 0.5" size="2.5,4.0" />
+      <LightComponent LightColor="200,200,200,255" range="500" powerconsumption="10" IsOn="true" flicker="0.8" flickerspeed="1.0" pulsefrequency="0.1" pulseamount="0.5">
+        <LightTexture texture="Content/Lights/lightcone.png" origin="-0.01, 0.5" size="1.0,1.0" />
         <IsActive targetcontaineditem="true" condition="lte 1.0" />
         <IsActive HasStatusTag="tsm_flashlight_aim" />
       </LightComponent>
@@ -1276,7 +1284,108 @@
     <AiTarget sightrange="3000" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="激光指示器" identifier="tsm_jgzsq" subcategory="TSM" category="Equipment" Tags="smallitem,tool,provocative,flashlight,tsm_gun_grenade" cargocontaineridentifier="tsm_metalcrate" Scale="0.05" impactsoundtag="impact_metal_light">
+  <Item name="导轨战术手电枪灯" identifier="tsm_flashlight_m600" subcategory="TSM" category="Equipment" Tags="smallitem,tool,provocative,flashlight,tsm_gun_grenade" cargocontaineridentifier="tsm_metalcrate" Scale="0.2" impactsoundtag="impact_metal_light" hideconditionbar="true">
+    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,wrecksupplycab,beaconsupplycab" amount="1" spawnprobability="0.03" />
+    <PreferredContainer secondary="outpostcrewcabinet" amount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="storagecab" />
+    <Price baseprice="113" minavailable="1">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.25" />
+      <Price storeidentifier="merchantmine" />
+    </Price>
+    <Deconstruct time="5">
+      <Item identifier="aluminium" />
+      <Item identifier="lightcomponent" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="aluminium" amount="1" />
+      <RequiredItem tag="lightcomponent" amount="2" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="738,1242,143,34" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="451,1228,217,46" depth="0.53" origin="0.5,0.5"></Sprite>
+    <BrokenSprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="738,1242,143,34" depth="0.53" origin="0.5,0.5" maxcondition="90"></BrokenSprite>
+    <Body width="217" height="46" density="15" />
+    <Holdable slots="Any,RightHand,LeftHand,Head" holdpos="30,30" aimpos="30,30" handle1="10,-10" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnSecondaryUse" targettype="Contained" Condition="-0.1">
+        <RequiredItem items="mobilebattery" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2">
+        <Conditional TargetContainer="true" TargetGrandParent="true" IsAiming="true" />
+      </StatusEffect>
+      <LightComponent LightColor="200,200,200,255" Flicker="0.02" range="800" powerconsumption="10" IsOn="true">
+        <LightTexture texture="Content/Lights/lightcone.png" origin="0.0, 0.5" size="1.0,1.0" />
+        <IsActive targetcontaineditem="true" condition="gt 1.0" />
+        <IsActive HasStatusTag="tsm_flashlight_aim" />
+      </LightComponent>
+      <LightComponent LightColor="200,200,200,255" range="800" powerconsumption="10" IsOn="true" flicker="0.8" flickerspeed="1.0" pulsefrequency="0.1" pulseamount="0.5">
+        <LightTexture texture="Content/Lights/lightcone.png" origin="0.0, 0.5" size="1.0,1.0" />
+        <IsActive targetcontaineditem="true" condition="lte 1.0" />
+        <IsActive HasStatusTag="tsm_flashlight_aim" />
+      </LightComponent>
+    </Holdable>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
+      <Containable items="mobilebattery">
+        <StatusEffect type="OnContaining" targettype="This" Voltage="1.0" setvalue="true" />
+      </Containable>
+    </ItemContainer>
+    <AiTarget sightrange="3000" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="导轨强光手电枪灯" identifier="tsm_flashlight_sol" subcategory="TSM" category="Equipment" Tags="smallitem,tool,provocative,flashlight,tsm_gun_grenade" cargocontaineridentifier="tsm_metalcrate" Scale="0.2" impactsoundtag="impact_metal_light" hideconditionbar="true">
+    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,wrecksupplycab,beaconsupplycab" amount="1" spawnprobability="0.03" />
+    <PreferredContainer secondary="outpostcrewcabinet" amount="1" spawnprobability="0.1" />
+    <PreferredContainer primary="storagecab" />
+    <Price baseprice="113" minavailable="1">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.25" />
+      <Price storeidentifier="merchantmine" />
+    </Price>
+    <Deconstruct time="5">
+      <Item identifier="aluminium" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="10">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="aluminium" amount="2" />
+      <RequiredItem tag="lightcomponent" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="696,1323,131,30" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="502,1323,131,53" depth="0.53" origin="0.5,0.5"></Sprite>
+    <BrokenSprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="696,1323,131,30" depth="0.53" origin="0.5,0.5" maxcondition="90"></BrokenSprite>
+    <Body width="131" height="53" density="15" />
+    <Holdable slots="Any,RightHand,LeftHand,Head" holdpos="30,30" aimpos="30,30" handle1="10,-10" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnSecondaryUse" targettype="Contained" Condition="-0.2">
+        <RequiredItem items="mobilebattery" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnSecondaryUse" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2" />
+      <StatusEffect type="OnActive" target="This" tags="tsm_flashlight_aim" interval="0.1" duration="0.2">
+        <Conditional TargetContainer="true" TargetGrandParent="true" IsAiming="true" />
+      </StatusEffect>
+      <LightComponent LightColor="200,200,200,255" Flicker="0.02" range="1200" powerconsumption="10" IsOn="true">
+        <LightTexture texture="Content/Lights/lightcone.png" origin="0.0, 0.5" size="1.0,1.5" />
+        <IsActive targetcontaineditem="true" condition="gt 1.0" />
+        <IsActive HasStatusTag="tsm_flashlight_aim" />
+      </LightComponent>
+      <LightComponent LightColor="200,200,200,255" range="1200" powerconsumption="10" IsOn="true" flicker="0.8" flickerspeed="1.0" pulsefrequency="0.1" pulseamount="0.5">
+        <LightTexture texture="Content/Lights/lightcone.png" origin="0.0, 0.5" size="1.0,1.5" />
+        <IsActive targetcontaineditem="true" condition="lte 1.0" />
+        <IsActive HasStatusTag="tsm_flashlight_aim" />
+      </LightComponent>
+    </Holdable>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
+      <Containable items="mobilebattery">
+        <StatusEffect type="OnContaining" targettype="This" Voltage="1.0" setvalue="true" />
+      </Containable>
+    </ItemContainer>
+    <AiTarget sightrange="3000" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="PEQ-15激光指示器（黑色侧导轨）" identifier="tsm_jgzsq_blkside" subcategory="TSM" category="Equipment" Tags="smallitem,tool,provocative,flashlight,tsm_gun_grenade" cargocontaineridentifier="tsm_metalcrate" Scale="0.15" impactsoundtag="impact_metal_light">
     <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,wrecksupplycab,beaconsupplycab" amount="1" spawnprobability="0.05" />
     <PreferredContainer secondary="outpostcrewcabinet" amount="1" spawnprobability="0.05" />
     <PreferredContainer primary="storagecab" />
@@ -1297,12 +1406,103 @@
       <RequiredItem identifier="tsm_item_box" />
       <RequiredItem identifier="tsm_ic" />
     </Fabricate>
-    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="28,1367,241,144" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="28,1367,241,144" depth="0.53" origin="0.5,0.5" />
-    <Body width="241" height="144" density="15" />
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="314,1352,82,48" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="314,1352,82,48" depth="0.53" origin="0.5,0.5" />
+    <Body width="82" height="48" density="15" />
     <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
       <GuiFrame relativesize="0.23,0.48" anchor="BottomRight" pivot="BottomRight" relativeoffset="0.00,0.13" style="ItemUI" />
-      <TextBox text="颜色（RGB或#HEX）" propertyname="tsmlasercolor" signal="255,0,0" maxtextlength="24" />
+      <TextBox text="颜色（RGB或#HEX）" propertyname="tsmlasercolor" signal="255,0,0,255" maxtextlength="24" />
+      <Button text="red">
+        <StatusEffect type="OnUse" target="This" LightColor="255,0,0,255" setvalue="true" />
+      </Button>
+      <Button text="green">
+        <StatusEffect type="OnUse" target="This" LightColor="0,255,0,255" setvalue="true" />
+      </Button>
+      <Button text="blue">
+        <StatusEffect type="OnUse" target="This" LightColor="0,128,255,255" setvalue="true" />
+      </Button>
+      <Button text="yellow">
+        <StatusEffect type="OnUse" target="This" LightColor="255,255,0,255" setvalue="true" />
+      </Button>
+      <Button text="purple">
+        <StatusEffect type="OnUse" target="This" LightColor="128,0,255,255" setvalue="true" />
+      </Button>
+      <Button text="cyan">
+        <StatusEffect type="OnUse" target="This" LightColor="0,255,255,255" setvalue="true" />
+      </Button>
+      <Button text="white">
+        <StatusEffect type="OnUse" target="This" LightColor="255,255,255,255" setvalue="true" />
+      </Button>
+      <Button text="orange">
+        <StatusEffect type="OnUse" target="This" LightColor="200,100,0,255" setvalue="true" />
+      </Button>
+      <Button text="pink">
+        <StatusEffect type="OnUse" target="This" LightColor="255,0,100,255" setvalue="true" />
+      </Button>
+      <Button text="Indigo">
+        <StatusEffect type="OnUse" target="This" LightColor="106,90,180,255" setvalue="true" />
+      </Button>
+    </CustomInterface>
+    <Holdable slots="Any,RightHand+LeftHand" characterusable="true" holdpos="30,-50" aimpos="60,5" handle1="-20,10" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnActive" targettype="Contained" Condition="-0.1">
+        <RequiredItem items="mobilebattery" type="Contained" />
+      </StatusEffect>
+      <LightComponent LightColor="255,0,0,200" range="800" powerconsumption="10" IsOn="true" flicker="0.8" flickerspeed="1.0" pulsefrequency="0.1" pulseamount="0.5" characterusable="true">
+        <LightTexture texture="%ModDir%/items/weapons/战备/laser.png" origin="0.0, 0.5" size="1.0,0.12" />
+        <IsActive targetcontaineditem="true" condition="lte 1.0" />
+      </LightComponent>
+      <LightComponent LightColor="255,0,0,255" Flicker="0.02" range="800" powerconsumption="10" IsOn="true" characterusable="true">
+        <LightTexture texture="%ModDir%/items/weapons/战备/laser.png" origin="0.0, 0.5" size="1.0,0.12" />
+        <IsActive targetcontaineditem="true" condition="gt 1.0" />
+      </LightComponent>
+      <StatusEffect type="OnActive" target="Character" comparison="and">
+        <Conditional InWater="false" />
+        <Conditional SelectedItem="eq null" />
+        <RequiredItem items="mobilebattery" type="Contained" />
+        <Affliction identifier="tsm_ff" strength="2" />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="Character" comparison="and">
+        <Conditional InWater="true" />
+        <Conditional SelectedItem="eq null" />
+        <RequiredItem items="mobilebattery" type="Contained" />
+        <Affliction identifier="tsm_ff1" strength="2" />
+      </StatusEffect>
+    </Holdable>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
+      <Containable items="mobilebattery">
+        <StatusEffect type="OnContaining" targettype="This" Voltage="1.0" setvalue="true" />
+      </Containable>
+    </ItemContainer>
+    <AiTarget sightrange="3000" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+  </Item>
+  <Item name="PEQ-15激光指示器（沙色侧导轨）" identifier="tsm_jgzsq_fdeside" subcategory="TSM" category="Equipment" Tags="smallitem,tool,provocative,flashlight,tsm_gun_grenade" cargocontaineridentifier="tsm_metalcrate" Scale="0.15" impactsoundtag="impact_metal_light">
+    <PreferredContainer secondary="wreckstoragecab,abandonedstoragecab,wrecksupplycab,beaconsupplycab" amount="1" spawnprobability="0.05" />
+    <PreferredContainer secondary="outpostcrewcabinet" amount="1" spawnprobability="0.05" />
+    <PreferredContainer primary="storagecab" />
+    <Price baseprice="413" minavailable="1">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="3" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" multiplier="1.25" />
+      <Price storeidentifier="merchantmine" />
+    </Price>
+    <Deconstruct time="15">
+      <Item identifier="aluminium" />
+      <Item identifier="plastic" />
+    </Deconstruct>
+    <Fabricate suitablefabricators="fabricator" requiredtime="20">
+      <RequiredSkill identifier="mechanical" level="35" />
+      <RequiredItem identifier="tsm_plastic" />
+      <RequiredItem identifier="tsm_item_box" />
+      <RequiredItem identifier="tsm_ic" />
+    </Fabricate>
+    <InventoryIcon texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="315,1418,83,48" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/战备/accessories.png" sourcerect="315,1418,83,48" depth="0.53" origin="0.5,0.5" />
+    <Body width="82" height="48" density="15" />
+    <CustomInterface canbeselected="true" drawhudwhenequipped="true" allowuioverlap="true">
+      <GuiFrame relativesize="0.23,0.48" anchor="BottomRight" pivot="BottomRight" relativeoffset="0.00,0.13" style="ItemUI" />
+      <TextBox text="颜色（RGB或#HEX）" propertyname="tsmlasercolor" signal="255,0,0,255" maxtextlength="24" />
       <Button text="red">
         <StatusEffect type="OnUse" target="This" LightColor="255,0,0,255" setvalue="true" />
       </Button>

@@ -529,10 +529,13 @@
         <StatusEffect target="This,Character" type="OnContaining" targetitemcomponent="Propulsion" force="-20" disabledeltatime="true" setvalue="true" comparison="and"></StatusEffect>
         <StatusEffect target="This" type="OnRemoved" targetitemcomponent="Propulsion" force="0" disabledeltatime="true" setvalue="true" />
       </Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5"></SlotIcon>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.5,0.45" />
-        <Containable items="flashlight" hide="false" itempos="30,4" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="36,-4.5" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="31,7" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="31,7.5" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="31,4" setactive="true" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
@@ -669,11 +672,17 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
     <ItemContainer capacity="1" maxstacksize="4" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="tsm_shotgunammo_4" hide="true" setactive="true"></Containable>
-      <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
-        <Containable items="flashlight" hide="false" itempos="30,2" setactive="true" />
-      </SubContainer>
       <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="30,1" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="28,4.5" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="27,4.5" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="28.5,1.5" setactive="true" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
+      </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_ks23_skins" hide="false" setactive="true" />
@@ -741,9 +750,15 @@
     <ItemContainer capacity="1" maxstacksize="4" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="shotgunammo" hide="true"></Containable>
       <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.5,0.45" />
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="flashlight" hide="false" itempos="40,5" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="39,5.5" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="37.5,8.5" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="32.5,7" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="39,5.5" setactive="true" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
     </ItemContainer>
     <CustomInterface canbeselected="false" drawhudwhenequipped="true" allowuioverlap="true">
@@ -840,10 +855,16 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
     <ItemContainer capacity="1" maxstacksize="8" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="shotgunammo" hide="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.5,0.45" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5"></SlotIcon>
       <SubContainer capacity="1" maxstacksize="1">
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="34.5,6.5" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="34,9.5" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="34,8.5" setactive="true" />
         <Containable items="flashlight" hide="false" itempos="35,6" setactive="true" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
@@ -1010,10 +1031,13 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
     <ItemContainer capacity="1" maxstacksize="12" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="shotgunammo" hide="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.5,0.45" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5"></SlotIcon>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="flashlight" hide="false" itempos="33,5" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="40,-0.5" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="34,8" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="34.5,7" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="35.5,5" setactive="true" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
@@ -1174,17 +1198,20 @@
     <Quality>
       <QualityStat stattype="FirepowerMultiplier" value="0.1" />
     </Quality>
-    <Upgrade gameversion="0.10.0.0" scale="0.5" />
+    <Upgrade gameversion="0.10.0.0" scale="0.5"></Upgrade>
     <ItemContainer capacity="1" maxstacksize="7" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="shotgunammo" hide="true"></Containable>
       <SubContainer capacity="1" maxstacksize="8">
         <Containable items="shotgunammo" hide="true"></Containable>
       </SubContainer>
       <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.5,0.45" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5"></SlotIcon>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="flashlight" hide="false" itempos="35,-1" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="39.5,-2.5" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="30,8" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="36.5,8.5" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="34,5" setactive="true" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
@@ -1235,7 +1262,7 @@
         <Containable items="tsm_grip_thumb" hide="false" itempos="17,-3" depth="0.58" setactive="true" />
         <Containable items="tsm_grip_reload" hide="false" itempos="17,-7" depth="0.58" setactive="true" />
         <Containable items="tsm_grip_rk1" hide="false" itempos="18,-3" depth="0.58" setactive="true" />
-        <Containable items="grip" hide="false" itempos="20,-5" depth="0.56" setactive="true" />
+        <Containable items="grip" hide="false" itempos="20,-5" depth="0.56" setactive="true"></Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="5" texture="%ModDir%/items/weapons/ui.png" sourcerect="499,216,101,43" origin="0.45,0.5" />
@@ -1261,7 +1288,11 @@
         <Containable items="tsm_shotgun_bulletbag" hide="false" itempos="-30,6" setactive="true" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="7" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
+        <SlotIcon slotindex="7" texture="%ModDir%/items/weapons/ui.png" sourcerect="405,390,98,75" origin="0.5,0.5" />
+        <Containable items="tsm_cheekrest" hide="false" itempos="-28,8" depth="0.56" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="8" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
         <Containable items="tsm_ksg_skins" hide="false" setactive="true" itempos="0,0" />
       </SubContainer>
     </ItemContainer>
@@ -1366,13 +1397,19 @@
       <QualityStat stattype="FirepowerMultiplier" value="0.12" />
     </Quality>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
-    <ItemContainer capacity="2" maxstacksize="8" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
+    <ItemContainer capacity="2" maxstacksize="8" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0" ShowTotalStackCapacityInContainedStateIndicator="true">
       <Containable items="shotgunammo" hide="true"></Containable>
       <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.5,0.45" />
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5"></SlotIcon>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="flashlight" hide="false" itempos="35,6" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="37,6.5" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="35,10" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="34.5,11" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="36.5,6.5" setactive="true" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
@@ -1670,8 +1707,11 @@
         <StatusEffect target="This" type="OnRemoved" targetitemcomponent="Propulsion" force="0" disabledeltatime="true" setvalue="true" />
       </Containable>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.5,0.45" />
-        <Containable items="flashlight" hide="false" itempos="17,9" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="30.5,1.5" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="13,11.5" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="18.5,10.5" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="14.5,8.5" setactive="true" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
@@ -1725,7 +1765,7 @@
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="4" texture="%ModDir%/items/weapons/ui.png" sourcerect="1340,972,140,132" origin="0.5,0.5" />
-        <Containable items="reload_speed" hide="false" itempos="1.5,-2" depth="0.56" setactive="true" />
+        <Containable items="reload_speed" hide="false" itempos="1.2,-3.3" depth="0.56" setactive="true" />
       </SubContainer>
     </ItemContainer>
     <SkillRequirementHint identifier="weapons" level="50" />
@@ -1789,10 +1829,16 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
     <ItemContainer capacity="1" maxstacksize="6" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="shotgunammo" hide="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
-      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.5,0.45" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5"></SlotIcon>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="flashlight" hide="false" itempos="18,-2" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="21.5,4.5" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="21.5,8" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="21.5,7" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="22.5,4" setactive="true" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="240,547,84,83" origin="0.5,0.5" />
@@ -1898,10 +1944,13 @@
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" containedstateindicatorslot="0">
       <Containable items="shotguncgmag" hide="false" itempos="7,-7" rotation="-8" setactive="true"></Containable>
       <Containable items="shotgundrum" hide="false" itempos="6,-6" rotation="-10" setactive="true"></Containable>
-      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5" />
+      <SlotIcon slotindex="0" texture="%ModDir%/items/weapons/ui.png" sourcerect="411,202,78,57" origin="0.45,0.5"></SlotIcon>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.5,0.45" />
-        <Containable items="flashlight" hide="false" itempos="26,4" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="33.5,-3" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="27,7.5" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="23,6.5" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="27,4.5" setactive="true" />
+        <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />

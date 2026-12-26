@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <ClothRegions version="1">
   <!-- 头发材质：与东方衣料系统共用同名 id；在本文件本地定义，两套布料系统都能读到。 -->
   <Material id="hair" kind="hair" density="0.8" friction="0.7" damping="0.05" relativeDamping="12" angularDamping="10" angleLimit="24" lateralFrequency="5" thickness="1.5" gravityScale="2" motionScale="0.75" minAreaRatio="0.45" minSpanRatio="0.55" bodyCollision="true" environmentCollision="true" restOverlapTolerance="3" hemOpenFrom="0.72" />

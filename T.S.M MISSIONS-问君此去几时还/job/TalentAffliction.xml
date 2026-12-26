@@ -5,24 +5,24 @@
       <StatValue stattype="MovementSpeed" value="0.1" />
       <StatValue stattype="AttackMultiplier" value="0.1" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,409,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="137,136,124,125" />
   </Affliction>
   <Affliction identifier="holdtheline" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="1" maxstrength="1" duration="1" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1" resistancefor="damage" minresistance="0.05" maxresistance="0.05">
       <StatValue stattype="TeamAttackMultiplier" value="-0.15" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,409,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="403,136,125,125" />
   </Affliction>
   <Affliction identifier="unbreakable" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="1" maxstrength="1" duration="1" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1" resistancefor="opiateaddiction,chemaddiction,oxygenlow" minresistance="0.3" maxresistance="0.3"></Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,409,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="271,136,124,125" />
   </Affliction>
   <Affliction identifier="sharpshooter" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="1" maxstrength="15" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="15" strengthchange="0">
       <StatValue stattype="SoundRangeMultiplier" minvalue="0" maxvalue="-0.3" />
       <StatValue stattype="SightRangeMultiplier" minvalue="0" maxvalue="-0.3" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,810,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="137,270,124,124" />
   </Affliction>
   <Affliction identifier="cornered" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="1" maxstrength="1" duration="1" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1">
@@ -31,21 +31,21 @@
         <ReduceAffliction identifier="bleeding" strength="0.05" />
       </StatusEffect>
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,1203,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="137,401,124,124" />
   </Affliction>
   <Affliction identifier="endured" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="1" maxstrength="20" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="1" maxstrength="20" resistancefor="damage" minresistance="0.01" maxresistance="0.2"></Effect>
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="408,4,382,380" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="136,1,127,127" />
   </Affliction>
   <Affliction identifier="weaknessanalysis" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="1" maxstrength="10" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="1" maxstrength="10" strengthchange="-1">
       <StatValue stattype="RangedSpreadReduction" minvalue="0.05" maxvalue="0.5" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,1203,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="7,401,125,124" />
   </Affliction>
   <Affliction identifier="tripleaxel_mark" limbspecific="false" isbuff="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="1000" maxstrength="3" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="3" strengthchange="0" />
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1199,4,381,380" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="400,1,127,127" />
   </Affliction>
   <Affliction identifier="recoilarmor" type="talentbuff" isbuff="true" hideiconafterdelay="true" limbspecific="false" showiconthreshold="20" maxstrength="20" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="20" strengthchange="0" />
@@ -55,34 +55,34 @@
     <Effect minstrength="1" maxstrength="10" strengthchange="-1" resistancefor="stun" minresistance="0.02" maxresistance="0.2">
       <StatValue stattype="SwimmingSpeed" minvalue="0.03" maxvalue="0.3" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="17,798,381,380" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="6,266,127,127" />
   </Affliction>
   <Affliction identifier="assistattack" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="0" maxstrength="1" duration="1" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1">
       <StatValue stattype="MovementSpeed" value="0.1" />
       <StatValue stattype="AttackMultiplier" value="0.1" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="802,795,381,380" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="267,265,127,127" />
   </Affliction>
   <Affliction identifier="burnitall" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="0" maxstrength="1" duration="1" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1" resistancefor="burn" minresistance="0.2" maxresistance="0.2"></Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1203,1203,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="401,401,124,124" />
   </Affliction>
   <Affliction identifier="tritonresist" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="100" maxstrength="1" duration="1" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1" resistancefor="triton_burn" minresistance="0.3" maxresistance="0.3"></Effect>
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="20,4,380,380" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="7,1,126,127" />
   </Affliction>
   <Affliction identifier="tsmfabricate" type="talentbuff" isbuff="true" limbspecific="false" maxstrength="1" treatmentthreshold="1000" hideiconafterdelay="true" showiconthreshold="10000" duration="1" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1">
       <StatValue stattype="IncreaseFabricationQuality" value="1" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,810,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="7,270,125,124" />
   </Affliction>
   <Affliction identifier="guerilla" type="talentbuff" isbuff="true" limbspecific="false" maxstrength="1" treatmentthreshold="1000" hideiconafterdelay="true" showiconthreshold="10000" duration="1" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1">
       <StatValue stattype="MovementSpeed" value="0.15" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,1203,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="271,401,124,124" />
   </Affliction>
   <Affliction identifier="survivorheal" type="talentbuff" isbuff="true" limbspecific="false" maxstrength="1" treatmentthreshold="1000" hideiconafterdelay="true" showiconthreshold="10000" duration="5" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1">
@@ -91,23 +91,23 @@
         <Reduceaffliction type="burn" amount="3" />
       </StatusEffect>
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,409,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="7,136,125,125" />
   </Affliction>
   <Affliction identifier="kizuna" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="1" maxstrength="1" duration="120" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1" resistancefor="damage" minresistance="0.15" maxresistance="0.15">
       <StatValue stattype="RangedAttackSpeed" value="0.25" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,12,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="403,4,125,124" />
   </Affliction>
   <Affliction identifier="bloodletting" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="100000" maxstrength="1" duration="5" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1" resistancefor="bloodloss" minresistance="-0.15" maxresistance="-0.15"></Effect>
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="411,795,381,380" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="137,265,127,127" />
   </Affliction>
   <Affliction identifier="survivorspeedboost" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="100000000" maxstrength="1" duration="1" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1">
       <StatValue stattype="MovementSpeed" value="0.15" />
     </Effect>
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,409,373,373" origin="0,0" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="7,136,125,125" />
   </Affliction>
   <Affliction identifier="silentassault" type="talentbuff" isbuff="true" limbspecific="false" indicatorlimb="Head" hideiconafterdelay="true" showiconthreshold="100000000" maxstrength="1" duration="1" treatmentthreshold="1000" iconcolors="33,75,78;126,211,224;126,211,224;227,247,249">
     <Effect minstrength="0" maxstrength="1">

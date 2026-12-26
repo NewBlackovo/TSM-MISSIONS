@@ -241,9 +241,15 @@
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="tsm_58_mag" hide="false" itempos="6,-6" depth="0.56"></Containable>
       </SubContainer>
-      <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="flashlight" hide="false" itempos="20,6.5" depth="0.56" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="34.5,6" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="32,10" setactive="true"></Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="31.5,8" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="33.5,6.5" setactive="true" />
+        <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
         <SlotIcon slotindex="3" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />

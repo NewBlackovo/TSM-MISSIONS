@@ -3,7 +3,7 @@
   <!--日暮山作战部-->
   <Talent identifier="tsm_sunset">
     <Description tag="talentdescription.tsm_sunset" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="18,9,373,372" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="6,3,124,124" />
     <AbilityGroupEffect abilityeffecttype="None">
       <Abilities>
         <CharacterAbilityGivePermanentStat statidentifier="weapon" stattype="IncreaseFabricationQuality" value="1" />
@@ -28,7 +28,7 @@
   </Talent>
   <Talent identifier="tsm_medicaltrainee">
     <Description tag="talentdescription.tsm_medicaltrainee" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="410,9,373,372" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="137,3,124,124" />
     <AbilityGroupEffect abilityeffecttype="OnGainSkillPoint">
       <Conditions>
         <AbilityConditionSkill skillidentifier="weapons" />
@@ -45,7 +45,7 @@
   </Talent>
   <Talent identifier="tsm_versatile">
     <Description tag="talentdescription.tsm_versatile" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,9,373,372" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="271,3,124,124" />
     <AbilityGroupInterval interval="0.9">
       <Abilities>
         <CharacterAbilityModifyStatToSkill stattype="HelmSkillBonus" maxvalue="10" skillidentifier="weapons" />
@@ -57,7 +57,7 @@
   </Talent>
   <Talent identifier="tsm_dreadambusher">
     <Description tag="talentdescription.tsm_dreadambusher" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,810,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="137,270,124,124" />
     <AbilityGroupInterval interval="1">
       <Abilities>
         <CharacterAbilityApplyStatusEffects>
@@ -120,7 +120,7 @@
   </Talent>
   <Talent identifier="tsm_unbreakable">
     <Description tag="talentdescription.tsm_unbreakable" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,409,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="271,136,124,125" />
     <AbilityGroupInterval interval="0.9">
       <Conditions>
         <AbilityConditionAllyNearby truthywhen="OneCharacterMatches" distance="600" />
@@ -138,7 +138,7 @@
     </AbilityGroupInterval>
   </Talent>
   <Talent identifier="tsm_lonefixer">
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,409,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="137,136,124,125" />
     <Description tag="talentdescription.tsm_lonefixer" />
     <AbilityGroupInterval interval="0.9">
       <Conditions>
@@ -156,7 +156,7 @@
     </AbilityGroupInterval>
   </Talent>
   <Talent identifier="tsm_survivor">
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,409,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="7,136,125,125" />
     <Description tag="talentdescription.tsm_survivor" />
     <AbilityGroupInterval interval="0.9">
       <Conditions>
@@ -189,7 +189,7 @@
   </Talent>
   <Talent identifier="tsm_kizuna">
     <Description tag="talentdescription.tsm_kizuna" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,12,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="403,4,125,124" />
     <AbilityGroupInterval interval="0.9">
       <Conditions>
         <AbilityConditionNoCrewDied invert="true" />
@@ -217,7 +217,7 @@
   </Talent>
   <Talent identifier="tsm_fabricate">
     <Description tag="talentdescription.tsm_fabricate" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,810,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="7,270,125,124" />
     <AbilityGroupInterval interval="0.9">
       <Abilities>
         <CharacterAbilityApplyStatusEffects>
@@ -232,7 +232,7 @@
   </Talent>
   <Talent identifier="tsm_holdtheline">
     <Description tag="talentdescription.tsm_holdtheline" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,409,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="403,136,125,125" />
     <AbilityGroupInterval interval="0.9">
       <Conditions>
         <AbilityConditionIsAiming />
@@ -256,7 +256,7 @@
   <!--先进作战部-->
   <Talent identifier="tsm_advanced">
     <Description tag="talentdescription.tsm_advanced" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="813,810,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="271,270,124,124" />
     <AbilityGroupInterval>
       <Abilities>
         <CharacterAbilityApplyStatusEffects>
@@ -286,7 +286,7 @@
     </AbilityGroupEffect>
   </Talent>
   <Talent identifier="tsm_cornered">
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="411,1203,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="137,401,124,124" />
     <Description tag="talentdescription.tsm_cornered" />
     <AbilityGroupInterval interval="0.9">
       <Conditions>
@@ -305,7 +305,7 @@
   </Talent>
   <Talent identifier="tsm_advancedwarfare">
     <Description tag="talentdescription.tsm_advancedwarfare" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1210,810,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="403,270,125,124" />
     <AbilityGroupEffect abilityeffecttype="None">
       <Abilities>
         <CharacterAbilityGiveStat stattype="WeaponsSkillBonus" value="15" />
@@ -315,7 +315,7 @@
   </Talent>
   <Talent identifier="tsm_endured">
     <Description tag="talentdescription.tsm_endured" />
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="408,4,382,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="136,1,127,127" />
     <AbilityGroupInterval interval="0.9">
       <Abilities>
         <CharacterAbilityApplyStatusEffects>
@@ -341,7 +341,7 @@
   </Talent>
   <Talent identifier="tsm_weaknessanalysis">
     <Description tag="talentdescription.tsm_weaknessanalysis" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="22,1203,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="7,401,125,124" />
     <AbilityGroupInterval interval="0.9">
       <Conditions>
         <AbilityConditionIsAiming />
@@ -374,7 +374,7 @@
   </Talent>
   <Talent identifier="tsm_newammo">
     <Description tag="talentdescription.tsm_newammo" />
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="20,4,380,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="7,1,126,127" />
     <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
       <Abilities>
         <CharacterAbilityModifyAffliction afflictionidentifiers="triton_7L" addedmultiplier="0.15" />
@@ -395,7 +395,7 @@
   </Talent>
   <Talent identifier="tsm_burnitall">
     <Description tag="talentdescription.tsm_burnitall" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="1203,1203,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="401,401,124,124" />
     <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
       <Abilities>
         <CharacterAbilityModifyAffliction afflictionidentifiers="burn" addedmultiplier="0.1" />
@@ -406,7 +406,7 @@
   </Talent>
   <Talent identifier="tsm_guerilla">
     <Description tag="talentdescription.tsm_guerilla" />
-    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="812,1203,373,373" />
+    <Icon texture="%ModDir%/job/soldier_icon.png" sourcerect="271,401,124,124" />
     <AbilityGroupInterval interval="0.9">
       <Conditions>
         <AbilityConditionIsAiming />
@@ -469,7 +469,7 @@
   </Talent>
   <Talent identifier="tsm_tripleaxel">
     <Description tag="talentdescription.tsm_tripleaxel" />
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1199,4,381,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="400,1,127,127" />
     <AbilityGroupEffect abilityeffecttype="OnAttack">
       <Abilities>
         <CharacterAbilityApplyStatusEffects>
@@ -536,7 +536,7 @@
   <!--九州作战部-->
   <Talent identifier="tsm_jiuzhou">
     <Description tag="talentdescription.tsm_jiuzhou" />
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="17,401,381,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="6,134,127,126" />
     <AbilityGroupEffect abilityeffecttype="None">
       <Abilities>
         <CharacterAbilityGiveStat stattype="SwimmingSpeed" value="0.15" />
@@ -561,7 +561,7 @@
   </Talent>
   <Talent identifier="tsm_hunter">
     <Description tag="talentdescription.tsm_hunter" />
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="411,400,381,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="137,133,127,127" />
     <AbilityGroupEffect abilityeffecttype="OnKillCharacter">
       <Conditions>
         <AbilityConditionCharacter targettypes="Enemy" />
@@ -582,7 +582,7 @@
     </AbilityGroupEffect>
   </Talent>
   <Talent identifier="tsm_aquaspectre">
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="17,798,381,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="6,266,127,127" />
     <Description tag="talentdescription.tsm_aquaspectre" />
     <AbilityGroupInterval interval="1">
       <Conditions>
@@ -600,7 +600,7 @@
     </AbilityGroupInterval>
   </Talent>
   <Talent identifier="tsm_bloodletting">
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="411,795,381,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="137,265,127,127" />
     <Description tag="talentdescription.tsm_bloodletting" />
     <AbilityGroupEffect abilityeffecttype="OnAttack">
       <Conditions>
@@ -620,7 +620,7 @@
     </AbilityGroupEffect>
   </Talent>
   <Talent identifier="tsm_battlecommand">
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="802,795,381,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="267,265,127,127" />
     <Description tag="talentdescription.tsm_battlecommand" />
     <AbilityGroupInterval interval="0.9">
       <Abilities>
@@ -641,7 +641,7 @@
   </Talent>
   <Talent identifier="tsm_suppression">
     <Description tag="talentdescription.tsm_suppression" />
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1196,795,381,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="399,265,127,127" />
     <AbilityGroupEffect abilityeffecttype="None">
       <Abilities>
         <CharacterAbilityGiveStat stattype="TurretAttackSpeed" value="0.1" />
@@ -661,7 +661,7 @@
   </Talent>
   <Talent identifier="tsm_scavenging">
     <Description tag="talentdescription.tsm_scavenging" />
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="800,402,382,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="267,134,127,127" />
     <AbilityGroupEffect abilityeffecttype="OnOpenItemContainer">
       <Conditions>
         <AbilityConditionItemInSubmarine submarinetype="Wreck" />
@@ -679,7 +679,7 @@
     </AbilityGroupEffect>
   </Talent>
   <Talent identifier="tsm_bonvoyage">
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="1197,400,381,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="399,133,127,127" />
     <Description tag="talentdescription.tsm_bonvoyage" />
     <AbilityGroupEffect abilityeffecttype="OnAnyMissionCompleted">
       <Conditions>
@@ -707,7 +707,7 @@
   </Talent>
   <Talent identifier="tsm_endlesshunting">
     <Description tag="talentdescription.tsm_endlesshunting" />
-    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="19,1196,380,380" />
+    <Icon texture="%ModDir%/job/soldier_icon1.png" sourcerect="6,399,127,126" />
     <AbilityGroupEffect abilityeffecttype="OnAddDamageAffliction">
       <Conditions>
         <AbilityConditionCharacter targettype="Monster">

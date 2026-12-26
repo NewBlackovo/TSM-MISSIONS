@@ -1,3 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <!-- Lower stance, longer reach and earlier turn-in on pursuit. Travel speeds remain unchanged. -->
 <EyichimerasRun AnimationType="Run" Flip="True" FlipCooldown="1" FlipDelay="0.28" HeadMoveForce="2" TorsoMoveForce="46" FootMoveForce="13" TailTorque="14" LegTorque="0" ColliderStandAngle="0" FootAngles="7: 0.04, 10: 0.04, 13: 0.02, 16: 0.02" TailAngle="-4" StepSize="0.173,0.152" HeadPosition="1.92" TorsoPosition="1.71" StepLiftHeadMultiplier="0.68" StepLiftAmount="4.2" StepLiftOffset="0.14" StepLiftFrequency="2" BackwardsMovementMultiplier="0.75" ClimbSpeed="2" SlideSpeed="4" ClimbBodyMoveForce="10.5" ClimbHandMoveForce="5.2" ClimbFootMoveForce="10" ClimbStepHeight="60" MovementSpeed="3.4" CycleSpeed="3.55" HeadAngle="-13" TorsoAngle="-2" HeadTorque="56" TorsoTorque="490" FootTorque="52" ArmIKStrength="1" HandIKStrength="1" />

@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--燕舒婷-->
-  <Item name="燕舒婷" identifier="tsm_yan" subcategory="npc" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" cargocontaineridentifier="metalcrate" hideinmenus="true" impactsoundtag="impact_metal_light">
+  <Item name="燕舒婷" identifier="tsm_yan" subcategory="npc" scale="0.013" category="Equipment" tags="smallitem,idcard,identitycard" cargocontaineridentifier="metalcrate" hideinmenus="true" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="crewcab" secondary="divingcab" />
     <InventoryIcon texture="%ModDir%/npc/yan/id_yan.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
     <Sprite name="yan" texture="%ModDir%/npc/yan/id_yan.png" depth="0.55" sourcerect="0,0,1200,675" />
@@ -30,6 +30,38 @@
       <sprite name="yan Left Shoe" texture="%ModDir%/npc/yan/yan.png" limb="LeftFoot" depth="0.332" inheritdepth="false" inheritlimbdepth="true" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="yan Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" inheritdepth="false" inheritlimbdepth="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
     </Wearable>
+  </Item>
+  <Item name="燕的夹克" identifier="tsm_yan_uniform" subcategory="tsmmissions" aliases="securityuniform" category="Equipment" tags="smallitem,clothing,vest" fireproof="true" cargocontaineridentifier="tsm_metalcrate" scale="0.5" impactsoundtag="impact_soft">
+    <Deconstruct time="10">
+      <Item identifier="organicfiber" />
+    </Deconstruct>
+    <InventoryIcon name="advanced uniform Icon" texture="%ModDir%/npc/yan/yan_uniform.png" sourcerect="466,216,116,40" origin="0.5,0.5" />
+    <Sprite name="advanced uniform" texture="%ModDir%/npc/yan/yan_uniform.png" sourcerect="466,216,116,40" depth="0.55" origin="0.5,0.5" />
+    <Body width="116" height="40" density="10" friction="0.8" restitution="0.01" />
+    <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
+      <sprite name="advanced uniform Torso" texture="%ModDir%/npc/yan/yan_uniform.png" limb="Torso" depthlimb="Jaw" hideotherwearables="false" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Hand" texture="%ModDir%/npc/yan/yan_uniform.png" limb="RightHand" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Hand" texture="%ModDir%/npc/yan/yan_uniform.png" limb="LeftHand" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Upper Arm" texture="%ModDir%/npc/yan/yan_uniform.png" limb="RightArm" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Upper Arm" texture="%ModDir%/npc/yan/yan_uniform.png" limb="LeftArm" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Lower Arm" texture="%ModDir%/npc/yan/yan_uniform.png" limb="RightForearm" hideotherwearables="false" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Lower Arm" texture="%ModDir%/npc/yan/yan_uniform.png" limb="LeftForearm" hideotherwearables="false" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Waist" texture="%ModDir%/npc/yan/yan_uniform.png" limb="Waist" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Thigh" texture="%ModDir%/npc/yan/yan_uniform.png" limb="RightThigh" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Thigh" texture="%ModDir%/npc/yan/yan_uniform.png" limb="LeftThigh" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Leg" texture="%ModDir%/npc/yan/yan_uniform.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Leg" texture="%ModDir%/npc/yan/yan_uniform.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Shoe" texture="%ModDir%/npc/yan/yan_uniform.png" limb="RightFoot" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Shoe" texture="%ModDir%/npc/yan/yan_uniform.png" limb="LeftFoot" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.8" />
+      <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.9" />
+      <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.85" />
+      <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.65" />
+    </Wearable>
+    <ItemContainer capacity="4">
+      <Containable items="smallitem" excludeditems="toolbelt,toolbox,bandolier,cargoscooter,vest,mobilecontainer" />
+    </ItemContainer>
   </Item>
   <Item name="M200“干预者”原型高精狙击步枪" identifier="tsm_m200" category="weapon" subcategory="npc" cargocontaineridentifier="metalcrate" tags="bigitem,weapon,gun,gunsmith,sniperrifle,mountableweapon,tsm_gun,tsm_farsight,provocativetohumanai" scale="0.15" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />

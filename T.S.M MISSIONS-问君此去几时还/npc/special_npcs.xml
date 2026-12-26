@@ -278,7 +278,7 @@
       <ItemSet commonness="1">
         <Item identifier="headset" equip="true" />
         <Item identifier="tsm_yan" equip="true" />
-        <Item identifier="tsm_advisers_uniform" equip="true" />
+        <Item identifier="tsm_yan_uniform" equip="true" />
         <Item identifier="tsm_advisers_vest" equip="true" />
         <Item identifier="tsm_enhancement_yan">
           <Item identifier="tsm_usp45_pistols" />

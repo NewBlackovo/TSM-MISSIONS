@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--suger-->
-  <Item name="阿糖幻化器" subcategory="tsmmissions" identifier="tsm_suger" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" description="" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
+  <Item name="阿糖幻化器" subcategory="tsmmissions" identifier="tsm_suger" scale="0.013" category="Equipment" tags="smallitem,idcard,identitycard" description="" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
     <Price baseprice="400" canbespecial="false" sold="false">
       <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true" />
     </Price>
@@ -171,9 +171,9 @@
     <Sprite name="suger uniform" texture="%ModDir%/npc/suger/suger_head.png" sourcerect="263,22,133,63" depth="0.55" origin="0.5,0.5" />
     <Body width="100" height="50" density="15" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
-      <sprite name="suger Torso" texture="%ModDir%/npc/suger/suger_clothes.png" limb="Torso" depthlimb="Jaw" inheritsourcerect="true" hidewearablesoftype="hair" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
-      <sprite name="suger Right Hand" texture="%ModDir%/npc/suger/suger_clothes.png" limb="RightHand" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
-      <sprite name="suger Left Hand" texture="%ModDir%/npc/suger/suger_clothes.png" limb="LeftHand" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="suger Torso" texture="%ModDir%/npc/suger/suger_clothes.png" limb="Torso" depthlimb="Jaw" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="suger Right Hand" texture="%ModDir%/npc/suger/suger_clothes.png" limb="RightHand" inheritsourcerect="true" hidelimb="false" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
+      <sprite name="suger Left Hand" texture="%ModDir%/npc/suger/suger_clothes.png" limb="LeftHand" inheritsourcerect="true" hidelimb="false" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
       <sprite name="suger Left Lower Arm" texture="%ModDir%/npc/suger/suger_clothes.png" limb="RightForearm" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
       <sprite name="suger Right Lower Arm" texture="%ModDir%/npc/suger/suger_clothes.png" limb="LeftForearm" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
       <sprite name="suger Left Upper Arm" texture="%ModDir%/npc/suger/suger_clothes.png" limb="RightArm" inheritsourcerect="true" hidelimb="true" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
@@ -183,8 +183,8 @@
       <sprite name="suger Left Thigh" texture="%ModDir%/npc/suger/suger_clothes.png" limb="LeftThigh" inheritsourcerect="true" hidelimb="false" inherittexturescale="true" inheritlimbdepth="true" inheritorigin="true" />
       <sprite name="suger Right Leg" texture="%ModDir%/npc/suger/suger_clothes.png" limb="RightLeg" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritlimbdepth="true" inheritsourcerect="true" />
       <sprite name="suger Left Leg" texture="%ModDir%/npc/suger/suger_clothes.png" limb="LeftLeg" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritlimbdepth="true" inheritsourcerect="true" />
-      <sprite name="suger Right Shoe" texture="%ModDir%/npc/suger/suger_clothes.png" limb="RightFoot" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritlimbdepth="true" inheritsourcerect="true" />
-      <sprite name="suger Left Shoe" texture="%ModDir%/npc/suger/suger_clothes.png" limb="LeftFoot" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritlimbdepth="true" inheritsourcerect="true" />
+      <sprite name="suger Right Shoe" texture="%ModDir%/npc/suger/suger_clothes.png" limb="RightFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritlimbdepth="true" inheritsourcerect="true" />
+      <sprite name="suger Left Shoe" texture="%ModDir%/npc/suger/suger_clothes.png" limb="LeftFoot" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritlimbdepth="true" inheritsourcerect="true" />
       <sprite name="suger Boobs" texture="%ModDir%/npc/suger/suger_clothes.png" limb="Tail" hidelimb="true" inherittexturescale="true" sourcerect="0,0,1,1" inheritorigin="true" />
       <sprite name="suger Boobs" texture="%ModDir%/npc/suger/suger_clothes.png" limb="Jaw" hidelimb="true" inherittexturescale="true" sourcerect="0,0,1,1" inheritorigin="true" />
       <damagemodifier afflictionidentifiers="bleeding" armorsector="0.0,360.0" damagemultiplier="0.9" />

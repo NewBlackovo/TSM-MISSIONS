@@ -529,7 +529,7 @@
         <Item identifier="tsm_lm_vhs2" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
           <Item identifier="tsm_sight_tripled" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_blk" equip="true" />
           <Item identifier="tsm_recoil" equip="true" />
           <Item identifier="lm_556gb_mag" amount="2" />
           <Item identifier="lm_556cj_mag" amount="6" />
@@ -734,7 +734,7 @@
         </Item>
         <Item identifier="tsm_lm_hk433" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_fde" equip="true" />
           <Item identifier="tsm_sight_holographic" equip="true" />
           <Item identifier="lm_762_35_krmag" amount="7" />
         </Item>
@@ -750,7 +750,7 @@
         </Item>
         <Item identifier="tsm_lm_hk433" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_blk" equip="true" />
           <Item identifier="tsm_sight_holographic" equip="true" />
           <Item identifier="lm_556gb_mag" amount="1" />
           <Item identifier="lm_556cj_drum" amount="3" />
@@ -782,7 +782,7 @@
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_fde" equip="true" />
           <Item identifier="lm_68_51ap_krmagazine" amount="6" />
         </Item>
       </ItemSet>
@@ -797,7 +797,7 @@
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_blk" equip="true" />
           <Item identifier="tsm_sight_reddot" equip="true" />
           <Item identifier="lm_68_51kj_magazine" amount="7" />
         </Item>
@@ -828,7 +828,7 @@
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_fde" equip="true" />
           <Item identifier="lm_68_51ap_krmagazine" amount="6" />
         </Item>
       </ItemSet>
@@ -843,7 +843,7 @@
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_blk" equip="true" />
           <Item identifier="tsm_sight_reddot" equip="true" />
           <Item identifier="lm_68_51kj_magazine" amount="7" />
         </Item>
@@ -874,7 +874,7 @@
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_fde" equip="true" />
           <Item identifier="lm_68_51ap_krmagazine" amount="6" />
         </Item>
       </ItemSet>
@@ -889,7 +889,7 @@
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_blk" equip="true" />
           <Item identifier="tsm_sight_reddot" equip="true" />
           <Item identifier="lm_68_51kj_magazine" amount="7" />
         </Item>
@@ -920,7 +920,7 @@
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_fde" equip="true" />
           <Item identifier="lm_68_51ap_krmagazine" amount="6" />
         </Item>
       </ItemSet>
@@ -935,7 +935,7 @@
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_blk" equip="true" />
           <Item identifier="tsm_sight_reddot" equip="true" />
           <Item identifier="lm_68_51kj_magazine" amount="7" />
         </Item>
@@ -966,7 +966,7 @@
         </Item>
         <Item identifier="tsm_lm_mcx" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_fde" equip="true" />
           <Item identifier="lm_68_51ap_krmagazine" amount="6" />
         </Item>
       </ItemSet>
@@ -981,7 +981,7 @@
         </Item>
         <Item identifier="tsm_lm_rm277" equip="true">
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_blk" equip="true" />
           <Item identifier="tsm_sight_reddot" equip="true" />
           <Item identifier="lm_68_51kj_magazine" amount="7" />
         </Item>
@@ -1113,7 +1113,7 @@
         <Item identifier="tsm_lm_gen12" equip="true">
           <Item identifier="tsm_sight_holographic" equip="true" />
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_fde" equip="true" />
           <Item identifier="tsm_shotgun_bs_drum" amount="1" />
           <Item identifier="tsm_shotgun_lx_mag" amount="4" />
         </Item>
@@ -1129,7 +1129,7 @@
         <Item identifier="tsm_lm_gen12" equip="true">
           <Item identifier="tsm_sight_reddot" equip="true" />
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_blk" equip="true" />
           <Item identifier="tsm_shotgun_bs_drum" amount="1" />
           <Item identifier="tsm_shotgun_hz_mag" amount="4" />
         </Item>
@@ -1145,7 +1145,7 @@
         <Item identifier="tsm_lm_gen12" equip="true">
           <Item identifier="tsm_sight_holographic" equip="true" />
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_fde" equip="true" />
           <Item identifier="tsm_shotgun_sabot_mag" amount="3" />
           <Item identifier="tsm_shotgun_hz_mag" amount="4" />
         </Item>
@@ -1161,7 +1161,7 @@
         <Item identifier="tsm_lm_gen12" equip="true">
           <Item identifier="tsm_sight_reddot" equip="true" />
           <Item identifier="tsm_grip_reload" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_blk" equip="true" />
           <Item identifier="tsm_shotgun_hz_mag" amount="3" />
           <Item identifier="tsm_shotgun_lx_mag" amount="3" />
         </Item>
@@ -1299,7 +1299,7 @@
         <Item identifier="tsm_lm_mdr" equip="true">
           <Item identifier="tsm_grip_cqr" equip="true" />
           <Item identifier="tsm_sight_holographic" equip="true" />
-          <Item identifier="tsm_reload_speed" equip="true" />
+          <Item identifier="tsm_reload_speed_fde" equip="true" />
           <Item identifier="lm_762_51_ap_krmag" amount="6" />
         </Item>
       </ItemSet>

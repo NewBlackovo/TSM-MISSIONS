@@ -52,20 +52,47 @@
   <missionsonarlabel.tsmmission17></missionsonarlabel.tsmmission17>
   <!--EMBI实验体-->
   <!-- tsmmission21 -->
-  <missionname.tsmmission21>魔法生物科技公司实验体</missionname.tsmmission21>
-  <missiondescription.tsmmission21>EMBI公司运输的实验体001在这个航道失事了，部分实验体存活了下来在航道内游荡，实验体攻击性极高，目前已经封闭了航道，亟待有关部门去解决问题</missiondescription.tsmmission21>
-  <missionsuccess.tsmmission21>这次任务务必保密</missionsuccess.tsmmission21>
-  <missionheader0.tsmmission21>收容失效</missionheader0.tsmmission21>
-  <missionmessage0.tsmmission21>嘘！请噤音！</missionmessage0.tsmmission21>
+  <missionname.tsmmission21>核诱变样本</missionname.tsmmission21>
+  <missiondescription.tsmmission21>前段时间奇迹之海先进作战部在该地区试爆了某型热核弹，相必你在新闻上也知道了吧；但现目前出现了一些意料之外的麻烦，一批迁徙的大型棘刺遭到了放射性污染出现了DNA突变，袭击了我们的科研船只，造成大规模伤亡。我们不能让核武造成的不良后果产生任何外交影响，和负面舆情，这是我们的底线，也是我们的初衷。
+    事件不能再升级了，我们要弄清楚放射性污染对本土生物的影响，调遣日暮山还需要时间，所以如果你能尽快消灭这些突变的大型棘刺，那就再好不过。要小心，反射性污染衰变大幅度强化了棘刺的骨刺，你们的船壳无法防御这样的穿深，建议以攻为守，速战速决</missiondescription.tsmmission21>
+  <missionsuccess.tsmmission21>从人类第一次用木棒打败入侵者，再到爱因斯坦在黑板上写下E=mc^2，技术的进步速度远超宇宙的预料，人猿掷出的木棒还未落地，在半空中已经变成万吨巨舰。我们拥抱技术的美好的同时，也应恐惧它带来的启示</missionsuccess.tsmmission21>
+  <missionfailure.tsmmission21>重新衡量\n真正令人敬畏的，从来不是我们能释放多大的能量，而是人类拥有改变世界的力量后，清楚力量的边界该止于何处。日暮山会继续接手任务，核技术应用研究或许将会暂停一段时间，希望我们的敌人也会这么想</missionfailure.tsmmission21>
+  <missionheader0.tsmmission21>“现在我成了死神，世界的毁灭者”</missionheader0.tsmmission21>
+  <missionmessage0.tsmmission21>从人类第一次用木棒打败入侵者，再到爱因斯坦在黑板上写下E=mc^2，技术的进步速度远超宇宙的预料，人猿掷出的木棒还未落地，在半空中已经变成万吨巨舰。我们拥抱技术的美好的同时，也应恐惧它带来的启示</missionmessage0.tsmmission21>
   <missionsonarlabel.tsmmission21>实验体1号</missionsonarlabel.tsmmission21>
+  <missionname.tsmmission21_easy>核诱变样本</missionname.tsmmission21_easy>
+  <missiondescription.tsmmission21_easy>前段时间奇迹之海先进作战部在该地区试爆了某型热核弹，相必你在新闻上也知道了吧；但现目前出现了一些意料之外的麻烦，一批迁徙的大型棘刺遭到了放射性污染出现了DNA突变，袭击了我们的科研船只，造成大规模伤亡。我们不能让核武造成的不良后果产生任何外交影响，和负面舆情，这是我们的底线，也是我们的初衷。
+    事件不能再升级了，我们要弄清楚放射性污染对本土生物的影响，调遣日暮山还需要时间，所以如果你能尽快消灭这些突变的大型棘刺，那就再好不过。要小心，反射性污染衰变大幅度强化了棘刺的骨刺，你们的船壳无法防御这样的穿深，建议以攻为守，速战速决</missiondescription.tsmmission21_easy>
+  <missionsuccess.tsmmission21_easy>从人类第一次用木棒打败入侵者，再到爱因斯坦在黑板上写下E=mc^2，技术的进步速度远超宇宙的预料，人猿掷出的木棒还未落地，在半空中已经变成万吨巨舰。我们拥抱技术的美好的同时，也应恐惧它带来的启示</missionsuccess.tsmmission21_easy>
+  <missionfailure.tsmmission21_easy>重新衡量\n真正令人敬畏的，从来不是我们能释放多大的能量，而是人类拥有改变世界的力量后，清楚力量的边界该止于何处。日暮山会继续接手任务，核技术应用研究或许将会暂停一段时间，希望我们的敌人也会这么想</missionfailure.tsmmission21_easy>
+  <missionheader0.tsmmission21_easy>“现在我成了死神，世界的毁灭者”</missionheader0.tsmmission21_easy>
+  <missionmessage0.tsmmission21_easy>从人类第一次用木棒打败入侵者，再到爱因斯坦在黑板上写下E=mc^2，技术的进步速度远超宇宙的预料，人猿掷出的木棒还未落地，在半空中已经变成万吨巨舰。我们拥抱技术的美好的同时，也应恐惧它带来的启示</missionmessage0.tsmmission21_easy>
+  <missionsonarlabel.tsmmission21_easy>实验体1号</missionsonarlabel.tsmmission21_easy>
   <!-- tsmmission23 -->
-  <missionname.tsmmission23>EMBI试炼场(1)</missionname.tsmmission23>
-  <missiondescription.tsmmission23>木卫二魔法生物科技公司发布了一个挑战，他们新的实验体已经可以投入使用了，正在招募勇敢不怕死的船员们去挑战新实验体的强度，他们会记录战斗时的数据。如果还有命回来的话，他们会提供一笔丰厚的奖金。</missiondescription.tsmmission23>
-  <missionsuccess.tsmmission23>“神明在哀悼！让我听听...是谁在悲鸣——”</missionsuccess.tsmmission23>
-  <missionfailure.tsmmission23>你最终...没能完成实验...</missionfailure.tsmmission23>
-  <missionheader0.tsmmission23>死亡丧钟</missionheader0.tsmmission23>
-  <missionmessage0.tsmmission23>丧钟已经敲响了，但那是另外一个世界之门洞开的礼赞</missionmessage0.tsmmission23>
+  <missionname.tsmmission23>支线【大事件回顾：压电行动（其一）·三王登基</missionname.tsmmission23>
+  <missiondescription.tsmmission23>“热泉书写草稿，毒素提供血肉，闪电拉下栏杆，自此欧罗巴的原始海洋生命诞生了。”这是林翰博士在研究雷龙时提出的“三位一体”假设；他总喜欢不断引用各种神话典故做形容，意图向人们解释欧罗巴海洋生物是如何诞生。而“三位一体”又由谁降下？林翰不断试图窥探造物主的动机，却落了个粉身碎骨。压电行动之战的后遗症，至今仍创伤着欧罗巴人的后代，或许答案无解，或许生命本身就是奇迹</missiondescription.tsmmission23>
+  <missionsuccess.tsmmission23>旧神祛魅，科学永生，孩子们永远纪念你的胜利。</missionsuccess.tsmmission23>
+  <missionfailure.tsmmission23>天国降临\n林翰总在想象一种可能：遗迹文明也曾试图从“三王”身上，求索生命的答案。
+    在研究进展的某个瞬间，就像是两位来自不同文明、相隔数个世纪的考古学家，在同一件文物上，看见彼此留下的指纹。两双同样好奇的眼睛，隔着漫长的岁月，一同望向那道通往深渊的裂缝，试图窥见它的主人。
+    而深渊给出的回答，只有毁灭</missionfailure.tsmmission23>
+  <missionheader0.tsmmission23>目击众神死亡的草原上野花一片</missionheader0.tsmmission23>
+  <missionmessage0.tsmmission23>“三王”倒下后；大地鬼哭遁入热液废土的火山深处沉睡至今，荒疫化作畸形的毒瘤爆开成一片毒雾，雷龙耗尽最后的能量，轰然倒下后被捕获收容。
+    经过各代表团共同商议，雷龙的残躯被交给联盟专项科研团队，由异星生物学家林翰博士主持研究。没有人想到，这项工作最终会纠缠他一生，也折磨他一生。
+    假说与论文堆满档案馆，但蛛网上所有的疑问、全部汇聚到中心的无解。久而久之，人们对这项研究失去兴趣，高层也不再过问，越来越多的资金被撤走，直到欧罗巴内战打响…林翰博士对三王的研究彻底断了经费。这也将他推向了最后极端。
+    他要直接与神明对话，质问它们那令人窒息的、沉默的傲慢…（未完待续）</missionmessage0.tsmmission23>
   <missionsonarlabel.tsmmission23>新三王</missionsonarlabel.tsmmission23>
+  <missionname.tsmmission23_easy>支线【大事件回顾：压电行动（其一）·三王登基</missionname.tsmmission23_easy>
+  <missiondescription.tsmmission23_easy>“热泉书写草稿，毒素提供血肉，闪电拉下栏杆，自此欧罗巴的原始海洋生命诞生了。”这是林翰博士在研究雷龙时提出的“三位一体”假设；他总喜欢不断引用各种神话典故做形容，意图向人们解释欧罗巴海洋生物是如何诞生。而“三位一体”又由谁降下？林翰不断试图窥探造物主的动机，却落了个粉身碎骨。压电行动之战的后遗症，至今仍创伤着欧罗巴人的后代，或许答案无解，或许生命本身就是奇迹</missiondescription.tsmmission23_easy>
+  <missionsuccess.tsmmission23_easy>旧神祛魅，科学永生，孩子们永远纪念你的胜利。</missionsuccess.tsmmission23_easy>
+  <missionfailure.tsmmission23_easy>天国降临\n林翰总在想象一种可能：遗迹文明也曾试图从“三王”身上，求索生命的答案。
+    在研究进展的某个瞬间，就像是两位来自不同文明、相隔数个世纪的考古学家，在同一件文物上，看见彼此留下的指纹。两双同样好奇的眼睛，隔着漫长的岁月，一同望向那道通往深渊的裂缝，试图窥见它的主人。
+    而深渊给出的回答，只有毁灭</missionfailure.tsmmission23_easy>
+  <missionheader0.tsmmission23_easy>目击众神死亡的草原上野花一片</missionheader0.tsmmission23_easy>
+  <missionmessage0.tsmmission23_easy>“三王”倒下后；大地鬼哭遁入热液废土的火山深处沉睡至今，荒疫化作畸形的毒瘤爆开成一片毒雾，雷龙耗尽最后的能量，轰然倒下后被捕获收容。
+    经过各代表团共同商议，雷龙的残躯被交给联盟专项科研团队，由异星生物学家林翰博士主持研究。没有人想到，这项工作最终会纠缠他一生，也折磨他一生。
+    假说与论文堆满档案馆，但蛛网上所有的疑问、全部汇聚到中心的无解。久而久之，人们对这项研究失去兴趣，高层也不再过问，越来越多的资金被撤走，直到欧罗巴内战打响…林翰博士对三王的研究彻底断了经费。这也将他推向了最后极端。
+    他要直接与神明对话，质问它们那令人窒息的、沉默的傲慢…（未完待续）</missionmessage0.tsmmission23_easy>
+  <missionsonarlabel.tsmmission23_easy>新三王</missionsonarlabel.tsmmission23_easy>
   <!-- tsmmission24 -->
   <missionname.tsmmission24>深渊的炼狱</missionname.tsmmission24>
   <missiondescription.tsmmission24>EMBI公司根据上次实战的数据对T044Y实验体进行了改造，目前正在招募新的船员去挑战，不知道你是否对此感兴趣</missiondescription.tsmmission24>
@@ -171,12 +198,17 @@
   <missionsonarlabel.tsmmission40>未知</missionsonarlabel.tsmmission40>
   <!--移植-->
   <!-- tsmmission41 -->
-  <missionname.tsmmission41>地震</missionname.tsmmission41>
-  <missiondescription.tsmmission41>该地区检测到极强脉冲干扰，航道内出现剧烈震动，还请过往的船长暂时远离这条航道，奇迹之海将着手解决.</missiondescription.tsmmission41>
-  <missionsuccess.tsmmission41>关于翻天覆地的变动已经临头了。</missionsuccess.tsmmission41>
-  <missionheader0.tsmmission41>审判</missionheader0.tsmmission41>
-  <missionmessage0.tsmmission41>我把岁月交给深渊，任它在我的坐骑下起起伏伏，我在双眼里挖掘我的坟墓。</missionmessage0.tsmmission41>
-  <missionsonarlabel.tsmmission41>震中</missionsonarlabel.tsmmission41>
+  <missionname.tsm_epicenter_investigation>地震</missionname.tsm_epicenter_investigation>
+  <tsm_epicenter_investigation.description>地震导致海床失稳滑坡，前哨站危在旦夕；水体扰动卷起泥沙，声呐失准，洋流突变…媒体对外报道只是自然地质灾害，但事情远没有那么简单。自从朱庇特倒下后，在欧罗巴最深处，远古的领主重新复苏，我们不知道它向上迁徙的目的是什么，要去哪里，要干什么，但它每一次移动对航道都是一场灾难。
+    高层会议否决了核打击方案，木卫二生物几千年以来都生活在辐射之中，谁都不敢保证核辐射会不会将它们引起更具危险的突变，所以我们决定保持观察，非必要不开火，常规炮塔对其效果是以卵击石，所以如果你想的话，可以随时撤退。你们的任务是保持静默，然后尽可能靠近震源中心，我们会通过你的潜艇实时获取地质资料</tsm_epicenter_investigation.description>
+  <tsm_epicenter_investigation.arrival.header>抵达震源</tsm_epicenter_investigation.arrival.header>
+  <tsm_epicenter_investigation.arrival.text>你们需要找到地震的源头。保持静默，进入 150 米范围内观测；观测完成后可以撤离，也可以选择处理这场事件。</tsm_epicenter_investigation.arrival.text>
+  <tsm_epicenter_investigation.observed.header>观测完成</tsm_epicenter_investigation.observed.header>
+  <tsm_epicenter_investigation.observed.text>已进入 150 米内并目视确认「震中」。地质资料已实时回传，现在可以撤离，或者你想解决掉它。</tsm_epicenter_investigation.observed.text>
+  <tsm_epicenter_investigation.win.header>我把石头还给石头，让胜利的胜利</tsm_epicenter_investigation.win.header>
+  <tsm_epicenter_investigation.win.text>如今我们有了阻止灾难的能力，为什么要坐视不管呢？“人定胜天”这是经过反复验证的事实</tsm_epicenter_investigation.win.text>
+  <tsm_epicenter_investigation.flee.header>任务完成</tsm_epicenter_investigation.flee.header>
+  <tsm_epicenter_investigation.flee.text>地质资料已经成功收集完毕，继续交战只会带来更强烈的地震；或许它已经是组成欧罗巴的一部分，拆除承重墙只会让大厦崩塌</tsm_epicenter_investigation.flee.text>
   <!-- tsmmission42 -->
   <missionname.tsmmission42>巨鲸潮</missionname.tsmmission42>
   <missiondescription.tsmmission42>你知道吗，在地球有一种职业叫作捕鲸人，在欧罗巴也有这种职业，但此鲸非彼鲸，好了水手，前往目标区域，清除所有鲸类的生物。</missiondescription.tsmmission42>
@@ -604,6 +636,8 @@
   <entityname.tsm_experimental_003>沉睡的实验体</entityname.tsm_experimental_003>
   <entitydescription.tsm_experimental_003>麻痹剂一但用完就会苏醒</entitydescription.tsm_experimental_003>
   <!--怪物掉落-->
+  <entityname.tsm_epicturnshell>震中甲壳</entityname.tsm_epicturnshell>
+  <entitydescription.tsm_epicturnshell>从震中身上脱落的甲壳，具有坚不可摧的特性，十分沉重，拿在手里需要费些力气</entitydescription.tsm_epicturnshell>
   <entityname.mvdxe>魔女的下颚</entityname.mvdxe>
   <entitydescription.mvdxe>拉普拉斯的魔女掉落的下颚，作为你击败她的凭证，极其强韧的材料，做武器的不二之选</entitydescription.mvdxe>
   <entityname.lldyj>雷龙的眼睛</entityname.lldyj>
@@ -648,7 +682,6 @@
   <entitydescription.tsm_rz_pirent_ai>这件外骨骼在战斗中损坏了，很多功能都失效了</entitydescription.tsm_rz_pirent_ai>
   <entityname.tsm_rz_3a_ai>戎装3号A型</entityname.tsm_rz_3a_ai>
   <entitydescription.tsm_rz_3a_ai>这件外骨骼在战斗中损坏了，很多功能都失效了</entitydescription.tsm_rz_3a_ai>
-  <!-- 2026-11-17 localization fill-in -->
   <character.adventists>降临派武装士兵</character.adventists>
   <character.adventists_heavy>降临派重装首领</character.adventists_heavy>
   <missiondescription.tsmmission53>死亡的旋律回荡在他们耳边。来自深渊的灵魂爬进了站点，浑浊的双眼什么都看不见。“我睡了很久……现在，我醒了。”（目标：肃清所有生命，并摧毁反应堆。）</missiondescription.tsmmission53>
@@ -660,8 +693,6 @@
   <missiondescription.tsmmission11_easy>自从深渊门打开后，就会有很多来客造访浅滩深渊，上次我们观测到这批客人之后，我们在远处给他们打上了印记。这次居然在奇迹之海的地盘检测到了信号。所以战士们既然已手握刀剑，那就战斗到底吧！</missiondescription.tsmmission11_easy>
   <missiondescription.tsmmission14_easy>侦测到航道内深渊有出现几只赛博蠕虫，这严重影响了航道的安全，我们保证如果你击杀他们就能获得[reward]mk奖励。</missiondescription.tsmmission14_easy>
   <missiondescription.tsmmission16_easy>奇迹之海观测到有一群捕钩兽正在朝这个地区袭来，我们许诺给予将其击退的船长[reward]mk奖励。</missiondescription.tsmmission16_easy>
-  <missiondescription.tsmmission21_easy>EMBI公司运输的实验体001在这个航道失事了，部分实验体存活了下来在航道内游荡，实验体攻击性极高，目前已经封闭了航道，亟待有关部门去解决问题</missiondescription.tsmmission21_easy>
-  <missiondescription.tsmmission23_easy>木卫二魔法生物科技公司发布了一个挑战，他们新的实验体已经可以投入使用了，正在招募勇敢不怕死的船员们去挑战新实验体的强度，他们会记录战斗时的数据。如果还有命回来的话，他们会提供一笔丰厚的奖金。</missiondescription.tsmmission23_easy>
   <missiondescription.tsmmission24_easy>EMBI公司根据上次实战的数据对T044Y实验体进行了改造，目前正在招募新的船员去挑战，不知道你是否对此感兴趣</missiondescription.tsmmission24_easy>
   <missiondescription.tsmmission25_easy>EMBI公司根据上次实战的数据对实验体009进行了改造，目前正在招募新的船员去挑战，不知道你是否对此感兴趣</missiondescription.tsmmission25_easy>
   <missiondescription.tsmmission26_easy>EMBI公司根据上次实战的数据对T037α进行了改造，目前正在招募新的船员去挑战。</missiondescription.tsmmission26_easy>
@@ -674,13 +705,11 @@
   <missiondescription.tsmmission38_easy>航道内来了一群不速之客，但很明显这些生物并非普通变种，是某人的作品。好了水手们该清理垃圾了。</missiondescription.tsmmission38_easy>
   <missiondescription.tsmmission39_easy>深海机械的躁动，沸腾的海水，巨大能量体启动的声响...这个航道疑点重重，还请船长前去探查一番</missiondescription.tsmmission39_easy>
   <missiondescription.tsmmission40_easy>此前我方在该航道收容了一个存在时间不明的恶疫体。在后续清理受感染生物过程中，数只摩洛克冲破防线逃脱。近日接到报告称航道内出现新型摩洛克变种，需请你前往调查是否与先前逃脱个体存在关联。</missiondescription.tsmmission40_easy>
-  <missiondescription.tsmmission41_easy>该地区检测到极强脉冲干扰，航道内出现剧烈震动，还请过往的船长暂时远离这条航道，奇迹之海将着手解决.</missiondescription.tsmmission41_easy>
   <missiondescription.tsmmission43_easy>前些日子，联盟的无畏舰队陨落在该区域了，但是根据收集到信息来看，他们还‘活’着，现在的任务就是确保他们真正死去，但请注意，这次最好是超机动作战。</missiondescription.tsmmission43_easy>
   <missiondescription.tsmmission45_easy>我们在这片海域发现了两个异星造物，据信，它们是由一对孪生子的大脑所驱动的战斗机械体。虽然不清楚这是一种怎样的技术，但这无疑是极其不人道的。此异星造物大肆作乱，严重影响附近海域的人类活动，现在最好的应对措施就是超度这可怜的机械体。</missiondescription.tsmmission45_easy>
   <missiondescription.tsmmission46_easy>当飞翼化作游鱼，侵略的帷幕就此落下。他们居于幽深洞穴，如龙守宝，他们如雷霆般炸响。这是他们的王国，想要争夺他们的子嗣，那战争便开始了。</missiondescription.tsmmission46_easy>
   <missiondescription.tsmmission47_easy>人们发现了一种新的鱼类，因其从容自若，遨游海中，姿态宛如飞鸟穿云,故名之穿云鲸。穿云鲸群居洞穴，平日温顺无害，其肉稍加烹调，清鲜肥美，食之难忘，可称金齑玉脍。但其蛮力不可小觑，受惊则蜂起围攻惊其之物，尝试捕捞的渔人往往死伤惨重，因此穿云鲸肉是不可多得的珍馐美味,权贵们已然为此开出了令人瞠目结舌的高价。附近便有一处穿云鲸栖息的洞穴，若我们解除穿云鲸的威胁以及他们的蛋，渔民们就可以毫无顾忌的前往打捞了。</missiondescription.tsmmission47_easy>
   <missiondescription.tsmmission60_easy>奇迹之海封锁了[location1]和[location2]之间的航道。而此刻你准备趟这趟浑水。</missiondescription.tsmmission60_easy>
-  <missionfailure.tsmmission23_easy>你最终...没能完成实验...</missionfailure.tsmmission23_easy>
   <missionfailure.tsmmission24_easy>你最终...没能完成实验...</missionfailure.tsmmission24_easy>
   <missionfailure.tsmmission25_easy>你最终...没能完成实验...</missionfailure.tsmmission25_easy>
   <missionfailure.tsmmission26_easy>你最终...没能完成实验...</missionfailure.tsmmission26_easy>
@@ -690,8 +719,6 @@
   <missionheader0.tsmmission11_easy>已记录到边界档案，编号011.</missionheader0.tsmmission11_easy>
   <missionheader0.tsmmission14_easy>深渊机械</missionheader0.tsmmission14_easy>
   <missionheader0.tsmmission16_easy>未发生的冲击</missionheader0.tsmmission16_easy>
-  <missionheader0.tsmmission21_easy>收容失效</missionheader0.tsmmission21_easy>
-  <missionheader0.tsmmission23_easy>死亡丧钟</missionheader0.tsmmission23_easy>
   <missionheader0.tsmmission24_easy>死者的烙印</missionheader0.tsmmission24_easy>
   <missionheader0.tsmmission25_easy>不会生锈的觉悟</missionheader0.tsmmission25_easy>
   <missionheader0.tsmmission26_easy>渊面的黑暗</missionheader0.tsmmission26_easy>
@@ -704,7 +731,6 @@
   <missionheader0.tsmmission38_easy>破晓白光</missionheader0.tsmmission38_easy>
   <missionheader0.tsmmission39_easy>来自人类的挣扎</missionheader0.tsmmission39_easy>
   <missionheader0.tsmmission40_easy>恶疫的蔓延</missionheader0.tsmmission40_easy>
-  <missionheader0.tsmmission41_easy>审判</missionheader0.tsmmission41_easy>
   <missionheader0.tsmmission43_easy>逝去！无畏！</missionheader0.tsmmission43_easy>
   <missionheader0.tsmmission45_easy>这其实是个悲哀的故事</missionheader0.tsmmission45_easy>
   <missionheader0.tsmmission46_easy>青冢末路</missionheader0.tsmmission46_easy>
@@ -713,8 +739,6 @@
   <missionmessage0.tsmmission11_easy>我们的土地，容不得任何生物践踏。</missionmessage0.tsmmission11_easy>
   <missionmessage0.tsmmission14_easy>目标已清除</missionmessage0.tsmmission14_easy>
   <missionmessage0.tsmmission16_easy>船长，做的好，你又一次保卫了这个地区。</missionmessage0.tsmmission16_easy>
-  <missionmessage0.tsmmission21_easy>嘘！请噤音！</missionmessage0.tsmmission21_easy>
-  <missionmessage0.tsmmission23_easy>丧钟已经敲响了，但那是另外一个世界之门洞开的礼赞</missionmessage0.tsmmission23_easy>
   <missionmessage0.tsmmission24_easy>深渊内，大地悲鸣，著我战时戎，星火而已。</missionmessage0.tsmmission24_easy>
   <missionmessage0.tsmmission25_easy>冰层中，荒疫席卷，持我手中枪，不过尔尔。</missionmessage0.tsmmission25_easy>
   <missionmessage0.tsmmission26_easy>木卫二，电闪雷鸣，巨械在咆哮，防线仍在。</missionmessage0.tsmmission26_easy>
@@ -726,7 +750,6 @@
   <missionmessage0.tsmmission37_easy>根据薇拉的上交的任务报告来看，在奇迹之海被联盟冲破并用大义的名义处死了伯伦希尔的导师索格拉迪斯。伯伦希尔在这之后就失去了踪迹，她被降临派哄骗成为了融合魔女的钥匙，那个巨大的变异蠕虫就是降临派的魔女的载体。我还记着以前在学院里一起学习的时候，她是那么喜欢唱歌，我还是蛮喜欢她拉着我们一起讲她导师的想法多么多么伟大，只可惜，以后再也没有机会听到了。</missionmessage0.tsmmission37_easy>
   <missionmessage0.tsmmission38_easy>一场'雨'过后，血液海水互换了身份，抬头是满天划过的流星，足下尸山血海</missionmessage0.tsmmission38_easy>
   <missionmessage0.tsmmission40_easy>观测数据显示，恶疫的宿主范围已突破种属限制。受感染生物呈现异常突变特征，其攻击性呈指数级增长。最新行为分析表明，这些变异体正在构建区域性侵蚀矩阵，目标疑似为海域生态系统的定向重组</missionmessage0.tsmmission40_easy>
-  <missionmessage0.tsmmission41_easy>我把岁月交给深渊，任它在我的坐骑下起起伏伏，我在双眼里挖掘我的坟墓。</missionmessage0.tsmmission41_easy>
   <missionmessage0.tsmmission43_easy>真正的无畏舰队应该沉没在巨舰坟场。</missionmessage0.tsmmission43_easy>
   <missionmessage0.tsmmission45_easy>文明与历史使它变得沉重</missionmessage0.tsmmission45_easy>
   <missionmessage0.tsmmission46_easy>胜者不一定是尊重生命的人，真正的和谐共存也不可能存在。当最后一次的雷霆般的猛击落下，洞穴深处的守护者也化为了这片大海的养料，最终什么都不会留下。</missionmessage0.tsmmission46_easy>
@@ -735,8 +758,6 @@
   <missionname.tsmmission11_easy>边界案例</missionname.tsmmission11_easy>
   <missionname.tsmmission14_easy>赛博狂欢</missionname.tsmmission14_easy>
   <missionname.tsmmission16_easy>捕钩兽来袭！</missionname.tsmmission16_easy>
-  <missionname.tsmmission21_easy>魔法生物科技公司实验体</missionname.tsmmission21_easy>
-  <missionname.tsmmission23_easy>EMBI试炼场(1)</missionname.tsmmission23_easy>
   <missionname.tsmmission24_easy>深渊的炼狱</missionname.tsmmission24_easy>
   <missionname.tsmmission25_easy>枯朽为灯</missionname.tsmmission25_easy>
   <missionname.tsmmission26_easy>记忆的爪牙</missionname.tsmmission26_easy>
@@ -749,7 +770,6 @@
   <missionname.tsmmission38_easy>白化造物（一）</missionname.tsmmission38_easy>
   <missionname.tsmmission39_easy>那段漫漫136万里的归途</missionname.tsmmission39_easy>
   <missionname.tsmmission40_easy>无尽掠夺</missionname.tsmmission40_easy>
-  <missionname.tsmmission41_easy>地震</missionname.tsmmission41_easy>
   <missionname.tsmmission43_easy>无畏舰队</missionname.tsmmission43_easy>
   <missionname.tsmmission45_easy>异相双生</missionname.tsmmission45_easy>
   <missionname.tsmmission46_easy>黄道掠影</missionname.tsmmission46_easy>
@@ -758,8 +778,6 @@
   <missionsonarlabel.tsmmission11_easy>盘星</missionsonarlabel.tsmmission11_easy>
   <missionsonarlabel.tsmmission14_easy>请尽快返航</missionsonarlabel.tsmmission14_easy>
   <missionsonarlabel.tsmmission16_easy>捕钩兽</missionsonarlabel.tsmmission16_easy>
-  <missionsonarlabel.tsmmission21_easy>实验体1号</missionsonarlabel.tsmmission21_easy>
-  <missionsonarlabel.tsmmission23_easy>新三王</missionsonarlabel.tsmmission23_easy>
   <missionsonarlabel.tsmmission24_easy>T044Y</missionsonarlabel.tsmmission24_easy>
   <missionsonarlabel.tsmmission25_easy>实验体009</missionsonarlabel.tsmmission25_easy>
   <missionsonarlabel.tsmmission26_easy>T037α</missionsonarlabel.tsmmission26_easy>
@@ -772,7 +790,6 @@
   <missionsonarlabel.tsmmission38_easy>白化棘刺</missionsonarlabel.tsmmission38_easy>
   <missionsonarlabel.tsmmission39_easy>日令</missionsonarlabel.tsmmission39_easy>
   <missionsonarlabel.tsmmission40_easy>未知</missionsonarlabel.tsmmission40_easy>
-  <missionsonarlabel.tsmmission41_easy>震中</missionsonarlabel.tsmmission41_easy>
   <missionsonarlabel.tsmmission43_easy>无畏舰队</missionsonarlabel.tsmmission43_easy>
   <missionsonarlabel.tsmmission45_easy>双子</missionsonarlabel.tsmmission45_easy>
   <missionsonarlabel.tsmmission46_easy>掠影</missionsonarlabel.tsmmission46_easy>
@@ -781,8 +798,6 @@
   <missionsuccess.tsmmission11_easy>列星陨坠</missionsuccess.tsmmission11_easy>
   <missionsuccess.tsmmission14_easy>将众神击落</missionsuccess.tsmmission14_easy>
   <missionsuccess.tsmmission16_easy>折断捕勾。</missionsuccess.tsmmission16_easy>
-  <missionsuccess.tsmmission21_easy>这次任务务必保密</missionsuccess.tsmmission21_easy>
-  <missionsuccess.tsmmission23_easy>“神明在哀悼！让我听听...是谁在悲鸣——”</missionsuccess.tsmmission23_easy>
   <missionsuccess.tsmmission24_easy>“大地的哭声回荡在深渊内，祂愤怒的咆哮着，口器不断摩擦出尖锐的啸声充斥着附近的海域，口中喷出的焰火在不断的燃烧着，不断的燃烧着......”</missionsuccess.tsmmission24_easy>
   <missionsuccess.tsmmission25_easy>“实验体009的毒牙已被拔下，枯朽的炬火在深渊中徘徊，冰层之中尽是尸骸，但切莫害怕，因为我们钢铁巨兽在保佑着我们。”</missionsuccess.tsmmission25_easy>
   <missionsuccess.tsmmission26_easy>“我会向你们展示我那超越神明的造物”</missionsuccess.tsmmission26_easy>
@@ -795,7 +810,6 @@
   <missionsuccess.tsmmission38_easy>白化家族首次现身</missionsuccess.tsmmission38_easy>
   <missionsuccess.tsmmission39_easy>太阳的来客</missionsuccess.tsmmission39_easy>
   <missionsuccess.tsmmission40_easy>无名诅咒</missionsuccess.tsmmission40_easy>
-  <missionsuccess.tsmmission41_easy>关于翻天覆地的变动已经临头了。</missionsuccess.tsmmission41_easy>
   <missionsuccess.tsmmission43_easy>超机动作战</missionsuccess.tsmmission43_easy>
   <missionsuccess.tsmmission45_easy>操作者 暴乱者 始作俑者</missionsuccess.tsmmission45_easy>
   <missionsuccess.tsmmission46_easy>铁马金戈</missionsuccess.tsmmission46_easy>

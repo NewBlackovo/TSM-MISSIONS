@@ -307,7 +307,7 @@
       <ClearTagAction Tag="tsm_despawnable" />
       <TagAction Criteria="speciesname:Human" Tag="tsm_despawnable" Team="None" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true" />
       <StatusEffectAction TargetTag="tsm_despawnable">
-        <StatusEffect target="This" enabledespawn="true"/>
+        <StatusEffect target="This" enabledespawn="true" />
       </StatusEffectAction>
       <CheckItemAction TargetTag="tsm_outpost_reactor" Amount="1">
         <conditional Condition="lte 0" />
@@ -614,7 +614,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -644,7 +646,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -682,7 +686,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -724,7 +730,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -861,7 +869,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -1428,7 +1438,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -1438,7 +1450,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -1684,7 +1698,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -2121,7 +2137,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -2591,7 +2609,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -2900,6 +2920,62 @@
       <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave2" />
       <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave3" />
       <EventObjectiveAction type="remove" identifier="tsm.outpost.advisers.wave4" />
+    </ScriptedEvent>
+    <!--震中-->
+    <ScriptedEvent identifier="tsm_epicenter_investigation_arrival">
+      <MessageBoxAction style="Default" header="tsm_epicenter_investigation.arrival.header" text="tsm_epicenter_investigation.arrival.text" />
+      <SetDataAction identifier="tsm_epicenter_investigation_observed" value="false" />
+      <Label name="waitforobservation" />
+      <TagAction criteria="player" tag="tsm_epicenter_investigation_seer" ignoreincapacitatedcharacters="false" continueifnotargetsfound="true" />
+      <TagAction criteria="crew" tag="tsm_epicenter_investigation_seer" ignoreincapacitatedcharacters="false" continueifnotargetsfound="true" />
+      <TagAction criteria="speciesname:欧罗巴之心" tag="tsm_epicenter_investigation_beast" continueifnotargetsfound="true" />
+      <TagAction criteria="speciesname:震中_easy" tag="tsm_epicenter_investigation_beast" continueifnotargetsfound="true" />
+      <WaitAction time="0.5" />
+      <CheckVisibilityAction entitytag="tsm_epicenter_investigation_seer" targettag="tsm_epicenter_investigation_beast" maxdistance="15000" checkfacing="false">
+        <Failure>
+          <GoTo name="waitforobservation" />
+        </Failure>
+        <Success>
+          <SetDataAction identifier="tsm_epicenter_investigation_observed" value="true" />
+          <MessageBoxAction style="Default" header="tsm_epicenter_investigation.observed.header" text="tsm_epicenter_investigation.observed.text" />
+        </Success>
+      </CheckVisibilityAction>
+      <OnRoundEndAction>
+        <CheckMissionAction type="Current" missionidentifier="tsmmission41" missionstate="1">
+          <Success>
+            <MoneyAction amount="14000" />
+            <ReputationAction targettype="Faction" identifier="tsm" increase="2" />
+          </Success>
+        </CheckMissionAction>
+        <CheckMissionAction type="Current" missionidentifier="tsmmission41" missionstate="0">
+          <Success>
+            <CheckDataAction identifier="tsm_epicenter_investigation_observed" condition="eq true">
+              <Success>
+                <MissionStateAction missionidentifier="tsmmission41" state="2" />
+                <MoneyAction amount="2000" />
+                <ReputationAction targettype="Faction" identifier="tsm" increase="1" />
+              </Success>
+            </CheckDataAction>
+          </Success>
+        </CheckMissionAction>
+        <CheckMissionAction type="Current" missionidentifier="tsmmission41_easy" missionstate="1">
+          <Success>
+            <MoneyAction amount="12000" />
+            <ReputationAction targettype="Faction" identifier="tsm" increase="2" />
+          </Success>
+        </CheckMissionAction>
+        <CheckMissionAction type="Current" missionidentifier="tsmmission41_easy" missionstate="0">
+          <Success>
+            <CheckDataAction identifier="tsm_epicenter_investigation_observed" condition="eq true">
+              <Success>
+                <MissionStateAction missionidentifier="tsmmission41_easy" state="2" />
+                <MoneyAction amount="2000" />
+                <ReputationAction targettype="Faction" identifier="tsm" increase="1" />
+              </Success>
+            </CheckDataAction>
+          </Success>
+        </CheckMissionAction>
+      </OnRoundEndAction>
     </ScriptedEvent>
   </EventPrefabs>
 </Randomevents>

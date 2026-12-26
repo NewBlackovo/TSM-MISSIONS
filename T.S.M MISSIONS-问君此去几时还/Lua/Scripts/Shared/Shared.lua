@@ -67,3 +67,33 @@ TSM_Runtime.hook("tsm_jz_c4_onpicked", "tsm_jz_c4_onpicked", function(effect, de
     item.GetComponentString("LightComponent").isOn = false
     activeCharge[item] = nil
 end)
+
+-- TSM 名片跨巡回保留（方案 A）。
+-- 原版 CampaignMode.End 会在回合结束时删除仍在 despawncontainer（duffelbag）里的
+-- identitycard 物品。这里给 Barotrauma.Item.Remove() 加前缀：在 GameSession.RoundEnding
+-- 期间（正好覆盖该清理）遇到符合条件的 TSM 名片就跳过这一次 Remove，
+-- 让它继续留在 duffelbag 里，和其它死亡掉落物一样。identitycard 标签与功能都不变。
+local TSM_NAMED_CARD_IDS = {
+    tsm_chris = true,
+    tsm_hxl = true,
+    tsm_youmu = true,
+    tsm_pifu = true,
+    tsm_mark = true,
+    tsm_suger = true,
+    tsm_lerentine = true,
+    tsm_lin = true,
+    tsm_yan = true,
+}
+
+TSM_Runtime.patch("tsm_keep_named_cards_on_round_end", "Barotrauma.Item", "Remove", function(item, ptable)
+    if item == nil or ptable == nil then return end
+    local session = Game.GameSession
+    if session == nil or not session.RoundEnding then return end
+    if not item.HasTag("identitycard") then return end
+    if not TSM_NAMED_CARD_IDS[item.Prefab.Identifier.Value] then return end
+    local container = item.Container
+    if container ~= nil and container.HasTag("despawncontainer") then
+        ptable.PreventExecution = true
+    end
+end)
+

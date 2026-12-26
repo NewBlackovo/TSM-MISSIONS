@@ -543,7 +543,6 @@
     <icon texture="%ModDir%/Afflictions/Afflictionicons.png" sourcerect="581,457,56,56" color="255,255,255,255" origin="0,0" />
   </Affliction>
   <Affliction identifier="tsm_boonie_buff" isbuff="true" type="sight" limbspecific="false" indicatorlimb="Head" showiconthreshold="infinity" maxstrength="2" affectmachines="false">
-    <Effect minstrength="0" maxstrength="2" strengthchange="-1" resistancefor="tsm_aftermath_fast,tsm_aftermath_slow" minresistance="1" maxresistance="1">
-    </Effect>
+    <Effect minstrength="0" maxstrength="2" strengthchange="-1" resistancefor="tsm_aftermath_fast,tsm_aftermath_slow" minresistance="1" maxresistance="1"></Effect>
   </Affliction>
 </Afflictions>

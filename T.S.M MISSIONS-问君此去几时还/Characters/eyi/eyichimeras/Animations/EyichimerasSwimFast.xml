@@ -1,3 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <!-- Draw the legs aft on the power stroke and use a faster wave while steering. -->
 <EyichimerasSwimFast AnimationType="SwimFast" UseSineMovement="False" Flip="True" FlipCooldown="1" FlipDelay="0.24" Mirror="True" MirrorLerp="True" WaveAmplitude="21" WaveLength="24" RotateTowardsMovement="True" TailTorque="23" TailTorqueMultiplier="1" FootAngles="7: 0.38, 10: 0.38, 13: 0.19, 16: 0.19" UpdateAnimationWhenNotMoving="False" TailAngle="99" SteerTorque="6.4" LegTorque="9" MovementSpeed="3.2" CycleSpeed="1" HeadAngle="86" TorsoAngle="99" HeadTorque="55" TorsoTorque="156" FootTorque="29" ArmIKStrength="1" HandIKStrength="1" />

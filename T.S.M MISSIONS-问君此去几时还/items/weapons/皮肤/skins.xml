@@ -142,7 +142,7 @@
     <Body width="110" height="70" density="10" />
     <Holdable slots="Any" msg="ItemMsgPickUpSelect" />
   </Item>
-  <Item name="沙鹰印花集涂装" identifier="tsm_de_skins_yhj" subcategory="tsm_skins" category="Equipment" scale="0.27" tags="smallitem,tsm_gun_skins,tsm_de_skins" impactsoundtag="impact_soft">
+  <Item name="沙鹰印花集涂装" identifier="tsm_de_skins_yhj" subcategory="tsm_skins" category="Equipment" scale="0.3" tags="smallitem,tsm_gun_skins,tsm_de_skins" impactsoundtag="impact_soft">
     <!--PreferredContainer primary="storagecab" />
     <Price storeidentifier="merchantmilitary" buyprice="200" />
     <Price storeidentifier="merchantcity" buyprice="225" />
@@ -990,7 +990,7 @@
     <Holdable slots="Any" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--黄金-->
-  <Item name="沙鹰黄金涂装" identifier="tsm_de_skins_gold" subcategory="tsm_skins" category="Equipment" scale="0.27" tags="smallitem,tsm_gun_skins,tsm_de_skins" impactsoundtag="impact_soft">
+  <Item name="沙鹰黄金涂装" identifier="tsm_de_skins_gold" subcategory="tsm_skins" category="Equipment" scale="0.30" tags="smallitem,tsm_gun_skins,tsm_de_skins" impactsoundtag="impact_soft">
     <!--PreferredContainer primary="storagecab" />
     <Price storeidentifier="merchantmilitary" buyprice="200" />
     <Price storeidentifier="merchantcity" buyprice="225" />
@@ -1087,7 +1087,7 @@
     <Body width="110" height="70" density="10" />
     <Holdable slots="Any" msg="ItemMsgPickUpSelect" />
   </Item>
-  <Item name="格洛克1861涂装" identifier="tsm_glock18_skins_61" subcategory="tsm_skins" category="Equipment" scale="0.23" tags="smallitem,tsm_gun_skins,tsm_glock18_skins" impactsoundtag="impact_soft">
+  <Item name="格洛克1861涂装" identifier="tsm_glock18_skins_61" subcategory="tsm_skins" category="Equipment" scale="0.24" tags="smallitem,tsm_gun_skins,tsm_glock18_skins" impactsoundtag="impact_soft">
     <!--PreferredContainer primary="storagecab" />
     <Price storeidentifier="merchantmilitary" buyprice="200" />
     <Price storeidentifier="merchantcity" buyprice="225" />
@@ -1908,7 +1908,7 @@
     <Holdable slots="Any" msg="ItemMsgPickUpSelect" />
   </Item>
   <!--比奇堡-->
-  <Item name="沙鹰比奇堡涂装" identifier="tsm_de_skins_bqb" subcategory="tsm_skins" category="Equipment" scale="0.17" tags="smallitem,tsm_gun_skins,tsm_de_skins" impactsoundtag="impact_soft">
+  <Item name="沙鹰比奇堡涂装" identifier="tsm_de_skins_bqb" subcategory="tsm_skins" category="Equipment" scale="0.185" tags="smallitem,tsm_gun_skins,tsm_de_skins" impactsoundtag="impact_soft">
     <!--PreferredContainer primary="storagecab" />
     <Price storeidentifier="merchantmilitary" buyprice="200" />
     <Price storeidentifier="merchantcity" buyprice="225" />

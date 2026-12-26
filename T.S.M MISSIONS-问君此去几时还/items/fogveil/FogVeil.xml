@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!-- 感染区：编辑器里放置的物品，可像 Hull 一样拖拽改大小（resizehorizontal / resizevertical）。
        hiddeningame="true"：游戏里物品本身完全不可见（没有任何视觉特效）。

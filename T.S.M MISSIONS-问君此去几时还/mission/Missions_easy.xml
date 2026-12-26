@@ -151,11 +151,12 @@
     <LocationType from="AnyOutpost" to="AnyOutpost" />
   </NestMission>
   <!--移植-->
-  <MonsterMission name="地震" identifier="tsmmission41_easy" tags="tsm_mission_easy,tsm_mission_1_easy" type="Monster" commonness="100" reward="15000" sonarlabel="震源之中" maxsonarmarkerdistance="10000" successmessage="关于翻天覆地的变动已经临头了。" spawntype="Abyss" difficulty="6">
+  <MonsterMission name="地震" identifier="tsmmission41_easy" textidentifier="tsm_epicenter_investigation" tags="tsm_mission_easy,tsm_mission_1_easy" type="Monster" commonness="100" reward="0" sonarlabel="震源之中" maxsonarmarkerdistance="10000" successmessage="关于翻天覆地的变动已经临头了。" spawntype="Abyss" difficulty="6" description="tsm_epicenter_investigation.description">
     <monster character="震中_easy" min="1" max="1" />
-    <Reputation identifier="location" amount="2" />
     <Icon texture="%ModDir%/mission/MissionIcons.png" sourcerect="2116,1619,345,344" color="255,255,255" />
-    <message header="审判" text="我把岁月交给深渊，任它在我的坐骑下起起伏伏，我在双眼里挖掘我的坟墓。" />
+    <message header="tsm_epicenter_investigation.win.header" text="tsm_epicenter_investigation.win.text" />
+    <message header="tsm_epicenter_investigation.flee.header" text="tsm_epicenter_investigation.flee.text" />
+    <TriggerEvent state="0" delay="3" eventidentifier="tsm_epicenter_investigation_arrival" />
   </MonsterMission>
   <MonsterMission name="无畏舰队" identifier="tsmmission43_easy" tags="tsm_mission_easy,tsm_mission_1_easy" type="Monster" commonness="100" reward="14500" sonarlabel="无畏舰" maxsonarmarkerdistance="10000" successmessage="超机动作战" spawntype="Abyss" difficulty="6">
     <monster character="死无对证_easy" min="1" max="1" multiplayeronly="true" />

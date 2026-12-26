@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--奇迹之海-->
   <Item name="65式军帽" identifier="tsm_65_hat" subcategory="tsm" category="Equipment" hideinmenus="true" tags="smallitem,clothing" cargocontaineridentifier="metalcrate" scale="0.38">
@@ -323,13 +323,13 @@
       </TickBox>
     </CustomInterface>
   </Item>
-  <Item name="'猫科动物'顾问伪装面罩" identifier="tsm_advisers_mask" subcategory="TSM" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.5">
+  <Item name="'猫科动物'顾问伪装面罩" identifier="tsm_advisers_mask" subcategory="TSM" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft" scale="0.6">
     <Deconstruct time="10">
       <Item identifier="tsm_plastic" />
     </Deconstruct>
-    <InventoryIcon texture="%ModDir%/items/Jobgear/advisers_uniform_male.png" sourcerect="552,186,53,63" origin="0.5,0.5" />
-    <Sprite name="advisers_mask icon" texture="%ModDir%/items/Jobgear/advisers_uniform_male.png" sourcerect="480,32,80,96" depth="0.58" origin="0.5,0.5" />
-    <Body width="53" height="63" density="11" />
+    <InventoryIcon texture="%ModDir%/items/Jobgear/advisers_uniform.png" sourcerect="559,115,42,23" origin="0.5,0.5" />
+    <Sprite name="advisers_mask icon" texture="%ModDir%/items/Jobgear/advisers_uniform.png" sourcerect="559,115,42,23" depth="0.58" origin="0.5,0.5" />
+    <Body width="42" height="23" density="10" />
     <Wearable slots="Any,Head" armorvalue="30.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.6" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -339,7 +339,7 @@
       <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.8" deflectprojectiles="true" />
       <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.4" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
-      <sprite name="advisers_mask" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="Head" inheritlimbdepth="true" inheritscale="false" ignorelimbscale="true" scale="0.47" hidelimb="False" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="416,0,192,160" origin="0.5,0.5" />
+      <sprite name="advisers_mask" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="Head" inheritlimbdepth="true" inheritscale="false" ignorelimbscale="true" scale="0.4" hidelimb="False" alphaclipotherwearables="false" sourcerect="511,3,74,83" origin="0.5,0.45" />
     </Wearable>
   </Item>
   <Item name="奇迹之海鸟巢中队头盔" identifier="tsm_niaochao_helmet" subcategory="TSM" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.1">
@@ -476,7 +476,7 @@
       <sprite name="beret hat Wearable" texture="%ModDir%/items/Jobgear/helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.6" hidelimb="false" sourcerect="1889,274,85,47" origin="0.52,1.3" />
     </Wearable>
   </Item>
-  <Item name="奇迹之海战车作战头盔" identifier="tsm_zc_helmet" subcategory="TSM" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
+  <Item name="奇迹之海战车中队作战头盔" identifier="tsm_zc_helmet" subcategory="TSM" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing,mobileradio" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.15">
     <Deconstruct time="10">
       <Item identifier="titaniumaluminiumalloy" />
       <Item identifier="titaniumaluminiumalloy" />
@@ -493,7 +493,7 @@
       <damagemodifier afflictionidentifiers="tsm_bl" armorsector="0.0,360.0" damagemultiplier="0.55" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.3" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
-      <sprite name="zc Helmet" texture="%ModDir%/items/Jobgear/helmet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.3" hidelimb="TRUE" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="479,1788,246,192" origin="0.40,0.58">
+      <sprite name="zc Helmet" texture="%ModDir%/items/Jobgear/helmet.png" limb="Head" depthlimb="LeftArm" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.3" hidelimb="TRUE" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="479,1788,246,192" origin="0.40,0.58">
         <LightComponent LightColor="150,150,150,150" range="1600" castshadows="false" powerconsumption="infinity" IsOn="true" flicker="0.1" flickerspeed="0.3" pulsefrequency="0.1" pulseamount="0.1" />
       </sprite>
       <StatusEffect type="OnWearing" target="Contained,Character" interval="0.1" Condition="-0.015" disabledeltatime="true">
@@ -518,7 +518,6 @@
       </TickBox>
     </CustomInterface>
   </Item>
-
   <!--联盟-->
   <Item name="联盟快速反应头盔" identifier="lm_rapidreaction_helmet" subcategory="tsm_coalition" aliases="ballistichelmet" category="Equipment" tags="smallitem,clothing" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_heavy" scale="0.35">
     <Upgrade gameversion="0.18.0.0" scale="0.3" />
@@ -780,9 +779,9 @@
     <Deconstruct time="10">
       <Item identifier="titaniumaluminiumalloy" />
     </Deconstruct>
-    <Sprite name="crosstalk Helmet icon" texture="%ModDir%/items/Jobgear/lm_ct_helmet_0.png" sourcerect="79,76,242,248" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="crosstalk Helmet icon" texture="%ModDir%/items/Jobgear/lm_ct_helmet_sheet.png" sourcerect="93,76,228,247" depth="0.58" origin="0.5,0.5" />
     <Body width="170" height="240" density="15" />
-    <Wearable slots="Any,Head" armorvalue="40.0" msg="ItemMsgPickUpSelect" variants="1">
+    <Wearable slots="Any,Head" armorvalue="40.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.2" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -790,16 +789,13 @@
       <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="explosiondamage" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
-      <sprite name="crosstalk Helmet" texture="%ModDir%/items/Jobgear/lm_ct_helmet_[VARIANT].png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.4" hidelimb="true" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="79,76,242,248" origin="0.426,0.419">
+      <sprite name="crosstalk Helmet" texture="%ModDir%/items/Jobgear/lm_ct_helmet_sheet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.4" hidelimb="true" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="79,76,242,248" origin="0.426,0.419">
         <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true" ObstructVision="true" />
       </sprite>
-      <StatValue stattype="movementspeed" value="-0.01" />
-      <!-- 热成像开启且电池有效时将穿戴贴图切换为 lm_ct_helmet_1，否则为 lm_ct_helmet_0 -->
-      <StatusEffect type="Always" target="This" targetitemcomponent="Wearable" variant="1" setvalue="true" comparison="And">
-        <Conditional targetitemcomponent="Wearable" HasStatusTag="eq active" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="This" targetitemcomponent="Wearable" variant="0" setvalue="true" comparison="And">
-        <Conditional targetitemcomponent="Wearable" HasStatusTag="neq active" />
+      <StatValue stattype="movementspeed" value="-0.05" />
+      <!-- 热成像开关贴图切换：helmet_switch_rect.lua 按 CustomInterface 状态切 400×400 网格左右两格 -->
+      <StatusEffect type="OnWearing" target="Character" interval="0.5">
+        <LuaHook name="tsm_helmet_switch_rect_update" />
       </StatusEffect>
     </Wearable>
     <StatusHUD range="3000" showdeadcharacters="false">
@@ -814,7 +810,18 @@
     </StatusHUD>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
       <Containable items="mobilebattery" />
-      <!-- 仅当按钮已开启（道具带有 thermal_on 标签）、装入了电池且电池耐久大于 0 时，才获得 active 状态 -->
+      <StatusEffect type="OnWearing" target="Contained" condition="-0.45" disabledeltatime="true" interval="1" comparison="And">
+        <Conditional TargetContainer="true" HasTag="thermal_on" />
+        <RequiredItem items="batterycell" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained" condition="-0.3" disabledeltatime="true" interval="1" comparison="And">
+        <Conditional TargetContainer="true" HasTag="thermal_on" />
+        <RequiredItem items="fulguriumbatterycell" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained" condition="-0.3" disabledeltatime="true" interval="1" comparison="And">
+        <Conditional TargetContainer="true" HasTag="thermal_on" />
+        <RequiredItem items="tsm_kep_battery" type="Contained" />
+      </StatusEffect>
       <StatusEffect type="Always" target="This" statuseffecttags="active" duration="0.1" comparison="And">
         <Conditional condition="gt 0" TargetContainedItem="true" />
         <Conditional HasTag="thermal_on" />
@@ -1169,9 +1176,9 @@
       <Item identifier="rubber" />
       <Item identifier="titaniumaluminiumalloy" />
     </Deconstruct>
-    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/yehuo_fg_helmet_0.png" sourcerect="63,70,282,259" depth="0.58" origin="0.5,0.5" />
+    <Sprite name="fast Helmet icon" texture="%ModDir%/items/Jobgear/yehuo_fg_helmet_sheet.png" sourcerect="64,70,281,257" depth="0.58" origin="0.5,0.5" />
     <Body width="232" height="239" density="22" />
-    <Wearable slots="Any,Head" armorvalue="30.0" msg="ItemMsgPickUpSelect" variants="1">
+    <Wearable slots="Any,Head" armorvalue="30.0" msg="ItemMsgPickUpSelect">
       <damagemodifier afflictionidentifiers="blunttrauma" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.15" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.1" damagesound="LimbArmor" deflectprojectiles="true" />
@@ -1179,16 +1186,12 @@
       <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.15" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="tsm_bl" armorsector="0.0,360.0" damagemultiplier="0.5" damagesound="LimbArmor" deflectprojectiles="true" />
       <damagemodifier afflictionidentifiers="concussion" armorsector="0.0,360.0" damagemultiplier="0.0" damagesound="" deflectprojectiles="true" />
-      <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/yehuo_fg_helmet_[VARIANT].png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.3" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="63,70,282,259" origin="0.42,0.52">
+      <sprite name="fast Helmet" texture="%ModDir%/items/Jobgear/yehuo_fg_helmet_sheet.png" limb="Head" inheritlimbdepth="true" inheritscale="true" ignorelimbscale="true" scale="0.3" hidelimb="False" inheritorigin="false" alphaclipotherwearables="false" hidewearablesoftype="Hair" sourcerect="63,70,282,259" origin="0.42,0.52">
         <StatusEffect type="OnWearing" target="Character" setvalue="true" disabledeltatime="true" ObstructVision="true" />
       </sprite>
       <StatValue stattype="movementspeed" value="-0.03" />
-      <!-- 热成像开启且电池有效时将穿戴贴图切换为 yehuo_fg_helmet_1，否则为 yehuo_fg_helmet_0 -->
-      <StatusEffect type="Always" target="This" targetitemcomponent="Wearable" variant="1" setvalue="true" comparison="And">
-        <Conditional targetitemcomponent="Wearable" HasStatusTag="eq active" />
-      </StatusEffect>
-      <StatusEffect type="Always" target="This" targetitemcomponent="Wearable" variant="0" setvalue="true" comparison="And">
-        <Conditional targetitemcomponent="Wearable" HasStatusTag="neq active" />
+      <StatusEffect type="OnWearing" target="Character" interval="0.5">
+        <LuaHook name="tsm_helmet_switch_rect_update" />
       </StatusEffect>
     </Wearable>
     <StatusHUD overlaycolor="176,0,0,120" range="3000" showdeadcharacters="false">
@@ -1203,6 +1206,18 @@
     </StatusHUD>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" containedstateindicatorstyle="battery">
       <Containable items="mobilebattery" />
+      <StatusEffect type="OnWearing" target="Contained" condition="-0.45" disabledeltatime="true" interval="1" comparison="And">
+        <Conditional TargetContainer="true" HasTag="thermal_on" />
+        <RequiredItem items="batterycell" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained" condition="-0.3" disabledeltatime="true" interval="1" comparison="And">
+        <Conditional TargetContainer="true" HasTag="thermal_on" />
+        <RequiredItem items="fulguriumbatterycell" type="Contained" />
+      </StatusEffect>
+      <StatusEffect type="OnWearing" target="Contained" condition="-0.3" disabledeltatime="true" interval="1" comparison="And">
+        <Conditional TargetContainer="true" HasTag="thermal_on" />
+        <RequiredItem items="tsm_kep_battery" type="Contained" />
+      </StatusEffect>
       <StatusEffect type="Always" target="This" statuseffecttags="active" duration="0.1" comparison="And">
         <Conditional condition="gt 0" TargetContainedItem="true" />
         <Conditional HasTag="thermal_on" />

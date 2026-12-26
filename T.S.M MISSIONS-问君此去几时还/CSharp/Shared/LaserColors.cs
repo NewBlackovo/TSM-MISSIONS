@@ -11,9 +11,17 @@ namespace TSM.WeaponAttachments
     internal static class LaserColors
     {
         private const string SavedPrefix = "tsm_laser_rgb_";
-        private static readonly Identifier LaserId = "tsm_jgzsq".ToIdentifier();
+        private static readonly Identifier[] LaserIds =
+        {
+            "tsm_jgzsq".ToIdentifier(),
+            "tsm_jgzsq_blkside".ToIdentifier(),
+            "tsm_jgzsq_fdeside".ToIdentifier(),
+        };
+
         private static readonly Identifier InputProperty = "tsmlasercolor".ToIdentifier();
-        public static bool IsLaser(Item item) => item?.Prefab?.Identifier == LaserId;
+
+        public static bool IsLaser(Item item) =>
+            item?.Prefab != null && LaserIds.Contains(item.Prefab.Identifier);
         public static bool IsInput(CustomInterface.CustomInterfaceElement element) => element?.PropertyName == InputProperty;
 
         public static bool TryParse(string text, out Color color)
