@@ -5,7 +5,7 @@
        起点和终点自动回到待机。hit 到 end 才能命中，recovery 是整个动作时长。
        reach 为 AI 起手距离，radius 为命中后散布到附近角色的范围伤害半径（像素）。
        limb 与骨骼攻击一一对应。命中窗口不能超过骨骼里对应 attack 的 Duration。
-       leap 只在地面起跳，speed 和 lift 是水平与向上初速，minDistance 是最短起跳距离。
+       leap 只在地面起跳，speed 是自适应水平速度的基准值，lift 是向上初速，minDistance 是最短起跳距离。
        charge 端平长刃后在地面直线突进，speed 为水平突进速度、takeoff 为起速时刻，
        minDistance 是远距冲锋的最短起手距离；不会在起点比它更近的对手身上起冲。 -->
   <!-- 蓄力直刺 -->

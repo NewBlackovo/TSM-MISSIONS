@@ -332,6 +332,7 @@ $cases += @(@{distance=1.55;speed=.65;limb='RightHand'},
             @{distance=1.20;speed=.32;limb='LeftForearm';slam=$true},
             @{distance=6.4;speed=0;limb='Waist';chain=$true},
             @{distance=3.0;speed=0;limb='Waist';chain=$true})
+$jumpSamples=@{}
 foreach($case in $cases){
  $dist=$case.distance
  $baseX+=20
@@ -377,6 +378,12 @@ foreach($case in $cases){
        $started=$true
      }
    }
+   if ($f -eq 28 -and !$case.chain -and $dist -ge 1.68 -and $dist -le 3.4){
+     if($ai.AttackLimb.type.ToString() -ne 'RightForearm'){throw "Expected leap at $dist"}
+     $travel=$a.Collider.SimPosition.X-$baseX
+     if(!$case.speed){$jumpSamples[[double]$dist]=$travel}
+     "Leap sample distance=$dist speed=$($case.speed) travel=$travel"
+   }
    if ($target.Vitality -lt 100){$hitType=$ai.AttackLimb.type.ToString();"AI hit $dist frame=$f attack=$hitType height=$($maxY-10) advance=$([math]::Round($a.Collider.SimPosition.X-$baseX,2))";break}
   }
   $null=$reset.Invoke($a,(,$null))
@@ -390,7 +397,7 @@ foreach($case in $cases){
  if($case.limb -and $hitType -ne $case.limb){throw "Wrong attack on moving target at $dist"}
  if($case.chain){
    if($f -lt 78 -or [math]::Abs($target.SimPosition.X-$actor.SimPosition.X) -gt 1.6){throw 'Chain hit too early or at range'}
- }elseif($dist -ge 1.68 -and $dist -le 3.4 -and ($maxY -lt 10.2 -or $a.Collider.SimPosition.X -lt $baseX+1)){
+ }elseif($dist -ge 1.68 -and $dist -le 3.4 -and ($maxY -lt 10.2 -or ($a.Collider.SimPosition.X -le $baseX -or $a.Collider.SimPosition.X -ge $target.SimPosition.X))){
    throw "Leap failed at $dist"
  }
  if(!$case.chain -and $dist -gt 3.4){
@@ -399,6 +406,12 @@ foreach($case in $cases){
  }
  $actor.Remove()
  $target.Remove()
+}
+# Same tick before the hit window, so timing differences cannot mimic scaling.
+$lastTravel=0
+foreach($range in 1.71,2.1,2.9,3.39){
+ if(!$jumpSamples.ContainsKey($range) -or $jumpSamples[$range] -lt $lastTravel+.08){throw "Leap distance did not adapt at $range"}
+ $lastTravel=$jumpSamples[$range]
 }
 # Every move must launch its primary target; before V3, the impulses only nudged it.
 $probeX=400

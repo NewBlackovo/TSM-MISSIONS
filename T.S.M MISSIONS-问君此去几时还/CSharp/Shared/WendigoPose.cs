@@ -158,9 +158,12 @@ namespace TSM.Runtime
             {
                 float ahead = (target.SimPosition.X - body.SimPosition.X) * Dir;
                 if (ahead <= 0) return;
-                float flight = Math.Max(.1f, Move.End - Move.Takeoff);
-                float lead = Math.Clamp(target.AnimController.Collider.LinearVelocity.X * Dir * .16f, -.28f, .28f);
-                speed = Math.Clamp((ahead + lead - 1.05f) / flight, Move.Speed * .91f, Move.Speed * 1.22f);
+                // Aim to land one blade length short. Use the same estimated airtime
+                // as the leg animation, capped by the remaining damage window.
+                float flight = MathF.Max(.1f, MathF.Min(Move.End - Time, LeapAirTime));
+                const float bladeGap = 1.05f;
+                float lead = Math.Clamp(target.AnimController.Collider.LinearVelocity.X * Dir * flight * .65f, -.28f, .28f);
+                speed = Math.Clamp((ahead + lead - bladeGap) / flight, 0f, Move.Speed * 1.22f);
             }
             var impulse = new Vector2(Dir * speed - v.X, Math.Max(0, Move.Lift - v.Y));
             // Accelerate the connected body together so the collider cannot yank the feet behind it.
@@ -172,9 +175,11 @@ namespace TSM.Runtime
             }
         }
 
+        private float LeapAirTime => MathF.Max(.1f, 2f * Move.Lift / 9.81f);
+
         private void GuideLegs(AnimController rig, float dt)
         {
-            float flight = MathF.Max(.1f, 2f * Move.Lift / 9.81f);
+            float flight = LeapAirTime;
             float u = Math.Clamp((Time - Move.Takeoff) / flight, 0, 1);
             float amount = MathF.Sin(MathF.PI * u);
             float entry = MathHelper.SmoothStep(0, 1, Math.Clamp((Time - Move.Takeoff) / .12f, 0, 1));
