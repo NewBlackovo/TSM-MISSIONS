@@ -13,7 +13,7 @@ namespace TSM.Runtime
 {
     // The game replicates the attacking limb. Only the authority selects the AI attack,
     // applies the leap impulse and deals damage. Each peer poses its own local rig.
-    internal sealed class WendigoCombat : IRuntimeModule
+    internal sealed partial class WendigoCombat : IRuntimeModule
     {
         internal Func<IPluginManagementService> PluginService { get; set; }
         private readonly Harmony harmony = new("tsm.wendigo.glaive.v1");
@@ -39,6 +39,9 @@ namespace TSM.Runtime
         public void PreInitPatching()
         {
             harmony.UnpatchSelf();
+#if CLIENT
+            PatchChainDraw();
+#endif
             harmony.Patch(AccessTools.DeclaredMethod(typeof(EnemyAIController), "IsValidAttack"),
                 postfix: new HarmonyMethod(typeof(WendigoCombat), nameof(Filter)));
             harmony.Patch(AccessTools.DeclaredMethod(typeof(Limb), nameof(Limb.UpdateAttack)),
@@ -63,6 +66,10 @@ namespace TSM.Runtime
             if (service == null || !service.TryGetPackageForPlugin<TsmPlugin>(out var package))
                 throw new InvalidOperationException("找不到温迪戈的动作配置目录");
             string path = Path.Combine(package.Dir, "Config", "WendigoMoves.xml");
+#if CLIENT
+            try { LoadChainArt(package); }
+            catch (Exception error) { LuaCsLogger.LogError($"[TSM] 温迪戈锁链贴图加载失败。{error}"); }
+#endif
             try { Load(path); }
             catch (Exception error)
             {
@@ -73,6 +80,9 @@ namespace TSM.Runtime
         public void Dispose()
         {
             harmony.UnpatchSelf();
+#if CLIENT
+            ReleaseChainArt();
+#endif
             active = new();
             moves = new();
         }
@@ -125,6 +135,13 @@ namespace TSM.Runtime
                 rig.OnGround && !rig.InWater && chargeArm != null && !chargeArm.IsSevered &&
                 chargeArm.attack?.CoolDownTimer <= 0 &&
                 Math.Abs(target.WorldPosition.Y - c.WorldPosition.Y) < 125;
+            if (move.Limb == WendigoMove.Chain)
+            {
+                // Do not replace a ready leap or rush. Cover their cooldowns and longer corridors.
+                __result = !jump && !rush && distance >= move.MinDistance && distance <= move.Reach &&
+                    rig.OnGround && !rig.InWater && WendigoChain.Clear(c, target);
+                return;
+            }
             __result = distance <= move.Reach &&
                 (move.Limb == WendigoMove.Leap ? jump : move.Limb == WendigoMove.Charge ? rush : !jump && !rush);
         }
@@ -139,15 +156,15 @@ namespace TSM.Runtime
             var weapon = Blade(c);
             if (weapon == null || !moves.TryGetValue(__instance.Params.ID, out var move))
             {
-                if (active.TryGetValue(c, out var lost) && lost.Move.Limb == WendigoMove.Charge)
-                    lost.AbortCharge(rig, Authority);
+                if (active.TryGetValue(c, out var lost))
+                    lost.StopMotion(rig, Authority);
                 active.Remove(c);
                 __4 = float.MaxValue;
                 return;
             }
             if (!active.TryGetValue(c, out var pose) || pose.Expired || pose.Cancelled)
             {
-                pose?.AbortCharge(rig, Authority);
+                pose?.StopMotion(rig, Authority);
                 active.Remove(c);
                 if (__instance.attack.IsRunning) { __4 = float.MaxValue; return; }
                 pose = new WendigoPose(rig, weapon, __instance, move, __2 as Character);
@@ -155,6 +172,14 @@ namespace TSM.Runtime
             }
             // Advance the native timer through windup and recovery without forcing a hit.
             float elapsed = __instance.attack.AttackTimer + __0;
+            if (pose.Chain != null && pose.Attacker == __instance)
+            {
+                __4 = float.MaxValue;
+                if (!pose.Hit && CanContinue(c, pose) && pose.Chain.Advance(c, __2, elapsed, __0, Authority)
+                    && Authority && __2 is Character victim)
+                    __4 = Vector2.Distance(__instance.SimPosition, victim.AnimController.MainLimb.SimPosition) * 100f;
+                return;
+            }
             if (!Authority || pose.Attacker != __instance || pose.Hit || !CanContinue(c, pose) ||
                 elapsed < move.Hit || __instance.attack.AttackTimer > move.End)
             {
@@ -209,7 +234,7 @@ namespace TSM.Runtime
             if (c == null || c.SpeciesName != "wendigo" || !active.TryGetValue(c, out var pose)) return;
             if (pose.Cancelled || !CanContinue(c, pose))
             {
-                pose.AbortCharge(__instance, Authority);
+                pose.StopMotion(__instance, Authority);
                 active.Remove(c);
             }
             else if (!pose.Advance(__instance, __0, Authority)) active.Remove(c);

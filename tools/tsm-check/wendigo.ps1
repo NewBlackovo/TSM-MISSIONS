@@ -63,7 +63,7 @@ function Set-Offset($victim,$origin,[float]$offset){
 function Get-Choices($char,$target){
  $method=$char.AIController.GetType().GetMethod('IsValidAttack',$instance)
  $ctx=$ct.GetMethod('GetAttackContexts',$instance).Invoke($char,@())
- foreach($idx in 3,5,14,13,2,4){
+ foreach($idx in 3,5,14,13,2,4,12){
    if($method.Invoke($char.AIController,@($char.AnimController.Limbs[$idx],$ctx,$target))){$idx}
  }
 }
@@ -73,7 +73,7 @@ $actor=New-Warrior 165
 $target=New-Body human
 Set-Offset $target $actor.SimPosition .75
 $a=$actor.AnimController
-foreach($id in 3,5,14,13,2,4){
+foreach($id in 3,5,14,13,2,4,12){
  $atk=$a.Limbs[$id]
  if($atk.attack.AfterAttack.ToString() -ne 'Pursue'){throw "Idle cooldown on $id"}
  $argsHit=[object[]]@($dt,$target.AnimController.MainLimb.SimPosition,$target,$null,[single]-1,$target.AnimController.MainLimb)
@@ -83,7 +83,62 @@ foreach($id in 3,5,14,13,2,4){
 }
 $actor.Remove()
 $target.Remove()
-'All six windup resets released selection'
+'All seven windup resets released selection'
+# Exercise native attack selection and pull in the isolated physics world.
+# No target repositioning during a successful pull.
+function Test-Chain([string]$mode,[float]$distance){
+ $actor=New-Warrior 940
+ $a=$actor.AnimController
+ $target=New-Body human
+ $b=$target.AnimController
+ $rag.GetField('inWater',$instance).SetValue($b,$false)
+ Set-Offset $target $actor.SimPosition $distance
+ $b.Collider.FarseerBody.IgnoreGravity=$true
+ foreach($part in $b.Limbs){$part.body.FarseerBody.IgnoreGravity=$true}
+ foreach($part in $a.Limbs){$part.body.FarseerBody.IgnoreGravity=$true}
+ $atk=$a.Limbs[12]
+ $strike=$atk.GetType().GetMethod('UpdateAttack',$instance)
+ $hits=0
+ $first=-1
+ $wall=$null
+ $start=$target.SimPosition.X
+ $anchor=$a.Collider.SimPosition
+ $arg=[object[]]@($dt,$b.MainLimb.SimPosition,$target,$null,[single]-1,$b.MainLimb)
+ for($f=0;$f -lt 100;$f++){
+   if($f -gt 0 -and !$atk.attack.IsRunning){break}
+   if($f -eq 22 -and $mode -eq 'dodge'){Set-Offset $target $anchor ($distance+1.2)}
+   if($f -eq 37 -and $mode -eq 'wall'){
+     $category=(Get-TestType Physics).GetField('CollisionWall',$static).GetValue($null)
+     $wall=$world.CreateRectangle(.2,4,1,[Microsoft.Xna.Framework.Vector2]::new(942,10),0,'Static',$category,'All',$false)
+   }
+   if($f -eq 37 -and $mode -eq 'drop'){$actor.Inventory.RemoveItem($actor.Inventory.GetItemInLimbSlot('RightHand'))}
+   if($f -eq 37 -and $mode -eq 'water'){$rag.GetField('inWater',$instance).SetValue($b,$true)}
+   $arg[1]=$b.MainLimb.SimPosition
+   if($strike.Invoke($atk,$arg)){$hits++;$first=$f}
+   if($hits -gt 0){
+     # Verify the native strike actually ended, rather than masking a second hit.
+     if($atk.attack.IsRunning -or $atk.attack.CoolDownTimer -le 0){throw 'Finisher did not enter cooldown'}
+     break
+   }
+   $world.Step($dt)
+ }
+ $dx=$start-$target.SimPosition.X
+ "chain $mode range=$distance hits=$hits tick=$first displacement=$dx"
+ if($mode -in 'water','drop','wall' -and $dx -gt 1.6){throw 'Pull retained excessive speed after release'}
+ if($mode -eq 'pull'){
+   if($hits -ne 1 -or $first -lt 78 -or $first -gt 89 -or $dx -lt $distance-1.6 -or $target.Vitality -ge 100){throw 'Failed chain finisher'}
+ }elseif($hits -ne 0 -or $target.Vitality -lt 100){throw 'Invalid chain hit'}
+ if($wall){$world.Remove($wall)}
+ $actor.Remove()
+ $target.Remove()
+}
+Test-Chain pull 5.8
+Test-Chain pull 7.15
+Test-Chain dodge 5.8
+Test-Chain drop 5.8
+Test-Chain water 5.8
+Test-Chain wall 5.8
+
 $baseX=0
 foreach($id in 3,5,14,13,2,4){
  $baseX+=20
@@ -94,10 +149,11 @@ foreach($id in 3,5,14,13,2,4){
  $strike=$atk.GetType().GetMethod('UpdateAttack',$instance)
  $target=New-Body human
  if($id -eq 3){
+   $rag.GetField('inWater',$instance).SetValue($target.AnimController,$false)
    foreach($d in .65,1.24,1.55,2.8,3.39,3.43,5.4,5.6){
     Set-Offset $target $actor.SimPosition $d
     $choices=(Get-Choices $actor $target) -join ','
-    $expected=@{.65='3,5,13,2';1.24='3,5,13';1.55='3';2.8='14';3.39='14';3.43='4';5.4='4';5.6=''}
+    $expected=@{.65='3,5,13,2';1.24='3,5,13';1.55='3';2.8='14';3.39='14';3.43='4';5.4='4';5.6='12'}
    if($choices -ne $expected[$d]){throw "Unexpected AI choices at $d ($choices)"}
   }
  }
@@ -183,7 +239,7 @@ function Test-WendigoMotion([int]$limbId, [int]$facing, [switch]$Running) {
     $state = $wc.GetField('active', $static).GetValue($null)
     $motion = $null
     try {
-        for ($tick = -90; $tick -le 98; $tick++) {
+        for ($tick = -90; $tick -le 122; $tick++) {
             if ($Running) { $rig.TargetMovement = [Microsoft.Xna.Framework.Vector2]::new(2.5 * $facing, 0) }
             $air = $limbId -eq 14 -and $rig.Collider.SimPosition.Y -gt $origin.Y + .002
             $rag.GetField('onGround', $instance).SetValue($rig, !$air)
@@ -217,6 +273,8 @@ function Test-WendigoMotion([int]$limbId, [int]$facing, [switch]$Running) {
                 $previous[$j] = $now
             }
             foreach ($id in 3,5) {
+                # The left hand deliberately lets go of the pole during the cast.
+                if($id -eq 5 -and $limbId -eq 12 -and $tick -gt 0 -and $tick -lt 81){continue}
                 $offset = $rig.Limbs[$id].PullJointWorldAnchorA - $blade.SimPosition
                 $errorPx = 100 * [math]::Abs($offset.Y * [math]::Cos($angle) - $offset.X * [math]::Sin($angle))
                 $gap = [math]::Max($gap, $errorPx)
@@ -238,7 +296,7 @@ function Test-WendigoMotion([int]$limbId, [int]$facing, [switch]$Running) {
         $actor.Remove()
     }
 }
-foreach ($limbId in 3,5,14,13,2,4) {
+foreach ($limbId in 3,5,14,13,2,4,12) {
     foreach ($facing in 1,-1) {
         Test-WendigoMotion $limbId $facing
         Test-WendigoMotion $limbId $facing -Running
@@ -271,7 +329,9 @@ $cases += @(@{distance=1.55;speed=.65;limb='RightHand'},
             @{distance=3.15;speed=.45;limb='RightForearm'},
             @{distance=2.6;speed=-.7;limb='RightForearm'},
             @{distance=4.5;speed=.6;limb='LeftArm'},
-            @{distance=1.20;speed=.32;limb='LeftForearm';slam=$true})
+            @{distance=1.20;speed=.32;limb='LeftForearm';slam=$true},
+            @{distance=6.4;speed=0;limb='Waist';chain=$true},
+            @{distance=3.0;speed=0;limb='Waist';chain=$true})
 foreach($case in $cases){
  $dist=$case.distance
  $baseX+=20
@@ -291,6 +351,11 @@ foreach($case in $cases){
  $reset=$a.GetType().GetMethod('ResetPullJoints',$instance)
  # Hold the other close-range attacks on cooldown to exercise the overhead slam.
  if($case.slam){foreach($other in 2,3,5){$a.Limbs[$other].attack.SetCoolDown($false)}}
+ if($case.chain){
+   $rag.GetField('inWater',$instance).SetValue($target.AnimController,$false)
+   $target.AnimController.Collider.FarseerBody.IgnoreGravity=$true
+   if($dist -lt 5.5){$a.Limbs[14].attack.SetCoolDown($false)}
+ }
  $started=$false
  $maxY=10
  $hitType=$null
@@ -300,8 +365,10 @@ foreach($case in $cases){
   $a.Collider.FarseerBody.IgnoreGravity=!$air
   if(!$air){$a.Collider.LinearVelocity=[Microsoft.Xna.Framework.Vector2]::Zero}
   if($f -ge 0){
-   Set-Offset $target ([Microsoft.Xna.Framework.Vector2]::new($baseX,10)) ($dist+$case.speed*$dt*$f)
-   $target.AnimController.Collider.LinearVelocity=[Microsoft.Xna.Framework.Vector2]::new($case.speed,0)
+   if(!$case.chain -or $f -eq 0){
+     Set-Offset $target ([Microsoft.Xna.Framework.Vector2]::new($baseX,10)) ($dist+$case.speed*$dt*$f)
+     $target.AnimController.Collider.LinearVelocity=[Microsoft.Xna.Framework.Vector2]::new($case.speed,0)
+   }
    $null=$update.Invoke($ai,@($dt))
    if($case.limb -and $target.Vitality -ge 100){
      if($started -and !$ai.AttackLimb.attack.IsRunning){throw "Interrupted first swing at $dist"}
@@ -321,10 +388,12 @@ foreach($case in $cases){
  }
  if($target.Vitality -ge 100){throw "AI failed to hit at $dist"}
  if($case.limb -and $hitType -ne $case.limb){throw "Wrong attack on moving target at $dist"}
- if($dist -ge 1.68 -and $dist -le 3.4 -and ($maxY -lt 10.2 -or $a.Collider.SimPosition.X -lt $baseX+1)){
+ if($case.chain){
+   if($f -lt 78 -or [math]::Abs($target.SimPosition.X-$actor.SimPosition.X) -gt 1.6){throw 'Chain hit too early or at range'}
+ }elseif($dist -ge 1.68 -and $dist -le 3.4 -and ($maxY -lt 10.2 -or $a.Collider.SimPosition.X -lt $baseX+1)){
    throw "Leap failed at $dist"
  }
- if($dist -gt 3.4){
+ if(!$case.chain -and $dist -gt 3.4){
    if($hitType -ne 'LeftArm'){throw "Expected far-range charge at $dist but used $hitType"}
    if($a.Collider.SimPosition.X-$baseX -lt 1 -or $maxY -gt 10.02){throw "Charge did not close in at $dist"}
  }

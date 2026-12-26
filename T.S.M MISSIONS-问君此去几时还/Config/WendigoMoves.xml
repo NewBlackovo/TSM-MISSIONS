@@ -77,4 +77,18 @@
     <Frame time="0.82" pos="28,-22" angle="14" lean="-4" />
     <Frame time="1.08" pos="25,-22" angle="17" lean="-1" />
   </Move>
+  <!-- 锁链：腰部只作为同步攻击编号。左手抛链，右手收刃，再拽回双手突刺。
+       takeoff 抛出，catch 检查钩头，speed 为回拉限速，finishRange 为近身处决距离。 -->
+  <Move name="chain" limb="12" reach="720" minDistance="225" takeoff="0.28" catch="0.49" speed="10" hit="1.31" end="1.48" recovery="1.86" finishRange="145" radius="110">
+    <Frame time="0.135" pos="14,-23" angle="-10" lean="-9" />
+    <Frame time="0.285" pos="15,-28" angle="-28" lean="12" />
+    <Frame time="0.47" pos="17,-27" angle="-22" lean="10" />
+    <Frame time="0.68" pos="11,-23" angle="-14" lean="-11" />
+    <Frame time="0.91" pos="10,-19" angle="0" lean="-14" />
+    <Frame time="1.06" pos="16,-16" angle="7" lean="-8" />
+    <Frame time="1.19" pos="19,-15" angle="6" lean="-6" />
+    <Frame time="1.34" pos="48,-7" angle="9" lean="18" />
+    <Frame time="1.45" pos="45,-10" angle="6" lean="16" />
+    <Frame time="1.62" pos="26,-21" angle="-4" lean="7" />
+  </Move>
 </WendigoMoves>

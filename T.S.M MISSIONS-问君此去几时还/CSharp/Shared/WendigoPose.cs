@@ -11,6 +11,7 @@ namespace TSM.Runtime
         internal readonly WendigoMove Move;
         internal readonly Limb Attacker;
         internal readonly Item Weapon;
+        internal readonly WendigoChain Chain;
         internal readonly float Dir;
         internal float Time { get; private set; }
         internal bool Hit { get; set; }
@@ -37,6 +38,7 @@ namespace TSM.Runtime
             Attacker = attacker;
             Move = move;
             Dir = rig.Dir;
+            if (move.Limb == WendigoMove.Chain) Chain = new WendigoChain(target, move, Dir);
             frame = move.Sample(0);
             foreach (var joint in rig.LimbJoints)
             {
@@ -59,7 +61,7 @@ namespace TSM.Runtime
             Time += dt;
             if (Expired || rig.MainLimb?.body?.Enabled != true)
             {
-                AbortCharge(rig, authority);
+                StopMotion(rig, authority);
                 return false;
             }
             frame = Move.Sample(Time);
@@ -117,8 +119,9 @@ namespace TSM.Runtime
                 body.ApplyLinearImpulse(new Vector2(change * body.Mass, 0f), 16f);
         }
 
-        internal void AbortCharge(AnimController rig, bool authority)
+        internal void StopMotion(AnimController rig, bool authority)
         {
+            Chain?.Break();
             if (!authority || Move.Limb != WendigoMove.Charge) return;
             HaltCharge(rig);
         }
@@ -210,7 +213,15 @@ namespace TSM.Runtime
             void Guide(LimbType side, Vector2 handle)
             {
                 var hand = rig.GetLimb(side);
-                hand.PullJointWorldAnchorB = center + Vector2.Transform(handle, rotation);
+                var anchor = center + Vector2.Transform(handle, rotation);
+                if (Chain != null && side == LimbType.LeftHand)
+                {
+                    float reach = MathHelper.SmoothStep(.18f, .55f, Time / Move.Takeoff) -
+                        MathHelper.SmoothStep(0f, .37f, (Time - Move.Catch) / (Move.Hit - Move.Catch));
+                    var cast = shoulder.WorldAnchorA + new Vector2(Dir * reach, -.07f);
+                    anchor = Vector2.Lerp(anchor, cast, Chain.HandBlend(Time));
+                }
+                hand.PullJointWorldAnchorB = anchor;
                 hand.PullJointEnabled = true;
             }
         }
@@ -246,6 +257,13 @@ namespace TSM.Runtime
             float desired = Math.Clamp(delta, -1.3f, 1.3f) * confidence;
             gripCorrection = desired + Math.Clamp((gripCorrection - desired) * .34f, -.055f, .055f);
             float angle = intended + gripCorrection * blend;
+            if (Chain != null && shoulder != null)
+            {
+                float release = Chain.HandBlend(Time);
+                angle = MathHelper.Lerp(angle, intended, release);
+                // The native hold solver also writes the left wrist after animation.
+                GuideHands(rig);
+            }
             var pos = palm - Vector2.Transform(rear, Matrix.CreateRotationZ(angle));
             Weapon.SetTransform(pos, angle, findNewHull: false, setPrevTransform: false);
         }
