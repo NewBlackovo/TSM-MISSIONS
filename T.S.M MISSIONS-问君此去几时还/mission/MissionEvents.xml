@@ -307,7 +307,7 @@
       <ClearTagAction Tag="tsm_despawnable" />
       <TagAction Criteria="speciesname:Human" Tag="tsm_despawnable" Team="None" IgnoreIncapacitatedCharacters="false" continueifnotargetsfound="true" />
       <StatusEffectAction TargetTag="tsm_despawnable">
-        <StatusEffect target="This" enabledespawn="true"/>
+        <StatusEffect target="This" enabledespawn="true" />
       </StatusEffectAction>
       <CheckItemAction TargetTag="tsm_outpost_reactor" Amount="1">
         <conditional Condition="lte 0" />
@@ -614,7 +614,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -644,7 +646,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -682,7 +686,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -724,7 +730,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -861,7 +869,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -1428,7 +1438,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -1438,7 +1450,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -1684,7 +1698,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -2121,7 +2137,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -2591,7 +2609,9 @@
           <ClearTagAction tag="tsm_wave_observer" />
           <TagAction criteria="bot" team="None" tag="tsm_wave_observer" ignoreincapacitatedcharacters="true" continueifnotargetsfound="true" />
           <CountTargetsAction targettag="tsm_wave_observer" MinAmount="1">
-            <Success><Goto name="waitforspotting" /></Success>
+            <Success>
+              <Goto name="waitforspotting" />
+            </Success>
             <Failure></Failure>
           </CountTargetsAction>
         </Failure>
@@ -2938,7 +2958,6 @@
             </CheckDataAction>
           </Success>
         </CheckMissionAction>
-
         <CheckMissionAction type="Current" missionidentifier="tsmmission41_easy" missionstate="1">
           <Success>
             <MoneyAction amount="12000" />

@@ -398,7 +398,7 @@
       <Price storeidentifier="merchantmedical" minavailable="2" />
       <Price storeidentifier="merchantcity" minavailable="4" />
     </Price>
-    <InventoryIcon texture="%ModDir%/items/medical/medical.png" sourcerect="434,415,25,86"/>
+    <InventoryIcon texture="%ModDir%/items/medical/medical.png" sourcerect="434,415,25,86" />
     <Sprite name="Basic Prosthetic Arm" texture="%ModDir%/items/medical/medical.png" sourcerect="434,415,25,86" depth="0.6" origin="0.5,0.5" />
     <Body radius="8" height="60" density="15" />
     <Wearable limbtype="RightForearm" prostheticsLimbTypes="RightForearm,RightHand" slots="Any,RightHandProsthetic" msg="ItemMsgPickUpSelect">
@@ -407,7 +407,7 @@
       <Sound file="Content/Items/Jobgear/OTHER_prostheticsInstall.ogg" range="500" type="OnEquippedAsProsthetic" />
     </Wearable>
     <Wearable limbtype="LeftForearm" prostheticsLimbTypes="LeftForearm,LeftHand" slots="Any,LeftHandProsthetic" msg="ItemMsgPickUpSelect">
-      <sprite name="jia Forearm" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" limb="LeftForearm" hidelimb="false" hideotherwearables="false"  />
+      <sprite name="jia Forearm" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" limb="LeftForearm" hidelimb="false" hideotherwearables="false" />
       <sprite name="jia Hand" texture="%ModDir%/items/medical/medical.png" sourcerect="0,0,1,1" limb="LeftHand" hidelimb="false" hideotherwearables="false" />
       <Sound file="Content/Items/Jobgear/OTHER_prostheticsInstall.ogg" range="500" type="OnEquippedAsProsthetic" />
     </Wearable>

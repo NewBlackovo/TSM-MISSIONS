@@ -1,3 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <!-- Travel-relative limb targets in radians. Float the forelimbs, trail the rear pair. -->
 <EyichimerasSwimSlow AnimationType="SwimSlow" UseSineMovement="False" Flip="True" FlipCooldown="1" FlipDelay="0.54" Mirror="True" MirrorLerp="True" WaveAmplitude="7.5" WaveLength="30" RotateTowardsMovement="True" TailTorque="17" TailTorqueMultiplier="1" FootAngles="7: 0.65, 10: 0.65, 13: 0.36, 16: 0.36" UpdateAnimationWhenNotMoving="False" TailAngle="98" SteerTorque="3.8" LegTorque="6" MovementSpeed="1.4" CycleSpeed="1" HeadAngle="85" TorsoAngle="98" HeadTorque="46" TorsoTorque="125" FootTorque="24" ArmIKStrength="1" HandIKStrength="1" />

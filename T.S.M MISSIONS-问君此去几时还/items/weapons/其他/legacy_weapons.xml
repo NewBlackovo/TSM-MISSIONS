@@ -70,10 +70,6 @@
       <Containable depth="0.56" hide="false" itempos="3,-8" items="762mag" setactive="true" />
       <Containable depth="0.56" hide="false" itempos="29,-10" items="fkj_762_xf_mag" setactive="true" />
       <SlotIcon origin="0.45,0.5" slotindex="0" sourcerect="411,202,78,57" texture="%ModDir%/items/weapons/ui.png" />
-      <SubContainer capacity="1" maxstacksize="1">
-        <Containable hide="false" itempos="26,1" items="flashlight" setactive="true" />
-        <SlotIcon origin="0.45,0.5" slotindex="1" sourcerect="270,56,91,58" texture="%ModDir%/items/weapons/ui.png" />
-      </SubContainer>
     </ItemContainer>
     <aitarget fadeouttime="6" sightrange="2000" soundrange="1800" />
     <Quality>
@@ -154,7 +150,14 @@
       <Containable depth="0.56" hide="false" itempos="6,-12" items="fkj_762_xf_mag" setactive="true" />
       <SlotIcon origin="0.45,0.5" slotindex="0" sourcerect="411,202,78,57" texture="%ModDir%/items/weapons/ui.png" />
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable hide="false" itempos="26,0" items="flashlight" setactive="true" />
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="17,9" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="18.5,9" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
         <SlotIcon origin="0.45,0.5" slotindex="1" sourcerect="270,56,91,58" texture="%ModDir%/items/weapons/ui.png" />
       </SubContainer>
     </ItemContainer>
@@ -392,8 +395,9 @@
       <RequiredSkill identifier="weapons" level="50" />
     </RangedWeapon>
     <ItemContainer capacity="1" containedstateindicatorslot="0" containedstateindicatorstyle="bullet" hideitems="false" maxstacksize="1">
-      <SlotIcon origin="0.45,0.5" slotindex="0" sourcerect="411,202,78,57" texture="%ModDir%/items/weapons/ui.png" />
-      <SlotIcon origin="0.5,0.5" slotindex="1" sourcerect="320,448,64,64" texture="Content/UI/StatusMonitorUI.png" />
+      <SlotIcon origin="0.45,0.5" slotindex="0" sourcerect="411,202,78,57" texture="%ModDir%/items/weapons/ui.png"></SlotIcon>
+      <SlotIcon slotindex="1" texture="%ModDir%/items/weapons/ui.png" sourcerect="270,56,91,58" origin="0.45,0.5"></SlotIcon>
+      <SlotIcon slotindex="2" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
       <Containable hide="true" itempos="0,0" items="tsm_m1_mag" setactive="true">
         <StatusEffect disabledeltatime="true" setvalue="true" stackable="false" target="Character" type="OnInserted">
           <Conditional skillrequirement="true" weapons="lt 48" />
@@ -401,14 +405,28 @@
         </StatusEffect>
       </Containable>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable hide="false" itempos="30,7" items="flashlight" setactive="true" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="40,7" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_flashlight_sol" hide="false" itempos="42,7" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_flashlight_m600" hide="false" itempos="46,7.5" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+        <Containable items="flashlight" hide="false" itempos="40.5,7" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
         <Containable hide="false" itempos="-7,12" items="scope">
           <StatusEffect cameraaimoffset="500" interval="1" setvalue="true" target="This" type="OnContaining" />
           <StatusEffect cameraaimoffset="0" setvalue="true" target="This" type="OnRemoved" />
         </Containable>
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <SlotIcon origin="0.5,0.5" slotindex="2" sourcerect="240,547,84,83" texture="%ModDir%/items/weapons/ui.png" />
+        <SlotIcon origin="0.5,0.5" slotindex="3" sourcerect="240,547,84,83" texture="%ModDir%/items/weapons/ui.png" />
         <Containable hide="false" itempos="0,-1" items="tsm_m1_skins" setactive="true" />
       </SubContainer>
     </ItemContainer>

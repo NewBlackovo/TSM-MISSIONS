@@ -1995,11 +1995,10 @@
     移除霰彈槍開火後座後退</entitydescription.tsm_grip_rk1>
   <entityname.tsm_grip_mounts>腳架</entityname.tsm_grip_mounts>
   <entitydescription.tsm_grip_mounts>安裝於相容槍械。移動速度 -30%。站立時基礎散佈約減少 17%，眩暈抗性 +20%；蹲下時基礎散佈約減少 33%，眩暈抗性 +40%，抵消開火造成的物理後推。鏡頭仍會震動。</entitydescription.tsm_grip_mounts>
-  <entityname.tsm_reload_speed>彈匣井快速裝填闊口</entityname.tsm_reload_speed>
-  <entitydescription.tsm_reload_speed>又稱「裙邊」，安裝在彈匣井下方的漏斗式配件，加快直插式彈匣裝填
-    提升換彈速度
-    +5% 散佈
-    -3% 移動速度</entitydescription.tsm_reload_speed>
+  <entityname.tsm_reload_speed_blk>HRF彈匣井快速裝填闊口（黑色）</entityname.tsm_reload_speed_blk>
+  <entitydescription.tsm_reload_speed_blk>又名「裙邊」，一個安裝在彈匣井下方的漏斗形簡單裝置，讓直插式彈匣的武器插入彈匣時更加快速順利\n加快換彈速度\n擴大5%散布\n-3%移動速度</entitydescription.tsm_reload_speed_blk>
+  <entityname.tsm_reload_speed_fde>HRF彈匣井快速裝填闊口（沙色）</entityname.tsm_reload_speed_fde>
+  <entitydescription.tsm_reload_speed_fde>又名「裙邊」，一個安裝在彈匣井下方的漏斗形簡單裝置，讓直插式彈匣的武器插入彈匣時更加快速順利\n加快換彈速度\n擴大5%散布\n-3%移動速度</entitydescription.tsm_reload_speed_fde>
   <entityname.tsm_sight_reddot>紅點瞄具</entityname.tsm_sight_reddot>
   <entitydescription.tsm_sight_reddot>小幅增加持槍視野偏移，降低開火準星擴散
     -4% 移動速度
@@ -2844,7 +2843,7 @@
     傷害倍率：1.0
     射速：480
     穿透：0%</entitydescription.tsm_m93r_pistols>
-  <entityname.tsm_1911_pistols>‖color:50,150,50,255‖白朗寧半自動手槍‖color:end‖</entityname.tsm_1911_pistols>
+  <entityname.tsm_1911_pistols>‖color:50,150,50,255‖聨盟M1911手槍‖color:end‖</entityname.tsm_1911_pistols>
   <entitydescription.tsm_1911_pistols>經典槍械經過在地改裝，適應歐羅巴環境，深受執法人員與民間私刑者喜愛。使用‖color:0,200,0,255‖.45口徑‖color:end‖子彈
     傷害倍率：1.0
     射速：414
@@ -3091,7 +3090,7 @@
   <entityname.lm_68_51ap_mgdrum>聯軍機槍穿甲擴容彈袋（6.8*51）</entityname.lm_68_51ap_mgdrum>
   <entitydescription.lm_68_51ap_mgdrum>內裝一百發6.8×51毫米穿甲子彈。</entitydescription.lm_68_51ap_mgdrum>
   <entityname.lm_556_mag>聯軍普通彈匣（5.56×45）</entityname.lm_556_mag>
-  <entitydescription.lm_556_mag>容納三十三發標準子彈，產量龐大。</entitydescription.lm_556_mag>
+  <entitydescription.lm_556_mag>容納31發標準子彈，產量龐大。</entitydescription.lm_556_mag>
   <entityname.lm_556kr_mag>聯軍擴容彈匣（5.56×45）</entityname.lm_556kr_mag>
   <entitydescription.lm_556kr_mag>容納四十五發標準子彈。</entitydescription.lm_556kr_mag>
   <entityname.lm_556kr_drum>聯軍彈鼓（5.56×45）</entityname.lm_556kr_drum>
@@ -3144,15 +3143,15 @@
   <entitydescription.fkj_ammobox>內建半自動壓彈機構，收納反抗軍制式彈藥
     「放入空彈匣，左鍵+右鍵進行壓彈」</entitydescription.fkj_ammobox>
   <entityname.fkj_545_mag>反抗軍普通彈匣（5.45×39）</entityname.fkj_545_mag>
-  <entitydescription.fkj_545_mag>加長彈匣內裝三十五發5.45彈藥，產量龐大，士兵習慣大量攜帶。</entitydescription.fkj_545_mag>
+  <entitydescription.fkj_545_mag>加長彈匣內裝31發5.45彈藥，產量龐大，士兵習慣大量攜帶。</entitydescription.fkj_545_mag>
   <entityname.fkj_545_krmag>反抗軍彈鼓（5.45×39）</entityname.fkj_545_krmag>
   <entitydescription.fkj_545_krmag>內裝七十發5.45彈藥，續航極佳。</entitydescription.fkj_545_krmag>
   <entityname.fkj_545cj_mag>反抗軍穿甲彈匣（5.45×39）</entityname.fkj_545cj_mag>
-  <entitydescription.fkj_545cj_mag>內裝三十三發5.45穿甲彈，有效對抗防彈衣與生物外殼。</entitydescription.fkj_545cj_mag>
+  <entitydescription.fkj_545cj_mag>內裝30發5.45穿甲彈，有效對抗防彈衣與生物外殼。</entitydescription.fkj_545cj_mag>
   <entityname.fkj_545cj_krmag>反抗軍穿甲彈鼓（5.45×39）</entityname.fkj_545cj_krmag>
   <entitydescription.fkj_545cj_krmag>內裝七十發5.45穿甲彈，有效對抗防彈衣與生物外殼。</entitydescription.fkj_545cj_krmag>
   <entityname.fkj_545hz_mag>反抗軍混炸彈匣（5.45×39）</entityname.fkj_545hz_mag>
-  <entitydescription.fkj_545hz_mag>內裝三十三發新型高爆子彈，存量稀少。</entitydescription.fkj_545hz_mag>
+  <entitydescription.fkj_545hz_mag>內裝30發新型高爆子彈，存量稀少。</entitydescription.fkj_545hz_mag>
   <entityname.fkj_762_mag>反抗軍普通彈匣（7.62×39）</entityname.fkj_762_mag>
   <entitydescription.fkj_762_mag>三十發容量之7.62標準彈匣。</entitydescription.fkj_762_mag>
   <entityname.fkj_762_krmag>反抗軍彈鼓（7.62×39）</entityname.fkj_762_krmag>
@@ -3474,22 +3473,20 @@
   <missionheader0.tsmmission17></missionheader0.tsmmission17>
   <missionmessage0.tsmmission17></missionmessage0.tsmmission17>
   <missionsonarlabel.tsmmission17></missionsonarlabel.tsmmission17>
-
   <!-- tsmmission21 -->
   <missionname.tsmmission21>核誘變樣本</missionname.tsmmission21>
   <missiondescription.tsmmission21>前段時間奇蹟之海先進作戰部在該地區試爆了某型熱核彈，想必你在新聞上也知道了；但目前出現了一些意料之外的麻煩，一批遷徙的大型棘刺遭到了放射性污染，出現了DNA突變，襲擊了我們的科研船隻，造成大規模傷亡。我們不能讓核武造成的不良後果產生任何外交影響和負面輿情，這是我們的底線，也是我們的初衷。
     事件不能再升級了，我們要弄清楚放射性污染對本土生物的影響，調遣日暮山還需要時間，所以如果你能盡快消滅這些突變的大型棘刺，那就再好不過。要小心，放射性污染衰變大幅度強化了棘刺的骨刺，你們的船殼無法防禦這樣的穿深，建議以攻為守，速戰速決</missiondescription.tsmmission21>
-  <missionsuccess.tsmmission21>核誘變樣本已回收，等待下一次實驗</missionsuccess.tsmmission21>
+  <missionsuccess.tsmmission21>從人類第一次用木棒打敗入侵者，再到愛因斯坦在黑板上寫下E=mc^2，技術的進步速度遠超宇宙的預料，人猿擲出的木棒還未落地，在半空中已經變成萬噸巨艦。我們擁抱技術的美好的同時，也應恐懼它帶來的啟示</missionsuccess.tsmmission21>
   <missionfailure.tsmmission21>重新衡量\n真正令人敬畏的，從來不是我們能釋放多大的能量，而是人類擁有改變世界的力量後，清楚力量的邊界該止於何處。日暮山會繼續接手任務，核技術應用研究或許將會暫停一段時間，希望我們的敵人也會這麼想</missionfailure.tsmmission21>
   <missionheader0.tsmmission21>“現在我成了死神，世界的毀滅者”</missionheader0.tsmmission21>
   <missionmessage0.tsmmission21>從人類第一次用木棒打敗入侵者，再到愛因斯坦在黑板上寫下E=mc^2，技術的進步速度遠超宇宙的預料，人猿擲出的木棒還未落地，在半空中已經變成萬噸巨艦。我們擁抱技術的美好的同時，也應恐懼它帶來的啟示</missionmessage0.tsmmission21>
   <missionsonarlabel.tsmmission21>實驗體1號</missionsonarlabel.tsmmission21>
-
   <!-- tsmmission21_easy -->
   <missionname.tsmmission21_easy>核誘變樣本</missionname.tsmmission21_easy>
   <missiondescription.tsmmission21_easy>前段時間奇蹟之海先進作戰部在該地區試爆了某型熱核彈，想必你在新聞上也知道了；但目前出現了一些意料之外的麻煩，一批遷徙的大型棘刺遭到了放射性污染，出現了DNA突變，襲擊了我們的科研船隻，造成大規模傷亡。我們不能讓核武造成的不良後果產生任何外交影響和負面輿情，這是我們的底線，也是我們的初衷。
     事件不能再升級了，我們要弄清楚放射性污染對本土生物的影響，調遣日暮山還需要時間，所以如果你能盡快消滅這些突變的大型棘刺，那就再好不過。要小心，放射性污染衰變大幅度強化了棘刺的骨刺，你們的船殼無法防禦這樣的穿深，建議以攻為守，速戰速決</missiondescription.tsmmission21_easy>
-  <missionsuccess.tsmmission21_easy>核誘變樣本已回收，等待下一次實驗</missionsuccess.tsmmission21_easy>
+  <missionsuccess.tsmmission21_easy>從人類第一次用木棒打敗入侵者，再到愛因斯坦在黑板上寫下E=mc^2，技術的進步速度遠超宇宙的預料，人猿擲出的木棒還未落地，在半空中已經變成萬噸巨艦。我們擁抱技術的美好的同時，也應恐懼它帶來的啟示</missionsuccess.tsmmission21_easy>
   <missionfailure.tsmmission21_easy>重新衡量\n真正令人敬畏的，從來不是我們能釋放多大的能量，而是人類擁有改變世界的力量後，清楚力量的邊界該止於何處。日暮山會繼續接手任務，核技術應用研究或許將會暫停一段時間，希望我們的敵人也會這麼想</missionfailure.tsmmission21_easy>
   <missionheader0.tsmmission21_easy>“現在我成了死神，世界的毀滅者”</missionheader0.tsmmission21_easy>
   <missionmessage0.tsmmission21_easy>從人類第一次用木棒打敗入侵者，再到愛因斯坦在黑板上寫下E=mc^2，技術的進步速度遠超宇宙的預料，人猿擲出的木棒還未落地，在半空中已經變成萬噸巨艦。我們擁抱技術的美好的同時，也應恐懼它帶來的啟示</missionmessage0.tsmmission21_easy>
@@ -4306,10 +4303,6 @@
   <entitydescription.tsm_12_dt>單發大質量高硬度碳化鎢彈丸，出膛後高速旋轉。別說是防彈衣，連潛艇外殼都擋不住這枚恐怖的彈丸。若能回收彈丸，可在工作台上回收再利用。</entitydescription.tsm_12_dt>
   <entityname.tsm_191_skins_zgws1>QBZ191皮膚：81192</entityname.tsm_191_skins_zgws1>
   <entitydescription.tsm_191_skins_zgws1>「81192，請返航」</entitydescription.tsm_191_skins_zgws1>
-  <entityname.tsm_bg_licences>奇蹟之海氚彈藥許可證</entityname.tsm_bg_licences>
-  <entitydescription.tsm_bg_licences>可在NPC處兌換氚核心補給包的憑證。</entitydescription.tsm_bg_licences>
-  <entityname.tsm_healthscanner>奇蹟之海健康掃描晶片</entityname.tsm_healthscanner>
-  <entitydescription.tsm_healthscanner>安裝在奇蹟之海頭盔中的晶片，用於解鎖健康掃描功能。</entitydescription.tsm_healthscanner>
   <entityname.tsm_helmet_diving1>奇蹟之海頭盔潛水面罩</entityname.tsm_helmet_diving1>
   <entitydescription.tsm_helmet_diving1>奇蹟之海通訊頭盔專用的潛水面罩，安裝在通訊頭盔上時提供氧氣，無法直接佩戴在頭上。</entitydescription.tsm_helmet_diving1>
   <entitydescription.tsm_land_wz_dy></entitydescription.tsm_land_wz_dy>
@@ -4335,14 +4328,6 @@
   <entitydescription.tsm_sgshort>流傳了數百年的土製武器，海盜的標誌。可以雙持，讓所有人知道這是你的地盤——不過小心別把手腕震脫臼了。</entitydescription.tsm_sgshort>
   <entityname.tsm_sks_skins_christmas>M1加蘭德皮膚：聖誕</entityname.tsm_sks_skins_christmas>
   <entitydescription.tsm_sks_skins_christmas>2025聖誕限定版</entitydescription.tsm_sks_skins_christmas>
-  <entityname.tsm_thermalgoggles>奇蹟之海熱成像晶片</entityname.tsm_thermalgoggles>
-  <entitydescription.tsm_thermalgoggles>安裝在奇蹟之海頭盔中的晶片，用於解鎖熱成像功能。</entitydescription.tsm_thermalgoggles>
-  <missionname.tsm_adventists_save>營救丘小姐</missionname.tsm_adventists_save>
-  <missiondescription.tsm_adventists_save>我們找到了被綁架至[location1]的丘小姐，從現場的佈置來看，這似乎是降臨派所為。我們必須救出丘小姐，並將她安全護送到奇蹟之海站點，不惜一切代價確保她的安全。</missiondescription.tsm_adventists_save>
-  <missionfailure.tsm_adventists_save></missionfailure.tsm_adventists_save>
-  <missionheader0.tsm_adventists_save>初次相遇</missionheader0.tsm_adventists_save>
-  <missionmessage0.tsm_adventists_save>離開時，她頻頻回頭，像是想把你的樣子記在心裡。</missionmessage0.tsm_adventists_save>
-  <missionsuccess.tsm_adventists_save>任務完成，接下來的護送就交給我們吧。</missionsuccess.tsm_adventists_save>
   <missiondescription.tsmmission53>死亡的旋律迴盪在他們耳邊。來自深淵的靈魂爬進了站點，渾濁的雙眼什麼都看不見。「我睡了很久……現在，我醒了。」（目標：肅清所有生命，並摧毀反應堆。）</missiondescription.tsmmission53>
   <missionheader0.tsmmission53>未知的恐懼</missionheader0.tsmmission53>
   <missionmessage0.tsmmission53>軀殼中已無靈魂，歌聲卻仍未散去……她還在唱。</missionmessage0.tsmmission53>

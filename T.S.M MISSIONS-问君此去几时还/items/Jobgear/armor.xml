@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item name="63式携行具" identifier="tsm_63_gear" subcategory="tsm" category="Equipment" tags="smallitem,clothing,vest" scale="0.5" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_soft">
     <PreferredContainer primary="secarmcab" amount="1" notcampaign="true" />
@@ -466,16 +466,16 @@
       <SkillModifier skillidentifier="medical" skillvalue="-5" />
       <SkillModifier skillidentifier="mechanical" skillvalue="-10" />
       <SkillModifier skillidentifier="electrical" skillvalue="-10" />
-      <sprite name="yehuo Torso" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
+      <sprite name="yehuo Torso" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="yehuo Cape" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_male.png" limb="Torso" depthlimb="Jaw" inheritlimbdepth="false" depth="0.03" hidelimb="false" inherittexturescale="true" inheritorigin="false" origin="0.57,0.435" inheritsourcerect="false" sourcerect="397,69,115,186" scale="1.1" />
-      <sprite name="yehuo Right Lower Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
-      <sprite name="yehuo Left Lower Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
-      <sprite name="yehuo Right Upper Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
-      <sprite name="yehuo Left Upper Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
-      <sprite name="yehuo Right Thigh" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
-      <sprite name="yehuo Left Thigh" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftThigh"  hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="yehuo Right Leg" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightLeg" depthlimb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
-      <sprite name="yehuo Left Leg" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftLeg" depthlimb="LeftThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true"  />
+      <sprite name="yehuo Right Lower Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="yehuo Left Lower Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftArm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="yehuo Right Upper Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="yehuo Left Upper Arm" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftForearm" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="yehuo Right Thigh" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="yehuo Left Thigh" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="yehuo Right Leg" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="RightLeg" depthlimb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="yehuo Left Leg" texture="%ModDir%/items/Jobgear/yehuo_fg_vest_[GENDER].png" limb="LeftLeg" depthlimb="LeftThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="yehuo elite Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="false" />
       <StatValue stattype="movementspeed" value="-0.1" />
     </Wearable>
@@ -501,10 +501,7 @@
       <damagemodifier afflictionidentifiers="bitewounds" armorsector="0.0,360.0" damagemultiplier="0.45" deflectprojectiles="true" />
       <damagemodifier afflictiontypes="bleeding" armorsector="0.0,360.0" damagemultiplier="0.2" deflectprojectiles="true" />
       <sprite name="tsm_advisers_vest Torso" texture="%ModDir%/items/Jobgear/advisers_vest.png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="tsm_advisers_vest Right Thigh" texture="%ModDir%/items/Jobgear/advisers_vest.png" limb="RightThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="tsm_advisers_vest Left Thigh" texture="%ModDir%/items/Jobgear/advisers_vest.png" limb="LeftThigh" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="tsm_advisers_vest Right Leg" texture="%ModDir%/items/Jobgear/advisers_vest.png" limb="RightLeg" hidelimb="false" inheritsourcerect="true" inherittexturescale="true" inheritorigin="true" />
-      <sprite name="tsm_advisers_vest Left Leg" texture="%ModDir%/items/Jobgear/advisers_vest.png" limb="LeftLeg" hidelimb="false" inheritsourcerect="true" inherittexturescale="true" inheritorigin="true" />
+      <sprite name="tsm_advisers_vest Right Leg" texture="%ModDir%/items/Jobgear/advisers_vest.png" limb="RightLeg" depthlimb="RightThigh" hidelimb="false" inheritsourcerect="true" inherittexturescale="true" inheritorigin="true" />
       <sprite name="tsm_advisers_vest Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="false" />
       <StatValue stattype="movementspeed" value="-0.05" />
     </Wearable>
@@ -858,7 +855,7 @@
     <Body width="110" height="50" density="10" />
     <Wearable slots="OuterClothes,Any" msg="itemmsgequipselect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite name="zhanche Armor Torso" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="zhanche Armor Right Lower Arm" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="RightArm" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="false" inheritsourcerect="true" origin="0.07,0.22"/>
+      <sprite name="zhanche Armor Right Lower Arm" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="RightArm" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="false" inheritsourcerect="true" origin="0.07,0.22" />
       <sprite name="zhanche Armor Right Upper Arm" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="RightForearm" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="zhanche Armor Left Lower Arm" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="LeftArm" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="zhanche Armor LEft Upper Arm" texture="%ModDir%/items/Jobgear/tsm_zc_exo.png" limb="LeftForearm" hidelimb="false" inherittexturescale="true" hideotherwearables="false" inheritorigin="true" inheritsourcerect="true" />

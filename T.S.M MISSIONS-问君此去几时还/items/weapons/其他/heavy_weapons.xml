@@ -130,7 +130,7 @@
     </Quality>
     <SkillRequirementHint identifier="weapons" level="40" />
   </Item>
-  <Item Scale="0.35" cargocontaineridentifier="metalcrate" category="Weapon" identifier="tsm_m32_launcher" impactsoundtag="impact_metal_light" name="M32" subcategory="other" tags="mediumitem,weapon,gun,lm_gun,gunsmith,mountableweapon,provocativetohumanai,bulkyweapon">
+  <Item name="M32" identifier="tsm_m32_launcher" tags="mediumitem,weapon,gun,lm_gun,gunsmith,mountableweapon,provocativetohumanai,bulkyweapon" Scale="0.35" category="Weapon" subcategory="other" impactsoundtag="impact_metal_light" cargocontaineridentifier="metalcrate">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <InventoryIcon origin="0.5,0.5" sourcerect="1348,1852,128,136" texture="%ModDir%/items/weapons/其他/重型武器.png" />
     <Sprite depth="0.55" origin="0.5,0.5" sourcerect="22,459,331,98" texture="%ModDir%/items/weapons/其他/重型武器.png" />
@@ -170,14 +170,44 @@
         <sound file="%ModDir%/items/weapons/reload_ogg/无弹药扣扳机.ogg" range="200.0" volume="0.7" />
       </StatusEffect>
     </RangedWeapon>
-    <ItemContainer capacity="6" containedspritedepth="0.56" containedstateindicatorstyle="bullet" hideitems="true" maxstacksize="1">
-      <Containable items="grenade"></Containable>
+    <ItemContainer capacity="6" maxstacksize="1" hideitems="false" containedstateindicatorstyle="bullet" ShowTotalStackCapacityInContainedStateIndicator="true">
+      <Containable items="grenade" hide="true"></Containable>
       <SlotIcon origin="0.5,0.5" slotindex="0" sourcerect="448,448,64,64" texture="Content/UI/StatusMonitorUI.png" />
       <SlotIcon origin="0.5,0.5" slotindex="1" sourcerect="448,448,64,64" texture="Content/UI/StatusMonitorUI.png" />
       <SlotIcon origin="0.5,0.5" slotindex="2" sourcerect="448,448,64,64" texture="Content/UI/StatusMonitorUI.png" />
       <SlotIcon origin="0.5,0.5" slotindex="3" sourcerect="448,448,64,64" texture="Content/UI/StatusMonitorUI.png" />
       <SlotIcon origin="0.5,0.5" slotindex="4" sourcerect="448,448,64,64" texture="Content/UI/StatusMonitorUI.png" />
       <SlotIcon origin="0.5,0.5" slotindex="5" sourcerect="448,448,64,64" texture="Content/UI/StatusMonitorUI.png" />
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="6" texture="%ModDir%/items/weapons/ui.png" sourcerect="540,390,97,60" origin="0.5,0.5" />
+        <Containable items="tsm_flashlight_x300u" hide="false" itempos="35.5,6" setactive="true">
+          <StatusEffect type="OnInserted" targettype="Contained" Condition="90" setvalue="true" />
+          <StatusEffect type="OnRemoved" targettype="Contained" Condition="100" setvalue="true" />
+        </Containable>
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="7" texture="%ModDir%/items/weapons/ui.png" sourcerect="618,214,56,40" origin="0.45,0.5" />
+        <Containable items="tsm_grip_rk1" hide="false" itempos="30,-5" depth="0.54" setactive="true" />
+        <Containable items="tsm_grip_thumb" hide="false" itempos="30.5,-4.5" rotation="2" depth="0.54" setactive="true" />
+        <Containable items="tsm_grip_straight,tsm_grip_light,tsm_grip_reload" hide="false" itempos="32.5,-6" depth="0.54" setactive="true" />
+        <Containable items="tsm_grip_straight_light,tsm_grip_triangle,tsm_grip_cqr" hide="false" itempos="32.5,-5.5" depth="0.54" setactive="true" />
+      </SubContainer>
+      <SubContainer capacity="1" maxstacksize="1">
+        <SlotIcon slotindex="8" texture="%ModDir%/items/weapons/ui.png" sourcerect="1360,852,101,101" origin="0.5,0.5" />
+        <Containable items="tsm_sight_reddot,tsm_sight_holographic" hide="false" itempos="1,20.5" setactive="true" />
+        <Containable items="tsm_sight_double" hide="false" itempos="-2,20" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="350" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_thermal" hide="false" itempos="7,22.5" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="330" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+        <Containable items="tsm_sight_hamr" hide="false" itempos="0,20.5" setactive="true">
+          <StatusEffect type="OnContaining" target="This" cameraaimoffset="330" setvalue="true" interval="1" />
+          <StatusEffect type="OnRemoved" target="This" cameraaimoffset="0" setvalue="true" />
+        </Containable>
+      </SubContainer>
     </ItemContainer>
     <aitarget fadeouttime="5" sightrange="3000" soundrange="3000" />
     <Quality>

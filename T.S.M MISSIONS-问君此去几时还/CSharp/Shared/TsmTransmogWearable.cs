@@ -441,8 +441,19 @@ namespace TsmTransmog.Components
 
                 // 与原 WearableSprite 的 CalculateDrawParameters 一致：rotation —— wearable.Rotation * Dir。
                 float rotationOffset = -wearableRotation * limb.Dir;
-                var neutralColor = new Color((byte)255, (byte)255, (byte)255, color.A);
-                base.Draw(spriteBatch, pos, neutralColor, origin, rotate + rotationOffset,
+
+                // 普通渲染用白色覆盖肤色等染色；但 LightManager 的光照遮挡 pass 会用
+                // overrideColor（舱室环境光，暗处为黑色）再画一次角色，必须原样使用该 color，
+                // 否则整个幻化皮肤在光照 pass 里也变成白色，看起来发白发光。
+                var rawBatch = spriteBatch as SpriteBatch;
+                var currentEffect = rawBatch?.GetCurrentEffect();
+                bool preserveSuppliedColor = currentEffect != null ||
+                    (limb.character != null && limb.character.ExternalHighlight);
+                Color drawColor = preserveSuppliedColor
+                    ? color
+                    : new Color((byte)255, (byte)255, (byte)255, color.A);
+
+                base.Draw(spriteBatch, pos, drawColor, origin, rotate + rotationOffset,
                     scale * scaleMultiplier, spriteEffect, depth);
             }
         }

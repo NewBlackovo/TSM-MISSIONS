@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="蚍蜉" identifier="tsm_pifu" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" cargocontaineridentifier="metalcrate" hideinmenus="true" impactsoundtag="impact_metal_light">
+  <Item name="蚍蜉" identifier="tsm_pifu" scale="0.013" category="Equipment" tags="smallitem,idcard,identitycard" cargocontaineridentifier="metalcrate" hideinmenus="true" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="crewcab" secondary="divingcab" />
     <InventoryIcon texture="%ModDir%/npc/pifu/id_pifu.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
     <Sprite width="pifu" texture="%ModDir%/npc/pifu/id_pifu.png" depth="0.55" sourcerect="0,0,1200,675" />

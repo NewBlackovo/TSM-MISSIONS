@@ -4007,7 +4007,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -4036,7 +4036,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -4076,7 +4076,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -4101,7 +4101,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -4137,7 +4137,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -4157,7 +4157,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -4193,7 +4193,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -4218,7 +4218,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -4253,7 +4253,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -4277,7 +4277,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -4308,7 +4308,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -4385,7 +4385,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4414,7 +4414,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4454,7 +4454,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4479,7 +4479,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4515,7 +4515,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4535,7 +4535,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -4571,7 +4571,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -4596,7 +4596,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -4631,7 +4631,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -4655,7 +4655,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -4686,7 +4686,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -4767,7 +4767,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4796,7 +4796,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4836,7 +4836,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4861,7 +4861,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4897,7 +4897,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -4917,7 +4917,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -4953,7 +4953,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -4978,7 +4978,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5013,7 +5013,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5037,7 +5037,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5068,7 +5068,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5244,7 +5244,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -5280,7 +5280,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -5300,7 +5300,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -5336,7 +5336,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -5361,7 +5361,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -5396,7 +5396,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -5420,7 +5420,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -5451,7 +5451,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -5605,7 +5605,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -5641,7 +5641,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -5661,7 +5661,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5697,7 +5697,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5722,7 +5722,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5757,7 +5757,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5781,7 +5781,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5812,7 +5812,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -5970,7 +5970,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -6006,7 +6006,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -6026,7 +6026,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6062,7 +6062,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6087,7 +6087,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6122,7 +6122,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6146,7 +6146,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6177,7 +6177,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6352,7 +6352,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -6388,7 +6388,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -6408,7 +6408,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -6444,7 +6444,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -6469,7 +6469,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -6504,7 +6504,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -6528,7 +6528,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -6559,7 +6559,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -6713,7 +6713,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -6749,7 +6749,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -6769,7 +6769,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6805,7 +6805,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6830,7 +6830,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6865,7 +6865,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6889,7 +6889,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -6920,7 +6920,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -7075,7 +7075,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "1"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "1"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                 },
@@ -7102,7 +7102,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "1"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "1"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                 },
@@ -7237,7 +7237,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "1"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "1"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -7264,7 +7264,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "1"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "1"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -7403,7 +7403,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "1"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "1"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -7430,7 +7430,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "1"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "1"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -7587,7 +7587,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                 },
@@ -7614,7 +7614,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                 },
@@ -7749,7 +7749,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -7776,7 +7776,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -7915,7 +7915,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -7942,7 +7942,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -8089,7 +8089,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                 },
@@ -8116,7 +8116,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                 },
@@ -8200,7 +8200,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -8227,7 +8227,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -8315,7 +8315,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -8342,7 +8342,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -8447,7 +8447,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                 },
@@ -8474,7 +8474,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                 },
@@ -8558,7 +8558,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -8585,7 +8585,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -8673,7 +8673,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -8700,7 +8700,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -9317,7 +9317,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["matchonempty"] = "true",
                             ["type"] = "Contained",
                             ["targetslot"] = "3"
@@ -9349,7 +9349,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["matchonempty"] = "true",
                             ["type"] = "Contained",
                             ["targetslot"] = "3"
@@ -9438,7 +9438,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["matchonempty"] = "true",
                                     ["type"] = "Contained",
                                     ["targetslot"] = "3"
@@ -9470,7 +9470,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["matchonempty"] = "true",
                                     ["type"] = "Contained",
                                     ["targetslot"] = "3"
@@ -9563,7 +9563,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["matchonempty"] = "true",
                                     ["type"] = "Contained",
                                     ["targetslot"] = "3"
@@ -9595,7 +9595,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["matchonempty"] = "true",
                                     ["type"] = "Contained",
                                     ["targetslot"] = "3"
@@ -9771,7 +9771,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -9807,7 +9807,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -9827,7 +9827,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -9863,7 +9863,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -9888,7 +9888,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -9923,7 +9923,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -9947,7 +9947,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -9978,7 +9978,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -10132,7 +10132,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -10168,7 +10168,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -10188,7 +10188,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10224,7 +10224,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10249,7 +10249,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10284,7 +10284,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10308,7 +10308,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10339,7 +10339,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10497,7 +10497,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -10533,7 +10533,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -10553,7 +10553,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10589,7 +10589,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10614,7 +10614,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10649,7 +10649,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10673,7 +10673,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10704,7 +10704,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -10880,7 +10880,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -10916,7 +10916,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -10936,7 +10936,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -10972,7 +10972,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -10997,7 +10997,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -11032,7 +11032,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -11056,7 +11056,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -11087,7 +11087,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -11241,7 +11241,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -11277,7 +11277,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -11297,7 +11297,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11333,7 +11333,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11358,7 +11358,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11393,7 +11393,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11417,7 +11417,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11448,7 +11448,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11606,7 +11606,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -11642,7 +11642,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -11662,7 +11662,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11698,7 +11698,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11723,7 +11723,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11758,7 +11758,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11782,7 +11782,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11813,7 +11813,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -11989,7 +11989,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "3"
@@ -12025,7 +12025,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "3"
@@ -12045,7 +12045,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12081,7 +12081,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12106,7 +12106,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12141,7 +12141,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12165,7 +12165,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12196,7 +12196,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12350,7 +12350,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "3"
@@ -12386,7 +12386,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "3"
@@ -12406,7 +12406,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -12442,7 +12442,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -12467,7 +12467,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -12502,7 +12502,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -12526,7 +12526,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -12557,7 +12557,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "3"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "3"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -12727,7 +12727,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -12763,7 +12763,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -12783,7 +12783,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12819,7 +12819,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12844,7 +12844,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12879,7 +12879,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12903,7 +12903,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -12934,7 +12934,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -13088,7 +13088,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -13124,7 +13124,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -13144,7 +13144,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13180,7 +13180,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13205,7 +13205,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13240,7 +13240,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13264,7 +13264,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13295,7 +13295,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13453,7 +13453,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -13489,7 +13489,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -13509,7 +13509,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13545,7 +13545,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13570,7 +13570,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13605,7 +13605,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13629,7 +13629,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13660,7 +13660,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -13826,7 +13826,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -13862,7 +13862,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -13882,7 +13882,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -13918,7 +13918,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -13943,7 +13943,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -13978,7 +13978,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -14002,7 +14002,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -14033,7 +14033,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -14177,7 +14177,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -14213,7 +14213,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -14233,7 +14233,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14269,7 +14269,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14294,7 +14294,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14329,7 +14329,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14353,7 +14353,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14384,7 +14384,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14532,7 +14532,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -14568,7 +14568,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -14588,7 +14588,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14624,7 +14624,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14649,7 +14649,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14684,7 +14684,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14708,7 +14708,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14739,7 +14739,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -14906,7 +14906,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -14942,7 +14942,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -14962,7 +14962,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -14998,7 +14998,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -15023,7 +15023,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -15058,7 +15058,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -15082,7 +15082,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -15113,7 +15113,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -15257,7 +15257,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -15293,7 +15293,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -15313,7 +15313,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15349,7 +15349,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15374,7 +15374,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15409,7 +15409,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15433,7 +15433,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15464,7 +15464,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15612,7 +15612,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -15648,7 +15648,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -15668,7 +15668,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15704,7 +15704,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15729,7 +15729,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15764,7 +15764,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15788,7 +15788,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15819,7 +15819,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -15996,7 +15996,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -16032,7 +16032,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -16052,7 +16052,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -16088,7 +16088,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -16113,7 +16113,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -16148,7 +16148,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -16172,7 +16172,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -16203,7 +16203,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -16357,7 +16357,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -16393,7 +16393,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -16413,7 +16413,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16449,7 +16449,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16474,7 +16474,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16509,7 +16509,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16533,7 +16533,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16564,7 +16564,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16722,7 +16722,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -16758,7 +16758,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -16778,7 +16778,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16814,7 +16814,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16839,7 +16839,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16874,7 +16874,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16898,7 +16898,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -16929,7 +16929,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -17097,7 +17097,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -17133,7 +17133,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -17153,7 +17153,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17189,7 +17189,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17214,7 +17214,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17249,7 +17249,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17273,7 +17273,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17304,7 +17304,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17448,7 +17448,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -17484,7 +17484,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -17504,7 +17504,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -17540,7 +17540,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -17565,7 +17565,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -17600,7 +17600,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -17624,7 +17624,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -17655,7 +17655,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -17812,7 +17812,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -17848,7 +17848,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -17868,7 +17868,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17904,7 +17904,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17929,7 +17929,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17964,7 +17964,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -17988,7 +17988,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -18019,7 +18019,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -18163,7 +18163,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -18199,7 +18199,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -18219,7 +18219,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -18255,7 +18255,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -18280,7 +18280,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -18315,7 +18315,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -18339,7 +18339,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -18370,7 +18370,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -18527,7 +18527,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -18563,7 +18563,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -18583,7 +18583,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -18619,7 +18619,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -18644,7 +18644,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -18679,7 +18679,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -18703,7 +18703,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -18734,7 +18734,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -18878,7 +18878,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -18914,7 +18914,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -18934,7 +18934,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -18970,7 +18970,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -18995,7 +18995,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -19030,7 +19030,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -19054,7 +19054,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -19085,7 +19085,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -20262,7 +20262,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -20298,7 +20298,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -20318,7 +20318,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -20354,7 +20354,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -20379,7 +20379,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -20414,7 +20414,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -20438,7 +20438,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -20469,7 +20469,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -20623,7 +20623,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -20659,7 +20659,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -20679,7 +20679,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -20715,7 +20715,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -20740,7 +20740,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -20775,7 +20775,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -20799,7 +20799,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -20830,7 +20830,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -20988,7 +20988,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -21024,7 +21024,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -21044,7 +21044,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -21080,7 +21080,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -21105,7 +21105,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -21140,7 +21140,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -21164,7 +21164,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -21195,7 +21195,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -21534,7 +21534,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -21570,7 +21570,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -21590,7 +21590,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -21626,7 +21626,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -21651,7 +21651,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -21686,7 +21686,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -21710,7 +21710,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -21741,7 +21741,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -21895,7 +21895,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -21931,7 +21931,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -21951,7 +21951,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -21987,7 +21987,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22012,7 +22012,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22047,7 +22047,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22071,7 +22071,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22102,7 +22102,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22260,7 +22260,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -22296,7 +22296,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -22316,7 +22316,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22352,7 +22352,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22377,7 +22377,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22412,7 +22412,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22436,7 +22436,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22467,7 +22467,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -22632,7 +22632,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -22668,7 +22668,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -22688,7 +22688,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -22724,7 +22724,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -22749,7 +22749,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -22784,7 +22784,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -22808,7 +22808,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -22839,7 +22839,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -22983,7 +22983,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -23019,7 +23019,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -23039,7 +23039,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23075,7 +23075,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23100,7 +23100,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23135,7 +23135,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23159,7 +23159,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23190,7 +23190,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23350,7 +23350,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -23386,7 +23386,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -23406,7 +23406,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -23442,7 +23442,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -23467,7 +23467,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -23502,7 +23502,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -23526,7 +23526,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -23557,7 +23557,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -23701,7 +23701,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -23737,7 +23737,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -23757,7 +23757,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23793,7 +23793,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23818,7 +23818,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23853,7 +23853,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23877,7 +23877,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -23908,7 +23908,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24056,7 +24056,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -24092,7 +24092,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -24112,7 +24112,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24148,7 +24148,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24173,7 +24173,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24208,7 +24208,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24232,7 +24232,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24263,7 +24263,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24429,7 +24429,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -24465,7 +24465,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -24485,7 +24485,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -24521,7 +24521,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -24546,7 +24546,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -24581,7 +24581,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -24605,7 +24605,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -24636,7 +24636,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -24780,7 +24780,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -24816,7 +24816,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -24836,7 +24836,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24872,7 +24872,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24897,7 +24897,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24932,7 +24932,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24956,7 +24956,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -24987,7 +24987,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -25135,7 +25135,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -25171,7 +25171,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -25191,7 +25191,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -25227,7 +25227,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -25252,7 +25252,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -25287,7 +25287,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -25311,7 +25311,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -25342,7 +25342,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -25452,7 +25452,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                 },
@@ -25479,7 +25479,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                 },
@@ -25563,7 +25563,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -25590,7 +25590,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -25678,7 +25678,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -25705,7 +25705,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -26245,7 +26245,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -26281,7 +26281,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -26301,7 +26301,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -26337,7 +26337,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -26362,7 +26362,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -26397,7 +26397,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -26421,7 +26421,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -26452,7 +26452,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -26596,7 +26596,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -26632,7 +26632,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -26652,7 +26652,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -26688,7 +26688,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -26713,7 +26713,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -26748,7 +26748,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -26772,7 +26772,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -26803,7 +26803,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -35566,7 +35566,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -35602,7 +35602,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "5"
@@ -35622,7 +35622,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -35658,7 +35658,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -35683,7 +35683,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -35718,7 +35718,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -35742,7 +35742,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -35773,7 +35773,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -35917,7 +35917,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -35953,7 +35953,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "5"
@@ -35973,7 +35973,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -36009,7 +36009,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -36034,7 +36034,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -36069,7 +36069,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -36093,7 +36093,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -36124,7 +36124,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "5"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "5"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -36884,7 +36884,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                 },
@@ -36911,7 +36911,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                 },
@@ -36995,7 +36995,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -37022,7 +37022,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -37110,7 +37110,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["isactive"] = "eq true"}}
                         },
@@ -37137,7 +37137,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {["kind"] = "conditional", ["attrs"] = {["maxchargetime"] = "eq 999"}}
                         },
@@ -37291,7 +37291,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -37327,7 +37327,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -37347,7 +37347,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -37383,7 +37383,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -37408,7 +37408,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -37443,7 +37443,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -37467,7 +37467,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -37498,7 +37498,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -37642,7 +37642,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -37678,7 +37678,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -37698,7 +37698,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -37734,7 +37734,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -37759,7 +37759,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -37794,7 +37794,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -37818,7 +37818,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -37849,7 +37849,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -38165,7 +38165,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -38201,7 +38201,7 @@ return {
                     {
                         ["kind"] = "requireditem",
                         ["attrs"] = {
-                            ["items"] = "tsm_reload_speed",
+                            ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                             ["type"] = "Contained",
                             ["requireempty"] = "true",
                             ["targetslot"] = "4"
@@ -38221,7 +38221,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -38257,7 +38257,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -38282,7 +38282,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -38317,7 +38317,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -38341,7 +38341,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -38372,7 +38372,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "requireditem",
@@ -38516,7 +38516,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -38552,7 +38552,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -38572,7 +38572,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -38608,7 +38608,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -38633,7 +38633,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -38668,7 +38668,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -38692,7 +38692,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -38723,7 +38723,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -38871,7 +38871,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -38907,7 +38907,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -38927,7 +38927,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -38963,7 +38963,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -38988,7 +38988,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -39023,7 +39023,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -39047,7 +39047,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -39078,7 +39078,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -39226,7 +39226,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -39262,7 +39262,7 @@ return {
                             {
                                 ["kind"] = "requireditem",
                                 ["attrs"] = {
-                                    ["items"] = "tsm_reload_speed",
+                                    ["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde",
                                     ["type"] = "Contained",
                                     ["requireempty"] = "true",
                                     ["targetslot"] = "4"
@@ -39282,7 +39282,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -39318,7 +39318,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -39343,7 +39343,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -39378,7 +39378,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -39402,7 +39402,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -39433,7 +39433,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "requireditem",
@@ -45136,7 +45136,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "conditional",
@@ -45167,7 +45167,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "conditional",
@@ -45248,7 +45248,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "conditional",
@@ -45279,7 +45279,7 @@ return {
                 ["conditions"] = {
                     {
                         ["kind"] = "requireditem",
-                        ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                        ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                     },
                     {
                         ["kind"] = "conditional",
@@ -45375,7 +45375,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "conditional",
@@ -45406,7 +45406,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "conditional",
@@ -45487,7 +45487,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "conditional",
@@ -45518,7 +45518,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "conditional",
@@ -45618,7 +45618,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "conditional",
@@ -45649,7 +45649,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "conditional",
@@ -45730,7 +45730,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "conditional",
@@ -45761,7 +45761,7 @@ return {
                         ["conditions"] = {
                             {
                                 ["kind"] = "requireditem",
-                                ["attrs"] = {["items"] = "tsm_reload_speed", ["type"] = "Contained", ["targetslot"] = "4"}
+                                ["attrs"] = {["items"] = "tsm_reload_speed_blk,tsm_reload_speed_fde", ["type"] = "Contained", ["targetslot"] = "4"}
                             },
                             {
                                 ["kind"] = "conditional",

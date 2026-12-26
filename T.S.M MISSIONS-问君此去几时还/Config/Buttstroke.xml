@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Buttstroke>
   <!--
     枪托砸击 / 肘击姿势。改完保存，游戏按 F3 输入 tsmbash reload，本机下次出手就能看到。
@@ -12,22 +12,19 @@
     mode="absolute"  直接填枪械 XML 里的持握数值。mode="offset"  填相对原持握姿势的增减量。
     每行没填的项使用原持握值，不沿用上一行。想停留就复制同一姿势，改成稍晚的时间。
   -->
-
-  <!-- ① 手枪。收回持枪手、抬肘、向前短击、收回。改中间一行可以调整出手幅度。 -->
+  <!--  手枪。收回持枪手、抬肘、向前短击、收回。改中间一行可以调整出手幅度。 -->
   <Pose group="pistol" mode="absolute" duration="0.65">
     <Frame time="0.3" holdpos="30,-15" holdangle="80" aimpos="30,40" aimangle="80" />
     <Frame time="0.5" holdpos="70,-70" holdangle="70" aimpos="70,20" aimangle="70" />
     <Frame time="0.64" holdpos="70,-100" holdangle="0" aimpos="70,10" aimangle="0" />
   </Pose>
-
-  <!-- ② 普通步枪和霰弹枪。保留原来的后撤、前顶、短停和收回。 -->
+  <!--  普通步枪和霰弹枪。保留原来的后撤、前顶、短停和收回。 -->
   <Pose group="longgun" mode="offset" duration="0.76">
     <Frame time="0.2" holdpos="-45,-20" holdangle="205" aimpos="-60,30" aimangle="190" />
     <Frame time="0.35" holdpos="-30,-25" holdangle="190" aimpos="-80,20" aimangle="170" />
     <Frame time="0.55" holdpos="-130,-25" holdangle="210" aimpos="0,20" aimangle="170" />
     <Frame time="0.75" holdpos="-45,-15" holdangle="150" aimpos="-50,10" aimangle="130" />
   </Pose>
-
   <!--
     ③ 添加条件。把下面整段 Pose 复制到对应默认段上方，放在注释外面即可生效。
     从上往下取第一段满足条件的姿势。按键时选定，动作中途不换段。

@@ -84,6 +84,8 @@ namespace TSM.WeaponAttachments
         public readonly Dictionary<StatTypes, float> Stats = new();
         public readonly Dictionary<string, float> Resistances = new(StringComparer.OrdinalIgnoreCase);
         public bool Stabilize;
+        // 仅免疫 GetAimWobble 里手臂伤残累加的晃动；不影响其它晃源，也不动 CalculateMovementPenalty。
+        public bool ArmWobbleImmune;
         // 霰弹收束倍率：0=不处理；0.35=把射出的随机散布样本缩小到 35%。
         // 只作用于本配件激活的武器，不影响其他武器。
         public float PelletSpread;
@@ -176,7 +178,7 @@ namespace TSM.WeaponAttachments
         public double EvaluatedAt = double.MinValue;
         public double FlagAppliedAt = double.MinValue;
         public Character User;
-        public bool CanRun, Crouching, SelectedEmpty, Stabilize;
+        public bool CanRun, Crouching, SelectedEmpty, Stabilize, ArmWobbleImmune;
         public float ThermalRange, ZoomFactor, ZoomCap;
         // 滚轮变倍：WheelZoomLevel 是玩家用滚轮调出的倍率（相对 Camera.globalZoomScale 的默认值），
         // 换瞄具时重置到下限；其余字段每次 Evaluate 按当前生效的 Rule 重新计算。
@@ -223,6 +225,7 @@ namespace TSM.WeaponAttachments
             Stats.Clear();
             Resistances.Clear();
             Stabilize = false;
+            ArmWobbleImmune = false;
             string previousWheelZoomKey = WheelZoomKey;
             ThermalRange = ZoomFactor = ZoomCap = 0;
             WheelZoomMin = WheelZoomMax = 0;
@@ -253,6 +256,7 @@ namespace TSM.WeaponAttachments
                         Resistances[resistance.Key] = old + resistance.Value;
                     }
                     Stabilize |= rule.Stabilize;
+                    ArmWobbleImmune |= rule.ArmWobbleImmune;
                     if (rule.PelletSpread > 0)
                     {
                         // 多个收束装置按乘法叠加；保底 5%、上限 100%，避免叠成一条直线或反而扩大。
@@ -410,6 +414,7 @@ namespace TSM.WeaponAttachments
                             Required = Array.ConvertAll(node.GetAttributeString("required", "").Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries), id => id.ToIdentifier()),
                             RequiredSlot = node.GetAttributeInt("requiredslot", -1),
                             Stabilize = node.GetAttributeBool("stabilize", false),
+                            ArmWobbleImmune = node.GetAttributeBool("armwobbleimmune", false),
                             PelletSpread = node.GetAttributeFloat("pelletspread", 0),
                             ThermalRange = node.GetAttributeFloat("thermalrange", 0),
                             ZoomFactor = node.GetAttributeFloat("zoomfactor", 0),
@@ -802,18 +807,51 @@ namespace TSM.WeaponAttachments
             return box.Value;
         }
     }
+    // 托腮板：只去掉 GetAimWobble 里两只手的伤残项，保留原版噪声和其它来源的晃动。
+    // 该作用域内原版恰好会调用两次 CharacterHealth.GetLimbDamage(hand, DamageType)。
+    internal static class ArmWobbleImmunityScope
+    {
+        [ThreadStatic] internal static CharacterHealth Health;
+    }
+    [HarmonyPatch(typeof(CharacterHealth), nameof(CharacterHealth.GetLimbDamage))]
+    internal static class ArmWobbleLimbDamagePatch
+    {
+        static bool Prefix(CharacterHealth __instance, Limb limb, Identifier afflictionType, ref float __result)
+        {
+            if (ArmWobbleImmunityScope.Health != __instance || afflictionType != AfflictionPrefab.DamageType)
+            {
+                return true;
+            }
+            __result = 0f;
+            return false;
+        }
+    }
     [HarmonyPatch(typeof(AnimController), "GetAimWobble")]
     internal static class AttachmentWobblePatch
     {
         static bool Prefix(AnimController __instance, Item heldItem, ref float __result)
         {
-            if (!PenaltyImmunity.Has(__instance.Character) &&
-                AttachmentData.Get(heldItem?.GetComponent<RangedWeapon>(), __instance.Character)?.Stabilize != true)
+            if (PenaltyImmunity.Has(__instance.Character))
             {
-                return true;
+                __result = 0;
+                return false;
             }
-            __result = 0;
-            return false;
+            AttachmentState state = AttachmentData.Get(heldItem?.GetComponent<RangedWeapon>(), __instance.Character);
+            if (state?.Stabilize == true)
+            {
+                __result = 0;
+                return false;
+            }
+            if (state?.ArmWobbleImmune == true)
+            {
+                ArmWobbleImmunityScope.Health = __instance.Character.CharacterHealth;
+            }
+            return true;
+        }
+        static Exception Finalizer(Exception __exception)
+        {
+            ArmWobbleImmunityScope.Health = null;
+            return __exception;
         }
     }
     [HarmonyPatch(typeof(Character), "CalculateMovementPenalty")]

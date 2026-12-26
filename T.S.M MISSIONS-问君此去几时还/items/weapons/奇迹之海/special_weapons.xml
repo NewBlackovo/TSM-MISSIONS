@@ -50,7 +50,7 @@
         <Containable items="tsm_kep_battery" setactive="true" hide="true" itempos="-45,-1" rotation="20" />
       </SubContainer>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="flashlight" hide="false" itempos="36,5" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="26,5" setactive="true" />
       </SubContainer>
     </ItemContainer>
     <aitarget sightrange="2000" soundrange="3000" fadeouttime="5" />
@@ -500,9 +500,9 @@
     </RangedWeapon>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="false" containedstateindicatorstyle="spear" containedstateindicatorslot="0" containedspritedepth="0.56">
       <Containable items="tsm_yx_ammo" hide="false" itempos="-9,-8"></Containable>
-      <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="320,448,64,64" origin="0.5,0.5" />
+      <SlotIcon slotindex="1" texture="Content/UI/StatusMonitorUI.png" sourcerect="320,448,64,64" origin="0.5,0.5"></SlotIcon>
       <SubContainer capacity="1" maxstacksize="1">
-        <Containable items="flashlight" hide="false" itempos="20,-2" setactive="true" />
+        <Containable items="flashlight" hide="false" itempos="20,5" setactive="true" />
       </SubContainer>
     </ItemContainer>
     <aitarget sightrange="1500" soundrange="2500" fadeouttime="5" />

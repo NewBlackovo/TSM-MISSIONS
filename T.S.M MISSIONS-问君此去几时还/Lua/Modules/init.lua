@@ -4,6 +4,7 @@ JZ_Main = { Path = path }
 runtime.onStop(function() JZ_Main = nil end)
 
 runtime.load(path, 'helmets', 'Scripts/helmets/helmet')
+runtime.load(path, 'helmetSwitchRect', 'Scripts/helmets/helmet_switch_rect')
 runtime.load(path, 'helmetDamage', 'Scripts/helmets/helmet_ondamaged')
 if Game.IsSingleplayer or SERVER then
     runtime.load(path, 'cqb', 'Server/tsm_cqb_combatinship')

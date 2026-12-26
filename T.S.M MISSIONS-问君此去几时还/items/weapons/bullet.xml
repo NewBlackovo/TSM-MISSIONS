@@ -2268,8 +2268,8 @@
       <RequiredItem identifier="ic4block" />
     </Fabricate>
     <PreferredContainer primary="railgunammocontainer" />
-    <InventoryIcon texture="%ModDir%/items/weapons/ammo.png" sourcerect="8,89,204,29" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/items/weapons/ammo.png" sourcerect="8,89,204,29" depth="0.55" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/items/weapons/ammo.png" sourcerect="6,173,205,29" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/ammo.png" sourcerect="6,173,205,29" depth="0.55" origin="0.5,0.5" />
     <Body width="215" height="30" density="35" />
     <Holdable slots="RightHand,LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" msg="ItemMsgPickUpSelect" />
     <ItemContainer hideitems="true" capacity="2" drawinventory="false" canbeselected="false" spawnwithid="tsm_embi_shell_left,tsm_embi_shell_right">
@@ -2309,7 +2309,7 @@
     </Projectile>
   </Item>
   <Item name="命运之拳_拐弯左感" identifier="tsm_embi_shell_left" subcategory="other" category="Misc" cargocontaineridentifier="metalcrate" scale="0.5" spritecolor="255,255,255,0" hideinmenus="true">
-    <Sprite texture="%ModDir%/items/weapons/ammo.png" sourcerect="8,89,204,29" depth="0.55" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/ammo.png" sourcerect="6,173,205,29" depth="0.55" origin="0.5,0.5" />
     <Body width="20" height="20" density="0" />
     <MotionSensor canbeselected="true" target="Monster" ignoredead="True" rangex="1000" rangey="15" detectoffset="-1000,0" updateinterval="0.1" maxoutputlength="200" output="" falseoutput="" minimumvelocity="0" pickingtime="0" canbepicked="False" allowingameediting="True" msg="" DetectOwnMotion="false">
       <StatusEffect type="Always" target="This" disabledeltatime="true" comparison="And">
@@ -2333,8 +2333,8 @@
     <Turret rotationlimits="0,0" />
   </Item>
   <Item name="命运之拳_拐弯炮弹" identifier="tsm_embi_myzq" subcategory="other" tags="railgunequipment,railgunammo" showcontentsintooltip="true" category="Weapon" sonarsize="5" scale="0.5" impactsoundtag="impact_metal_heavy" hideinmenus="true">
-    <InventoryIcon texture="%ModDir%/items/weapons/ammo.png" sourcerect="8,89,204,29" origin="0.5,0.5" />
-    <Sprite texture="%ModDir%/items/weapons/ammo.png" sourcerect="8,89,204,29" depth="0.55" origin="0.5,0.5" />
+    <InventoryIcon texture="%ModDir%/items/weapons/ammo.png" sourcerect="6,173,205,29" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/items/weapons/ammo.png" sourcerect="6,173,205,29" depth="0.55" origin="0.5,0.5" />
     <Body width="215" height="30" density="35" />
     <Holdable slots="RightHand+LeftHand" holdpos="0,-50" handle1="-10,0" handle2="10,0" aimable="false" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" launchimpulse="100.0" maxtargetstohit="1" damagedoors="true">
@@ -3307,7 +3307,7 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.03" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.05" />
     <RangedWeapon reload="1" MaxChargeTime="20" />
-    <Holdable slots="RightHand+LeftHand" aimable="false" holdpos="50,-50" aimpos="50,-40" handle1="-0,16" handle2="0,0" swingamount="20,100" swingspeed="1" swingwhenusing="true" msg="ItemMsgPickUpSelect">
+    <Holdable slots="RightHand+LeftHand" canbecombined="true" removeoncombined="true" aimable="false" holdpos="50,-50" aimpos="50,-40" handle1="-0,16" handle2="0,0" swingamount="20,100" swingspeed="1" swingwhenusing="true" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.7" setvalue="true" />
     </Holdable>
     <Deconstruct time="10">
@@ -3567,33 +3567,33 @@
         </StatusEffect>
       </Containable>
       <Containable items="shotgun_12_zd" excludebroken="false">
-        <StatusEffect type="OnContaining" target="Contained" Condition="1" comparison="and">
+        <StatusEffect type="OnContaining" target="Contained" Condition="4" comparison="and">
           <Conditional IsFullCondition="false" />
           <Conditional condition="gt 0" targetcontainer="true" />
         </StatusEffect>
-        <StatusEffect type="OnContaining" target="This" Condition="-3.125" comparison="and">
+        <StatusEffect type="OnContaining" target="This" Condition="-12.5" comparison="and">
           <Conditional IsFullCondition="false" targetcontaineditem="true" />
           <Conditional condition="gt 0" />
           <sound file="%ModDir%/items/weapons/反抗军/ammo_reload_1.ogg" range="300" loop="true" />
         </StatusEffect>
       </Containable>
       <Containable items="shotgun_12bg_zd" excludebroken="false">
-        <StatusEffect type="OnContaining" target="Contained" Condition="1" comparison="and">
+        <StatusEffect type="OnContaining" target="Contained" Condition="4" comparison="and">
           <Conditional IsFullCondition="false" />
           <Conditional condition="gt 0" targetcontainer="true" />
         </StatusEffect>
-        <StatusEffect type="OnContaining" target="This" Condition="-5.21" comparison="and">
+        <StatusEffect type="OnContaining" target="This" Condition="-20.8" comparison="and">
           <Conditional IsFullCondition="false" targetcontaineditem="true" />
           <Conditional condition="gt 0" />
           <sound file="%ModDir%/items/weapons/反抗军/ammo_reload_1.ogg" range="300" loop="true" />
         </StatusEffect>
       </Containable>
       <Containable items="shotgun_4_zd" excludebroken="false">
-        <StatusEffect type="OnContaining" target="Contained" Condition="1" comparison="and">
+        <StatusEffect type="OnContaining" target="Contained" Condition="4" comparison="and">
           <Conditional IsFullCondition="false" />
           <Conditional condition="gt 0" targetcontainer="true" />
         </StatusEffect>
-        <StatusEffect type="OnContaining" target="This" Condition="-5.21" comparison="and">
+        <StatusEffect type="OnContaining" target="This" Condition="-20.8" comparison="and">
           <Conditional IsFullCondition="false" targetcontaineditem="true" />
           <Conditional condition="gt 0" />
           <sound file="%ModDir%/items/weapons/反抗军/ammo_reload_1.ogg" range="300" loop="true" />
@@ -3618,7 +3618,7 @@
     </Price>
   </Item>
   <!--545普通弹匣-->
-  <Item name="反抗军5.45普通弹匣" identifier="fkj_545_mag" subcategory="tsm_separatists" scale="0.29" category="weapon" maxstacksize="10" cargocontaineridentifier="tsm_metalcrate" linkable="true" tags="smallitem,fkj_545_zd,545mag,12mag,fkj_mag,magazine,rpkmag,ak74ammo,handheldammo,deep_5.45x39" impactsoundtag="impact_metal_light" health="35">
+  <Item name="反抗军5.45普通弹匣" identifier="fkj_545_mag" subcategory="tsm_separatists" scale="0.29" category="weapon" maxstacksize="10" cargocontaineridentifier="tsm_metalcrate" linkable="true" tags="smallitem,fkj_545_zd,545mag,12mag,fkj_mag,magazine,rpkmag,ak74ammo,handheldammo,deep_5.45x39" impactsoundtag="impact_metal_light" health="31">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <InventoryIcon texture="%ModDir%/items/weapons/反抗军/separatists.png" sourcerect="2314,33,80,107" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/反抗军/separatists.png" depth="0.56" sourcerect="2314,33,80,107" origin="0.5,0.5" />
@@ -5364,7 +5364,7 @@
         </StatusEffect>
       </Button>
     </CustomInterface>
-    <Holdable slots="RightHand+LeftHand" aimable="false" holdpos="50,-50" aimpos="50,-40" handle1="-0,16" handle2="0,0" swingamount="20,100" swingspeed="1" swingwhenusing="true" msg="ItemMsgPickUpSelect">
+    <Holdable slots="RightHand+LeftHand" canbecombined="true" removeoncombined="true" aimable="false" holdpos="50,-50" aimpos="50,-40" handle1="-0,16" handle2="0,0" swingamount="20,100" swingspeed="1" swingwhenusing="true" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.7" setvalue="true" />
     </Holdable>
     <ItemContainer capacity="1" maxstacksize="1" hideitems="true" showcontainedstateindicator="false">
@@ -5537,36 +5537,36 @@
         </StatusEffect>
       </Containable>
       <Containable items="shotgun_12_zd" excludebroken="false">
-        <StatusEffect type="OnContaining" target="Contained" Condition="1" comparison="and">
+        <StatusEffect type="OnContaining" target="Contained" Condition="4" comparison="and">
           <Conditional IsFullCondition="false" />
           <Conditional condition="gt 0" targetcontainer="true" />
         </StatusEffect>
-        <StatusEffect type="OnContaining" target="This" Condition="-3.125" comparison="and">
+        <StatusEffect type="OnContaining" target="This" Condition="-12.5" comparison="and">
           <Conditional IsFullCondition="false" targetcontaineditem="true" />
           <Conditional condition="gt 0" />
-          <sound file="%ModDir%/items/weapons/奇迹之海/ammo_reload_3.ogg" range="300" loop="true" />
+          <sound file="%ModDir%/items/weapons/反抗军/ammo_reload_1.ogg" range="300" loop="true" />
         </StatusEffect>
       </Containable>
       <Containable items="shotgun_12bg_zd" excludebroken="false">
-        <StatusEffect type="OnContaining" target="Contained" Condition="1" comparison="and">
+        <StatusEffect type="OnContaining" target="Contained" Condition="4" comparison="and">
           <Conditional IsFullCondition="false" />
           <Conditional condition="gt 0" targetcontainer="true" />
         </StatusEffect>
-        <StatusEffect type="OnContaining" target="This" Condition="-5.21" comparison="and">
+        <StatusEffect type="OnContaining" target="This" Condition="-20.8" comparison="and">
           <Conditional IsFullCondition="false" targetcontaineditem="true" />
           <Conditional condition="gt 0" />
-          <sound file="%ModDir%/items/weapons/奇迹之海/ammo_reload_3.ogg" range="300" loop="true" />
+          <sound file="%ModDir%/items/weapons/反抗军/ammo_reload_1.ogg" range="300" loop="true" />
         </StatusEffect>
       </Containable>
       <Containable items="shotgun_4_zd" excludebroken="false">
-        <StatusEffect type="OnContaining" target="Contained" Condition="1" comparison="and">
+        <StatusEffect type="OnContaining" target="Contained" Condition="4" comparison="and">
           <Conditional IsFullCondition="false" />
           <Conditional condition="gt 0" targetcontainer="true" />
         </StatusEffect>
-        <StatusEffect type="OnContaining" target="This" Condition="-5.21" comparison="and">
+        <StatusEffect type="OnContaining" target="This" Condition="-20.8" comparison="and">
           <Conditional IsFullCondition="false" targetcontaineditem="true" />
           <Conditional condition="gt 0" />
-          <sound file="%ModDir%/items/weapons/奇迹之海/ammo_reload_3.ogg" range="300" loop="true" />
+          <sound file="%ModDir%/items/weapons/反抗军/ammo_reload_1.ogg" range="300" loop="true" />
         </StatusEffect>
       </Containable>
     </ItemContainer>
@@ -7084,7 +7084,7 @@
     <PreferredContainer primary="wrecksecarmcab" minamount="0" maxamount="1" spawnprobability="0.03" />
     <PreferredContainer primary="abandonedsecarmcab" minamount="0" maxamount="1" spawnprobability="0.03" />
     <RangedWeapon reload="1" MaxChargeTime="20" />
-    <Holdable slots="RightHand+LeftHand" aimable="false" holdpos="50,-50" aimpos="50,-40" handle1="-0,16" handle2="0,0" swingamount="20,100" swingspeed="1" swingwhenusing="true" msg="ItemMsgPickUpSelect">
+    <Holdable slots="RightHand+LeftHand" canbecombined="true" removeoncombined="true" aimable="false" holdpos="50,-50" aimpos="50,-40" handle1="-0,16" handle2="0,0" swingamount="20,100" swingspeed="1" swingwhenusing="true" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.7" setvalue="true" />
     </Holdable>
     <Deconstruct time="10">
@@ -7331,36 +7331,36 @@
         </StatusEffect>
       </Containable>
       <Containable items="shotgun_12_zd" excludebroken="false">
-        <StatusEffect type="OnContaining" target="Contained" Condition="1" comparison="and">
+        <StatusEffect type="OnContaining" target="Contained" Condition="4" comparison="and">
           <Conditional IsFullCondition="false" />
           <Conditional condition="gt 0" targetcontainer="true" />
         </StatusEffect>
-        <StatusEffect type="OnContaining" target="This" Condition="-3.125" comparison="and">
+        <StatusEffect type="OnContaining" target="This" Condition="-12.5" comparison="and">
           <Conditional IsFullCondition="false" targetcontaineditem="true" />
           <Conditional condition="gt 0" />
-          <sound file="%ModDir%/items/weapons/木卫二联盟/ammo_reload_2.ogg" range="300" loop="true" />
+          <sound file="%ModDir%/items/weapons/反抗军/ammo_reload_1.ogg" range="300" loop="true" />
         </StatusEffect>
       </Containable>
       <Containable items="shotgun_12bg_zd" excludebroken="false">
-        <StatusEffect type="OnContaining" target="Contained" Condition="1" comparison="and">
+        <StatusEffect type="OnContaining" target="Contained" Condition="4" comparison="and">
           <Conditional IsFullCondition="false" />
           <Conditional condition="gt 0" targetcontainer="true" />
         </StatusEffect>
-        <StatusEffect type="OnContaining" target="This" Condition="-5.21" comparison="and">
+        <StatusEffect type="OnContaining" target="This" Condition="-20.8" comparison="and">
           <Conditional IsFullCondition="false" targetcontaineditem="true" />
           <Conditional condition="gt 0" />
-          <sound file="%ModDir%/items/weapons/木卫二联盟/ammo_reload_2.ogg" range="300" loop="true" />
+          <sound file="%ModDir%/items/weapons/反抗军/ammo_reload_1.ogg" range="300" loop="true" />
         </StatusEffect>
       </Containable>
       <Containable items="shotgun_4_zd" excludebroken="false">
-        <StatusEffect type="OnContaining" target="Contained" Condition="1" comparison="and">
+        <StatusEffect type="OnContaining" target="Contained" Condition="4" comparison="and">
           <Conditional IsFullCondition="false" />
           <Conditional condition="gt 0" targetcontainer="true" />
         </StatusEffect>
-        <StatusEffect type="OnContaining" target="This" Condition="-5.21" comparison="and">
+        <StatusEffect type="OnContaining" target="This" Condition="-20.8" comparison="and">
           <Conditional IsFullCondition="false" targetcontaineditem="true" />
           <Conditional condition="gt 0" />
-          <sound file="%ModDir%/items/weapons/木卫二联盟/ammo_reload_2.ogg" range="300" loop="true" />
+          <sound file="%ModDir%/items/weapons/反抗军/ammo_reload_1.ogg" range="300" loop="true" />
         </StatusEffect>
       </Containable>
     </ItemContainer>
@@ -7540,7 +7540,7 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
   </Item>
-  <Item name="联盟5.56普通弹匣" identifier="lm_556_mag" subcategory="tsm_coalition" scale="0.23" category="weapon" maxstacksize="8" cargocontaineridentifier="tsm_metalcrate" linkable="true" tags="lm_magazine,smallitem,lm_556_zd,556mag,lm_mag,magazine,556ammo,handheldammo,deep_5.56x45" impactsoundtag="impact_metal_light" health="33">
+  <Item name="联盟5.56普通弹匣" identifier="lm_556_mag" subcategory="tsm_coalition" scale="0.23" category="weapon" maxstacksize="8" cargocontaineridentifier="tsm_metalcrate" linkable="true" tags="lm_magazine,smallitem,lm_556_zd,556mag,lm_mag,magazine,556ammo,handheldammo,deep_5.56x45" impactsoundtag="impact_metal_light" health="31">
     <InventoryIcon texture="%ModDir%/items/weapons/木卫二联盟/coalition.png" sourcerect="2303,0,49,93" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/木卫二联盟/coalition.png" depth="0.56" sourcerect="2303,0,49,93" origin="0.5,0.5" />
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
@@ -9754,7 +9754,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="2">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="10" targetforce="23" itemdamage="50" penetration="0.5" severlimbsprobability="1">
+      <Attack structuredamage="10" targetforce="70" itemdamage="50" penetration="0.5" severlimbsprobability="1">
         <Affliction identifier="gunshotwound" strength="75" />
         <Affliction identifier="gunshotwound" strength="30" probability="0.4" />
         <Affliction identifier="tsm_armorbreak_30" strength="30" />
@@ -9798,7 +9798,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,175,115,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="1" targetforce="1" itemdamage="1" penetration="0.3" severlimbsprobability="0.8">
+      <Attack structuredamage="1" targetforce="10" itemdamage="1" penetration="0.3" severlimbsprobability="0.8">
         <Affliction identifier="gunshotwound" strength="50" />
         <Affliction identifier="gunshotwound" strength="15" probability="0.2" />
         <Affliction identifier="bleeding" strength="20" />
@@ -9841,7 +9841,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="2" launchimpulse="30.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="3" targetforce="200" targetimpluse="8" itemdamage="35" penetration="0.4" severlimbsprobability="5.5">
+      <Attack structuredamage="3" targetforce="40" targetimpluse="8" itemdamage="35" penetration="0.4" severlimbsprobability="5.5">
         <Affliction identifier="gunshotwound" strength="60" />
         <Affliction identifier="gunshotwound" strength="20" probability="0.4" />
         <Affliction identifier="bleeding" strength="20" />
@@ -9882,7 +9882,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="2" launchimpulse="40.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="10" targetforce="300" targetimpluse="8" itemdamage="50" penetration="0.55" severlimbsprobability="7">
+      <Attack structuredamage="10" targetforce="60" targetimpluse="8" itemdamage="50" penetration="0.55" severlimbsprobability="7">
         <Affliction identifier="gunshotwound" strength="65" />
         <Affliction identifier="gunshotwound" strength="25" probability="0.4" />
         <Affliction identifier="tsm_armorbreak_50" strength="25" />
@@ -9926,7 +9926,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="3" launchimpulse="50.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="10" targetforce="350" targetimpluse="8" itemdamage="80" penetration="0.6" severlimbsprobability="8">
+      <Attack structuredamage="10" targetforce="80" targetimpluse="8" itemdamage="80" penetration="0.6" severlimbsprobability="8">
         <Affliction identifier="gunshotwound" strength="80" />
         <Affliction identifier="gunshotwound" strength="30" probability="0.4" />
         <Affliction identifier="tsm_armorbreak_50" strength="50" />
@@ -9971,7 +9971,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="3" launchimpulse="55.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="10" targetforce="300" targetimpluse="8" itemdamage="100" penetration="0.65" severlimbsprobability="9">
+      <Attack structuredamage="10" targetforce="100" targetimpluse="8" itemdamage="100" penetration="0.65" severlimbsprobability="9">
         <Affliction identifier="gunshotwound" strength="90" />
         <Affliction identifier="gunshotwound" strength="60" probability="0.8" />
         <Affliction identifier="tsm_armorbreak_50" strength="50" />
@@ -10063,7 +10063,7 @@
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" hitscan="true" removeonhit="true" maxtargetstohit="2" launchimpulse="50.0">
       <ParticleEmitter particle="tracerfirearm" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="255,100,100,175" scalemultiplier="1,0.6" />
-      <Attack structuredamage="40" penetration="1" severlimbsprobability="10" targetforce="500">
+      <Attack structuredamage="40" penetration="1" severlimbsprobability="10" targetforce="150">
         <Affliction identifier="explosiondamage" strength="60" />
         <StatusEffect type="OnUse" target="Limb" targetLimbs="Head">
           <Affliction identifier="explosiondamage" strength="60" penetration="1" />
@@ -10472,13 +10472,13 @@
     <Body width="380" height="50" density="10" />
     <Holdable canbecombined="false" slots="LeftHand,RightHand" holdpos="0,-15" handle1="-30,-5" holdangle="170" aimable="false" msg="ItemMsgPickUpSelect" />
     <aitarget sightrange="1000" soundrange="10000" fadeouttime="25" sonarlabel="DF-42G" />
-    <Projectile characterusable="false" launchimpulse="1000.0" maxtargetstohit="2" damagedoors="true" sticktocharacters="true">
+    <Projectile characterusable="false" launchimpulse="600.0" maxtargetstohit="2" damagedoors="true" sticktocharacters="true">
       <Attack structuredamage="150" itemdamage="100" severlimbsprobability="5" penetration="0.7" targetforce="1500">
         <Affliction identifier="explosiondamage" strength="500" />
         <Affliction identifier="lacerations" strength="300" />
-        <Affliction identifier="tsm_stop_monster" strength="20" multiplyafflictionsbymaxvitality="true"/>
+        <Affliction identifier="tsm_stop_monster" strength="20" multiplyafflictionsbymaxvitality="true" />
         <Affliction identifier="bleeding" strength="100" />
-        <Affliction identifier="stun" strength="10" multiplyafflictionsbymaxvitality="true"/>
+        <Affliction identifier="stun" strength="10" multiplyafflictionsbymaxvitality="true" />
       </Attack>
       <!-- 发射后点亮红色信标（声呐可见红点） -->
       <StatusEffect type="OnActive" target="This" targetitemcomponent="LightComponent" IsOn="true" setvalue="true" />
@@ -10487,7 +10487,7 @@
       </StatusEffect>
       <!-- 第一段：光辐射，命中后立即生效 -->
       <StatusEffect type="OnImpact" target="This" disabledeltatime="true">
-        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="60000" Volume="2"/>
+        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="60000" Volume="2" />
         <!-- 玩家视野闪白（缩短到 0.25 秒，避免遮住蓝色光效） -->
         <Explosion range="8000" structuredamage="0" itemdamage="0" force="0" smoke="false" sparks="false" flashrange="12000" flashduration="3.0" screencolor="255,255,255,255" screencolorrange="8000" screencolorduration="0.25" applyfireeffects="false" />
         <!-- 潜艇晃动 -->
@@ -10520,7 +10520,7 @@
       </StatusEffect>
       <!-- 第二段：爆心 -->
       <StatusEffect type="OnImpact" target="This" Condition="-200.0" delay="5" disabledeltatime="true">
-        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="100000" Volume="2"/>
+        <sound file="%ModDir%/items/weapons/df42g/df42g_boom.ogg" range="100000" Volume="2" />
         <Explosion range="1800" structuredamage="1800" itemdamage="1800" ballastfloradamage="1800" force="100" ignoreCover="true" severlimbsprobability="5" debris="true" decal="explosion" decalsize="1.5" camerashake="1500" camerashakerange="80000" flashrange="40000" flashduration="10.0" screencolor="255,255,255,255" screencolorrange="10000" screencolorduration="0.25" penetration="0.95">
           <Affliction identifier="explosiondamage" strength="3000" />
           <Affliction identifier="explosiondamage" strength="1500" probability="0.2" dividebylimbcount="false" />

@@ -429,8 +429,6 @@
   <entitydescription.tsm_zc_3></entitydescription.tsm_zc_3>
   <entityname.tsm_zc_4>Part of The Battle Wagon</entityname.tsm_zc_4>
   <entitydescription.tsm_zc_4></entitydescription.tsm_zc_4>
-  <entityname.tsm_bg_licences>T.S.M Tritium Ammo Licence</entityname.tsm_bg_licences>
-  <entitydescription.tsm_bg_licences>A voucher used at NPCs to exchange for a tritium core package.</entitydescription.tsm_bg_licences>
   <entityname.tsm_triton_bag>T.S.M tritium core sealer</entityname.tsm_triton_bag>
   <entitydescription.tsm_triton_bag>Seal the tritium core for use in crafting items related to the Tritium Bullet at the workbench. This packaging cannot completely prevent the leakage of the tritium core inside. It needs to be placed inside the TeraSynergy Matrix Anomalous Object Containment Box to avoid being burned.</entitydescription.tsm_triton_bag>
   <entityname.tsm_danger_box>TeraSynergy Matrix Anomalous Object Containment Box</entityname.tsm_danger_box>
@@ -509,8 +507,6 @@
   <entitydescription.tsm_jgzsq_fdeside>Mounts to the side or top Picatinny rail of most weapons. Requires batteries to operate. Reduces friendly fire damage. Laser color can be switched when handheld.\n‖color:253,250,5,255‖On land: -70% friendly fire damage‖color:end‖\n‖color:253,250,5,255‖In water: -30% friendly fire damage‖color:end‖</entitydescription.tsm_jgzsq_fdeside>
   <entityname.tsm_thermalgoggles>TSM Thermal Imaging Chip</entityname.tsm_thermalgoggles>
   <entitydescription.tsm_thermalgoggles>A chip installed in TSM helmets to unlock thermal imaging capabilities</entitydescription.tsm_thermalgoggles>
-  <entityname.tsm_healthscanner>TSM Health Scanner Chip</entityname.tsm_healthscanner>
-  <entitydescription.tsm_healthscanner>A chip installed in TSM helmets to unlock health scanning capabilities</entitydescription.tsm_healthscanner>
   <entityname.tsm_operatorassistancesystems>Operator Assistance System (OAS)</entityname.tsm_operatorassistancesystems>
   <entitydescription.tsm_operatorassistancesystems>Operator, Rioter, Instigator
     The Operator Assistance System provides necessary medical treatment in critical moments and also offers communication functions\nA channel filter can be inserted to listen on multiple channels at once; enter channel numbers separated by commas.</entitydescription.tsm_operatorassistancesystems>
@@ -549,6 +545,10 @@
     Eliminates knockback when firing machine guns and shotguns</entitydescription.tsm_grip_rk1>
   <entityname.tsm_grip_mounts>Bipod</entityname.tsm_grip_mounts>
   <entitydescription.tsm_grip_mounts>Compatible firearms only. Movement speed −30%. Standing: about 17% less base spread and +20% stun resistance. Crouched: about 33% less base spread, +40% stun resistance, and no physical pushback from firing. Camera shake still plays.</entitydescription.tsm_grip_mounts>
+  <entityname.tsm_reload_speed_blk>HRF Rapid-Reload Magwell Flare (BLK)</entityname.tsm_reload_speed_blk>
+  <entitydescription.tsm_reload_speed_blk>Also known as a "skirt": a simple funnel-shaped device mounted below the magwell that makes magazine insertion faster and smoother for weapons with straight-insert magazines\nFaster reload speed\n+5% spread\n-3% movement speed</entitydescription.tsm_reload_speed_blk>
+  <entityname.tsm_reload_speed_fde>HRF Rapid-Reload Magwell Flare (FDE)</entityname.tsm_reload_speed_fde>
+  <entitydescription.tsm_reload_speed_fde>Also known as a "skirt": a simple funnel-shaped device mounted below the magwell that makes magazine insertion faster and smoother for weapons with straight-insert magazines\nFaster reload speed\n+5% spread\n-3% movement speed</entitydescription.tsm_reload_speed_fde>
   <entityname.tsm_sight_reddot>Red Dot Sight</entityname.tsm_sight_reddot>
   <entitydescription.tsm_sight_reddot>Slightly increases weapon sway when holding the weapon and reduces the reticle enlargement when firing
     +15% Attack Speed
@@ -1232,7 +1232,7 @@ Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
   <entityname.lm_68_51ap_mgdrum>Coalition Extended MG Armor-Piercing Belt (6.8*51)</entityname.lm_68_51ap_mgdrum>
   <entitydescription.lm_68_51ap_mgdrum>Loaded with 100 rounds of 6.8*51mm armor-piercing bullets.</entitydescription.lm_68_51ap_mgdrum>
   <entityname.lm_556_mag>Coalition Standard Magazine (5.56*45)</entityname.lm_556_mag>
-  <entitydescription.lm_556_mag>A magazine loaded with 33 rounds of standard bullets, available in large quantities.</entitydescription.lm_556_mag>
+  <entitydescription.lm_556_mag>A magazine loaded with 31 rounds of standard bullets, available in large quantities.</entitydescription.lm_556_mag>
   <entityname.lm_556kr_mag>Coalition Extended Magazine (5.56*45)</entityname.lm_556kr_mag>
   <entitydescription.lm_556kr_mag>A magazine loaded with 45 rounds of standard bullets.</entitydescription.lm_556kr_mag>
   <entityname.lm_556kr_drum>Coalition Drum Magazine (5.56*45)</entityname.lm_556kr_drum>
@@ -1462,15 +1462,15 @@ Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
   <entitydescription.fkj_ammobox>An ammunition box with a semi-automatic loading mechanism, containing ammunition for Separatists' standard weapons.
     「Insert empty magazine, left-click + right-click to load magazine」</entitydescription.fkj_ammobox>
   <entityname.fkj_545_mag>Separatists Standard Magazine (5.45*39)</entityname.fkj_545_mag>
-  <entitydescription.fkj_545_mag>A 35-round magazine for 5.45 ammunition, mass-produced, with users often carrying multiple magazines.</entitydescription.fkj_545_mag>
+  <entitydescription.fkj_545_mag>A 31-round magazine for 5.45 ammunition, mass-produced, with users often carrying multiple magazines.</entitydescription.fkj_545_mag>
   <entityname.fkj_545_krmag>Separatists Drum (5.45*39)</entityname.fkj_545_krmag>
   <entitydescription.fkj_545_krmag>A 70-round drum magazine for 5.45 ammunition, offering top-tier endurance.</entitydescription.fkj_545_krmag>
   <entityname.fkj_545cj_mag>Separatists Armor-Piercing Magazine (5.45*39)</entityname.fkj_545cj_mag>
-  <entitydescription.fkj_545cj_mag>A 33-round armor-piercing magazine for 5.45 ammunition, effective against body armor and bio-armor.</entitydescription.fkj_545cj_mag>
+  <entitydescription.fkj_545cj_mag>A 30-round armor-piercing magazine for 5.45 ammunition, effective against body armor and bio-armor.</entitydescription.fkj_545cj_mag>
   <entityname.fkj_545cj_krmag>Separatists Extended Armor-Piercing Magazine (5.45*39)</entityname.fkj_545cj_krmag>
   <entitydescription.fkj_545cj_krmag>A 70-round drum magazine for 5.45 armor-piercing ammunition, effective against body armor and bio-armor.</entitydescription.fkj_545cj_krmag>
   <entityname.fkj_545hz_mag>Separatists High-Explosive Magazine (5.45*39)</entityname.fkj_545hz_mag>
-  <entitydescription.fkj_545hz_mag>A 33-round magazine loaded with new high-explosive rounds, relatively rare.</entitydescription.fkj_545hz_mag>
+  <entitydescription.fkj_545hz_mag>A 30-round magazine loaded with new high-explosive rounds, relatively rare.</entitydescription.fkj_545hz_mag>
   <entityname.fkj_762_mag>Separatists Standard Magazine (7.62*39)</entityname.fkj_762_mag>
   <entitydescription.fkj_762_mag>A 30-round standard magazine for 7.62 ammunition.</entitydescription.fkj_762_mag>
   <entityname.fkj_762_krmag>Separatists Extended Magazine (7.62*39)</entityname.fkj_762_krmag>
@@ -1584,7 +1584,7 @@ Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
     WeaponDamageModifier: 1.0
     RPM: 480
     Penetration: 0%</entitydescription.tsm_m93r_pistols>
-  <entityname.tsm_1911_pistols>‖color:50,150,50,255‖Browning Semi-Automatic Pistol‖color:end‖</entityname.tsm_1911_pistols>
+  <entityname.tsm_1911_pistols>‖color:50,150,50,255‖Coalition M1911 Pistol‖color:end‖</entityname.tsm_1911_pistols>
   <entitydescription.tsm_1911_pistols>Even classic weapons need targeted modifications. This version, adapted to the Europa environment, quickly became favored by enforcers and vigilantes. Uses ‖color:0,200,0,255‖.45 caliber‖color:end‖ bullets.
     WeaponDamageModifier: 1.0
     RPM: 414
@@ -1829,14 +1829,6 @@ Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
     Kinetic Penetrator grenade spear ammunition, with a larger explosion range and a minimum arming distance.</entitydescription.tsm_kep_spear_heat>
   <entityname.tsm_kep_battery>San ShenQiu-specific Battery</entityname.tsm_kep_battery>
   <entitydescription.tsm_kep_battery>Provides ‖color:255,100,100,255‖San ShenQiu‖color:end‖ with powerful energy, increasing the rate of fire and kinetic energy of shots.</entitydescription.tsm_kep_battery>
-  <!--救赎-->
-  <entityname.tsm_redemption>‖color:30,0,180,255‖Redemption‖color:end‖</entityname.tsm_redemption>
-  <entitydescription.tsm_redemption>Energy Emitter
-    Uses energy restraint boxes as ammunition.
-    Features two modes that can be switched according to the environment.
-    Contributed by Crazy Thursday.</entitydescription.tsm_redemption>
-  <entityname.tsm_redemption_RestraintBox>Redemption Energy Restraint Box</entityname.tsm_redemption_RestraintBox>
-  <entitydescription.tsm_redemption_RestraintBox>Energy is restrained in this small box using [classified] methods. When paired with a specific emitter, the box can effectively unleash the energy's potential.</entitydescription.tsm_redemption_RestraintBox>
   <!--降临派-->
   <!--其他-->
   <!--定制-->

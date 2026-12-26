@@ -95,7 +95,7 @@
     <Sprite texture="%ModDir%/items/weapons/bullet.png" depth="0.55" sourcerect="222,398,54,93" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir%/items/weapons/bullet.png" sourcerect="304,402,54,93" depth="0.55" origin="0.5,0.5" maxcondition="99.9" />
     <BrokenSprite texture="%ModDir%/items/weapons/bullet.png" sourcerect="370,412,54,93" depth="0.55" origin="0.5,0.4" maxcondition="99.8" />
-    <Body width="54" height="93" density="30" />
+    <Body width="54" height="93" density="60" />
     <ItemComponent characterusable="false">
       <StatusEffect type="OnUse" target="This" condition="0" setvalue="true" />
       <StatusEffect type="OnBroken" target="This">
@@ -157,8 +157,7 @@
         <RequiredItems identifier="tsm_fraggrenadespoon" type="Contained" targetslot="1" />
       </StatusEffect>
     </Powered>
-    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="3.5" msg="ItemMsgPickUpSelect">
-      <!-- 4SE Technical quirk: SetUser -->
+    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="4" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" isdangerous="true" />
       <StatusEffect type="OnSecondaryUse" target="This" condition="-0.005" disabledeltatime="true" />
       <StatusEffect type="OnSecondaryUse" target="This" condition="+0.005" disabledeltatime="true" />
@@ -223,7 +222,7 @@
   <Item name="震撼手雷" identifier="tsm_ai_grenade" subcategory="war preparation" category="Weapon" cargocontaineridentifier="explosivecrate" maxstacksize="12" maxstacksizecharacterinventory="6" HideConditionBar="true" tags="smallitem,weapon,explosive,gun,gunsmith,provocativetohumanai,mountableweapon" Scale="0.12" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="683,159,92,216" />
     <Sprite texture="%ModDir%/items/weapons/战备/grenade.png" depth="0.55" sourcerect="683,159,92,216" origin="0.5,0.5" />
-    <Body radius="41" height="46" density="18" />
+    <Body radius="41" height="46" density="55" />
     <Holdable slots="Any,RightHand,LeftHand" controlpose="false" aimpos="27,25" />
     <Deconstruct time="10" removecontaineditemsondeconstruct="true">
       <Item identifier="iron" />
@@ -249,7 +248,7 @@
   <Item name="震撼手雷" identifier="tsm_ai_grenade_ammo" hideinmenus="true" subcategory="war preparation" category="Weapon" interactthroughwalls="true" HideConditionBar="true" cargocontaineridentifier="explosivecrate" tags="smallitem,grenade" Scale="0.12" impactsoundtag="impact_metal_heavy">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="821,179,66,196" />
     <Sprite texture="%ModDir%/items/weapons/战备/grenade.png" depth="0.55" sourcerect="821,179,66,196" origin="0.5,0.5" />
-    <Body width="45" height="80" density="18" />
+    <Body width="45" height="80" density="55" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" launchimpulse="18" sticktocharacters="false">
       <StatusEffect type="OnImpact" target="This" Condition="-200.0" delay="3.5" disabledeltatime="true">
@@ -274,7 +273,7 @@
       </StatusEffect>
     </Projectile>
     <LightComponent AllowInGameEditing="false" lightcolor="0,0,255,255" canbeselected="false" range="30.0" IsOn="true" castshadows="false" />
-    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="3.5" msg="ItemMsgPickUpSelect">
+    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="4" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnNotContained" target="This" isdangerous="true" />
     </Throwable>
   </Item>
@@ -289,7 +288,7 @@
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="417,26,173,382" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="417,26,173,382" depth="0.55" origin="0.5,0.5" />
-    <Body radius="173" height="382" density="20" />
+    <Body radius="173" height="382" density="60" />
     <Holdable slots="Any,RightHand,LeftHand" controlpose="false" aimpos="27,25" />
     <RangedWeapon barrelpos="50,50" reload="0.8" spread="0" unskilledspread="0" combatPriority="100" drawhudwhenequipped="true" crosshairscale="0.4">
       <Crosshair texture="Content/Items/Weapons/Crosshairs.png" sourcerect="0,0,1,1" />
@@ -315,7 +314,7 @@
   <Item name="手雷" identifier="tsm_sticky_grenade_ammo" hideinmenus="true" subcategory="war preparation" category="Weapon" interactthroughwalls="true" HideConditionBar="true" cargocontaineridentifier="explosivecrate" tags="smallitem,grenade" Scale="0.1" impactsoundtag="impact_metal_heavy">
     <InventoryIcon texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="417,26,173,382" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="417,26,173,382" depth="0.55" origin="0.5,0.5" />
-    <Body width="165" height="375" density="20" />
+    <Body width="165" height="375" density="60" />
     <Pickable slots="Any" msg="ItemMsgPickUpSelect" />
     <Projectile characterusable="false" launchimpulse="20">
       <StatusEffect type="OnImpact" target="This" Condition="-200.0" delay="3" disabledeltatime="true">
@@ -339,7 +338,7 @@
       </StatusEffect>
     </Projectile>
     <LightComponent AllowInGameEditing="false" lightcolor="255,0,0,255" canbeselected="false" range="50.0" IsOn="true" castshadows="false" />
-    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="3.5" msg="ItemMsgPickUpSelect">
+    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="4" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnNotContained" target="This" isdangerous="true" />
     </Throwable>
   </Item>
@@ -377,7 +376,7 @@
       <Item identifier="iron" />
       <Item identifier="sodium" mincondition="0.8" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="5">
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="5">
       <RequiredSkill identifier="weapons" level="25" />
       <RequiredSkill identifier="mechanical" level="20" />
       <RequiredItem identifier="iron" />
@@ -390,7 +389,7 @@
     <BrokenSprite texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="227,687,71,187" depth="0.55" origin="0.5,0.5" maxcondition="6990" />
     <BrokenSprite texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="227,687,71,187" depth="0.55" origin="0.5,0.5" maxcondition="6900" />
     <Body width="86" height="200" density="30" />
-    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="3.5" msg="ItemMsgPickUpSelect">
+    <Throwable slots="Any,RightHand,LeftHand" holdpos="0,0" handle1="0,0" throwforce="4" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnUse" target="This" indestructible="true" condition="0.0" setvalue="true" comparison="And">
         <Conditional condition="gte 6990.0" hasstatustag="! unusable" />
       </StatusEffect>
@@ -501,12 +500,12 @@
     <Deconstruct time="3">
       <Item identifier="sodium" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="8">
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="8">
       <RequiredSkill identifier="weapons" level="36" />
       <RequiredItem identifier="plastic" />
       <RequiredItem identifier="uex" />
     </Fabricate>
-    <Fabricate suitablefabricators="fabricator" requiredtime="8">
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="8">
       <RequiredSkill identifier="weapons" level="36" />
       <RequiredItem identifier="aluminium" />
       <RequiredItem identifier="uex" />
@@ -514,7 +513,7 @@
     <InventoryIcon texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="1330,28,83,103" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="1330,28,83,103" depth="0.55" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir%/items/weapons/战备/grenade.png" name="fraggrenade" sourcerect="1224,30,74,101" depth="0.55" origin="0.5,0.5" maxcondition="99.9" />
-    <Body radius="20" density="10" friction="1.0" angulardamping="20.0" />
+    <Body radius="20" density="60" friction="1.0" angulardamping="20.0" />
     <Throwable characterusable="false" slots="Any,RightHand,LeftHand" throwforce="5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
         <sound file="%ModDir%/items/weapons/战备/进攻雷爆炸.ogg" range="10000" />
@@ -561,7 +560,7 @@
       <QualityStat stattype="ExplosionDamage" value="0.1" />
     </Quality>
   </Item>
-  <Item name="碰炸型进攻手雷" identifier="tsm_fraggrenade_if" category="Weapon" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert,handgrenade" scale="0.2" impacttolerance="4" impactsoundtag="impact_metal_heavy">
+  <Item name="碰炸型进攻手雷" identifier="tsm_fraggrenade_if" category="Weapon" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="explosivecrate" tags="smallitem,weapon,explosive,demolitionsexpert,handgrenade" scale="0.2" impacttolerance="6" impactsoundtag="impact_metal_heavy">
     <PreferredContainer primary="secarmcab" minamount="0" maxamount="2" spawnprobability="0.1" notcampaign="true" notpvp="true" />
     <PreferredContainer secondary="wreckarmcab,abandonedarmcab,piratearmcab" minamount="0" maxamount="2" spawnprobability="0.1" />
     <PreferredContainer primary="outpostsecarmcab" secondary="armcab,outpostarmcab" />
@@ -577,12 +576,12 @@
     <Deconstruct time="3">
       <Item identifier="sodium" />
     </Deconstruct>
-    <Fabricate suitablefabricators="fabricator" requiredtime="8">
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="8">
       <RequiredSkill identifier="weapons" level="36" />
       <RequiredItem identifier="plastic" />
       <RequiredItem identifier="uex" />
     </Fabricate>
-    <Fabricate suitablefabricators="fabricator" requiredtime="8">
+    <Fabricate suitablefabricators="fabricator,tsm_fabricator" requiredtime="8">
       <RequiredSkill identifier="weapons" level="36" />
       <RequiredItem identifier="aluminium" />
       <RequiredItem identifier="uex" />
@@ -590,7 +589,7 @@
     <InventoryIcon texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="1446,26,67,107" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/战备/grenade.png" sourcerect="1446,26,67,107" depth="0.55" origin="0.5,0.5" />
     <BrokenSprite texture="%ModDir%/items/weapons/战备/grenade.png" name="fraggrenade" sourcerect="1582,26,64,107" depth="0.55" origin="0.5,0.5" maxcondition="99.9" />
-    <Body radius="40" density="10" friction="1.0" angulardamping="20.0" />
+    <Body radius="40" density="60" friction="1.0" angulardamping="20.0" />
     <Throwable characterusable="false" slots="Any,RightHand,LeftHand" throwforce="5" aimpos="35,-10" msg="ItemMsgPickUpSelect">
       <StatusEffect type="OnBroken" target="This">
         <sound file="%ModDir%/items/weapons/战备/进攻雷爆炸.ogg" range="10000" />
@@ -612,7 +611,6 @@
         <Conditional IsActive="true" targetitemcomponent="ItemComponent" />
         <Conditional hasstatustag="! throw5" />
       </StatusEffect>
-      <!-- 直接投掷：打上 throw5 标签，再走一次原版 Use 拉环；手动拉环后投掷不会重复触发 -->
       <StatusEffect type="OnSecondaryUse" target="This" tags="throw5" duration="10" stackable="false" disabledeltatime="true">
         <Conditional IsActive="false" targetitemcomponent="ItemComponent" />
       </StatusEffect>

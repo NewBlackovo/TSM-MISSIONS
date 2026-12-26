@@ -576,8 +576,6 @@
   <entitydescription.tsm_mm2_hat>It features black as its main color and is equipped with noise-canceling headphones, which can block out loud noises on the battlefield and help the wearer focus on key information. The red goggles have special optical effects, supporting observation in different light conditions, while the face shield protects the face. Together, they form a safe and efficient head protection system for mercenary special operations personnel.</entitydescription.tsm_mm2_hat>
   <entityname.tsm_blastshield_small>Small Round Shield</entityname.tsm_blastshield_small>
   <entityname.tsm_blastshield_big>Large Square Shield</entityname.tsm_blastshield_big>
-  <entityname.tsm_reload_speed>Quick-Reload Magazine Well</entityname.tsm_reload_speed>
-  <entitydescription.tsm_reload_speed>Also known as a 'magwell flare', this simple funnel-shaped device mounts below the magazine well and makes inserting straight magazines faster and smoother.\nFaster reload speed\n15% spread\n-3% movement speed</entitydescription.tsm_reload_speed>
   <entityname.tsm_yx>‖color:143,109,212,255‖Meteor‖color:end‖</entityname.tsm_yx>
   <entitydescription.tsm_yx>A grenade crossbow with a black-and-gold color scheme developed by the Miracle Sea. Driven by a high-energy module, it fires small cassette-fed grenades with better accuracy and a faster fire rate than most grenade launchers, combining the crossbow's stealth with the explosive area damage of a grenade launcher. Its unusual production cost has kept it from widespread deployment, but it is an ideal choice for special operations.</entitydescription.tsm_yx>
   <!--装备：奇迹之海-->

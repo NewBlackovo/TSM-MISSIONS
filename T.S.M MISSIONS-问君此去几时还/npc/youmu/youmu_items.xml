@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!--youmu-->
-  <Item name="妖梦幻化器" subcategory="tsmmissions" identifier="tsm_youmu" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" description="" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
+  <Item name="妖梦幻化器" subcategory="tsmmissions" identifier="tsm_youmu" scale="0.013" category="Equipment" tags="smallitem,idcard,identitycard" description="" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
     <InventoryIcon texture="%ModDir%/npc/youmu/id_youmu.png" sourcerect="0,0,1200,675" origin="0.5,0.5" />
     <Sprite name="yan" texture="%ModDir%/npc/youmu/id_youmu.png" depth="0.55" sourcerect="0,0,1200,675" />
     <Body width="1200" height="675" density="10" />

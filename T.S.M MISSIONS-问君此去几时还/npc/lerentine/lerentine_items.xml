@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="莱伦汀幻化器" subcategory="tsmmissions" identifier="tsm_lerentine" scale="0.013" category="Equipment" tags="smallitem,identitycard,idcard" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
+  <Item name="莱伦汀幻化器" subcategory="tsmmissions" identifier="tsm_lerentine" scale="0.013" category="Equipment" tags="smallitem,idcard,identitycard" cargocontaineridentifier="tsm_metalcrate" impactsoundtag="impact_metal_light">
     <Price baseprice="400" canbespecial="false" sold="false">
       <Price storeidentifier="tsmnpc_8" minavailable="0" maxavailable="1" sold="true" />
     </Price>

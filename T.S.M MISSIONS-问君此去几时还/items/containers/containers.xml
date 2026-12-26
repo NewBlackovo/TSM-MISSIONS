@@ -780,7 +780,7 @@
     </ItemContainer>
   </Item>
   <!-- 快拆弹药收纳箱（白色） -->
-  <Item name="快拆弹药收纳箱（白色）" identifier="tsm_qc_ammo_box_white" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box" scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="快拆弹药收纳箱（白色）" identifier="tsm_qc_ammo_box_white" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box" scale="0.2" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -824,7 +824,7 @@
     </ItemContainer>
   </Item>
   <!-- 快拆弹药收纳箱（棕色） -->
-  <Item name="快拆弹药收纳箱（棕色）" identifier="tsm_qc_ammo_box_brown" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box" scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="快拆弹药收纳箱（棕色）" identifier="tsm_qc_ammo_box_brown" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box" scale="0.2" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -868,7 +868,7 @@
     </ItemContainer>
   </Item>
   <!-- 快拆弹药收纳箱（蓝色） -->
-  <Item name="快拆弹药收纳箱（蓝色）" identifier="tsm_qc_ammo_box_blue" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box" scale="0.32" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
+  <Item name="快拆弹药收纳箱（蓝色）" identifier="tsm_qc_ammo_box_blue" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_ammo_box" scale="0.2" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_heavy">
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="plastic" />
@@ -912,7 +912,7 @@
     </ItemContainer>
   </Item>
   <!-- 快拆武器配件收纳箱 -->
-  <Item name="快拆武器配件收纳箱" identifier="tsm_qc_parts_box" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_parts_box" scale="0.25" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_light">
+  <Item name="快拆武器配件收纳箱" identifier="tsm_qc_parts_box" subcategory="tsm_containers" category="Machine" tags="mediumitem,mobilecontainer,container,tsm_qc_parts_box" scale="0.2" fireproof="true" waterproof="true" showcontentsintooltip="true" impactsoundtag="impact_metal_light">
     <Deconstruct time="10">
       <Item identifier="steel" />
       <Item identifier="plastic" />

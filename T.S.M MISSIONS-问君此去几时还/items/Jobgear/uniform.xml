@@ -527,7 +527,7 @@
     <Sprite name="old uniform" texture="%ModDir%/items/Jobgear/tsm_old_uniform_female.png" sourcerect="431,3,117,62" depth="0.58" origin="0.5,0.5" />
     <Body width="100" height="50" density="15" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
-      <sprite name="old uniform Torso" texture="%ModDir%/items/Jobgear/tsm_old_uniform_[gender].png" limb="Torso" depthlimb="Jaw" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="old uniform Torso" texture="%ModDir%/items/Jobgear/tsm_old_uniform_[gender].png" limb="Torso" depthlimb="Jaw" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="old uniform Right Hand" texture="%ModDir%/items/Jobgear/tsm_old_uniform_[gender].png" limb="RightHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="old uniform Left Hand" texture="%ModDir%/items/Jobgear/tsm_old_uniform_[gender].png" limb="LeftHand" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="old uniform Left Lower Arm" texture="%ModDir%/items/Jobgear/tsm_old_uniform_[gender].png" limb="LeftForearm" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
@@ -555,24 +555,24 @@
     <Deconstruct time="10">
       <Item identifier="organicfiber" />
     </Deconstruct>
-    <InventoryIcon name="advanced uniform Icon" texture="%ModDir%/items/Jobgear/advisers_uniform_male.png" sourcerect="443,161,77,95" origin="0.5,0.5" />
-    <Sprite name="advanced uniform" texture="%ModDir%/items/Jobgear/advisers_uniform_female.png" sourcerect="466,216,115,40" depth="0.55" origin="0.5,0.5" />
-    <Body width="100" height="50" density="15" friction="0.8" restitution="0.01" />
+    <InventoryIcon name="advanced uniform Icon" texture="%ModDir%/items/Jobgear/advisers_uniform.png" sourcerect="541,166,64,42" origin="0.5,0.5" />
+    <Sprite name="advanced uniform" texture="%ModDir%/items/Jobgear/advisers_uniform.png" sourcerect="541,225,63,31" depth="0.55" origin="0.5,0.5" />
+    <Body width="63" height="31" density="10" friction="0.8" restitution="0.01" />
     <Wearable slots="Any,InnerClothes" msg="ItemMsgPickUpSelect">
-      <sprite name="advanced uniform Torso" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="Torso" depthlimb="Jaw" hideotherwearables="false" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Right Hand" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="RightHand" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Left Hand" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="LeftHand" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Right Upper Arm" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="RightArm" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Left Upper Arm" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="LeftArm" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Right Lower Arm" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="RightForearm" hideotherwearables="false" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Left Lower Arm" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="LeftForearm" hideotherwearables="false" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Waist" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="Waist" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Right Thigh" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="RightThigh" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Left Thigh" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="LeftThigh" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Right Leg" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Left Leg" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Right Shoe" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="RightFoot" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
-      <sprite name="advanced uniform Left Shoe" texture="%ModDir%/items/Jobgear/advisers_uniform_[gender].png" limb="LeftFoot" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Torso" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="Torso" depthlimb="Jaw" hideotherwearables="false" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Hand" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="RightHand" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Hand" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="LeftHand" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Upper Arm" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="RightArm" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Upper Arm" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="LeftArm" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Lower Arm" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="RightForearm" hideotherwearables="false" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Lower Arm" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="LeftForearm" hideotherwearables="false" hidelimb="false" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Waist" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="Waist" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Thigh" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="RightThigh" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Thigh" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="LeftThigh" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Leg" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="RightLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Leg" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Right Shoe" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="RightFoot" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
+      <sprite name="advanced uniform Left Shoe" texture="%ModDir%/items/Jobgear/advisers_uniform.png" limb="LeftFoot" hideotherwearables="false" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <sprite name="advanced Boobs" texture="%ModDir%/items/Jobgear/wu.png" limb="Tail" hidelimb="true" inherittexturescale="true" inheritorigin="true" inheritsourcerect="true" />
       <damagemodifier afflictionidentifiers="lacerations" armorsector="0.0,360.0" damagemultiplier="0.8" />
       <damagemodifier afflictionidentifiers="gunshotwound" armorsector="0.0,360.0" damagemultiplier="0.9" />

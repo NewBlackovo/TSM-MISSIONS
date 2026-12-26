@@ -55,16 +55,15 @@
   <missionname.tsmmission21>核诱变样本</missionname.tsmmission21>
   <missiondescription.tsmmission21>前段时间奇迹之海先进作战部在该地区试爆了某型热核弹，相必你在新闻上也知道了吧；但现目前出现了一些意料之外的麻烦，一批迁徙的大型棘刺遭到了放射性污染出现了DNA突变，袭击了我们的科研船只，造成大规模伤亡。我们不能让核武造成的不良后果产生任何外交影响，和负面舆情，这是我们的底线，也是我们的初衷。
     事件不能再升级了，我们要弄清楚放射性污染对本土生物的影响，调遣日暮山还需要时间，所以如果你能尽快消灭这些突变的大型棘刺，那就再好不过。要小心，反射性污染衰变大幅度强化了棘刺的骨刺，你们的船壳无法防御这样的穿深，建议以攻为守，速战速决</missiondescription.tsmmission21>
-  <missionsuccess.tsmmission21>核诱变样本已回收，等待下一次实验</missionsuccess.tsmmission21>
+  <missionsuccess.tsmmission21>从人类第一次用木棒打败入侵者，再到爱因斯坦在黑板上写下E=mc^2，技术的进步速度远超宇宙的预料，人猿掷出的木棒还未落地，在半空中已经变成万吨巨舰。我们拥抱技术的美好的同时，也应恐惧它带来的启示</missionsuccess.tsmmission21>
   <missionfailure.tsmmission21>重新衡量\n真正令人敬畏的，从来不是我们能释放多大的能量，而是人类拥有改变世界的力量后，清楚力量的边界该止于何处。日暮山会继续接手任务，核技术应用研究或许将会暂停一段时间，希望我们的敌人也会这么想</missionfailure.tsmmission21>
   <missionheader0.tsmmission21>“现在我成了死神，世界的毁灭者”</missionheader0.tsmmission21>
   <missionmessage0.tsmmission21>从人类第一次用木棒打败入侵者，再到爱因斯坦在黑板上写下E=mc^2，技术的进步速度远超宇宙的预料，人猿掷出的木棒还未落地，在半空中已经变成万吨巨舰。我们拥抱技术的美好的同时，也应恐惧它带来的启示</missionmessage0.tsmmission21>
   <missionsonarlabel.tsmmission21>实验体1号</missionsonarlabel.tsmmission21>
-
   <missionname.tsmmission21_easy>核诱变样本</missionname.tsmmission21_easy>
   <missiondescription.tsmmission21_easy>前段时间奇迹之海先进作战部在该地区试爆了某型热核弹，相必你在新闻上也知道了吧；但现目前出现了一些意料之外的麻烦，一批迁徙的大型棘刺遭到了放射性污染出现了DNA突变，袭击了我们的科研船只，造成大规模伤亡。我们不能让核武造成的不良后果产生任何外交影响，和负面舆情，这是我们的底线，也是我们的初衷。
     事件不能再升级了，我们要弄清楚放射性污染对本土生物的影响，调遣日暮山还需要时间，所以如果你能尽快消灭这些突变的大型棘刺，那就再好不过。要小心，反射性污染衰变大幅度强化了棘刺的骨刺，你们的船壳无法防御这样的穿深，建议以攻为守，速战速决</missiondescription.tsmmission21_easy>
-  <missionsuccess.tsmmission21_easy>核诱变样本已回收，等待下一次实验</missionsuccess.tsmmission21_easy>
+  <missionsuccess.tsmmission21_easy>从人类第一次用木棒打败入侵者，再到爱因斯坦在黑板上写下E=mc^2，技术的进步速度远超宇宙的预料，人猿掷出的木棒还未落地，在半空中已经变成万吨巨舰。我们拥抱技术的美好的同时，也应恐惧它带来的启示</missionsuccess.tsmmission21_easy>
   <missionfailure.tsmmission21_easy>重新衡量\n真正令人敬畏的，从来不是我们能释放多大的能量，而是人类拥有改变世界的力量后，清楚力量的边界该止于何处。日暮山会继续接手任务，核技术应用研究或许将会暂停一段时间，希望我们的敌人也会这么想</missionfailure.tsmmission21_easy>
   <missionheader0.tsmmission21_easy>“现在我成了死神，世界的毁灭者”</missionheader0.tsmmission21_easy>
   <missionmessage0.tsmmission21_easy>从人类第一次用木棒打败入侵者，再到爱因斯坦在黑板上写下E=mc^2，技术的进步速度远超宇宙的预料，人猿掷出的木棒还未落地，在半空中已经变成万吨巨舰。我们拥抱技术的美好的同时，也应恐惧它带来的启示</missionmessage0.tsmmission21_easy>
@@ -82,7 +81,6 @@
     假说与论文堆满档案馆，但蛛网上所有的疑问、全部汇聚到中心的无解。久而久之，人们对这项研究失去兴趣，高层也不再过问，越来越多的资金被撤走，直到欧罗巴内战打响…林翰博士对三王的研究彻底断了经费。这也将他推向了最后极端。
     他要直接与神明对话，质问它们那令人窒息的、沉默的傲慢…（未完待续）</missionmessage0.tsmmission23>
   <missionsonarlabel.tsmmission23>新三王</missionsonarlabel.tsmmission23>
-
   <missionname.tsmmission23_easy>支线【大事件回顾：压电行动（其一）·三王登基</missionname.tsmmission23_easy>
   <missiondescription.tsmmission23_easy>“热泉书写草稿，毒素提供血肉，闪电拉下栏杆，自此欧罗巴的原始海洋生命诞生了。”这是林翰博士在研究雷龙时提出的“三位一体”假设；他总喜欢不断引用各种神话典故做形容，意图向人们解释欧罗巴海洋生物是如何诞生。而“三位一体”又由谁降下？林翰不断试图窥探造物主的动机，却落了个粉身碎骨。压电行动之战的后遗症，至今仍创伤着欧罗巴人的后代，或许答案无解，或许生命本身就是奇迹</missiondescription.tsmmission23_easy>
   <missionsuccess.tsmmission23_easy>旧神祛魅，科学永生，孩子们永远纪念你的胜利。</missionsuccess.tsmmission23_easy>
