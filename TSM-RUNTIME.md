@@ -73,12 +73,11 @@ V2 让相邻两个关键帧共享速度，拐弯时自然减速，手臂沿新�
 | 位置 | 职责 |
 | --- | --- |
 | `CSharp/Shared/TsmPlugin.cs` | 注册一个战斗模块，沿用项目的加载和清理流程。 |
-| `CSharp/Shared/WendigoChain.cs` | 单次抛链、拽回、解除和处决距离检查。 |
-| `CSharp/Client/WendigoChainDraw.cs` | 加载已有贴图，随角色绘制，插件卸载时释放。 |
-| `CSharp/Shared/WendigoMove.cs` | 从武器读取待机握姿，按肢体编号核对七招的骨骼、起手距离、时间与范围半径。使用单调三次 Hermite 插值，处理跨越正负 180° 的角度。新配置通过全部校验后才启用。 |
-| `CSharp/Shared/WendigoPose.cs` | 每个角色各自保存当前招式。每次物理更新只采样一次，物理计算前引导关节，计算后按双掌位置校正刀柄。收招时逐步交还给原生持握。跃劈让身体和未断开的四肢一起起跳，腾空时分腿，接地后交回原生步态。冲锋从 `takeoff` 起逐身体锁住向前的水平速度，到 `end` 后减速刹停；中断时也会清掉水平速度。 |
-| `CSharp/Shared/WendigoCombat.cs` | 注册与卸载游戏钩子，处理 AI 选招、命中、中断和范围伤害，七招都从主目标命中进入范围结算，并在冲锋期间拦截正向眩晕写入。原生攻击事件传递肢体编号。单机或服务端负责冲锋推进和伤害。 |
+| `CSharp/Shared/WendigoCombat.cs` | 注册与卸载钩子、AI 选招、命中和范围伤害。`WendigoChain` 处理抛链、牵引和断链。贴图加载与绘制只在 `CLIENT` 下编译。 |
+| `CSharp/Shared/WendigoPose.cs` | `WendigoMove` 校验 XML、骨骼和七招关键帧并插值。`WendigoPose` 管理单次动作、双手握持、起跳和冲锋。 |
 | `Characters/eyi/wendigo/Animations/wendigoWalk.xml` 和 `wendigoRun.xml` | 调整站距、头部和肢体扭矩、脚部落点与手臂控制力度。这些设置也会影响温迪戈平时的站姿和跑姿。移动速度、伤害、冷却和命中窗口沿用第一版。 |
+
+从旧版 V5 升级本地开发包时，先备份原目录，再用完整新目录替换。合并后的包不应留有旧的 `Shared/WendigoChain.cs`、`Shared/WendigoMove.cs` 或 `Client/WendigoChainDraw.cs`，否则 LuaCs 会编译重复定义。上述路径均相对 `CSharp/`。
 
 新增招式时先在活动骨骼里确定攻击肢体，再在 `WendigoMove` 登记编号、肢体类型和招式数量，补充招式 XML、选招条件与测试。通用插值和握持计算留在动作层。修改现有招式通常只需调整 XML 并重启双端。
 
