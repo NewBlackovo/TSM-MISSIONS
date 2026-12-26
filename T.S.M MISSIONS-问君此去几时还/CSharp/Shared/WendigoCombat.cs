@@ -23,7 +23,7 @@ namespace TSM.Runtime
 
         private static bool IsCharging(Character c) =>
             c != null && active.TryGetValue(c, out var pose) &&
-            pose.Move.Limb == WendigoMove.Charge && !pose.Expired;
+            pose.Move.Limb == WendigoMove.Charge && !pose.Expired && !pose.Cancelled;
 
         // Stun gates both AICharacter.Update and Character.AllowInput, so clearing it after the
         // fact still leaves a frozen tick. Swallow the write while the charge is committed instead.
@@ -106,7 +106,7 @@ namespace TSM.Runtime
                 return;
             }
             if (__0.attack.IsRunning) return;
-            if (active.TryGetValue(c, out var prev) && !prev.Expired)
+            if (active.TryGetValue(c, out var prev) && !prev.Expired && !prev.Cancelled)
             {
                 __result = false;
                 return;
@@ -129,7 +129,7 @@ namespace TSM.Runtime
                 (move.Limb == WendigoMove.Leap ? jump : move.Limb == WendigoMove.Charge ? rush : !jump && !rush);
         }
 
-        private static void Before(Limb __instance, float __0, ref float __4, out Vector2? __state)
+        private static void Before(Limb __instance, float __0, Vector2 __1, IDamageable __2, ref float __4, out Vector2? __state)
         {
             __state = null;
             var c = __instance.character;
@@ -145,17 +145,27 @@ namespace TSM.Runtime
                 __4 = float.MaxValue;
                 return;
             }
-            if (!active.TryGetValue(c, out var pose) || pose.Expired)
+            if (!active.TryGetValue(c, out var pose) || pose.Expired || pose.Cancelled)
             {
+                pose?.AbortCharge(rig, Authority);
                 active.Remove(c);
                 if (__instance.attack.IsRunning) { __4 = float.MaxValue; return; }
-                pose = new WendigoPose(rig, weapon, __instance, move);
+                pose = new WendigoPose(rig, weapon, __instance, move, __2 as Character);
                 active.Add(c, pose);
             }
             // Advance the native timer through windup and recovery without forcing a hit.
             float elapsed = __instance.attack.AttackTimer + __0;
             if (!Authority || pose.Attacker != __instance || pose.Hit || !CanContinue(c, pose) ||
-                elapsed < move.Hit || elapsed > move.End) __4 = float.MaxValue;
+                elapsed < move.Hit || __instance.attack.AttackTimer > move.End)
+            {
+                __4 = float.MaxValue;
+                return;
+            }
+            // AI steering distance includes a velocity prediction. At contact use the
+            // actual limb-to-target distance, still subject to native LOS and DamageRange.
+            if (__4 != float.MaxValue && __2 is Character target && target.Submarine == c.Submarine &&
+                move.Limb is WendigoMove.Thrust or WendigoMove.Leap or WendigoMove.Slam)
+                __4 = Vector2.Distance(__instance.SimPosition, __1) * 100f;
         }
 
         private static void After(Limb __instance, IDamageable __2, bool __result, Vector2? __state)
@@ -197,7 +207,7 @@ namespace TSM.Runtime
         {
             var c = __instance.Character;
             if (c == null || c.SpeciesName != "wendigo" || !active.TryGetValue(c, out var pose)) return;
-            if (!CanContinue(c, pose))
+            if (pose.Cancelled || !CanContinue(c, pose))
             {
                 pose.AbortCharge(__instance, Authority);
                 active.Remove(c);

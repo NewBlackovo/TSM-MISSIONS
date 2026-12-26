@@ -16,6 +16,11 @@ namespace TSM.Runtime
         internal bool Hit { get; set; }
         internal bool Expired => Time >= Move.Duration || Timing.TotalTime - started > Move.Duration + .25;
 
+        // A native miss at full duration sets cooldown. A cancelled windup resets
+        // the attack without cooldown and must immediately relinquish selection.
+        internal bool Cancelled => !Hit && !Attacker.attack.IsRunning && Attacker.attack.CoolDownTimer <= 0;
+        private readonly Character target;
+        private float gripCorrection;
         private readonly double started = Timing.TotalTime;
         private readonly LimbJoint shoulder;
         private readonly Vector2[] handles = new Vector2[2];
@@ -25,8 +30,9 @@ namespace TSM.Runtime
         private bool launched;
         private bool braking;
 
-        internal WendigoPose(AnimController rig, Item weapon, Limb attacker, WendigoMove move)
+        internal WendigoPose(AnimController rig, Item weapon, Limb attacker, WendigoMove move, Character target)
         {
+            this.target = target;
             Weapon = weapon;
             Attacker = attacker;
             Move = move;
@@ -68,10 +74,10 @@ namespace TSM.Runtime
         private void UpdateJump(AnimController rig, float dt, bool authority)
         {
             if (Time < Move.Takeoff || rig.InWater || !rig.Collider.Enabled) return;
-            if (!launched)
+            if (!launched && rig.OnGround && Time <= Move.Takeoff + .10f)
             {
                 launched = true;
-                if (authority && Attacker.attack.IsRunning && rig.OnGround) Launch(rig);
+                if (authority && Attacker.attack.IsRunning) Launch(rig);
             }
             // Clients follow the replicated collider, including its real landing time.
             if (!rig.OnGround && restY < 0) GuideLegs(rig, dt);
@@ -85,7 +91,7 @@ namespace TSM.Runtime
                 if (!rig.OnGround || rig.InWater) return;
                 launched = true;
             }
-            const float rampTime = .075f;
+            const float rampTime = .10f;
             if (Time >= Move.End + rampTime)
             {
                 HaltCharge(rig);
@@ -137,7 +143,18 @@ namespace TSM.Runtime
         {
             var body = rig.Collider;
             var v = body.LinearVelocity;
-            var impulse = new Vector2(Dir * Move.Speed - v.X, Math.Max(0, Move.Lift - v.Y));
+            // Commit once at takeoff. Leave space for the blade instead of jumping
+            // past a close target. No steering, teleporting or retargeting in flight.
+            float speed = Move.Speed;
+            if (target != null && !target.Removed && !target.IsDead && target.Submarine == Attacker.character.Submarine)
+            {
+                float ahead = (target.SimPosition.X - body.SimPosition.X) * Dir;
+                if (ahead <= 0) return;
+                float flight = Math.Max(.1f, Move.End - Move.Takeoff);
+                float lead = Math.Clamp(target.AnimController.Collider.LinearVelocity.X * Dir * .16f, -.28f, .28f);
+                speed = Math.Clamp((ahead + lead - 1.05f) / flight, Move.Speed * .91f, Move.Speed * 1.22f);
+            }
+            var impulse = new Vector2(Dir * speed - v.X, Math.Max(0, Move.Lift - v.Y));
             // Accelerate the connected body together so the collider cannot yank the feet behind it.
             body.ApplyLinearImpulse(impulse * body.Mass, 8f);
             foreach (var part in rig.Limbs)
@@ -223,9 +240,12 @@ namespace TSM.Runtime
             float delta = MathHelper.WrapAngle(MathF.Atan2(axis.Y, axis.X) - intended);
             // Ease from the native hold and fade out before returning control. Near-overlapping
             // palms cannot define a stable angle, so trust the keyed orientation in that case.
-            float blend = Math.Clamp(Math.Min(Time, Move.Duration - Time) / .065f, 0f, 1f);
+            float blend = MathHelper.SmoothStep(0, 1, Math.Min(Time, Move.Duration - Time) / .075f);
             float confidence = Math.Clamp(axis.LengthSquared() / .025f, 0f, 1f);
-            float angle = intended + Math.Clamp(delta, -1.3f, 1.3f) * confidence * blend;
+            // Filter only the palm correction, never delay the authored strike.
+            float desired = Math.Clamp(delta, -1.3f, 1.3f) * confidence;
+            gripCorrection = desired + Math.Clamp((gripCorrection - desired) * .34f, -.055f, .055f);
+            float angle = intended + gripCorrection * blend;
             var pos = palm - Vector2.Transform(rear, Matrix.CreateRotationZ(angle));
             Weapon.SetTransform(pos, angle, findNewHull: false, setPrevTransform: false);
         }

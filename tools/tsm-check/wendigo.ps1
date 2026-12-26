@@ -67,6 +67,23 @@ function Get-Choices($char,$target){
    if($method.Invoke($char.AIController,@($char.AnimController.Limbs[$idx],$ctx,$target))){$idx}
  }
 }
+# Native AI resets the timer without cooldown if it loses range during windup.
+# No stale pose may keep the other limbs locked out on the following tick.
+$actor=New-Warrior 165
+$target=New-Body human
+Set-Offset $target $actor.SimPosition .75
+$a=$actor.AnimController
+foreach($id in 3,5,14,13,2,4){
+ $atk=$a.Limbs[$id]
+ if($atk.attack.AfterAttack.ToString() -ne 'Pursue'){throw "Idle cooldown on $id"}
+ $argsHit=[object[]]@($dt,$target.AnimController.MainLimb.SimPosition,$target,$null,[single]-1,$target.AnimController.MainLimb)
+ if($atk.GetType().GetMethod('UpdateAttack',$instance).Invoke($atk,$argsHit)){throw 'Hit during windup'}
+ $atk.attack.ResetAttackTimer()
+ if((Get-Choices $actor $target) -join ',' -ne '3,5,13,2'){throw "Stale pose after cancelling $id"}
+}
+$actor.Remove()
+$target.Remove()
+'All six windup resets released selection'
 $baseX=0
 foreach($id in 3,5,14,13,2,4){
  $baseX+=20
@@ -246,7 +263,17 @@ $aiType=Get-TestType EnemyAIController
 $null=$fixture.Patch($aiType.GetMethod('UpdateLimbAttack',$instance),[HarmonyLib.HarmonyMethod]::new([OfflineNetworkFixture].GetMethod('SkipPacket')))
 $update=$aiType.GetMethod('UpdateAttack',$instance)
 $baseX=0
-foreach($dist in 2.9,3.39,2.1,1.71,1.64,1.46,1.21,.94,.67,3.43,4.5,5.4){
+$cases = foreach($d in 3.405,2.9,3.39,2.1,1.71,1.64,1.46,1.21,.94,.67,3.43,4.5,5.4){
+ @{distance=$d;speed=0}
+}
+# Scripted horizontal movement in m/s. Require the intended move on the first swing.
+$cases += @(@{distance=1.55;speed=.65;limb='RightHand'},
+            @{distance=3.15;speed=.45;limb='RightForearm'},
+            @{distance=2.6;speed=-.7;limb='RightForearm'},
+            @{distance=4.5;speed=.6;limb='LeftArm'},
+            @{distance=1.20;speed=.32;limb='LeftForearm';slam=$true})
+foreach($case in $cases){
+ $dist=$case.distance
  $baseX+=20
  $actor=New-Warrior $baseX
  $target=New-Body human
@@ -262,6 +289,9 @@ foreach($dist in 2.9,3.39,2.1,1.71,1.64,1.46,1.21,.94,.67,3.43,4.5,5.4){
  $field.SetValue($ai,$par)
  $ai.State='Attack'
  $reset=$a.GetType().GetMethod('ResetPullJoints',$instance)
+ # Hold the other close-range attacks on cooldown to exercise the overhead slam.
+ if($case.slam){foreach($other in 2,3,5){$a.Limbs[$other].attack.SetCoolDown($false)}}
+ $started=$false
  $maxY=10
  $hitType=$null
  for($f=-70;$f -le 85;$f++){
@@ -270,9 +300,16 @@ foreach($dist in 2.9,3.39,2.1,1.71,1.64,1.46,1.21,.94,.67,3.43,4.5,5.4){
   $a.Collider.FarseerBody.IgnoreGravity=!$air
   if(!$air){$a.Collider.LinearVelocity=[Microsoft.Xna.Framework.Vector2]::Zero}
   if($f -ge 0){
-   Set-Offset $target ([Microsoft.Xna.Framework.Vector2]::new($baseX,10)) $dist
-   $target.AnimController.Collider.LinearVelocity=[Microsoft.Xna.Framework.Vector2]::Zero
+   Set-Offset $target ([Microsoft.Xna.Framework.Vector2]::new($baseX,10)) ($dist+$case.speed*$dt*$f)
+   $target.AnimController.Collider.LinearVelocity=[Microsoft.Xna.Framework.Vector2]::new($case.speed,0)
    $null=$update.Invoke($ai,@($dt))
+   if($case.limb -and $target.Vitality -ge 100){
+     if($started -and !$ai.AttackLimb.attack.IsRunning){throw "Interrupted first swing at $dist"}
+     if($ai.AttackLimb.attack.IsRunning){
+       if($case.limb -ne $ai.AttackLimb.type.ToString()){throw "Wrong first swing at $dist"}
+       $started=$true
+     }
+   }
    if ($target.Vitality -lt 100){$hitType=$ai.AttackLimb.type.ToString();"AI hit $dist frame=$f attack=$hitType height=$($maxY-10) advance=$([math]::Round($a.Collider.SimPosition.X-$baseX,2))";break}
   }
   $null=$reset.Invoke($a,(,$null))
@@ -283,10 +320,11 @@ foreach($dist in 2.9,3.39,2.1,1.71,1.64,1.46,1.21,.94,.67,3.43,4.5,5.4){
   $maxY=[math]::Max($maxY,[double]$a.Collider.SimPosition.Y)
  }
  if($target.Vitality -ge 100){throw "AI failed to hit at $dist"}
- if($dist -ge 1.68 -and $dist -lt 3.41 -and ($maxY -lt 10.2 -or $a.Collider.SimPosition.X -lt $baseX+1)){
+ if($case.limb -and $hitType -ne $case.limb){throw "Wrong attack on moving target at $dist"}
+ if($dist -ge 1.68 -and $dist -le 3.4 -and ($maxY -lt 10.2 -or $a.Collider.SimPosition.X -lt $baseX+1)){
    throw "Leap failed at $dist"
  }
- if($dist -ge 3.41){
+ if($dist -gt 3.4){
    if($hitType -ne 'LeftArm'){throw "Expected far-range charge at $dist but used $hitType"}
    if($a.Collider.SimPosition.X-$baseX -lt 1 -or $maxY -gt 10.02){throw "Charge did not close in at $dist"}
  }
