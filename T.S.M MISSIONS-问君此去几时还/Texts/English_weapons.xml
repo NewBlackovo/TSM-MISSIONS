@@ -987,26 +987,26 @@ Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
     WeaponDamageModifier: 1.0
     RPM: 444
     Penetration: 0%</entitydescription.tsm_lm_l85a2>
-  <entityname.tsm_lm_famas>‖color:50,150,50,255‖Coalition FAMAS Bullpup Automatic Rifle‖color:end‖</entityname.tsm_lm_famas>
+  <entityname.tsm_lm_famas>‖color:2,167,252,255‖Coalition FAMAS Bullpup Automatic Rifle‖color:end‖</entityname.tsm_lm_famas>
   <entitydescription.tsm_lm_famas>The efficient movement of the locking lever delayed blowback mechanism gives the FAMAS the most violent rate of fire among rifles. However, its drawbacks are also very obvious; the extremely high rate of fire leads to poor endurance, hence the inclusion of a three-round burst selector. It uses the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine.
     WeaponDamageModifier: 0.9
     RPM: 571
     Penetration: 0%</entitydescription.tsm_lm_famas>
-  <entityname.tsm_lm_aug>‖color:50,150,50,255‖Coalition AUG Assault Rifle‖color:end‖</entityname.tsm_lm_aug>
+  <entityname.tsm_lm_aug>‖color:143,109,212,255‖Coalition AUG Assault Rifle‖color:end‖</entityname.tsm_lm_aug>
   <entitydescription.tsm_lm_aug>A benchmark bullpup rifle. Extensive use of engineering plastics keeps the weapon lightweight, while offering excellent stability. Even novice shooters can handle it with ease, though its relatively low rate of fire may result in insufficient suppression in extreme situations.. It uses the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine.
     WeaponDamageModifier: 1.0
-    RPM: 480
+    RPM: 461
     Penetration: 10%</entitydescription.tsm_lm_aug>
-  <entityname.tsm_lm_tavor21>‖color:2,167,252,255‖Coalition Tavor-21 Bullpup Assault Rifle‖color:end‖</entityname.tsm_lm_tavor21>
+  <entityname.tsm_lm_tavor21>‖color:143,109,212,255‖Coalition Tavor-21 Bullpup Assault Rifle‖color:end‖</entityname.tsm_lm_tavor21>
   <entitydescription.tsm_lm_tavor21>A stable and reliable bullpup rifle with more comprehensive modularity. However, its high cost and lack of standout advantages led to it not being adopted by the Coalition, instead serving as a transitional product for advanced bullpup rifles. It uses the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine.
-    WeaponDamageModifier: 1.0
+    WeaponDamageModifier: 1.15
     RPM: 500
-    Penetration: 15%</entitydescription.tsm_lm_tavor21>
+    Penetration: 10%</entitydescription.tsm_lm_tavor21>
   <entityname.tsm_lm_mdr>‖color:143,109,212,255‖Coalition MDR Bullpup Battle Rifle‖color:end‖</entityname.tsm_lm_mdr>
   <entitydescription.tsm_lm_mdr>As combat conditions worsened, the Coalition found its small-caliber ammunition increasingly inadequate. To break this dilemma, they developed this new large-caliber bullpup rifle. The entire gun is made from exotic materials, with a top rail machined directly into the body to ensure the precision and reliability of scope mounting. It uses ‖color:0,200,0,255‖7.62*51mm‖color:end‖ bullets.
     WeaponDamageModifier: 1.1
-    RPM: 522
-    Penetration: 0%</entitydescription.tsm_lm_mdr>
+    RPM: 500
+    Penetration: 5%</entitydescription.tsm_lm_mdr>
   <entityname.tsm_lm_mdr_c>‖color:253,250,5,255‖Coalition MDR Bullpup Battle Rifle - Infiltration Type‖color:end‖</entityname.tsm_lm_mdr_c>
   <entitydescription.tsm_lm_mdr_c>This gun is a specially modified product for decapitation operations, with a custom suppressor added for better infiltration. It uses ‖color:0,200,0,255‖7.62*51mm‖color:end‖ bullets.
     WeaponDamageModifier: 1.25
@@ -1015,8 +1015,8 @@ Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
   <entityname.tsm_lm_vhs2>‖color:143,109,212,255‖Coalition VHS—2 "Villain" Advanced Bullpup Battle Rifle‖color:end‖</entityname.tsm_lm_vhs2>
   <entitydescription.tsm_lm_vhs2>The ideal bullpup rifle, integrating the strengths of its predecessors. The high rate of fire and accuracy have made the "Villain" well-known. The fully modernized modules and extensive use of engineering plastics make it not only lightweight and versatile but also very aesthetically pleasing, earning high praise from frontline units. It uses the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine.
     WeaponDamageModifier: 1.25
-    RPM: 571
-    Penetration: 0%</entitydescription.tsm_lm_vhs2>
+    RPM: 545
+    Penetration: 15%</entitydescription.tsm_lm_vhs2>
   <entityname.tsm_lm_rm277>‖color:162,26,26,255‖Coalition RM277 Prototype Bullpup Rifle‖color:end‖</entityname.tsm_lm_rm277>
   <entitydescription.tsm_lm_rm277>Undoubtedly a revolutionary product, it brings together the cutting-edge technologies of General Dynamics and Future Weapon Systems, offering dual advantages in firepower and accuracy. This rifle uses a unique ‖color:0,200,0,255‖6.8*51‖color:end‖ caliber magazine, demonstrating real and astonishing precision and armor-piercing capabilities on the battlefield. The custom suppressor not only extends the barrel's lifespan but also reduces flash and sound levels to extremely low levels.
     WeaponDamageModifier: 1.2
@@ -1043,42 +1043,42 @@ Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
     WeaponDamageModifier: 1.15
     RPM: 522
     Penetration: 0%</entitydescription.tsm_lm_ar15>
-  <entityname.tsm_lm_car15>‖color:2,167,252,255‖Union CAR-15 Assault Rifle‖color:end‖</entityname.tsm_lm_car15>
+  <entityname.tsm_lm_car15>‖color:50,150,50,255‖Union CAR-15 Assault Rifle‖color:end‖</entityname.tsm_lm_car15>
   <entitydescription.tsm_lm_car15>An old carbine and one of the earliest models of Union rifles. Though rarely seen on the frontline anymore, its compact size paired with a large suppressor allows special forces to take out sentries with precision. Do not expect it to penetrate modern body armor, and its spread during sustained fire is far from ideal. Uses Union-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazines.
     WeaponDamageModifier: 1.1
     RPM: 522
     Penetration: 0%</entitydescription.tsm_lm_car15>
   <entityname.tsm_lm_M4>‖color:2,167,252,255‖Coalition M4 Assault Rifle‖color:end‖</entityname.tsm_lm_M4>
   <entitydescription.tsm_lm_M4>An old carbine that doesn't use the banned 6.8mm ammunition by the Coalition. However, its excellent design still makes it the most widely used weapon in the Coalition today. It uses the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine.
-    WeaponDamageModifier: 1.25
-    RPM: 480
+    WeaponDamageModifier: 1.2
+    RPM: 545
     Penetration: 0%</entitydescription.tsm_lm_M4>
   <entityname.tsm_lm_hk416>‖color:143,109,212,255‖Coalition HK416 Assault Rifle‖color:end‖</entityname.tsm_lm_hk416>
   <entitydescription.tsm_lm_hk416>Using the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine, the HK416 assault rifle has become an indispensable weapon for submariners in the perilous abyssal environment. It not only meets the combat needs of the deep-sea colony with its excellent reliability and versatility but also serves as a mainstay for crew members against unknown threats in an environment filled with darkness and fear.
     WeaponDamageModifier: 1.3
-    RPM: 480
+    RPM: 560
     Penetration: 10%</entitydescription.tsm_lm_hk416>
   <entityname.tsm_lm_mk18>‖color:2,167,252,255‖Coalition MK18 Assault Rifle‖color:end‖</entityname.tsm_lm_mk18>
   <entitydescription.tsm_lm_mk18>The shorter barrel gives it higher mobility, and its powerful burst fire made it the standard assault rifle of the Coalition for a time. It uses the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine.
-    WeaponDamageModifier: 1.0
-    RPM: 522
-    Penetration: 20%</entitydescription.tsm_lm_mk18>
-  <entityname.tsm_lm_g36c>‖color:143,109,212,255‖Coalition G36C Assault Rifle‖color:end‖</entityname.tsm_lm_g36c>
-  <entitydescription.tsm_lm_g36c>Used as a breaching weapon in Coalition assault operations, so "short" and "light" are its main features. However, the recoil has not increased as a result, but rather the ergonomics make it more stable and have received praise from many station security officers. It uses the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine.
     WeaponDamageModifier: 1.15
-    RPM: 522
-    Penetration: 15%</entitydescription.tsm_lm_g36c>
-  <entityname.tsm_lm_g36ka4>‖color:143,109,212,255‖Coalition G36KA4 Assault Rifle‖color:end‖</entityname.tsm_lm_g36ka4>
+    RPM: 571
+    Penetration: 5%</entitydescription.tsm_lm_mk18>
+  <entityname.tsm_lm_g36c>‖color:2,167,252,255‖Coalition G36C Assault Rifle‖color:end‖</entityname.tsm_lm_g36c>
+  <entitydescription.tsm_lm_g36c>Used as a breaching weapon in Coalition assault operations, so "short" and "light" are its main features. However, the recoil has not increased as a result, but rather the ergonomics make it more stable and have received praise from many station security officers. It uses the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine.
+    WeaponDamageModifier: 1.1
+    RPM: 500
+    Penetration: 10%</entitydescription.tsm_lm_g36c>
+  <entityname.tsm_lm_g36ka4>‖color:2,167,252,255‖Coalition G36KA4 Assault Rifle‖color:end‖</entityname.tsm_lm_g36ka4>
   <entitydescription.tsm_lm_g36ka4>A shorter standard improved model, although a bit bulkier in length, it gains more powerful firepower. It uses the Coalition-issued ‖color:0,200,0,255‖5.56mm‖color:end‖ magazine.
-    WeaponDamageModifier: 1.25
+    WeaponDamageModifier: 1.15
     RPM: 462
-    Penetration: 10%</entitydescription.tsm_lm_g36ka4>
+    Penetration: 15%</entitydescription.tsm_lm_g36ka4>
   <entityname.tsm_lm_scarh>‖color:143,109,212,255‖Coalition SCAR—H Heavy Battle Rifle‖color:end‖</entityname.tsm_lm_scarh>
   <entitydescription.tsm_lm_scarh>The Coalition's standard 5.56*45 caliber bullets were found to be insufficient in penetrating increasingly advanced body armor. To meet the higher long-range penetration requirements of special forces for complex and varied combat missions, this heavy battle rifle was developed. It uses ‖color:0,200,0,255‖7.62*51mm‖color:end‖ bullets.
     WeaponDamageModifier: 1.0
     RPM: 500
     Penetration: 10%</entitydescription.tsm_lm_scarh>
-  <entityname.tsm_lm_mcx>‖color:162,26,26,255‖Coalition MCX·Spear Prototype Rifle‖color:end‖</entityname.tsm_lm_mcx>
+  <entityname.tsm_lm_mcx>‖color:143,109,212,255‖Coalition MCX·Spear Prototype Rifle‖color:end‖</entityname.tsm_lm_mcx>
   <entitydescription.tsm_lm_mcx>An experimental advanced weapon planned for special forces, hailed as the pinnacle of the AR series rifles. It uses an experimental ‖color:0,200,0,255‖6.8*51‖color:end‖ magazine with considerable lethality and is equipped with a fully modernized modular platform.
     WeaponDamageModifier: 1.0
     RPM: 522
@@ -1093,7 +1093,7 @@ Scroll the mouse wheel to zoom in and out</entitydescription.tsm_sight_elcan>
     WeaponDamageModifier: 1.2
     RPM: 522
     Penetration: 0%</entitydescription.tsm_lm_mk14ebr>
-  <entityname.tsm_lm_hk433>‖color:162,26,26,255‖Coalition HK433 Assault Rifle‖color:end‖</entityname.tsm_lm_hk433>
+  <entityname.tsm_lm_hk433>‖color:143,109,212,255‖Coalition HK433 Assault Rifle‖color:end‖</entityname.tsm_lm_hk433>
   <entitydescription.tsm_lm_hk433>Uses ‖color:0,200,0,255‖5.56‖color:end‖ caliber bullets or ‖color:0,200,0,255‖.300blk magazine‖color:end‖. Based on a brand-new, unique, scalable, and efficient weapon platform, it is a standard weapon for future military and security officers. However, due to the demanding materials, it has not been adopted. Some officers are willing to pay out of pocket to get such an exquisite weapon.
     WeaponDamageModifier: 1.3
     RPM: 522

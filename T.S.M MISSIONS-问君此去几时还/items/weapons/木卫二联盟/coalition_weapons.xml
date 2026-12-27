@@ -392,12 +392,13 @@
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="tsm_lm_weaponbox" amount="1" />
       <RequiredItem identifier="tsm_item_box" amount="1" />
+      <RequiredItem identifier="tsm_hpc" amount="1" />
       <RequiredItem identifier="tsm_lm_famas" amount="1" />
     </Fabricate>
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="20" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="40" />
       <RequiredItem identifier="tsm_lm_aug" amount="1" />
-      <Item identifier="tsm_lm_weaponbox" amount="1" />
+      <Item identifier="tsm_hpc" amount="1" />
     </Fabricate>
     <Deconstruct time="10">
       <Item identifier="aluminium" />
@@ -418,7 +419,7 @@
         <Conditional HasTag="tsm_headshoot" />
       </StatusEffect>
     </Holdable>
-    <RangedWeapon reload="0.125" holdtrigger="true" weapondamagemodifier="1" penetration="0.1" barrelpos="270,18" spread="13" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.3">
+    <RangedWeapon reload="0.13" holdtrigger="true" weapondamagemodifier="1.1" penetration="0.05" barrelpos="270,18" spread="13" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.3">
       <Crosshair texture="%ModDir%/items/weapons/crosshair.png" sourcerect="32,1276,198,198" />
       <CrosshairPointer texture="%ModDir%/items/weapons/crosshair.png" sourcerect="302,1276,198,198" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="229,221,215,255" />
@@ -552,13 +553,14 @@
     <Fabricate suitablefabricators="tsm_fabricator" requiredtime="30" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem identifier="tsm_lm_weaponbox" amount="1" />
+      <RequiredItem identifier="tsm_hpc" amount="1" />
       <RequiredItem identifier="tsm_lm_aug" amount="1" />
       <RequiredItem identifier="tsm_plastic" amount="3" />
     </Fabricate>
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="20" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="45" />
       <RequiredItem identifier="tsm_lm_tavor21" amount="1" />
-      <Item identifier="tsm_lm_weaponbox" amount="1" />
+      <Item identifier="tsm_hpc" amount="1" />
     </Fabricate>
     <Deconstruct time="10">
       <Item identifier="steel" />
@@ -588,7 +590,7 @@
       </StatusEffect>
     </Holdable>
     <StatusHUD range="500" thermalgoggles="false" showtexts="false" showdeadcharacters="false" drawhudwhenequipped="true" />
-    <RangedWeapon reload="0.12" holdtrigger="true" weapondamagemodifier="1" penetration="0.15" barrelpos="170,17" spread="12" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.3">
+    <RangedWeapon reload="0.12" holdtrigger="true" weapondamagemodifier="1.15" penetration="0.1" barrelpos="170,17" spread="12" unskilledspread="30" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.3">
       <Crosshair texture="%ModDir%/items/weapons/crosshair.png" sourcerect="34,2379,198,199" />
       <CrosshairPointer texture="%ModDir%/items/weapons/crosshair.png" sourcerect="310,2379,198,199" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="229,221,215,255" />
@@ -790,7 +792,7 @@
     <Price baseprice="455" sold="false" />
     <Fabricate suitablefabricators="tsm_fabricator" requiredtime="30" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="55" />
-      <RequiredItem identifier="tsm_hpc" amount="2" />
+      <RequiredItem tag="tsm_touhou_item_3" amount="1" />
       <RequiredItem identifier="tsm_lm_tavor21" amount="1" />
       <RequiredItem identifier="tsm_lm_weaponbox" amount="1" />
       <RequiredItem identifier="tsm_plastic" amount="4" />
@@ -798,7 +800,7 @@
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="20" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="55" />
       <RequiredItem identifier="tsm_lm_vhs2" amount="1" />
-      <RequiredItem identifier="tsm_hpc" amount="1" />
+      <RequiredItem tag="tsm_touhou_item_3" amount="1" />
     </Fabricate>
     <Deconstruct time="10">
       <Item identifier="titaniumaluminiumalloy" />
@@ -829,7 +831,7 @@
       </StatusEffect>
     </Holdable>
     <StatusHUD range="500" thermalgoggles="false" showtexts="false" showdeadcharacters="false" drawhudwhenequipped="true" />
-    <RangedWeapon reload="0.105" holdtrigger="true" weapondamagemodifier="1.25" barrelpos="195,10" spread="13" unskilledspread="30" combatPriority="85" drawhudwhenequipped="true" crosshairscale="0.3">
+    <RangedWeapon reload="0.11" holdtrigger="true" weapondamagemodifier="1.25" penetration="0.15" barrelpos="195,10" spread="13" unskilledspread="30" combatPriority="85" drawhudwhenequipped="true" crosshairscale="0.3">
       <Crosshair texture="%ModDir%/items/weapons/crosshair.png" sourcerect="309,2164,198,198" />
       <CrosshairPointer texture="%ModDir%/items/weapons/crosshair.png" sourcerect="27,2154,212,215" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="229,221,215,255" />
@@ -1058,13 +1060,13 @@
       <RequiredSkill identifier="weapons" level="60" />
       <RequiredItem identifier="tsm_lm_weaponbox" amount="2" />
       <RequiredItem identifier="tsm_lm_tavor21" amount="1" />
-      <RequiredItem identifier="tsm_hpc" amount="2" />
+      <RequiredItem tag="tsm_touhou_item_3" amount="1" />
       <RequiredItem identifier="tsm_item_box" amount="2" />
     </Fabricate>
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="20" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="60" />
       <RequiredItem identifier="tsm_lm_mdr" amount="1" />
-      <Item identifier="tsm_hpc" amount="1" />
+      <RequiredItem tag="tsm_touhou_item_3" amount="1" />
     </Fabricate>
     <Deconstruct time="10">
       <Item identifier="titanium" />
@@ -1095,7 +1097,7 @@
       </StatusEffect>
     </Holdable>
     <StatusHUD range="500" thermalgoggles="false" showtexts="false" showdeadcharacters="false" drawhudwhenequipped="true" />
-    <RangedWeapon reload="0.115" holdtrigger="true" weapondamagemodifier="1.1" barrelpos="195,25" spread="9" unskilledspread="35" combatPriority="85" drawhudwhenequipped="true" crosshairscale="0.3">
+    <RangedWeapon reload="0.12" holdtrigger="true" weapondamagemodifier="1.2" penetration="0.05" barrelpos="195,25" spread="9" unskilledspread="35" combatPriority="85" drawhudwhenequipped="true" crosshairscale="0.3">
       <Crosshair texture="%ModDir%/items/weapons/crosshair.png" sourcerect="309,1936,198,199" />
       <CrosshairPointer texture="%ModDir%/items/weapons/crosshair.png" sourcerect="27,1926,212,215" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="229,221,215,255" />
@@ -2687,7 +2689,7 @@
     <SkillRequirementHint identifier="weapons" level="30" />
   </Item>
   <!--M4-->
-  <Item name="M4" identifier="tsm_lm_m4" subcategory="tsm_coalition" category="weapon" cargocontaineridentifier="tsm_metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,lm_gun,lm_guns,416_item,provocativetohumanai,bulkyweapon,tsm_allowoverheadshooting" scale="0.25" HideConditionBar="true" impactsoundtag="impact_metal_light">
+  <Item name="M4" identifier="tsm_lm_m4" subcategory="tsm_coalition" category="weapon" cargocontaineridentifier="tsm_metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,lm_gun,lm_guns,provocativetohumanai,bulkyweapon,tsm_allowoverheadshooting" scale="0.25" HideConditionBar="true" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <InventoryIcon texture="%ModDir%/items/weapons/木卫二联盟/coalition.png" sourcerect="2239,3660,168,188" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/木卫二联盟/coalition.png" sourcerect="613,3547,466,113" depth="0.55" origin="0.5,0.5" />
@@ -2736,7 +2738,7 @@
       </StatusEffect>
     </Holdable>
     <StatusHUD range="500" thermalgoggles="false" showtexts="false" showdeadcharacters="false" drawhudwhenequipped="true" />
-    <RangedWeapon reload="0.125" weapondamagemodifier="1.25" holdtrigger="true" barrelpos="235,38" spread="12" unskilledspread="35" combatPriority="88" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.11" weapondamagemodifier="1.2" holdtrigger="true" barrelpos="235,38" spread="12" unskilledspread="35" combatPriority="88" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="%ModDir%/items/weapons/crosshair.png" sourcerect="311,3750,198,199" />
       <CrosshairPointer texture="%ModDir%/items/weapons/crosshair.png" sourcerect="35,3750,198,199" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="229,221,215,255" />
@@ -2957,7 +2959,7 @@
     <SkillRequirementHint identifier="weapons" level="45" />
   </Item>
   <!--hk416-->
-  <Item name="hk416" identifier="tsm_lm_hk416" subcategory="tsm_coalition" category="weapon" cargocontaineridentifier="tsm_metalcrate" tags="mediumitem,weapon,gun,hk433_item,gunsmith,mountableweapon,lm_gun,lm_guns,mcx,provocativetohumanai,bulkyweapon,tsm_allowoverheadshooting" HideConditionBar="true" scale="0.25" impactsoundtag="impact_metal_light">
+  <Item name="hk416" identifier="tsm_lm_hk416" subcategory="tsm_coalition" category="weapon" cargocontaineridentifier="tsm_metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,lm_gun,lm_guns,mcx,provocativetohumanai,bulkyweapon,tsm_allowoverheadshooting" HideConditionBar="true" scale="0.25" impactsoundtag="impact_metal_light">
     <PreferredContainer primary="secarmcab" secondary="armcab,weaponholder" />
     <InventoryIcon texture="%ModDir%/items/weapons/木卫二联盟/coalition.png" sourcerect="1571,1673,178,200" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/items/weapons/木卫二联盟/coalition.png" sourcerect="635,1720,405,134" depth="0.55" origin="0.5,0.5" />
@@ -2965,8 +2967,8 @@
     <Price baseprice="567" sold="false" />
     <Fabricate suitablefabricators="tsm_fabricator" requiredtime="45" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="60" />
-      <RequiredItem tag="416_item" mincondition="1" />
-      <RequiredItem identifier="tsm_hpc" amount="2" />
+      <RequiredItem identifier="tsm_lm_mk18" amount="1" />
+      <RequiredItem amount="1" tag="tsm_touhou_item_3" />
       <RequiredItem identifier="tsm_lm_weaponbox" amount="3" />
       <RequiredItem identifier="tsm_plastic" amount="2" />
       <RequiredItem identifier="tsm_item_box" amount="1" />
@@ -2974,7 +2976,7 @@
     <Fabricate suitablefabricators="tsm_fabricator_quality" requiredtime="20" requiresrecipe="false">
       <RequiredSkill identifier="weapons" level="60" />
       <RequiredItem identifier="tsm_lm_hk416" amount="1" />
-      <Item identifier="tsm_hpc" amount="1" />
+      <RequiredItem amount="1" tag="tsm_touhou_item_3" />
     </Fabricate>
     <Deconstruct time="10" chooserandom="true" amount="4">
       <Item identifier="titaniumaluminiumalloy" />
@@ -3004,7 +3006,7 @@
       </StatusEffect>
     </Holdable>
     <StatusHUD range="500" thermalgoggles="false" showtexts="false" showdeadcharacters="false" drawhudwhenequipped="true" />
-    <RangedWeapon reload="0.125" weapondamagemodifier="1.3" penetration="0.1" holdtrigger="true" barrelpos="200,25" spread="11" unskilledspread="30" combatPriority="90" drawhudwhenequipped="true" crosshairscale="0.2">
+    <RangedWeapon reload="0.107" weapondamagemodifier="1.3" penetration="0.1" holdtrigger="true" barrelpos="200,25" spread="11" unskilledspread="30" combatPriority="90" drawhudwhenequipped="true" crosshairscale="0.2">
       <Crosshair texture="%ModDir%/items/weapons/crosshair.png" sourcerect="32,4469,241,243" />
       <CrosshairPointer texture="%ModDir%/items/weapons/crosshair.png" sourcerect="336,4520,176,175" />
       <ParticleEmitter particle="muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" colormultiplier="229,221,215,255" />
@@ -3233,7 +3235,7 @@
       <RequiredItem amount="4" identifier="tsm_plastic" />
       <RequiredItem amount="3" identifier="tsm_item_box" />
       <RequiredItem amount="2" identifier="tsm_lm_weaponbox" />
-      <RequiredItem mincondition="1" tag="mcx" />
+      <RequiredItem amount="1" identifier="tsm_lm_m4" />
     </Fabricate>
     <Fabricate requiredtime="20" requiresrecipe="false" suitablefabricators="tsm_fabricator_quality">
       <RequiredSkill identifier="weapons" level="70" />
@@ -3437,7 +3439,7 @@
       </StatusEffect>
     </Holdable>
     <StatusHUD drawhudwhenequipped="true" range="500" showdeadcharacters="false" showtexts="false" thermalgoggles="false" />
-    <RangedWeapon barrelpos="185,31" combatPriority="87" crosshairscale="0.2" drawhudwhenequipped="true" holdtrigger="true" penetration="0.2" reload="0.115" spread="11" unskilledspread="30">
+    <RangedWeapon barrelpos="185,31" combatPriority="87" crosshairscale="0.2" drawhudwhenequipped="true" holdtrigger="true" penetration="0.05" weapondamagemodifier="1.1" reload="0.105" spread="11" unskilledspread="30">
       <Crosshair sourcerect="311,3750,198,199" texture="%ModDir%/items/weapons/crosshair.png" />
       <CrosshairPointer sourcerect="35,3750,198,199" texture="%ModDir%/items/weapons/crosshair.png" />
       <ParticleEmitter colormultiplier="229,221,215,255" particle="muzzleflash" particleamount="1" velocitymax="0" velocitymin="0" />
@@ -3651,7 +3653,7 @@
     <Price baseprice="454" sold="false" />
     <Fabricate requiredtime="45" requiresrecipe="false" suitablefabricators="tsm_fabricator">
       <RequiredSkill identifier="weapons" level="65" />
-      <RequiredItem amount="1" identifier="tsm_lm_mk18" />
+      <RequiredItem amount="1" identifier="tsm_lm_car15" />
       <RequiredItem amount="2" identifier="tsm_plastic" />
       <RequiredItem amount="1" identifier="tsm_lm_weaponbox" />
       <RequiredItem amount="3" identifier="tsm_item_box" />
@@ -3692,7 +3694,7 @@
       </StatusEffect>
     </Holdable>
     <StatusHUD drawhudwhenequipped="true" range="500" showdeadcharacters="false" showtexts="false" thermalgoggles="false" />
-    <RangedWeapon barrelpos="195,18" combatPriority="87" crosshairscale="0.2" drawhudwhenequipped="true" holdtrigger="true" penetration="0.15" reload="0.115" spread="10" unskilledspread="30" weapondamagemodifier="1.15">
+    <RangedWeapon barrelpos="195,18" combatPriority="87" crosshairscale="0.2" drawhudwhenequipped="true" holdtrigger="true" penetration="0.1" reload="0.12" spread="10" unskilledspread="30" weapondamagemodifier="1.1">
       <Crosshair sourcerect="32,1069,198,198" texture="%ModDir%/items/weapons/crosshair.png" />
       <CrosshairPointer sourcerect="302,1069,198,198" texture="%ModDir%/items/weapons/crosshair.png" />
       <ParticleEmitter colormultiplier="229,221,215,255" particle="muzzleflash" particleamount="1" velocitymax="0" velocitymin="0" />
@@ -3946,7 +3948,7 @@
       </StatusEffect>
     </Holdable>
     <StatusHUD drawhudwhenequipped="true" range="500" showdeadcharacters="false" showtexts="false" thermalgoggles="false" />
-    <RangedWeapon barrelpos="235,23" combatPriority="87" crosshairscale="0.2" drawhudwhenequipped="true" holdtrigger="true" penetration="0.1" reload="0.13" spread="9" unskilledspread="25" weapondamagemodifier="1.25">
+    <RangedWeapon barrelpos="235,23" combatPriority="87" crosshairscale="0.2" drawhudwhenequipped="true" holdtrigger="true" penetration="0.15" reload="0.13" spread="9" unskilledspread="25" weapondamagemodifier="1.2">
       <Crosshair sourcerect="32,1069,198,198" texture="%ModDir%/items/weapons/crosshair.png" />
       <CrosshairPointer sourcerect="302,1069,198,198" texture="%ModDir%/items/weapons/crosshair.png" />
       <ParticleEmitter colormultiplier="229,221,215,255" particle="muzzleflash" particleamount="1" velocitymax="0" velocitymin="0" />
@@ -6370,7 +6372,7 @@
         </Rule>
       </TSMWeaponAttachment>
     </Holdable>
-    <RangedWeapon barrelpos="240,20" combatPriority="85" crosshairscale="0.3" drawhudwhenequipped="true" holdtrigger="true" reload="0.125" spread="5" unskilledspread="35" weapondamagemodifier="1.25">
+    <RangedWeapon barrelpos="240,20" combatPriority="85" crosshairscale="0.3" drawhudwhenequipped="true" holdtrigger="true" reload="0.12" spread="5" unskilledspread="35" weapondamagemodifier="1.25">
       <CrosshairPointer sourcerect="388,5490,266,267" texture="%ModDir%/items/weapons/sight_crosshairs.png" />
       <ParticleEmitter colormultiplier="229,221,215,255" particle="muzzleflash" particleamount="1" velocitymax="0" velocitymin="0" />
       <Sound file="%ModDir%/items/weapons/木卫二联盟/mdr3.ogg" range="3000" selectionmode="Random" type="OnUse" />

@@ -937,41 +937,41 @@
         RPM：444
         穿甲：0%‖color:end‖
     </entitydescription.tsm_lm_l85a2>
-  <entityname.tsm_lm_famas>‖color:50,150,50,255‖联盟FAMAS无托自动步枪‖color:end‖</entityname.tsm_lm_famas>
+    <entityname.tsm_lm_famas>‖color:2,167,252,255‖联盟FAMAS无托自动步枪‖color:end‖</entityname.tsm_lm_famas>
   <entitydescription.tsm_lm_famas>闭锁杠杆延迟枪机的高效运动使得法马斯拥有步枪中最暴力的射击速度，但缺点也非常明显，过高的射速导致续航能力极其差劲，所以拥有了三连发快慢机。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
         ‖color:255,255,255,255‖倍率：0.9
         RPM：571
         穿甲：0%‖color:end‖
     </entitydescription.tsm_lm_famas>
-  <entityname.tsm_lm_aug>‖color:50,150,50,255‖联盟AUG无托突击步枪‖color:end‖</entityname.tsm_lm_aug>
-  <entitydescription.tsm_lm_aug>无托步枪的标杆之作，大量使用工程塑料使得全枪重量轻盈，同时还有着十分优秀的稳定性，即使是用枪新手也能够轻松操控，但偏低的射速可能在极端情况下压制力欠缺。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
-        ‖color:255,255,255,255‖倍率：1.0
-        RPM：480
+    <entityname.tsm_lm_aug>‖color:143,109,212,255‖联盟AUG无托突击步枪‖color:end‖</entityname.tsm_lm_aug>
+    <entitydescription.tsm_lm_aug>无托步枪的标杆之作，大量使用工程塑料使得全枪重量轻盈，同时还有着十分优秀的稳定性，即使是用枪新手也能够轻松操控，但偏低的射速可能在极端情况下压制力欠缺。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
+        ‖color:255,255,255,255‖倍率：1.1
+        RPM：461
         穿甲：10%‖color:end‖
     </entitydescription.tsm_lm_aug>
-  <entityname.tsm_lm_tavor21>‖color:2,167,252,255‖联盟Tavor-21无托突击步枪‖color:end‖</entityname.tsm_lm_tavor21>
-  <entitydescription.tsm_lm_tavor21>稳定可靠的无托步枪，且模块化更加全面，但其造价偏高优点不突出的尴尬境地，并没有被联盟列装，而是作为了先进无托步枪的过渡产品。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
-        ‖color:255,255,255,255‖倍率：1.0
+    <entityname.tsm_lm_tavor21>‖color:143,109,212,255‖联盟Tavor-21无托突击步枪‖color:end‖</entityname.tsm_lm_tavor21>
+    <entitydescription.tsm_lm_tavor21>稳定可靠的无托步枪，且模块化更加全面，但其造价偏高优点不突出的尴尬境地，并没有被联盟列装，而是作为了先进无托步枪的过渡产品。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
+        ‖color:255,255,255,255‖倍率：1.15
         RPM：500
-        穿甲：15%‖color:end‖
+        穿甲：10%‖color:end‖
     </entitydescription.tsm_lm_tavor21>
-  <entityname.tsm_lm_mdr>‖color:143,109,212,255‖联盟MDR无托战斗步枪‖color:end‖</entityname.tsm_lm_mdr>
-  <entitydescription.tsm_lm_mdr>联盟在日益恶化的作战中，发现自己的小口径弹药越来越乏力。于是为了打破这一窘境，研发的新型大口径无托步枪，全枪采用异星材质加工制造，顶部直接加工出导轨，保证瞄准镜的安装精度和可靠性。使用‖color:0,200,0,255‖7.62*51mm‖color:end‖的子弹。
-        ‖color:255,255,255,255‖倍率：1.1
-        RPM：522
-        穿甲：0%‖color:end‖
+    <entityname.tsm_lm_mdr>‖color:162,26,26,255‖联盟MDR无托战斗步枪‖color:end‖</entityname.tsm_lm_mdr>
+    <entitydescription.tsm_lm_mdr>联盟在日益恶化的作战中，发现自己的小口径弹药越来越乏力。于是为了打破这一窘境，研发的新型大口径无托步枪，全枪采用异星材质加工制造，顶部直接加工出导轨，保证瞄准镜的安装精度和可靠性。使用‖color:0,200,0,255‖7.62*51mm‖color:end‖的子弹。
+        ‖color:255,255,255,255‖倍率：1.2
+        RPM：500
+        穿甲：5%‖color:end‖
     </entitydescription.tsm_lm_mdr>
   <entityname.tsm_lm_mdr_c>‖color:253,250,5,255‖联盟MDR无托战斗步枪-渗透型‖color:end‖</entityname.tsm_lm_mdr_c>
-  <entitydescription.tsm_lm_mdr_c>该枪是联盟为了斩首行动而特殊改装后的产品，加装的特制消音器是为了更好的进行渗透行动，使用‖color:0,200,0,255‖7.62*51mm‖color:end‖的子弹。
+    <entitydescription.tsm_lm_mdr_c>该枪是联盟为了斩首行动而特殊改装后的产品，加装的特制消音器是为了更好的进行渗透行动，使用‖color:0,200,0,255‖7.62*51mm‖color:end‖的子弹。
         ‖color:255,255,255,255‖倍率：1.25
-        RPM：480
+        RPM：500
         穿甲：0%‖color:end‖
     </entitydescription.tsm_lm_mdr_c>
-  <entityname.tsm_lm_vhs2>‖color:143,109,212,255‖联盟VHS—2“恶棍”先进无托战斗步枪‖color:end‖</entityname.tsm_lm_vhs2>
-  <entitydescription.tsm_lm_vhs2>最为理想的无托步枪，集成一系列前辈的优点，高射速与高精度使得“恶棍”名声大噪，全面现代化的模块与大量工程塑料的运用使得不仅重量轻，泛用性高，还非常美观，赢得各个前线部队的高度赞誉。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
+    <entityname.tsm_lm_vhs2>‖color:162,26,26,255‖联盟VHS—2“恶棍”先进无托战斗步枪‖color:end‖</entityname.tsm_lm_vhs2>
+    <entitydescription.tsm_lm_vhs2>最为理想的无托步枪，集成一系列前辈的优点，高射速与高精度使得“恶棍”名声大噪，全面现代化的模块与大量工程塑料的运用使得不仅重量轻，泛用性高，还非常美观，赢得各个前线部队的高度赞誉。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
         ‖color:255,255,255,255‖倍率：1.25
-        RPM：571
-        穿甲：0%‖color:end‖
+        RPM：545
+        穿甲：15%‖color:end‖
     </entitydescription.tsm_lm_vhs2>
   <entityname.tsm_lm_rm277>‖color:162,26,26,255‖联盟RM277原型无托步枪‖color:end‖</entityname.tsm_lm_rm277>
   <entitydescription.tsm_lm_rm277>无疑是一款颠覆性产品。它集结了通用动力学、未来武器系统的尖端技术，在火力与精度上具有双重优势。这款步枪使用独特的‖color:0,200,0,255‖6.8*51‖color:end‖口径的弹匣，在战场上展现了真实而惊人的精度与护甲穿透能力。特制抑制器不仅延长了枪管的使用寿命，还将闪光和声级降到了极低水平
@@ -997,41 +997,41 @@
         ‖color:255,255,255,255‖倍率：1.0
         穿甲：15%‖color:end‖
     </entitydescription.tsm_lm_m110>
-  <entityname.tsm_lm_car15>‖color:2,167,252,255‖联盟CAR-15突击步枪‖color:end‖</entityname.tsm_lm_car15>
+    <entityname.tsm_lm_car15>‖color:50,150,50,255‖联盟CAR-15突击步枪‖color:end‖</entityname.tsm_lm_car15>
   <entitydescription.tsm_lm_car15>一把老式卡宾枪，是联盟步枪的最早型号之一，虽然已经几乎无法在正面战场看到它了，但短小精凑的尺寸搭配大型消音器，能让特种部队精准摸哨。但是不要指望它能打穿现代化的防弹衣，持续开火的扩散也不尽人意。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
         ‖color:255,255,255,255‖倍率：1.1
         RPM：522
         穿甲：0%‖color:end‖
     </entitydescription.tsm_lm_car15>
   <entityname.tsm_lm_M4>‖color:2,167,252,255‖联盟M4突击步枪‖color:end‖</entityname.tsm_lm_M4>
-  <entitydescription.tsm_lm_M4>古老的卡宾枪，使用的也不是被联盟禁止的6.8mm弹药，但是优秀的设计让它在如今也依旧是联盟里保有量最高的武器，使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
-        ‖color:255,255,255,255‖倍率：1.25
-        RPM：480
+    <entitydescription.tsm_lm_M4>古老的卡宾枪，使用的也不是被联盟禁止的6.8mm弹药，但是优秀的设计让它在如今也依旧是联盟里保有量最高的武器，使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
+        ‖color:255,255,255,255‖倍率：1.2
+        RPM：545
         穿甲：0%‖color:end‖
     </entitydescription.tsm_lm_M4>
   <entityname.tsm_lm_hk416>‖color:143,109,212,255‖联盟HK416突击步枪‖color:end‖</entityname.tsm_lm_hk416>
-  <entitydescription.tsm_lm_hk416>使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣，HK416突击步枪作为一件高性能战术装备，成为潜艇船员在危机四伏的深渊环境中不可或缺的武器。它不仅以卓越的可靠性和多功能性适应了深海殖民地的战斗需求，还在黑暗与恐惧交织的环境中，成为船员们对抗未知威胁的中流砥柱。
+    <entitydescription.tsm_lm_hk416>使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣，HK416突击步枪作为一件高性能战术装备，成为潜艇船员在危机四伏的深渊环境中不可或缺的武器。它不仅以卓越的可靠性和多功能性适应了深海殖民地的战斗需求，还在黑暗与恐惧交织的环境中，成为船员们对抗未知威胁的中流砥柱。
         ‖color:255,255,255,255‖倍率：1.3
-        RPM：480
+        RPM：560
         穿甲：10%‖color:end‖
     </entitydescription.tsm_lm_hk416>
   <entityname.tsm_lm_mk18>‖color:2,167,252,255‖联盟MK18突击步枪‖color:end‖</entityname.tsm_lm_mk18>
-  <entitydescription.tsm_lm_mk18>比联盟卡宾枪更短的枪身带给它更高的机动性，强大的爆发力让它一度成为联盟的制式突击步枪，使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
-        ‖color:255,255,255,255‖倍率：1.0
-        RPM：522
-        穿甲：20%‖color:end‖
-    </entitydescription.tsm_lm_mk18>
-  <entityname.tsm_lm_g36c>‖color:143,109,212,255‖联盟G36C突击步枪‖color:end‖</entityname.tsm_lm_g36c>
-  <entitydescription.tsm_lm_g36c>作为联盟突击行动中使用的突入武器，因此“短”和“轻”就是它的最大特点，但后坐力并没有因此增加，而是人机功效的作用让它更加稳定，受到了不少站点安全官的好评.使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
+    <entitydescription.tsm_lm_mk18>比联盟卡宾枪更短的枪身带给它更高的机动性，强大的爆发力让它一度成为联盟的制式突击步枪，使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
         ‖color:255,255,255,255‖倍率：1.15
-        RPM：522
-        穿甲：15%‖color:end‖
-    </entitydescription.tsm_lm_g36c>
-  <entityname.tsm_lm_g36ka4>‖color:143,109,212,255‖联盟G36KA4突击步枪‖color:end‖</entityname.tsm_lm_g36ka4>
-  <entitydescription.tsm_lm_g36ka4>短款的标准改进型号，虽然长度更笨重了一点，但得到的是更强大的火力。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
-        ‖color:255,255,255,255‖倍率：1.25
-        RPM：462
+        RPM：571
+        穿甲：5%‖color:end‖
+    </entitydescription.tsm_lm_mk18>
+    <entityname.tsm_lm_g36c>‖color:2,167,252,255‖联盟G36C突击步枪‖color:end‖</entityname.tsm_lm_g36c>
+    <entitydescription.tsm_lm_g36c>作为联盟突击行动中使用的突入武器，因此“短”和“轻”就是它的最大特点，但后坐力并没有因此增加，而是人机功效的作用让它更加稳定，受到了不少站点安全官的好评.使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
+        ‖color:255,255,255,255‖倍率：1.1
+        RPM：500
         穿甲：10%‖color:end‖
+    </entitydescription.tsm_lm_g36c>
+    <entityname.tsm_lm_g36ka4>‖color:2,167,252,255‖联盟G36KA4突击步枪‖color:end‖</entityname.tsm_lm_g36ka4>
+    <entitydescription.tsm_lm_g36ka4>短款的标准改进型号，虽然长度更笨重了一点，但得到的是更强大的火力。使用联盟发行‖color:0,200,0,255‖5.56mm‖color:end‖弹匣
+        ‖color:255,255,255,255‖倍率：1.15
+        RPM：462
+        穿甲：15%‖color:end‖
     </entitydescription.tsm_lm_g36ka4>
   <entityname.tsm_lm_scarh>‖color:143,109,212,255‖联盟SCAR—H重型战斗步枪‖color:end‖</entityname.tsm_lm_scarh>
   <entitydescription.tsm_lm_scarh>联盟常规的5.56*45口径子弹在面对防护级别不断提高的防弹衣，穿透力明显不足，同时为了完成复杂多变的作战任务，联盟的特种部队对于远距离穿透力指标提出更高要求，所以这款重型战斗步枪应运而生。使用行‖color:0,200,0,255‖7.62*51mm‖color:end‖子弹。
@@ -1039,7 +1039,7 @@
         RPM：500
         穿甲：10%‖color:end‖
     </entitydescription.tsm_lm_scarh>
-  <entityname.tsm_lm_mcx>‖color:162,26,26,255‖联盟MCX·spear原型步枪‖color:end‖</entityname.tsm_lm_mcx>
+    <entityname.tsm_lm_mcx>‖color:143,109,212,255‖联盟MCX·spear原型步枪‖color:end‖</entityname.tsm_lm_mcx>
   <entitydescription.tsm_lm_mcx>联盟计划列装特种部队的实验性先进武器，被誉为AR系步枪的巅峰之作，使用实验性的‖color:0,200,0,255‖6.8*51‖color:end‖弹匣具有可观的杀伤力，搭载完全现代化的模块平台。
         ‖color:255,255,255,255‖倍率：1.0
         RPM：522
@@ -1057,7 +1057,7 @@
         RPM：522
         穿甲：0%‖color:end‖
     </entitydescription.tsm_lm_mk14ebr>
-  <entityname.tsm_lm_hk433>‖color:162,26,26,255‖联盟HK433突击步枪‖color:end‖</entityname.tsm_lm_hk433>
+    <entityname.tsm_lm_hk433>‖color:143,109,212,255‖联盟HK433突击步枪‖color:end‖</entityname.tsm_lm_hk433>
   <entitydescription.tsm_lm_hk433>使用‖color:0,200,0,255‖5.56‖color:end‖口径子弹或‖color:0,200,0,255‖.300blk弹匣‖color:end‖，基于一个全新的、独特的、可扩展的、高效的武器平台，未来供军队和安全官使用的制式武器，但由于材料苛刻并没有列装，部分军官就算自费也想搞到一把如此精美的武器
         ‖color:255,255,255,255‖倍率：1.3
         RPM：522

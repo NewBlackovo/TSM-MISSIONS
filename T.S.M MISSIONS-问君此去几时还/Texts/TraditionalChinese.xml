@@ -2405,36 +2405,36 @@
     傷害倍率：1.0
     射速：444
     穿透：0%</entitydescription.tsm_lm_l85a2>
-  <entityname.tsm_lm_famas>‖color:50,150,50,255‖聯盟FAMAS無托自動步槍‖color:end‖</entityname.tsm_lm_famas>
+  <entityname.tsm_lm_famas>‖color:2,167,252,255‖聯盟FAMAS無托自動步槍‖color:end‖</entityname.tsm_lm_famas>
   <entitydescription.tsm_lm_famas>閉鎖槓桿延遲槍機的高效作動，使FAMAS擁有步槍中極高射速，缺點亦十分明顯，過高射速導致續航低落，因此配備三連發快慢機。使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
     傷害倍率：0.9
     射速：571
     穿透：0%</entitydescription.tsm_lm_famas>
-  <entityname.tsm_lm_aug>‖color:50,150,50,255‖聯盟AUG突擊步槍‖color:end‖</entityname.tsm_lm_aug>
+  <entityname.tsm_lm_aug>‖color:143,109,212,255‖聯盟AUG突擊步槍‖color:end‖</entityname.tsm_lm_aug>
   <entitydescription.tsm_lm_aug>無托步槍的標桿之作，大量使用工程塑膠使得全槍重量輕盈，同時有著十分優秀的穩定性，即使是用槍新手也能夠輕鬆操控，但偏低的射速在極端狀況下可能壓制力不足。使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
-    傷害倍率：1.0
-    射速：480
+    傷害倍率：1.1
+    射速：461
     穿透：10%</entitydescription.tsm_lm_aug>
-  <entityname.tsm_lm_tavor21>‖color:2,167,252,255‖聯盟Tavor-21無托突擊步槍‖color:end‖</entityname.tsm_lm_tavor21>
+  <entityname.tsm_lm_tavor21>‖color:143,109,212,255‖聯盟Tavor-21無托突擊步槍‖color:end‖</entityname.tsm_lm_tavor21>
   <entitydescription.tsm_lm_tavor21>穩定可靠的無托步槍，模組化完備，但造價偏高、亮點不足，未被聯盟列裝，僅作為先進無托步槍的過渡產品。使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
-    傷害倍率：1.0
+    傷害倍率：1.15
     射速：500
-    穿透：15%</entitydescription.tsm_lm_tavor21>
+    穿透：10%</entitydescription.tsm_lm_tavor21>
   <entityname.tsm_lm_mdr>‖color:143,109,212,255‖聯盟MDR無托戰鬥步槍‖color:end‖</entityname.tsm_lm_mdr>
   <entitydescription.tsm_lm_mdr>聯盟在日益惡化的戰場中察覺小口徑彈藥威力不足，為突破困境研發新型大口徑無托步槍。槍身採用異星材質加工，頂部一體成型導軌，確保瞄具安裝精度與穩定性。使用‖color:0,200,0,255‖7.62*51mm‖color:end‖子彈。
     傷害倍率：1.1
-    射速：522
-    穿透：0%</entitydescription.tsm_lm_mdr>
+    射速：500
+    穿透：5%</entitydescription.tsm_lm_mdr>
   <entityname.tsm_lm_mdr_c>‖color:253,250,5,255‖聯盟MDR無托戰鬥步槍-潛行型‖color:end‖</entityname.tsm_lm_mdr_c>
   <entitydescription.tsm_lm_mdr_c>為聯盟斬首行動特製改裝，加裝特製消音器以利潛行作戰，使用‖color:0,200,0,255‖7.62*51mm‖color:end‖子彈。
     傷害倍率：1.25
     射速：480
     穿透：0%</entitydescription.tsm_lm_mdr_c>
-  <entityname.tsm_lm_vhs2>‖color:143,109,212,255‖聯盟VHS—2「惡棍」先進無托戰鬥步槍‖color:end‖</entityname.tsm_lm_vhs2>
+  <entityname.tsm_lm_vhs2>‖color:162,26,26,255‖聯盟VHS—2「惡棍」先進無托戰鬥步槍‖color:end‖</entityname.tsm_lm_vhs2>
   <entitydescription.tsm_lm_vhs2>近乎完美的無托步槍，融合前代所有優點，高射速、高精度使其「惡棍」之名遠播。全面現代化模組與大量工程塑膠令槍身輕量、泛用、美觀，深受前線部隊好評。使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
     傷害倍率：1.25
-    射速：571
-    穿透：0%</entitydescription.tsm_lm_vhs2>
+    射速：545
+    穿透：15%</entitydescription.tsm_lm_vhs2>
   <entityname.tsm_lm_rm277>‖color:162,26,26,255‖聯盟RM277原型無托步槍‖color:end‖</entityname.tsm_lm_rm277>
   <entitydescription.tsm_lm_rm277>劃時代的革新武器，集通用動力、未來兵器尖端技術於一身，火力與精度兼具。該槍使用獨特‖color:0,200,0,255‖6.8*51‖color:end‖口徑彈匣，戰場上具備驚人精度與護甲穿透能力。特製抑制器延長槍管壽命，同時大幅降低槍焰與噪音。
     傷害倍率：1.2
@@ -2461,7 +2461,7 @@
     傷害倍率：1.15
     射速：522
     穿透：0%</entitydescription.tsm_lm_ar15>
-  <entityname.tsm_lm_car15>‖color:2,167,252,255‖聯盟CAR-15突擊步槍‖color:end‖</entityname.tsm_lm_car15>
+  <entityname.tsm_lm_car15>‖color:50,150,50,255‖聯盟CAR-15突擊步槍‖color:end‖</entityname.tsm_lm_car15>
   <entitydescription.tsm_lm_car15>一把老式卡賓槍，是聯盟步槍的最早型號之一，雖然已經幾乎無法在正面戰場看到它了，但短小精湊的尺寸搭配大型消音器，能讓特種部隊精準摸哨。但是不要指望它能打穿現代化的防彈衣，持續開火的擴散也不盡人意。使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
     傷害倍率：1.1
     射速：522
@@ -2469,34 +2469,34 @@
   <entityname.tsm_lm_M4>‖color:2,167,252,255‖聯盟M4突擊步槍‖color:end‖</entityname.tsm_lm_M4>
   <entitydescription.tsm_lm_M4>古老卡賓槍，未使用聯盟禁用的6.8mm彈藥，優異設計使其至今仍是聯盟保有量最高的武器，使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
     傷害倍率：1.25
-    射速：480
+    射速：545
     穿透：0%</entitydescription.tsm_lm_M4>
   <entityname.tsm_lm_hk416>‖color:143,109,212,255‖聯盟HK416突擊步槍‖color:end‖</entityname.tsm_lm_hk416>
   <entitydescription.tsm_lm_hk416>使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣。HK416作為高性能戰術裝備，是船員在險惡深淵環境中不可或缺的武器，憑藉可靠性能與多元擴充適應深海殖民地戰鬥，於黑暗恐懼之中成為對抗未知威脅的中流砥柱。
     傷害倍率：1.3
-    射速：480
+    射速：560
     穿透：10%</entitydescription.tsm_lm_hk416>
   <entityname.tsm_lm_mk18>‖color:2,167,252,255‖聯盟MK18突擊步槍‖color:end‖</entityname.tsm_lm_mk18>
   <entitydescription.tsm_lm_mk18>槍身較聯盟卡賓槍更短，機動性更高，爆發力強，一度成為聯盟制式突擊步槍，使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
-    傷害倍率：1.0
-    射速：522
-    穿透：20%</entitydescription.tsm_lm_mk18>
-  <entityname.tsm_lm_g36c>‖color:143,109,212,255‖聯盟G36C突擊步槍‖color:end‖</entityname.tsm_lm_g36c>
-  <entitydescription.tsm_lm_g36c>作為聯盟突擊行動的入室武器，主打短小輕便，後座力未隨之上升，人體工學優異、穩定性佳，深受據點安全官喜愛。使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
     傷害倍率：1.15
-    射速：522
+    射速：571
+    穿透：5%</entitydescription.tsm_lm_mk18>
+  <entityname.tsm_lm_g36c>‖color:2,167,252,255‖聯盟G36C突擊步槍‖color:end‖</entityname.tsm_lm_g36c>
+  <entitydescription.tsm_lm_g36c>作為聯盟突擊行動的入室武器，主打短小輕便，後座力未隨之上升，人體工學優異、穩定性佳，深受據點安全官喜愛。使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
+    傷害倍率：1.1
+    射速：500
     穿透：15%</entitydescription.tsm_lm_g36c>
-  <entityname.tsm_lm_g36ka4>‖color:143,109,212,255‖聯盟G36KA4突擊步槍‖color:end‖</entityname.tsm_lm_g36ka4>
+  <entityname.tsm_lm_g36ka4>‖color:2,167,252,255‖聯盟G36KA4突擊步槍‖color:end‖</entityname.tsm_lm_g36ka4>
   <entitydescription.tsm_lm_g36ka4>標準短款強化型，體型略沉，但火力更強。使用聯盟發行‖color:0,200,0,255‖5.56mm‖color:end‖彈匣
-    傷害倍率：1.25
+    傷害倍率：1.1
     射速：462
-    穿透：10%</entitydescription.tsm_lm_g36ka4>
+    穿透：15%</entitydescription.tsm_lm_g36ka4>
   <entityname.tsm_lm_scarh>‖color:143,109,212,255‖聯盟SCAR—H重型戰鬥步槍‖color:end‖</entityname.tsm_lm_scarh>
   <entitydescription.tsm_lm_scarh>聯盟常規5.56*45小口徑彈藥面對防護日益提升的防彈衣時穿透力不足，為應對複雜戰場與遠距穿透需求，重型戰鬥步槍應運而生。使用‖color:0,200,0,255‖7.62*51mm‖color:end‖子彈。
-    傷害倍率：1.0
+    傷害倍率：1.15
     射速：500
     穿透：10%</entitydescription.tsm_lm_scarh>
-  <entityname.tsm_lm_mcx>‖color:162,26,26,255‖聯盟MCX·spear原型步槍‖color:end‖</entityname.tsm_lm_mcx>
+  <entityname.tsm_lm_mcx>‖color:143,109,212,255‖聯盟MCX·spear原型步槍‖color:end‖</entityname.tsm_lm_mcx>
   <entitydescription.tsm_lm_mcx>聯盟預定列裝特種部隊的實驗性先進武器，被譽為AR系巔峰之作，搭載實驗‖color:0,200,0,255‖6.8*51‖color:end‖彈匣，殺傷力可觀，配備全現代化模組平台。
     傷害倍率：1.0
     射速：522
@@ -2511,7 +2511,7 @@
     傷害倍率：1.2
     射速：522
     穿透：0%</entitydescription.tsm_lm_mk14ebr>
-  <entityname.tsm_lm_hk433>‖color:162,26,26,255‖聯盟HK433突擊步槍‖color:end‖</entityname.tsm_lm_hk433>
+  <entityname.tsm_lm_hk433>‖color:143,109,212,255‖聯盟HK433突擊步槍‖color:end‖</entityname.tsm_lm_hk433>
   <entitydescription.tsm_lm_hk433>可使用‖color:0,200,0,255‖5.56‖color:end‖口徑子彈或‖color:0,200,0,255‖.300blk彈匣‖color:end‖，基於全新獨立高效可擴充武器平台，原定作為軍方與安全官制式裝備，因材質嚴苛未能量產，部分軍官不惜自費入手這款精品槍械。
     傷害倍率：1.3
     射速：522
