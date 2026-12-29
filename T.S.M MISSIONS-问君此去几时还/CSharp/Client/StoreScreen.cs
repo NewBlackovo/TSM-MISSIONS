@@ -8,6 +8,7 @@ using HarmonyLib;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
+using TSM.Runtime;
 
 namespace TSM.Quartermaster
 {
@@ -159,33 +160,34 @@ namespace TSM.Quartermaster
                 pending = false;
                 return;
             }
-            var network = LuaCsSetup.Instance.NetworkingService;
-            var message = network.Start(RequestId);
-            message.WriteByte(offer == null ? (byte)0 : (byte)1);
-            message.WriteUInt16(terminal.ID);
-            message.WriteUInt32(serial);
-            if (offer != null)
+            TsmNetwork.SendToServer(TsmChannels.StoreRequest, message =>
             {
-                message.WriteUInt16((ushort)Array.IndexOf(stock, offer));
-                message.WriteUInt32(OfferSignature(offer));
-            }
-            network.SendToServer(message);
+                message.WriteByte(offer == null ? (byte)0 : (byte)1);
+                message.WriteUInt16(terminal.ID);
+                message.WriteUInt32(serial);
+                if (offer != null)
+                {
+                    message.WriteUInt16((ushort)Array.IndexOf(stock, offer));
+                    message.WriteUInt32(OfferSignature(offer));
+                }
+            });
         }
 
         private static void ReceiveView(IReadMessage message)
         {
-            if (active == null || message.LengthBits - message.BitPosition < 72)
+            var packet = new TsmPacketReader(message, TsmChannels.StoreView.Name);
+            if (active == null || packet.RemainingBits < 72)
             {
                 return;
             }
-            ushort id = message.ReadUInt16();
-            uint request = message.ReadUInt32();
+            ushort id = packet.ReadUInt16();
+            uint request = packet.ReadUInt32();
             if (id != active.ID || request != serial)
             {
                 return;
             }
-            result = (Result)message.ReadByte();
-            ushort length = message.ReadUInt16();
+            result = (Result)packet.ReadByte();
+            ushort length = packet.ReadUInt16();
             pending = false;
             rowsDirty = true;
             if (result == Result.NoTerminal)
@@ -194,22 +196,23 @@ namespace TSM.Quartermaster
                 return;
             }
             status = new Dictionary<Identifier, Availability>();
-            if (length != stock.Length || message.LengthBits - message.BitPosition != length * 104)
+            if (length != stock.Length || packet.RemainingBits != length * 104)
             {
                 result = Result.Unavailable;
                 return;
             }
             for (int i = 0; i < length; i++)
             {
-                uint key = message.ReadUInt32();
-                int round = message.ReadInt32();
-                int campaign = message.ReadInt32();
-                Result available = (Result)message.ReadByte();
+                uint key = packet.ReadUInt32();
+                int round = packet.ReadInt32();
+                int campaign = packet.ReadInt32();
+                Result available = (Result)packet.ReadByte();
                 if (key == OfferSignature(stock[i]))
                 {
                     status[stock[i].Id] = new Availability(round, campaign, available);
                 }
             }
+            packet.ExpectEnd();
             if (status.Count != stock.Length)
             {
                 result = Result.Unavailable;

@@ -2,6 +2,30 @@
 
 [工坊更新日志](CHANGELOG-1.1.343.md) 对比 Steam 创意工坊 [2852411866](https://steamcommunity.com/sharedfiles/filedetails/?id=2852411866) 的 1.1.341。核对日期为 2026 年 12 月 20 日。Steam 清单号为 `7504422745315316963`，与本机订阅文件一致。仓库上一次提交为 1.1.342（`8cbc3d5`），工坊用户收到的变化覆盖两个版本。
 
+## C# 网络层、补丁清单与肘击名单整理（2026-12-29）
+
+本项整理基于 `develop` 的 1.1.345 同步提交 `1956a4f`，保留温迪戈 V5、配件 `armwobbleimmune` 及其它上游改动。只调整 C# 网络注册、Harmony 补丁挂载和肘击武器名单三处，未改 Lua、玩法数值、物品标识、存档字段、模块加载顺序和 7 条 C# 通道的线上名称或位布局。
+
+### 统一 C# 网络层
+
+- 新增 `CSharp/Shared/TsmNetwork.cs`：`TsmChannels` 集中登记 7 条通道及方向；`TsmPacketReader` 每次读取前检查剩余位数，`ExpectEnd` 拒绝未解析尾随数据；`TsmSubscription` 在 `Dispose` 后让 LuaCs 无法注销的旧回调空转；异常在监听边界捕获，同一订阅的失败日志每 5 秒最多一条并汇总省略条数。发送回调抛异常时不发送半截包。
+- `TsmComponents.cs`（视频屏）、`Requisition.cs`/`StoreScreen.cs`（军需商店）、`Buttstroke.cs`（肘击）、`MuzzleSmoke.cs`（枪口余烟）改用统一监听与发送。商店原有的 0.12 秒每客户端限流、请求序号、FNV-1a 商品签名和服务端权威购买不变；屏幕 32 次/秒限流不变；肘击“仅本人长冷却用可靠、其余不可靠”和枪口烟不可靠发送不变。
+- 旧客户端的空肘击请求仍通过新服务端校验；7 条通道载荷格式不变。损坏、截断或带多余尾随位的数据包会被丢弃并限流记录。
+
+### 显式 Harmony 补丁清单
+
+- `WeaponAttachments.cs` 的 `PatchGroups()` 以 `Type[]` 列出各作用域补丁，替代 `Assembly.GetTypes()` 加命名空间/类名前缀扫描；保留原 Harmony ID、作用域整体回滚和日志。客户端 `TSM.WeaponAttachments` 组 16 个（含上游 `ArmWobbleLimbDamagePatch`、`AttachmentThermalPatch`、`AttachmentZoomPatch`），服务端 14 个；`Buttstroke` 客户端 5 个、服务端仅 `ButtstrokeAIPatch`。`Tsm.rap` 的补丁表由 `RapSuitPressure.cs` 自己声明。
+- `WeaponMaster.cs` 只挂 4 个明确补丁，仍按原逻辑在缺少 `UpdateHUDComponentSpecific` 时跳过准星缩放补丁；`JiuzhouHint.cs` 只挂 `ApplyAttackPatch` 与 `RangedWeapon_DrawHUD_Patch`。全包 C# 不再调用 `GetTypes()` 扫描。
+
+### 肘击武器名单外置
+
+- 原 `ButtstrokeWeapons.cs` 内 113 个白名单 ID（手枪 14、霰弹 21、步枪 78）移至 `Config/ButtstrokeWeapons.xml`，仍按显式白名单分类而非标签。`filelist.xml` 增加 `Other` 引用；服务端和客户端加载时定位 `Config/ButtstrokeWeapons.xml`。
+- `ButtstrokeWeapons.Load` 用带行号的 `XDocument` 严格校验后再整体替换当前名单；缺类别、空类别、重复/空白 ID、未知属性、子元素或裸文本均抛带行列的 `FormatException`。读取失败保留上一份有效名单；首次即失败时肘击暂不可用，不影响其他模块。客户端 `tsmbash reload` 同时重读姿势与名单，服务端需重载模组。
+
+### 复测
+
+2026-12-29 以仓库 1.1.345 的目录为源，使用本地 .NET SDK 8.0.428、公开化 Barotrauma 1.15.41 引用及 LuaCs 插件程序集重新编译：客户端 0 错误（仅原有 `JiuzhouHint.cs` 的 `ILuaCsHook.Add` 过时警告 CS0618），服务端 0 错误 0 警告。链接真实 `TsmNetwork.cs`、`ButtstrokeWeapons.cs` 的独立断言 586 条全部通过：名单 129 条（含与原硬编码表的 113 个 ID/类别逐一对照和 23 种非法 XML），服务端网络 232 条，客户端网络 225 条；覆盖通道方向、截断/尾随包、订阅失效、重复监听、异常限流、发送失败不发包和 Reliable/Unreliable 透传。修订前曾在旧基线（本地开发快照）启动 Barotrauma Dedicated Server 1.15.41.0 冒烟 75 秒，服务端 C#、14/14 组件、6 组服务端补丁、113 项名单和 Lua 均加载成功；本次合并到 1.1.345 后未重建完整二进制包做专服实机，也未做双客户端联机、真实画面与其他模组混装测试。
+
 ## 温迪戈的长柄刃与七招攻击 · V5
 
 本功能由 1.1.343 上的 V2（`9b265eb`）和 V3（`f4407aa`）移植到工坊 1.1.345（`2ca6a52`）。下文的历史测试记录不代表本次合并后的游戏实测结果。V3 在原有五招上新增远距端枪冲锋，六招均带范围伤害、眩晕和大幅击飞；冲锋进行中不吃眩晕。仍然只处理物种 `wendigo`；同组的 `yehuo` 继承自 `huamn_war`，沿用原来的配装。
@@ -148,14 +172,14 @@ V3 的 AI 测试中，3.43、4.5、5.4 个世界单位（1 单位 = 100 像素�
 
 ## 1.1.343 后续开发　枪托砸击与肘击
 
-**编辑动作**　打开 [Config/Buttstroke.xml](T.S.M%20MISSIONS-问君此去几时还/Config/Buttstroke.xml)。默认按 F 出手。手枪编辑 `pistol` 段，普通步枪和霰弹枪都编辑 `longgun` 段。游戏内按 F3 输入 `tsmbash reload` 可以重读本机的 XML。首装或更新 C# 时，客户端和服务器都要更新后重启。
+**编辑动作**　打开 [Config/Buttstroke.xml](T.S.M%20MISSIONS-问君此去几时还/Config/Buttstroke.xml)。默认按 F 出手。手枪编辑 `pistol` 段，普通步枪和霰弹枪都编辑 `longgun` 段。游戏内按 F3 输入 `tsmbash reload` 可以重读本机的动作姿势与肘击武器名单（武器名单见本文开头“肘击武器名单外置”）；服务端需重载模组。首装或更新 C# 时，客户端和服务器都要更新后重启。
 
 - 每个 `Frame` 是一个时间点，`time` 和 `duration` 的单位都是秒。动作开始和结束自动用原持握姿势。每行按原姿势计算，缺省字段回到原值。
 - 手枪默认使用绝对值。比如把第二行的 `holdpos="49,12"` 改成 `holdpos="55,12"`，手枪在 0.12 秒时会向前多伸 6 个单位。瞄准时改同一行的 `aimpos`。
 - 步枪和霰弹枪默认使用相对值。把第二行的 `holdpos="26,2"` 改成 `holdpos="32,2"`，两类枪都会在自己的原持握位置上多前移 6 个单位。角度用 `holdangle` 和 `aimangle`，两个握点用 `handle1` 和 `handle2`。
 - 要加条件，把配置末尾的示例复制到默认段上方，放在注释外面。可按武器 ID、瞄准、蹲下、入水组合选择。出手时从上到下匹配第一段，默认姿势放在最后。重载时发现无效参数会保留上一次成功加载的姿势。
 
-**代码与判定**　`ButtstrokeWeapons.cs` 按物品 ID 分类，`Buttstroke.HeldGun` 还会检查物品是否在手上以及持握和射击组件。玩家、NPC 和专服共用判定。只开放手枪、普通步枪和霰弹枪。精确射手步枪、狙击步枪、冲锋枪、机枪、发射器和名单外的物品不能发动。沿用现有武器专精分类，TAC-9 按冲锋枪处理，联盟 97 式按机枪处理。幻灭 870 和懅按实际霰弹装填类型使用长枪姿势。
+**代码与判定**　`Config/ButtstrokeWeapons.xml` 按物品 ID 白名单分类，由 `ButtstrokeWeapons.cs` 在加载时读取校验并供服务端、客户端、单机和 NPC 共用判定（旧版名单内嵌于该类，现已外置，见本文开头“肘击武器名单外置”）。`Buttstroke.HeldGun` 还会检查物品是否在手上以及持握和射击组件。玩家、NPC 和专服共用判定。只开放手枪、普通步枪和霰弹枪。精确射手步枪、狙击步枪、冲锋枪、机枪、发射器和名单外的物品不能发动。沿用现有武器专精分类，TAC-9 按冲锋枪处理，联盟 97 式按机枪处理。幻灭 870 和懅按实际霰弹装填类型使用长枪姿势。
 
 **AI 规则**　使用人类 AI 控制器的 NPC 在 `UpdateAI` 准备出手和 `Perform` 执行时都会调用 `CanBash`。中途切换到禁用武器会取消动作，不消耗冷却。手枪单独使用 `pistol`，普通步枪和霰弹枪共用 `longgun`。没有给原本不能肘击的生物增加攻击行为。
 

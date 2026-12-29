@@ -59,12 +59,11 @@ namespace JiuzhouHint
         public void OnLoadCompleted()
         {
             harmonyInstance.UnpatchSelf();
-            foreach (Type patchType in typeof(JiuzhouHint).Assembly.GetTypes())
+            // 只挂本类里明确列出的两个补丁，不扫描整个程序集。
+            Type[] patchTypes = { typeof(ApplyAttackPatch), typeof(RangedWeapon_DrawHUD_Patch) };
+            foreach (Type patchType in patchTypes)
             {
-                if (patchType.Namespace == "JiuzhouHint")
-                {
-                    harmonyInstance.PatchAll(patchType);
-                }
+                harmonyInstance.PatchAll(patchType);
             }
             LuaCsSetup.Instance.Hook.Add("think", "UpdateJiuzhouHint", UpdateJiuzhouHint);
             hooked = true;

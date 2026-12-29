@@ -17,39 +17,76 @@ namespace TSM.WeaponAttachments
         private readonly Dictionary<string, Harmony> groups = new();
         public void Initialize() { }
         public void PreInitPatching() { }
+
+        // 每个功能域显式列出自己要挂的补丁类型（客户端专属补丁用 #if CLIENT 包住）。
+        // 不扫描程序集：新增/删除补丁必须在这里登记，作用域归属一眼可见，也不会误挂其他模块的补丁。
+        private static (string Scope, Type[] Types)[] PatchGroups()
+        {
+#if CLIENT
+            Type[] attachment =
+            {
+                typeof(AttachmentConditionPatch), typeof(AttachmentRecoilPatch), typeof(WeaponUsePatch),
+                typeof(WeaponSpreadPatch), typeof(PelletSpreadPatch), typeof(WeaponStatPatch),
+                typeof(WeaponProjectilePatch), typeof(AttachmentInsertedPatch), typeof(AttachmentRemovedPatch),
+                typeof(AttachmentResistancePatch), typeof(AttachmentWobblePatch), typeof(AttachmentMovementPatch),
+                typeof(AttachmentFlagPatch), typeof(ArmWobbleLimbDamagePatch), typeof(AttachmentThermalPatch), typeof(AttachmentZoomPatch)
+            };
+            Type[] buttstroke =
+            {
+                typeof(ButtstrokeAIPatch), typeof(ButtstrokeInputPatch), typeof(ButtstrokeJabPatch),
+                typeof(ButtstrokeRoundEndPatch), typeof(ButtstrokePoses.ButtstrokeHoldPatch)
+            };
+            Type[] sightCrosshair = { typeof(SightCrosshairRemovePatch), typeof(SightCrosshairHudPatch), typeof(SightCrosshairScalePatch) };
+            Type[] medicalSight = { typeof(MedicalSightUpdatePatch), typeof(MedicalSightDrawPatch) };
+            Type[] tsmKeybind = { typeof(TsmKeybindPauseMenuPatch), typeof(TsmKeybindUpdatePatch) };
+            Type[] wheelZoom = { typeof(SightWheelZoomPatch) };
+#else
+            Type[] attachment =
+            {
+                typeof(AttachmentConditionPatch), typeof(AttachmentRecoilPatch), typeof(WeaponUsePatch),
+                typeof(WeaponSpreadPatch), typeof(PelletSpreadPatch), typeof(WeaponStatPatch),
+                typeof(WeaponProjectilePatch), typeof(AttachmentInsertedPatch), typeof(AttachmentRemovedPatch),
+                typeof(AttachmentResistancePatch), typeof(AttachmentWobblePatch), typeof(AttachmentMovementPatch),
+                typeof(AttachmentFlagPatch), typeof(ArmWobbleLimbDamagePatch)
+            };
+            Type[] buttstroke = { typeof(ButtstrokeAIPatch) };
+#endif
+            Type[] laser =
+            {
+                typeof(LaserTextPatch), typeof(LaserPresetPatch), typeof(LaserInterfaceLoadedPatch),
+                typeof(LaserLightLoadedPatch), typeof(LaserLegacyLabelsPatch), typeof(LaserLegacySignalsPatch)
+            };
+            Type[] severResistance = { typeof(SeverResistancePatch) };
+            return new[]
+            {
+                ("TSM.WeaponAttachments", attachment),
+                ("Laser", laser),
+                ("Buttstroke", buttstroke),
+#if CLIENT
+                ("SightWheelZoom", wheelZoom),
+                ("SightCrosshair", sightCrosshair),
+                ("MedicalSight", medicalSight),
+                ("TsmKeybind", tsmKeybind),
+#endif
+                ("SeverResistance", severResistance),
+                ("Tsm.rap", Tsm.rap.RapSuitPressure.PatchTypes),
+                ("TSM.WreckAmmo", new[] { typeof(TSM.WreckAmmo.WreckAmmoPatch) })
+            };
+        }
+
         public void OnLoadCompleted()
         {
             Dispose();
-            var groupsToPatch = new Dictionary<string, List<Type>>();
-            foreach (var type in typeof(WeaponAttachmentsPlugin).Assembly.GetTypes())
+            foreach (var entry in PatchGroups())
             {
-                var scope = type.Namespace;
-                if (scope == "TSM.WeaponAttachments")
-                {
-                    foreach (var feature in new[] { "Laser", "Buttstroke", "SightWheelZoom", "SightCrosshair", "MedicalSight", "TsmKeybind", "SeverResistance" })
-                    {
-                        if (!type.Name.StartsWith(feature, StringComparison.Ordinal)) continue;
-                        scope = feature;
-                        break;
-                    }
-                }
-                else if (scope != "Tsm.rap" && scope != "Tsm.prone" &&
-                         scope != "TSM.WreckAmmo" && scope != "TSM.TalentIcons") continue;
-                if (!groupsToPatch.TryGetValue(scope, out var groupTypes))
-                    groupsToPatch[scope] = groupTypes = new List<Type>();
-                groupTypes.Add(type);
-            }
-
-            foreach (var entry in groupsToPatch)
-            {
-                string scope = entry.Key;
+                string scope = entry.Scope;
                 var group = new Harmony(scope == "TSM.WeaponAttachments" ? "tsm.weaponattachments.v1" :
                     "tsm.weaponattachments." + scope);
                 Type target = null;
                 try
                 {
                     group.UnpatchSelf();
-                    foreach (Type type in entry.Value)
+                    foreach (Type type in entry.Types)
                     {
                         target = type;
                         group.PatchAll(type);

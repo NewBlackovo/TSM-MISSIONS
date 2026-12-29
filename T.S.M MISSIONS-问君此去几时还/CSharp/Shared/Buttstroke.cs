@@ -10,6 +10,7 @@ using Barotrauma.LuaCs;
 using Barotrauma.Networking;
 using HarmonyLib;
 using Microsoft.Xna.Framework;
+using TSM.Runtime;
 
 namespace TSM.WeaponAttachments
 {
@@ -44,9 +45,7 @@ namespace TSM.WeaponAttachments
         private const float AIReactionMin = 0.15f;    // 敌人进入范围后的反应延迟（秒），随机区间
         private const float AIReactionMax = 0.45f;
 
-        // v2：特效消息多带一个"长冷却秒数"，旧版客户端与新版服务端不兼容，所以换了消息名
-        public const string RequestMessage = "tsm.buttstroke.req.v2";
-        public const string EffectMessage = "tsm.buttstroke.fx.v2";
+        // 通道名与方向统一定义在 TSM.Runtime.TsmChannels（v2 消息多带一个“长冷却秒数”，所以升级版本号）。
         private const float EffectBroadcastRange = 4000f;
 
         private sealed class Box
@@ -307,24 +306,25 @@ namespace TSM.WeaponAttachments
         private static void BroadcastEffect(Character attacker, Limb hit, float longCooldown)
         {
 #if SERVER
-            var net = LuaCsSetup.Instance.NetworkingService;
-            if (net == null || GameMain.Server == null) { return; }
+            if (GameMain.Server == null) { return; }
             foreach (Client client in GameMain.Server.ConnectedClients)
             {
                 if (client?.Connection == null) { continue; }
                 if (client.Character != null && Vector2.DistanceSquared(client.Character.WorldPosition, attacker.WorldPosition) > EffectBroadcastRange * EffectBroadcastRange) { continue; }
-                IWriteMessage msg = net.Start(EffectMessage);
-                msg.WriteUInt16(attacker.ID);
-                msg.WriteBoolean(hit != null);
-                if (hit != null)
+                // 进长冷却的那条消息要可靠送达，否则客户端不知道要等 15 秒；其余特效走不可靠通道。
+                bool reliable = longCooldown > 0f && client.Character == attacker;
+                TsmNetwork.SendToClient(TsmChannels.ButtstrokeEffect, client.Connection, msg =>
                 {
-                    msg.WriteSingle(hit.WorldPosition.X);
-                    msg.WriteSingle(hit.WorldPosition.Y);
-                }
-                // 只告诉出手者本人有没有进长冷却，别人收到的都是 0
-                msg.WriteSingle(client.Character == attacker ? longCooldown : 0f);
-                // 进长冷却的那条消息要可靠送达，否则客户端不知道要等 15 秒
-                net.SendToClient(msg, client.Connection, longCooldown > 0f && client.Character == attacker ? DeliveryMethod.Reliable : DeliveryMethod.Unreliable);
+                    msg.WriteUInt16(attacker.ID);
+                    msg.WriteBoolean(hit != null);
+                    if (hit != null)
+                    {
+                        msg.WriteSingle(hit.WorldPosition.X);
+                        msg.WriteSingle(hit.WorldPosition.Y);
+                    }
+                    // 只告诉出手者本人有没有进长冷却，别人收到的都是 0
+                    msg.WriteSingle(client.Character == attacker ? longCooldown : 0f);
+                }, reliable ? DeliveryMethod.Reliable : DeliveryMethod.Unreliable);
             }
 #else
             // 单机：直接在本地播放
@@ -366,18 +366,18 @@ namespace TSM.WeaponAttachments
             }
             // 联机：本地先播出手动作（不等网络往返），命中与否由服务端判定后广播
             ButtstrokePoses.Start(controlled);
-            var net = LuaCsSetup.Instance.NetworkingService;
-            net?.SendToServer(net.Start(RequestMessage), DeliveryMethod.Reliable);
+            TsmNetwork.SendToServer(TsmChannels.ButtstrokeRequest, null, DeliveryMethod.Reliable);
         }
 
         public static void ReceiveEffect(IReadMessage msg)
         {
-            if (msg.LengthBits - msg.BitPosition < 49) return;
-            ushort id = msg.ReadUInt16();
-            bool hit = msg.ReadBoolean();
-            if (hit && msg.LengthBits - msg.BitPosition < 96) return;
-            Vector2 pos = hit ? new Vector2(msg.ReadSingle(), msg.ReadSingle()) : Vector2.Zero;
-            float longCooldown = msg.ReadSingle();
+            var packet = new TsmPacketReader(msg, TsmChannels.ButtstrokeEffect.Name);
+            if (packet.RemainingBits < 49) return;
+            ushort id = packet.ReadUInt16();
+            bool hit = packet.ReadBoolean();
+            Vector2 pos = hit ? new Vector2(packet.ReadSingle(), packet.ReadSingle()) : Vector2.Zero;
+            float longCooldown = packet.ReadSingle();
+            packet.ExpectEnd();
             if (Entity.FindEntityByID(id) is not Character attacker || attacker.Removed) { return; }
             // 本地玩家的出手动作在按键时已经播过了
             PlayEffect(attacker, hit, pos, isLocalPrediction: attacker == Character.Controlled);
@@ -441,12 +441,31 @@ namespace TSM.WeaponAttachments
         static void Postfix(Character __instance) => Buttstroke.UpdateAI(__instance);
     }
 
-    /// <summary>注册网络消息和改键命令。Harmony 补丁由 WeaponAttachmentsPlugin 按命名空间统一挂载。</summary>
+    /// <summary>注册网络消息和改键命令，并读取肘击武器名单。Harmony 补丁由 WeaponAttachmentsPlugin 按显式清单统一挂载。</summary>
     public sealed class ButtstrokePlugin : global::TSM.Runtime.IRuntimeModule
     {
+        internal Func<IPluginManagementService> PluginService { get; set; }
+
+        // 服务端和客户端使用同一份 Config/ButtstrokeWeapons.xml，避免两端各自维护一份名单导致判定不一致。
+        private void LoadWeapons()
+        {
+            try
+            {
+                var service = PluginService?.Invoke();
+                if (service == null || !service.TryGetPackageForPlugin<global::TSM.Runtime.TsmPlugin>(out var package))
+                    throw new InvalidOperationException("无法定位 TSM 模组目录");
+                ButtstrokeWeapons.Load(Path.Combine(package.Dir, "Config", "ButtstrokeWeapons.xml"));
+                LuaCsLogger.LogMessage($"[TSM肘击] 武器名单已加载，共 {ButtstrokeWeapons.Count} 件。");
+            }
+            catch (Exception ex)
+            {
+                string state = ButtstrokeWeapons.Count == 0 ? "肘击暂不可用" : "继续使用上一份名单";
+                LuaCsLogger.LogError($"[TSM肘击] 武器名单加载失败，{state}：{ex.Message}");
+            }
+        }
+
 #if CLIENT
         private DebugConsole.Command command;
-        internal Func<IPluginManagementService> PluginService { get; set; }
 
         private void LoadPoses()
         {
@@ -472,27 +491,26 @@ namespace TSM.WeaponAttachments
         {
         }
 
-        private bool listening;
+        private TsmSubscription subscription;
         public void OnLoadCompleted()
         {
             Buttstroke.Reset();
-            var net = LuaCsSetup.Instance.NetworkingService;
-            listening = true;
+            LoadWeapons();
 #if SERVER
-            net?.Receive(Buttstroke.RequestMessage, (msg, client) =>
+            subscription = TsmNetwork.Listen(TsmChannels.ButtstrokeRequest, (message, client) =>
             {
-                if (!listening) return;
+                new TsmPacketReader(message, TsmChannels.ButtstrokeRequest.Name).ExpectEnd();
                 Character c = client?.Character;
                 if (c != null && !c.Removed) { Buttstroke.Perform(c); }
             });
 #else
-            net?.Receive(Buttstroke.EffectMessage, msg => { if (listening) Buttstroke.ReceiveEffect(msg); });
+            subscription = TsmNetwork.Listen(TsmChannels.ButtstrokeEffect, Buttstroke.ReceiveEffect);
             LoadPoses();
             global::Barotrauma.TSM.TsmKeybinds.Load();
             if (!DebugConsole.Commands.Any(c => c.Names.Contains("tsmbash".ToIdentifier())))
             {
                 command = new DebugConsole.Command("tsmbash",
-                    "tsmbash reload 重新读取肘击姿势，tsmbash 查看当前键，tsmbash F / tsmbash MouseButton4 改键；tsmbash off 关闭。只改本机，自动保存。",
+                    "tsmbash reload 重新读取肘击姿势与武器名单，tsmbash 查看当前键，tsmbash F / tsmbash MouseButton4 改键；tsmbash off 关闭。只改本机，自动保存。",
                     OnCommand, null, false);
                 command.OnClientExecute = OnCommand;
                 command.RelayToServer = false;
@@ -508,11 +526,12 @@ namespace TSM.WeaponAttachments
             if (args.Length == 1 && string.Equals(args[0], "reload", StringComparison.OrdinalIgnoreCase))
             {
                 LoadPoses();
+                LoadWeapons();
                 return;
             }
             if (args.Length == 0)
             {
-                DebugConsole.NewMessage($"[TSM枪托] 当前按键：{Buttstroke.KeyName}。用法：tsmbash F / tsmbash MouseButton4 / tsmbash off / tsmbash reload 重载姿势", Color.LightGreen);
+                DebugConsole.NewMessage($"[TSM枪托] 当前按键：{Buttstroke.KeyName}。用法：tsmbash F / tsmbash MouseButton4 / tsmbash off / tsmbash reload 重载姿势与武器名单", Color.LightGreen);
                 return;
             }
             if (Buttstroke.TrySetKey(args[0], save: true))
@@ -528,13 +547,15 @@ namespace TSM.WeaponAttachments
 
         public void Dispose()
         {
-            listening = false;
+            subscription?.Dispose();
+            subscription = null;
 #if CLIENT
             TsmKeybindMenu.Dispose();
             ButtstrokePoses.Unload();
             if (command != null) { DebugConsole.Commands.Remove(command); command = null; }
 #endif
             Buttstroke.Reset();
+            ButtstrokeWeapons.Reset();
         }
     }
 }

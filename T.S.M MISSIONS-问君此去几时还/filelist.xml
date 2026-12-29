@@ -179,6 +179,7 @@
   <Item file="%ModDir%/items/fogveil/FogVeil.xml" />
   <Other file="%ModDir%/Config/Cloth.xml" />
   <Other file="%ModDir%/Config/ClothRegions.xml" />
+  <Other file="%ModDir%/Config/ButtstrokeWeapons.xml" />
   <Item file="%ModDir%/TSMCards/Items/cards.xml" />
   <Item file="%ModDir%/TSMQuartermaster/Terminal.xml" />
   <RandomEvents file="%ModDir%/TSMQuartermaster/Services.xml" />

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    TSM 枪托砸击 / 肘击的武器名单。
+    肘击只认这里明确列出的物品：手枪文件里也有冲锋枪，wm_rifle 还包括射手步枪，所以不能只靠标签判断。
+    本表同时用于客户端、单机、NPC 和服务器；姿势文件不能给其他物品开放肘击。
+    新增武器时把它的 Prefab Identifier 写进对应类别；同一 id 只能出现一次，三个类别都必须保留且非空。
+    改完保存后，客户端可在控制台执行 tsmbash reload 重新读取（服务器需重载模组）。
+-->
+<ButtstrokeWeapons>
+    <!-- 手枪 -->
+    <Pistol>
+        <Weapon id="revolver" />
+        <Weapon id="handcannon" />
+        <Weapon id="machinepistol" />
+        <Weapon id="tsm_92_pistols" />
+        <Weapon id="tsm_m93r_pistols" />
+        <Weapon id="tsm_1911_pistols" />
+        <Weapon id="tsm_glock18_pistols" />
+        <Weapon id="tsm_de_handgun" />
+        <Weapon id="tsm_m500" />
+        <Weapon id="tsm_jm" />
+        <Weapon id="tsm_mr74" />
+        <Weapon id="tsm_usp45_pistols" />
+        <Weapon id="tsm_grey_pupils" />
+        <Weapon id="tsmmissions_Icarus" />
+    </Pistol>
+    <!-- 霰弹枪 -->
+    <Shotgun>
+        <Weapon id="shotgun" />
+        <Weapon id="shotgununique" />
+        <Weapon id="autoshotgun" />
+        <Weapon id="tsm_fkj_aa12" />
+        <Weapon id="tsm_sg" />
+        <Weapon id="tsm_fkj_striker4" />
+        <Weapon id="tsm_fkj_saiga12" />
+        <Weapon id="tsm_fkj_origin12" />
+        <Weapon id="tsm_lm_ks23" />
+        <Weapon id="tsm_fpss" />
+        <Weapon id="tsm_lm_spas12" />
+        <Weapon id="tsm_m1014" />
+        <Weapon id="tsm_ksg" />
+        <Weapon id="tsm_lm_dp12" />
+        <Weapon id="tsm_lm_ecs12" />
+        <Weapon id="tsm_lm_gen12" />
+        <Weapon id="tsm_qbs" />
+        <Weapon id="tsm_qba221" />
+        <Weapon id="tsm_qbs_hand" />
+        <Weapon id="tsmmissions_hx870" />
+        <Weapon id="tsmmissions_hxl_ju" />
+    </Shotgun>
+    <!-- 普通步枪（共影、QBU-191、M110、HK417、MK14 等射手步枪及狙击步枪不在此列） -->
+    <Rifle>
+        <Weapon id="rifle" />
+        <Weapon id="assaultrifle" />
+        <Weapon id="tsm_thbq" />
+        <Weapon id="tsm_zc" />
+        <Weapon id="tsm_fy" />
+        <Weapon id="tsm_advanced_95" />
+        <Weapon id="tsm_advanced_03" />
+        <Weapon id="tsm_qbz_191" />
+        <Weapon id="tsm_lm_l85a2" />
+        <Weapon id="tsm_lm_famas" />
+        <Weapon id="tsm_lm_aug" />
+        <Weapon id="tsm_lm_tavor21" />
+        <Weapon id="tsm_lm_vhs2" />
+        <Weapon id="tsm_lm_mdr" />
+        <Weapon id="tsm_lm_rm277" />
+        <Weapon id="tsm_lm_m16" />
+        <Weapon id="tsm_lm_m16a4" />
+        <Weapon id="tsm_lm_car15" />
+        <Weapon id="tsm_lm_m4" />
+        <Weapon id="tsm_lm_hk416" />
+        <Weapon id="tsm_lm_mcx" />
+        <Weapon id="tsm_lm_mk18" />
+        <Weapon id="tsm_lm_g36c" />
+        <Weapon id="tsm_lm_g36ka4" />
+        <Weapon id="tsm_lm_hk433" />
+        <Weapon id="tsm_honeybadger" />
+        <Weapon id="tsm_lm_czbren3" />
+        <Weapon id="tsm_lm_mcxxws" />
+        <Weapon id="tsm_lm_ar15" />
+        <Weapon id="tsm_lm_mdr_c" />
+        <Weapon id="tsm_lm_scarh" />
+        <Weapon id="tsm_lm_drh" />
+        <Weapon id="tsm_lm_cz805a1" />
+        <Weapon id="tsm_lm_cz806" />
+        <Weapon id="tsm_lm_ash12" />
+        <Weapon id="tsm_scarl" />
+        <Weapon id="tsm_m7" />
+        <Weapon id="tsm_fkj_ak74u" />
+        <Weapon id="tsm_fkj_ak74" />
+        <Weapon id="tsm_fkj_ak105" />
+        <Weapon id="tsm_fkj_akm" />
+        <Weapon id="tsm_fkj_ak103" />
+        <Weapon id="tsm_fkj_ak12" />
+        <Weapon id="tsm_fkj_fal" />
+        <Weapon id="tsm_fkj_g3a4" />
+        <Weapon id="tsm_fkj_ace52" />
+        <Weapon id="tsm_fkj_sg553" />
+        <Weapon id="tsm_fkj_sks" />
+        <Weapon id="tsm_fkj_asval" />
+        <Weapon id="tsm_fkj_9a91" />
+        <Weapon id="tsm_fkj_sr3m" />
+        <Weapon id="tsm_fkj_groza" />
+        <Weapon id="tsm_fkj_ak103_l" />
+        <Weapon id="tsm_fkj_ak105_l" />
+        <Weapon id="tsm_fkj_an94" />
+        <Weapon id="tsm_fkj_am17" />
+        <Weapon id="tsm_fkj_jq430" />
+        <Weapon id="tsm_fkj_561a" />
+        <Weapon id="tsm_fkj_a545" />
+        <Weapon id="tsm_holiday_g11" />
+        <Weapon id="tsm_holiday_192" />
+        <Weapon id="tsm_holiday_type56" />
+        <Weapon id="tsm_81" />
+        <Weapon id="tsm_ots11" />
+        <Weapon id="tsm_m1" />
+        <!-- AI 换弹种的 variantof 物品拥有独立 ID。仅列出普通步枪，共影及其燃素版仍属射手步枪。 -->
+        <Weapon id="tsm_thbq_ai_drum" />
+        <Weapon id="tsm_thbq_ai_sulphuriteshard" />
+        <Weapon id="tsm_thbq_ai_fulgurium" />
+        <Weapon id="tsm_zc_physicorium" />
+        <Weapon id="tsm_zc_burn" />
+        <Weapon id="tsm_fy_burn" />
+        <Weapon id="tsm_fy_physicorium" />
+        <Weapon id="tsm_fkj_akm_ai" />
+        <Weapon id="tsm_fkj_ak103_ai" />
+        <Weapon id="tsm_fkj_ak105_ai" />
+        <Weapon id="tsm_lm_czbren3_ai" />
+        <Weapon id="tsm_lm_g36c_ai" />
+        <Weapon id="tsm_lm_scarh_ai" />
+    </Rifle>
+</ButtstrokeWeapons>

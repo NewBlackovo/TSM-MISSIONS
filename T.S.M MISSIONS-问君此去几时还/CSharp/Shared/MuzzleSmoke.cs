@@ -6,12 +6,12 @@ using Barotrauma.Networking;
 using FarseerPhysics;
 using HarmonyLib;
 using Microsoft.Xna.Framework;
+using TSM.Runtime;
 
 namespace Barotrauma.TSM
 {
     public sealed class MuzzleSmoke : global::TSM.Runtime.IRuntimeModule
     {
-        private const string Message = "tsm.muzzle.hot.3";
         private const float PuffSendRange = 6000f;
         private readonly Harmony harmony = new("tsm.muzzle-smoke");
         private static ConditionalWeakTable<RangedWeapon, FiringSequence> sequences = new();
@@ -57,19 +57,19 @@ namespace Barotrauma.TSM
 #endif
         }
 #if CLIENT
-        private bool listening;
+        private TsmSubscription subscription;
 #endif
         public void OnLoadCompleted()
         {
 #if CLIENT
-            LuaCsSetup.Instance.NetworkingService.Receive(Message, msg => { if (listening) ReceivePuff(msg); });
-            listening = true;
+            subscription = TsmNetwork.Listen(TsmChannels.MuzzlePuff, ReceivePuff);
 #endif
         }
         public void Dispose()
         {
 #if CLIENT
-            listening = false;
+            subscription?.Dispose();
+            subscription = null;
 #endif
             harmony.UnpatchSelf();
             sequences = new();
@@ -112,15 +112,13 @@ namespace Barotrauma.TSM
 #if SERVER
             // 纯视觉效果：用不可靠通道，丢包也无所谓，不占用可靠消息队列（可靠消息堆积是联机卡顿/拉回的常见来源）；
             // 只发给附近（或没有角色的旁观）玩家，远处的人看不到这团烟。
-            var net = LuaCsSetup.Instance.NetworkingService;
+            ushort itemId = gun.Item.ID;
             Vector2 gunPos = gun.Item.WorldPosition;
             foreach (var client in GameMain.Server.ConnectedClients)
             {
                 if (client?.Connection == null) { continue; }
                 if (client.Character != null && Vector2.DistanceSquared(client.Character.WorldPosition, gunPos) > PuffSendRange * PuffSendRange) { continue; }
-                var msg = net.Start(Message);
-                msg.WriteUInt16(gun.Item.ID);
-                net.SendToClient(msg, client.Connection, DeliveryMethod.Unreliable);
+                TsmNetwork.SendToClient(TsmChannels.MuzzlePuff, client.Connection, msg => msg.WriteUInt16(itemId), DeliveryMethod.Unreliable);
             }
 #else
             Emit(gun);
@@ -130,9 +128,11 @@ namespace Barotrauma.TSM
 #if CLIENT
         private static void ReceivePuff(IReadMessage msg)
         {
-            if (msg.LengthBits - msg.BitPosition >= 16 &&
-                Entity.FindEntityByID(msg.ReadUInt16()) is Item item &&
-                item.GetComponent<RangedWeapon>() is RangedWeapon gun) { Emit(gun); }
+            var packet = new TsmPacketReader(msg, TsmChannels.MuzzlePuff.Name);
+            if (packet.RemainingBits < 16) return;
+            ushort id = packet.ReadUInt16();
+            packet.ExpectEnd();
+            if (Entity.FindEntityByID(id) is Item item && item.GetComponent<RangedWeapon>() is RangedWeapon gun) Emit(gun);
         }
         private static void Emit(RangedWeapon gun)
         {

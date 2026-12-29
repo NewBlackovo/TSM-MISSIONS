@@ -49,16 +49,19 @@ namespace WeaponMaster
                 LuaCsLogger.LogError($"[WeaponMaster] weapon tag install failed: {ex}");
             }
 
-            // 只打本程序集 WeaponMaster 命名空间里的补丁。
-            // 不能直接 PatchAll(整个程序集)：任何一个补丁的参数解析失败，会中断整批补丁。
+            // 只打明确列出的四个补丁，不扫描程序集。
+            // 逐个 try/catch：某个补丁失败不会中断其余补丁，最后汇总失败数。
+            Type[] patchTypes =
+            {
+                typeof(AttackDamagePatch),
+                typeof(RangedWeaponSpreadPatch),
+                typeof(RangedWeaponCrosshairZoomPatch),
+                typeof(RangedWeaponAmmoSaverPatch)
+            };
             try
             {
-                foreach (Type type in typeof(WeaponMasterPlugin).Assembly.GetTypes())
+                foreach (Type type in patchTypes)
                 {
-                    if (type.Namespace != "WeaponMaster")
-                    {
-                        continue;
-                    }
                     // UpdateHUDComponentSpecific 只在客户端程序集里有；服务端直接跳过这个补丁，避免报错刷日志。
                     if (type == typeof(RangedWeaponCrosshairZoomPatch)
                         && AccessTools.Method(typeof(RangedWeapon), "UpdateHUDComponentSpecific") == null)

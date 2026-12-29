@@ -24,12 +24,8 @@ namespace TSM.Runtime
             host.Add(() => new global::Barotrauma.TSM.MuzzleSmoke());
             RegisterLegacyFeed();
             host.Add(() => new WeaponAttachments.WeaponAttachmentsPlugin());
-            host.Add(() => new WeaponAttachments.ButtstrokePlugin
-            {
-#if CLIENT
-                PluginService = () => PluginService
-#endif
-            });
+            // 服务端也需要定位模组目录，才能读取 Config/ButtstrokeWeapons.xml。
+            host.Add(() => new WeaponAttachments.ButtstrokePlugin { PluginService = () => PluginService });
             host.Add(() => new global::WeaponMaster.WeaponMasterPlugin());
 #if CLIENT
             host.Add(() => new Cloth.ClothPlugin { PluginService = () => PluginService });

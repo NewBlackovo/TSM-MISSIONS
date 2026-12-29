@@ -23,6 +23,13 @@ namespace Tsm.rap
         private static readonly HashSet<Character> logged = new HashSet<Character>();
         private static bool commandRegistered;
 
+        // 本功能自己声明要挂的补丁，由 WeaponAttachmentsPlugin 的显式清单引用。
+        internal static readonly System.Type[] PatchTypes =
+        {
+            typeof(HullPressurePatch),
+            typeof(RegisterCommandPatch)
+        };
+
         private static bool IsWearingSuit(Character character)
         {
             if (character?.Inventory == null)

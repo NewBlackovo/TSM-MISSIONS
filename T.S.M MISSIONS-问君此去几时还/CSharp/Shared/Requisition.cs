@@ -8,6 +8,7 @@ using Barotrauma.Items.Components;
 using Barotrauma.LuaCs;
 using Barotrauma.Networking;
 using HarmonyLib;
+using TSM.Runtime;
 
 namespace TSM.Quartermaster
 {
@@ -27,8 +28,6 @@ namespace TSM.Quartermaster
 
     public sealed partial class Requisition : global::TSM.Runtime.IRuntimeModule
     {
-        private const string RequestId = "tsmqm.store.req.4";
-        private const string ResponseId = "tsmqm.store.view.4";
         private static readonly Identifier VipFlag = new Identifier("tsm_vip_save_1");
         private static readonly Identifier VipEvent = new Identifier("tsmqm_vip_grant");
         private static readonly Dictionary<Identifier, int> RoundCounts = new();
@@ -36,6 +35,7 @@ namespace TSM.Quartermaster
         private static readonly HashSet<Identifier> LoggedConfigs = new();
         private static bool vipPending;
         private Harmony harmony;
+        private TsmSubscription subscription;
         private bool ready;
 #if SERVER
         private static readonly ConditionalWeakTable<Client, Session> Sessions = new();
@@ -75,11 +75,10 @@ namespace TSM.Quartermaster
             {
                 return;
             }
-            var network = LuaCsSetup.Instance.NetworkingService;
 #if SERVER
-            network.Receive(RequestId, (message, client) => { if (ready) ReceiveRequest(message, client); });
+            subscription = TsmNetwork.Listen(TsmChannels.StoreRequest, ReceiveRequest);
 #else
-            network.Receive(ResponseId, message => { if (ready) ReceiveView(message); });
+            subscription = TsmNetwork.Listen(TsmChannels.StoreView, ReceiveView);
             InstallGui(harmony);
 #endif
             LuaCsLogger.Log("[TSM 终端] 军需商店 0.4.0 已加载。");
@@ -88,6 +87,8 @@ namespace TSM.Quartermaster
         public void Dispose()
         {
             ready = false;
+            subscription?.Dispose();
+            subscription = null;
             try { NewRound(); }
             finally { harmony?.UnpatchSelf(); }
         }
@@ -331,10 +332,11 @@ namespace TSM.Quartermaster
             double now = Timing.TotalTime;
             if (now < session.NextRequest) { return; }
             session.NextRequest = now + .12;
-            if (message.LengthBits - message.BitPosition < 56) { return; }
-            byte op = message.ReadByte();
-            ushort terminalId = message.ReadUInt16();
-            uint serial = message.ReadUInt32();
+            var packet = new TsmPacketReader(message, TsmChannels.StoreRequest.Name);
+            if (packet.RemainingBits < 56) { return; }
+            byte op = packet.ReadByte();
+            ushort terminalId = packet.ReadUInt16();
+            uint serial = packet.ReadUInt32();
             var terminal = Entity.FindEntityByID(terminalId) as Item;
             var user = client.Character;
             Result result = Result.NoTerminal;
@@ -348,37 +350,37 @@ namespace TSM.Quartermaster
                     session.Serial = serial;
                 }
                 else if (op == 1 && session.Terminal == terminalId && serial != 0 && serial == session.Serial + 1 &&
-                    message.LengthBits - message.BitPosition >= 16)
+                    packet.RemainingBits >= 16)
                 {
                     session.Serial = serial;
-                    ushort index = message.ReadUInt16();
+                    ushort index = packet.ReadUInt16();
                     var offers = GetCatalog(terminal);
                     result = Result.Unavailable;
-                    if (index < offers.Length && message.LengthBits - message.BitPosition == 32 &&
-                        message.ReadUInt32() == OfferSignature(offers[index]))
+                    if (index < offers.Length && packet.RemainingBits == 32 &&
+                        packet.ReadUInt32() == OfferSignature(offers[index]))
                     { result = Buy(terminal, user, offers[index]); }
                 }
                 else { result = Result.Retry; }
                 view = GetAvailability(terminal, user);
             }
-            var network = LuaCsSetup.Instance.NetworkingService;
-            var reply = network.Start(ResponseId);
-            reply.WriteUInt16(terminalId);
-            reply.WriteUInt32(serial);
-            reply.WriteByte((byte)result);
-            reply.WriteUInt16((ushort)(view?.Count ?? 0));
-            if (view != null)
+            TsmNetwork.SendToClient(TsmChannels.StoreView, client.Connection, reply =>
             {
-                foreach (Offer offer in GetCatalog(terminal))
+                reply.WriteUInt16(terminalId);
+                reply.WriteUInt32(serial);
+                reply.WriteByte((byte)result);
+                reply.WriteUInt16((ushort)(view?.Count ?? 0));
+                if (view != null)
                 {
-                    var available = view[offer.Id];
-                    reply.WriteUInt32(OfferSignature(offer));
-                    reply.WriteInt32(available.Round);
-                    reply.WriteInt32(available.Campaign);
-                    reply.WriteByte((byte)available.Status);
+                    foreach (Offer offer in GetCatalog(terminal))
+                    {
+                        var available = view[offer.Id];
+                        reply.WriteUInt32(OfferSignature(offer));
+                        reply.WriteInt32(available.Round);
+                        reply.WriteInt32(available.Campaign);
+                        reply.WriteByte((byte)available.Status);
+                    }
                 }
-            }
-            network.SendToClient(reply, client.Connection);
+            });
         }
 #endif
 

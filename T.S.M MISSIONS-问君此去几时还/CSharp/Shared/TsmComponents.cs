@@ -175,30 +175,31 @@ namespace TSM.Runtime
     // the optional renderer still has the exact same non-serializable base slot.
     internal static class ScreenSync
     {
-        const string Query = "tsm.screen.req.1", State = "tsm.screen.state.1";
+        static TsmSubscription subscription;
         static bool enabled;
         public static void Install()
         {
-            var net = LuaCsSetup.Instance.NetworkingService;
 #if SERVER
-            net.Receive(Query, Receive);
+            subscription = TsmNetwork.Listen(TsmChannels.ScreenRequest, Receive);
 #else
-            net.Receive(State, Receive);
+            subscription = TsmNetwork.Listen(TsmChannels.ScreenState, Receive);
 #endif
-            enabled = true;
+            enabled = subscription.Active;
         }
         public static void Stop()
         {
             enabled = false;
+            subscription?.Dispose();
+            subscription = null;
 #if SERVER
             Limits.Clear();
 #endif
         }
 
-        static VideoScreenComponent ReadScreen(IReadMessage msg)
+        static VideoScreenComponent ReadScreen(ref TsmPacketReader packet)
         {
-            if (msg.LengthBits - msg.BitPosition < 24) return null;
-            var item = Entity.FindEntityByID(msg.ReadUInt16()) as Item;
+            if (packet.RemainingBits < 24) return null;
+            var item = Entity.FindEntityByID(packet.ReadUInt16()) as Item;
             if (item == null || item.Removed || item.Prefab.Identifier != "set_videoscreen") return null;
             return item.GetComponent<VideoScreenComponent>();
         }
@@ -207,16 +208,18 @@ namespace TSM.Runtime
         static readonly Dictionary<byte, (double start, int count)> Limits = new();
         static void Receive(IReadMessage message, Client client)
         {
-            if (!enabled || client?.Connection == null || GameMain.GameSession?.IsRunning != true) return;
+            if (client?.Connection == null || GameMain.GameSession?.IsRunning != true) return;
             var now = Timing.TotalTime;
             var key = client.SessionId;
             if (!Limits.TryGetValue(key, out var window) || now < window.start || now - window.start >= 1)
                 window = (now, 0);
             if (++window.count > 32) return;
             Limits[key] = window;
-            var screen = ReadScreen(message);
+            var packet = new TsmPacketReader(message, TsmChannels.ScreenRequest.Name);
+            var screen = ReadScreen(ref packet);
             if (screen == null) return;
-            byte bits = message.ReadByte();
+            byte bits = packet.ReadByte();
+            packet.ExpectEnd();
             if (bits < 4 && client.Character != null && !client.Character.IsDead && screen.Item.CanClientAccess(client))
             {
                 screen.ApplyState((bits & 1) != 0, (bits & 2) != 0);
@@ -229,23 +232,26 @@ namespace TSM.Runtime
         {
             if (!enabled || GameMain.Server == null || screen.Item == null || screen.Item.Removed ||
                 !screen.Item.FullyInitialized) return;
-            var net = LuaCsSetup.Instance.NetworkingService;
             foreach (var peer in GameMain.Server.ConnectedClients)
             {
                 if (peer.Connection == null || (only != null && only != peer)) continue;
-                var msg = net.Start(State);
-                msg.WriteUInt16(screen.Item.ID);
-                msg.WriteByte((byte)((screen.ShowVideo ? 1 : 0) | (screen.IsPaused ? 2 : 0)));
-                net.SendToClient(msg, peer.Connection);
+                ushort itemId = screen.Item.ID;
+                byte bits = (byte)((screen.ShowVideo ? 1 : 0) | (screen.IsPaused ? 2 : 0));
+                TsmNetwork.SendToClient(TsmChannels.ScreenState, peer.Connection, msg =>
+                {
+                    msg.WriteUInt16(itemId);
+                    msg.WriteByte(bits);
+                });
             }
         }
 #else
         static void Receive(IReadMessage message)
         {
-            if (!enabled) return;
-            var screen = ReadScreen(message);
+            var packet = new TsmPacketReader(message, TsmChannels.ScreenState.Name);
+            var screen = ReadScreen(ref packet);
             if (screen == null) return;
-            byte bits = message.ReadByte();
+            byte bits = packet.ReadByte();
+            packet.ExpectEnd();
             if (bits < 4) screen.ApplyState((bits & 1) != 0, (bits & 2) != 0);
         }
 
@@ -253,12 +259,12 @@ namespace TSM.Runtime
         {
             if (!enabled || !GameMain.IsMultiplayer || GameMain.GameSession?.IsRunning != true ||
                 item == null || item.Removed || !item.FullyInitialized) return false;
-            var net = LuaCsSetup.Instance.NetworkingService;
-            var msg = net.Start(Query);
-            msg.WriteUInt16(item.ID);
-            msg.WriteByte(bits);
-            net.SendToServer(msg);
-            return true;
+            ushort itemId = item.ID;
+            return TsmNetwork.SendToServer(TsmChannels.ScreenRequest, msg =>
+            {
+                msg.WriteUInt16(itemId);
+                msg.WriteByte(bits);
+            });
         }
 #endif
     }
